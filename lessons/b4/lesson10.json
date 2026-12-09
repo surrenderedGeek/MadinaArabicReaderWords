@@ -1,0 +1,1139 @@
+{
+ "book": 4,
+ "lesson": 10,
+ "title": {
+  "en": "The dual in nasb and jarr",
+  "bn": "মানসূব ও মাজরূর অবস্থায় দ্বিবচন"
+ },
+ "focus": {
+  "en": "The dual ends in -āni when it is marfu' and in -ayni when it is mansub or majrur: جَاءَ مُدَرِّسَانِ، رَأَيْتُ مُدَرِّسَيْنِ، ذَهَبْتُ إِلَى الْمُدَرِّسَيْنِ. An adjective after a dual noun takes the same ending. For “one of the two … the other” Arabic says أَحَدُهُمَا … وَالْآخَرُ (feminine: إِحْدَاهُمَا … وَالْأُخْرَى).",
+  "bn": "দ্বিবচন মারফূ অবস্থায় ـَانِ দিয়ে শেষ হয়, আর মানসূব ও মাজরূর অবস্থায় ـَيْنِ দিয়ে: جَاءَ مُدَرِّسَانِ، رَأَيْتُ مُدَرِّسَيْنِ، ذَهَبْتُ إِلَى الْمُدَرِّسَيْنِ। দ্বিবচন বিশেষ্যের পরের বিশেষণও একই শেষাংশ নেয়। «দুজনের একজন … আর অন্যজন» বোঝাতে বলা হয় أَحَدُهُمَا … وَالْآخَرُ (স্ত্রীলিঙ্গে: إِحْدَاهُمَا … وَالْأُخْرَى)।"
+ },
+ "words": {
+  "musht": {
+   "ar": "مُشْطٌ",
+   "bn": "চিরুনি",
+   "en": "comb",
+   "t": "n",
+   "g": "m",
+   "pl": "أَمْشَاطٌ"
+  },
+  "mikhadda": {
+   "ar": "مِخَدَّةٌ",
+   "bn": "বালিশ",
+   "en": "pillow",
+   "t": "n",
+   "g": "f",
+   "pl": "مَخَادُّ",
+   "note_en": "The plural مَخَادُّ is a diptote: no tanwin.",
+   "note_bn": "বহুবচন مَخَادُّ গাইরে মুনসারিফ: তানবীন হয় না।"
+  },
+  "zirr": {
+   "ar": "زِرٌّ",
+   "bn": "বোতাম",
+   "en": "button",
+   "t": "n",
+   "g": "m",
+   "pl": "أَزْرَارٌ"
+  },
+  "mirah": {
+   "ar": "مِرْآةٌ",
+   "bn": "আয়না",
+   "en": "mirror",
+   "t": "n",
+   "g": "f",
+   "pl": "مَرَايَا"
+  },
+  "liss": {
+   "ar": "لِصٌّ",
+   "bn": "চোর",
+   "en": "thief",
+   "t": "n",
+   "g": "m",
+   "pl": "لُصُوصٌ"
+  },
+  "mufid": {
+   "ar": "مُفِيدٌ",
+   "bn": "উপকারী",
+   "en": "useful",
+   "t": "a"
+  },
+  "tafsir": {
+   "ar": "التَّفْسِيرُ",
+   "bn": "তাফসীর (কুরআনের ব্যাখ্যা)",
+   "en": "tafsir, commentary of the Qur'an",
+   "t": "n",
+   "g": "m"
+  },
+  "junayh": {
+   "ar": "جُنَيْهٌ",
+   "bn": "পাউন্ড (মুদ্রা)",
+   "en": "pound (money)",
+   "t": "n",
+   "g": "m",
+   "pl": "جُنَيْهَاتٌ"
+  },
+  "dhu_wajhayn": {
+   "ar": "ذُو وَجْهَيْنِ",
+   "bn": "দুমুখো (মুনাফিক)",
+   "en": "two-faced, hypocrite",
+   "t": "x",
+   "note_en": "Literally “having two faces”. After ذُو the dual ends in -ayni: ذُو وَجْهَيْنِ.",
+   "note_bn": "শাব্দিক অর্থ «দুই চেহারার অধিকারী»। ذُو-এর পরে দ্বিবচন ـَيْنِ দিয়ে শেষ হয়: ذُو وَجْهَيْنِ।"
+  },
+  "dhabaha": {
+   "ar": "ذَبَحَ",
+   "bn": "জবাই করা",
+   "en": "to slaughter",
+   "t": "v",
+   "pres": "يَذْبَحُ",
+   "mas": "ذَبْحٌ"
+  },
+  "sharaha": {
+   "ar": "شَرَحَ",
+   "bn": "ব্যাখ্যা করা, বুঝিয়ে বলা",
+   "en": "to explain",
+   "t": "v",
+   "pres": "يَشْرَحُ",
+   "mas": "شَرْحٌ"
+  },
+  "ata": {
+   "ar": "أَتَى",
+   "bn": "আসা, কারও কাছে আসা",
+   "en": "to come (to)",
+   "t": "v",
+   "pres": "يَأْتِي",
+   "mas": "إِتْيَانٌ"
+  },
+  "arda": {
+   "ar": "أَرْضَى",
+   "bn": "সন্তুষ্ট করা",
+   "en": "to please",
+   "t": "v",
+   "pres": "يُرْضِي",
+   "mas": "إِرْضَاءٌ",
+   "note_en": "Like أَرَادَ يُرِيدُ, the present prefix takes dammah: يُرْضِي.",
+   "note_bn": "أَرَادَ يُرِيدُ-এর মতো বর্তমান কালের শুরুর হরফে পেশ হয়: يُرْضِي।"
+  },
+  "kafa": {
+   "ar": "كَفَى",
+   "bn": "যথেষ্ট হওয়া",
+   "en": "to be enough, to suffice",
+   "t": "v",
+   "pres": "يَكْفِي",
+   "mas": "كِفَايَةٌ",
+   "note_en": "يَكْفِينِي جُنَيْهٌ = a pound is enough for me.",
+   "note_bn": "يَكْفِينِي جُنَيْهٌ = আমার জন্য এক পাউন্ডই যথেষ্ট।"
+  },
+  "taifa": {
+   "ar": "طَائِفَةٌ",
+   "bn": "দল, গোষ্ঠী",
+   "en": "group, party",
+   "t": "n",
+   "g": "f"
+  },
+  "ahaduhuma": {
+   "ar": "أَحَدُهُمَا",
+   "bn": "তাদের দুজনের একজন (পুং)",
+   "en": "one of the two (m.)",
+   "t": "x",
+   "note_en": "Followed by وَالْآخَرُ “and the other”.",
+   "note_bn": "এর পরে আসে وَالْآخَرُ «আর অন্যটি»।"
+  },
+  "ihdahuma": {
+   "ar": "إِحْدَاهُمَا",
+   "bn": "তাদের দুজনের একজন (স্ত্রী)",
+   "en": "one of the two (f.)",
+   "t": "x",
+   "note_en": "Followed by وَالْأُخْرَى “and the other (f.)”.",
+   "note_bn": "এর পরে আসে وَالْأُخْرَى «আর অন্যটি (স্ত্রী)»।"
+  },
+  "kilahuma": {
+   "ar": "كِلَاهُمَا",
+   "bn": "দুটোই, দুজনেই",
+   "en": "both of them",
+   "t": "x",
+   "note_en": "Its predicate is singular: كِلَاهُمَا صَحِيحٌ.",
+   "note_bn": "এর খবর একবচনে হয়: كِلَاهُمَا صَحِيحٌ।"
+  },
+  "haadith": {
+   "ar": "حَادِثٌ",
+   "bn": "দুর্ঘটনা",
+   "en": "accident",
+   "t": "n",
+   "g": "m"
+  },
+  "muthanna": {
+   "ar": "الْمُثَنَّى",
+   "bn": "দ্বিবচন",
+   "en": "the dual",
+   "t": "n",
+   "g": "m"
+  }
+ },
+ "known": {
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "duyuf": {
+   "ar": "ضُيُوفٌ",
+   "bn": "মেহমানরা",
+   "en": "guests",
+   "b": 2,
+   "l": 3
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "muawiya": {
+   "ar": "مُعَاوِيَةُ",
+   "bn": "মুআবিয়া",
+   "en": "Mu'awiyah",
+   "b": 1,
+   "l": 10
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "huma": {
+   "ar": "هُمَا",
+   "bn": "তারা দুজন, ওই দুটি",
+   "en": "they two (dual)",
+   "b": 2,
+   "l": 8
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "bayna": {
+   "ar": "بَيْنَ",
+   "bn": "মাঝে, মধ্যে",
+   "en": "between",
+   "b": 3,
+   "l": 7
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone, someone",
+   "b": 2,
+   "l": 1
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "sarir": {
+   "ar": "سَرِيرٌ",
+   "bn": "খাট",
+   "en": "bed",
+   "b": 1,
+   "l": 1
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "tawil": {
+   "ar": "طَوِيلٌ",
+   "bn": "লম্বা",
+   "en": "tall, long",
+   "b": 1,
+   "l": 3
+  },
+  "ma_ajmala": {
+   "ar": "مَا أَجْمَلَ",
+   "bn": "কী সুন্দর!",
+   "en": "how beautiful …!",
+   "b": 3,
+   "l": 9
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "ahsan_cmp": {
+   "ar": "أَحْسَنُ",
+   "bn": "বেশি ভালো, সবচেয়ে ভালো",
+   "en": "better, best",
+   "b": 3,
+   "l": 3
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be pleased, to be glad",
+   "b": 3,
+   "l": 6
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক, একটি",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "zarqa": {
+   "ar": "زَرْقَاءُ",
+   "bn": "নীল (স্ত্রী)",
+   "en": "blue (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "khadra": {
+   "ar": "خَضْرَاءُ",
+   "bn": "সবুজ (স্ত্রী)",
+   "en": "green (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "ukhra": {
+   "ar": "أُخْرَى",
+   "bn": "আরেকটি, অন্য (স্ত্রী)",
+   "en": "another, other (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা, ওই (দূরের জিনিস, পুংলিঙ্গ)",
+   "en": "that (masculine)",
+   "b": 1,
+   "l": 2
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "wadaa": {
+   "ar": "وَضَعَ",
+   "bn": "রাখা",
+   "en": "to put, to place",
+   "b": 3,
+   "l": 7
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "bahatha": {
+   "ar": "بَحَثَ",
+   "bn": "খোঁজা",
+   "en": "to look for",
+   "b": 3,
+   "l": 7
+  },
+  "an": {
+   "ar": "عَنْ",
+   "bn": "থেকে (দূরে)",
+   "en": "from, away from",
+   "b": 3,
+   "l": 3
+  },
+  "mana": {
+   "ar": "مَعْنًى",
+   "bn": "অর্থ",
+   "en": "meaning",
+   "b": 3,
+   "l": 9
+  },
+  "mujam": {
+   "ar": "مُعْجَمٌ",
+   "bn": "অভিধান",
+   "en": "dictionary",
+   "b": 3,
+   "l": 1
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "jami": {
+   "ar": "الْجَمِيعُ",
+   "bn": "সবাই",
+   "en": "everyone, all",
+   "b": 3,
+   "l": 7
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "dajaja": {
+   "ar": "دَجَاجَةٌ",
+   "bn": "মুরগি",
+   "en": "hen, chicken",
+   "b": 1,
+   "l": 6
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "aw": {
+   "ar": "أَوْ",
+   "bn": "অথবা",
+   "en": "or (in statements)",
+   "b": 3,
+   "l": 1
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "kitab": {
+   "ar": "كِتَابٌ",
+   "bn": "বই",
+   "en": "book",
+   "b": 1,
+   "l": 1
+  },
+  "ayyuhuma": {
+   "ar": "أَيُّهُمَا",
+   "bn": "দুটোর (দুজনের) মধ্যে কোনটি",
+   "en": "which of the two",
+   "b": 3,
+   "l": 3
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "wajh": {
+   "ar": "وَجْهٌ",
+   "bn": "চেহারা, মুখমণ্ডল",
+   "en": "face",
+   "b": 1,
+   "l": 3
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু, মাত্র",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "b": 3,
+   "l": 3
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "tariq": {
+   "ar": "الطَّرِيقُ",
+   "bn": "রাস্তা, পথ",
+   "en": "the way, the road",
+   "b": 4,
+   "l": 5
+  },
+  "maata": {
+   "ar": "مَاتَ",
+   "bn": "মারা যাওয়া",
+   "en": "to die",
+   "b": 4,
+   "l": 1
+  },
+  "ya_abati": {
+   "ar": "يَا أَبَتِ",
+   "bn": "হে আমার আব্বা!",
+   "en": "O my father!",
+   "b": 4,
+   "l": 5
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "umar": {
+   "ar": "عُمَرُ",
+   "bn": "উমর",
+   "en": "Umar",
+   "b": 4,
+   "l": 6
+  },
+  "akhar": {
+   "ar": "آخَرُ",
+   "bn": "অন্য, আরেকটি",
+   "en": "another, the other",
+   "b": 4,
+   "l": 6
+  },
+  "waqt": {
+   "ar": "وَقْتٌ",
+   "bn": "সময়",
+   "en": "time",
+   "b": 4,
+   "l": 2
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look",
+   "b": 4,
+   "l": 4
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "wajibat": {
+   "ar": "وَاجِبَاتٌ",
+   "bn": "বাড়ির কাজ",
+   "en": "homework",
+   "b": 4,
+   "l": 2
+  },
+  "hadith": {
+   "ar": "الْحَدِيثُ",
+   "bn": "হাদীস (বিষয় হিসেবে)",
+   "en": "hadith (as a subject of study)",
+   "b": 4,
+   "l": 8
+  },
+  "inkliziyy": {
+   "ar": "إِنْكِلِيزِيٌّ",
+   "bn": "ইংরেজি",
+   "en": "English",
+   "b": 4,
+   "l": 6
+  },
+  "marfu": {
+   "ar": "مَرْفُوعٌ",
+   "bn": "মারফূ (পেশযুক্ত অবস্থা)",
+   "en": "marfu' (in the nominative)",
+   "b": 3,
+   "l": 6
+  },
+  "mansub": {
+   "ar": "مَنْصُوبٌ",
+   "bn": "মানসূব (যবরযুক্ত অবস্থা)",
+   "en": "mansub (in the accusative)",
+   "b": 3,
+   "l": 6
+  },
+  "majrur": {
+   "ar": "مَجْرُورٌ",
+   "bn": "মাজরূর (যেরযুক্ত অবস্থা)",
+   "en": "majrur (in the genitive)",
+   "b": 3,
+   "l": 6
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "اللِّصُّ ذُو الْوَجْهَيْنِ",
+   "bn": "দুমুখো চোর",
+   "en": "The two-faced thief"
+  },
+  "lines": [
+   {
+    "ar": "ذَهَبَ|dhahaba عُمَرُ|umar وَمُعَاوِيَةُ|wa+muawiya مَعَ|maa أَبِيهِمَا|ab+huma إِلَى|ila السُّوقِ.|suq",
+    "bn": "উমর আর মুআবিয়া তাদের বাবার সাথে বাজারে গেল।",
+    "en": "Umar and Mu'awiyah went to the market with their father."
+   },
+   {
+    "ar": "فِي|fi الطَّرِيقِ|tariq رَأَى|raa عُمَرُ|umar حَادِثًا|haadith بَيْنَ|bayna سَيَّارَتَيْنِ،|sayyara وَلَكِنْ|wa+lakin مَا|ma_neg مَاتَ|maata أَحَدٌ،|ahad وَالْحَمْدُ|wa+hamd لِلَّهِ.|li+allah",
+    "bn": "পথে উমর দুটো গাড়ির মধ্যে একটা দুর্ঘটনা দেখল, তবে কেউ মারা যায়নি, আলহামদুলিল্লাহ।",
+    "en": "On the way Umar saw an accident between two cars, but nobody died, praise be to Allah."
+   },
+   {
+    "ar": "قَالَ|qala مُعَاوِيَةُ:|muawiya «يَا|ya_abati أَبَتِ،|ya_abati أُرِيدُ|urid مُشْطًا|musht جَدِيدًا.»|jadid وَقَالَ|wa+qala عُمَرُ:|umar «وَأَنَا|wa+ana أُرِيدُ|urid مِخَدَّتَيْنِ|mikhadda لِسَرِيرِي.»|li+sarir+i",
+    "bn": "মুআবিয়া বলল, «আব্বা, আমি একটা নতুন চিরুনি চাই।» আর উমর বলল, «আমি আমার খাটের জন্য দুটো বালিশ চাই।»",
+    "en": "Mu'awiyah said, “Father, I want a new comb.” And Umar said, “And I want two pillows for my bed.”"
+   },
+   {
+    "ar": "فِي|fi السُّوقِ|suq دُكَّانٌ|dukkan صَغِيرٌ|saghir لِتَاجِرٍ،|li+tajir وَفِيهِ|wa+fi+hu أَمْشَاطٌ|musht وَمَرَايَا|wa+mirah وَمَخَادُّ|wa+mikhadda وَأَزْرَارٌ.|wa+zirr",
+    "bn": "বাজারে এক ব্যবসায়ীর একটা ছোট দোকান আছে, তাতে চিরুনি, আয়না, বালিশ আর বোতাম আছে।",
+    "en": "In the market there is a merchant's small shop, and in it there are combs, mirrors, pillows and buttons."
+   },
+   {
+    "ar": "وَأَمَامَ|wa+amama الدُّكَّانِ|dukkan رَجُلٌ|rajul طَوِيلٌ.|tawil قَالَ|qala الرَّجُلُ|rajul لِلتَّاجِرِ:|li+tajir «مَا|ma_ajmala أَجْمَلَ|ma_ajmala دُكَّانَكَ!|dukkan+ka أَنْتَ|anta أَحْسَنُ|ahsan_cmp تَاجِرٍ|tajir فِي|fi السُّوقِ.»|suq فَفَرِحَ|fa+fariha التَّاجِرُ.|tajir",
+    "bn": "দোকানের সামনে একজন লম্বা লোক আছে। লোকটি ব্যবসায়ীকে বলল, «তোমার দোকানটা কী সুন্দর! তুমি বাজারের সবচেয়ে ভালো ব্যবসায়ী।» এতে ব্যবসায়ী খুশি হলো।",
+    "en": "In front of the shop there is a tall man. The man said to the merchant, “How beautiful your shop is! You are the best merchant in the market.” So the merchant was pleased."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ|ab لِلتَّاجِرِ:|li+tajir «بِكَمْ|bi+kam هَذَا|hadha الْمُشْطُ؟»|musht قَالَ|qala التَّاجِرُ:|tajir «بِجُنَيْهَيْنِ.»|bi+junayh",
+    "bn": "বাবা ব্যবসায়ীকে বললেন, «এই চিরুনিটার দাম কত?» ব্যবসায়ী বলল, «দুই পাউন্ড।»",
+    "en": "The father said to the merchant, “How much is this comb?” The merchant said, “Two pounds.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «جُنَيْهَانِ|junayh لِمُشْطٍ|li+musht صَغِيرٍ؟|saghir يَكْفِيكَ|kafa+ka جُنَيْهٌ|junayh وَاحِدٌ!»|wahid فَضَحِكَ|fa+dahika التَّاجِرُ|tajir وَقَالَ:|wa+qala «خُذْهُ.»|khudh+hu",
+    "bn": "বাবা বললেন, «ছোট্ট একটা চিরুনির জন্য দুই পাউন্ড? এক পাউন্ডই তোমার জন্য যথেষ্ট!» ব্যবসায়ী হেসে বলল, «নিয়ে যান।»",
+    "en": "The father said, “Two pounds for a small comb? One pound is enough for you!” The merchant laughed and said, “Take it.”"
+   },
+   {
+    "ar": "فَاشْتَرَى|fa+ishtara الْأَبُ|ab مُشْطَيْنِ،|musht أَحَدُهُمَا|ahaduhuma لِمُعَاوِيَةَ|li+muawiya وَالْآخَرُ|wa+akhar لِعُمَرَ.|li+umar",
+    "bn": "তখন বাবা দুটো চিরুনি কিনলেন, একটা মুআবিয়ার জন্য আর অন্যটা উমরের জন্য।",
+    "en": "So the father bought two combs, one of them for Mu'awiyah and the other for Umar."
+   },
+   {
+    "ar": "وَاشْتَرَى|wa+ishtara لِعُمَرَ|li+umar مِخَدَّتَيْنِ،|mikhadda إِحْدَاهُمَا|ihdahuma زَرْقَاءُ|zarqa وَالْأُخْرَى|wa+ukhra خَضْرَاءُ.|khadra وَاشْتَرَى|wa+ishtara لِمُعَاوِيَةَ|li+muawiya مِرْآةً|mirah صَغِيرَةً.|saghir",
+    "bn": "আর উমরের জন্য দুটো বালিশ কিনলেন, একটা নীল আর অন্যটা সবুজ। আর মুআবিয়ার জন্য একটা ছোট আয়না কিনলেন।",
+    "en": "And he bought Umar two pillows, one of them blue and the other green. And he bought Mu'awiyah a small mirror."
+   },
+   {
+    "ar": "وَفِي|wa+fi ذَلِكَ|dhalika الْوَقْتِ|waqt نَظَرَ|nazara مُعَاوِيَةُ|muawiya إِلَى|ila الرَّجُلِ|rajul الطَّوِيلِ،|tawil فَرَآهُ|fa+raa+hu يَأْخُذُ|akhadha أَزْرَارًا|zirr وَيَضَعُهَا|wa+wadaa+ha فِي|fi جَيْبِهِ.|jayb+hu",
+    "bn": "ঠিক সেই সময় মুআবিয়া লম্বা লোকটার দিকে তাকাল, আর দেখল সে কিছু বোতাম নিয়ে নিজের পকেটে রাখছে।",
+    "en": "At that moment Mu'awiyah looked at the tall man, and saw him taking buttons and putting them in his pocket."
+   },
+   {
+    "ar": "قَالَ|qala مُعَاوِيَةُ:|muawiya «يَا|ya_abati أَبَتِ،|ya_abati انْظُرْ!|nazara ذَلِكَ|dhalika الرَّجُلُ|rajul لِصٌّ!»|liss",
+    "bn": "মুআবিয়া বলল, «আব্বা, দেখুন! ওই লোকটা চোর!»",
+    "en": "Mu'awiyah said, “Father, look! That man is a thief!”"
+   },
+   {
+    "ar": "نَظَرَ|nazara التَّاجِرُ|tajir إِلَى|ila جَيْبِ|jayb الرَّجُلِ،|rajul فَخَرَجَ|fa+kharaja اللِّصُّ|liss مِنَ|min السُّوقِ|suq وَمَا|wa+ma_neg رَجَعَ.|rajaa",
+    "bn": "ব্যবসায়ী লোকটার পকেটের দিকে তাকাল, তখন চোরটা বাজার থেকে বেরিয়ে গেল, আর ফিরে এল না।",
+    "en": "The merchant looked at the man's pocket, so the thief went out of the market and did not come back."
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «قَالَ|qala لِي|li+i إِنَّكَ|inna+ka أَحْسَنُ|ahsan_cmp تَاجِرٍ،|tajir وَهُوَ|wa+huwa لِصٌّ!»|liss قَالَ|qala الْأَبُ:|ab «هَذَا|hadha رَجُلٌ|rajul ذُو|dhu_wajhayn وَجْهَيْنِ.»|dhu_wajhayn",
+    "bn": "ব্যবসায়ী বলল, «সে আমাকে বলল, ‘তুমিই সবচেয়ে ভালো ব্যবসায়ী’, অথচ সে নিজেই চোর!» বাবা বললেন, «এ একজন দুমুখো লোক।»",
+    "en": "The merchant said, “He said to me, ‘You are the best merchant,’ and he is a thief!” The father said, “This is a two-faced man.”"
+   },
+   {
+    "ar": "فِي|fi الْبَيْتِ|bayt بَحَثَ|bahatha عُمَرُ|umar عَنْ|an مَعْنَى|mana «ذُو|dhu_wajhayn وَجْهَيْنِ»|dhu_wajhayn فِي|fi مُعْجَمِهِ|mujam+hu الْإِنْكِلِيزِيِّ،|inkliziyy فَمَا|fa+ma_neg وَجَدَهُ.|wajada+hu",
+    "bn": "বাড়িতে উমর তার ইংরেজি অভিধানে «যু ওয়াজহাইন» কথাটার অর্থ খুঁজল, কিন্তু পেল না।",
+    "en": "At home Umar looked for the meaning of “dhu wajhayn” in his English dictionary, but he did not find it."
+   },
+   {
+    "ar": "فَشَرَحَ|fa+sharaha لَهُ|li+hu أَبُوهُ:|ab+hu «الرَّجُلُ|rajul ذُو|dhu_wajhayn الْوَجْهَيْنِ|dhu_wajhayn يَأْتِي|ata كُلَّ|kull طَائِفَةٍ|taifa بِوَجْهٍ|bi+wajh آخَرَ،|akhar لِيُرْضِيَ|li+arda الْجَمِيعَ.»|jami",
+    "bn": "তখন তার বাবা তাকে বুঝিয়ে বললেন, «দুমুখো লোক প্রত্যেক দলের কাছে আলাদা চেহারা নিয়ে আসে, যাতে সবাইকে খুশি করতে পারে।»",
+    "en": "So his father explained to him, “The two-faced man comes to every group with a different face, to please everyone.”"
+   },
+   {
+    "ar": "فِي|fi الْمَسَاءِ|masa ذَبَحَتْ|dhabaha أُمُّهُمَا|umm+huma دَجَاجَتَيْنِ|dajaja لِلضُّيُوفِ،|li+duyuf وَكَتَبَ|wa+kataba مُعَاوِيَةُ|muawiya وَاجِبَاتِهِ|wajibat+hu عَنِ|an الْمُثَنَّى.|muthanna",
+    "bn": "সন্ধ্যায় তাদের মা মেহমানদের জন্য দুটো মুরগি জবাই করলেন, আর মুআবিয়া দ্বিবচন নিয়ে তার বাড়ির কাজ লিখল।",
+    "en": "In the evening their mother slaughtered two hens for the guests, and Mu'awiyah wrote his homework on the dual."
+   },
+   {
+    "ar": "كَتَبَ:|kataba «مُشْطَانِ»|musht مَرْفُوعٌ،|marfu «مُشْطَيْنِ»|musht مَنْصُوبٌ|mansub أَوْ|aw مَجْرُورٌ.|majrur",
+    "bn": "সে লিখল: «মুশতানি» মারফূ, «মুশতাইনি» মানসূব বা মাজরূর।",
+    "en": "He wrote: “mushtāni” is marfu', “mushtayni” is mansub or majrur."
+   },
+   {
+    "ar": "وَقَرَأَ|wa+qaraa عُمَرُ|umar كِتَابَيْنِ|kitab مُفِيدَيْنِ،|mufid أَحَدُهُمَا|ahaduhuma فِي|fi التَّفْسِيرِ|tafsir وَالْآخَرُ|wa+akhar فِي|fi الْحَدِيثِ.|hadith",
+    "bn": "আর উমর দুটো উপকারী বই পড়ল, একটা তাফসীরের আর অন্যটা হাদীসের।",
+    "en": "And Umar read two useful books, one of them on tafsir and the other on hadith."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «أَيُّهُمَا|ayyuhuma أَحْسَنُ؟»|ahsan_cmp قَالَ|qala عُمَرُ:|umar «كِلَاهُمَا|kilahuma مُفِيدٌ|mufid يَا|ya_abati أَبَتِ.»|ya_abati",
+    "bn": "বাবা বললেন, «দুটোর মধ্যে কোনটা বেশি ভালো?» উমর বলল, «আব্বা, দুটোই উপকারী।»",
+    "en": "The father said, “Which of the two is better?” Umar said, “Both of them are useful, Father.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma نَظَرَ|nazara مُعَاوِيَةُ|muawiya فِي|fi مِرْآتِهِ|mirah+hu الْجَدِيدَةِ|jadid وَضَحِكَ.|wa+dahika",
+    "bn": "তারপর মুআবিয়া তার নতুন আয়নায় তাকাল আর হেসে ফেলল।",
+    "en": "Then Mu'awiyah looked into his new mirror and laughed."
+   },
+   {
+    "ar": "قَالَ:|qala «الْحَمْدُ|hamd لِلَّهِ،|li+allah فِي|fi مِرْآتِي|mirah+i وَجْهٌ|wajh وَاحِدٌ|wahid فَقَطْ!»|faqat",
+    "bn": "সে বলল, «আলহামদুলিল্লাহ, আমার আয়নায় মাত্র একটাই চেহারা!»",
+    "en": "He said, “Praise be to Allah, there is only one face in my mirror!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا اشْتَرَى الْأَبُ لِمُعَاوِيَةَ؟",
+   "bn": "বাবা মুআবিয়ার জন্য কী কিনলেন?",
+   "en": "What did the father buy for Mu'awiyah?",
+   "o": [
+    "مُشْطًا وَمِرْآةً",
+    "مِخَدَّتَيْنِ",
+    "أَزْرَارًا",
+    "مُعْجَمًا"
+   ]
+  },
+  {
+   "q": "مَاذَا وَضَعَ الرَّجُلُ الطَّوِيلُ فِي جَيْبِهِ؟",
+   "bn": "লম্বা লোকটা তার পকেটে কী রাখল?",
+   "en": "What did the tall man put in his pocket?",
+   "o": [
+    "أَزْرَارًا",
+    "مُشْطَيْنِ",
+    "مِرْآةً",
+    "جُنَيْهَيْنِ"
+   ]
+  },
+  {
+   "q": "كَمْ كِتَابًا قَرَأَ عُمَرُ فِي الْمَسَاءِ؟",
+   "bn": "সন্ধ্যায় উমর কয়টা বই পড়ল?",
+   "en": "How many books did Umar read in the evening?",
+   "o": [
+    "كِتَابَيْنِ",
+    "كِتَابًا وَاحِدًا",
+    "ثَلَاثَةَ كُتُبٍ",
+    "عَشَرَةَ كُتُبٍ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "musht",
+   "a": "أُرِيدُ",
+   "b": "جَدِيدًا.",
+   "o": [
+    "مُشْطًا",
+    "ذَبَحَ",
+    "كِلَاهُمَا",
+    "شَرَحَ"
+   ],
+   "bn": "আমি একটা নতুন চিরুনি চাই।",
+   "en": "I want a new comb."
+  },
+  {
+   "w": "mikhadda",
+   "a": "عَلَى سَرِيرِي",
+   "b": "زَرْقَاءُ.",
+   "o": [
+    "مِخَدَّةٌ",
+    "يَذْبَحُ",
+    "شَرَحَ",
+    "أَحَدُهُمَا"
+   ],
+   "bn": "আমার খাটের উপর একটা নীল বালিশ আছে।",
+   "en": "There is a blue pillow on my bed."
+  },
+  {
+   "w": "liss",
+   "a": "أَخَذَ",
+   "b": "سَاعَةَ أَبِي.",
+   "o": [
+    "اللِّصُّ",
+    "الْمُشْطُ",
+    "التَّفْسِيرُ",
+    "الْمُثَنَّى"
+   ],
+   "bn": "চোর আমার বাবার ঘড়ি নিয়ে গেল।",
+   "en": "The thief took my father's watch."
+  },
+  {
+   "w": "dhabaha",
+   "a": "",
+   "b": "الرَّجُلُ دَجَاجَتَيْنِ.",
+   "o": [
+    "ذَبَحَ",
+    "ذَبَحُوا",
+    "مُفِيدٌ",
+    "مِرْآةٌ"
+   ],
+   "bn": "লোকটি দুটো মুরগি জবাই করল।",
+   "en": "The man slaughtered two hens."
+  },
+  {
+   "w": "sharaha",
+   "a": "",
+   "b": "الْمُدَرِّسُ الدَّرْسَ جَيِّدًا.",
+   "o": [
+    "شَرَحَ",
+    "شَرَحْنَا",
+    "زِرٌّ",
+    "مِخَدَّةٌ"
+   ],
+   "bn": "শিক্ষক পাঠটা ভালোভাবে বুঝিয়ে দিলেন।",
+   "en": "The teacher explained the lesson well."
+  },
+  {
+   "w": "sharaha",
+   "a": "يَا أُسْتَاذُ،",
+   "b": "لَنَا هَذِهِ الْكَلِمَةَ.",
+   "o": [
+    "اشْرَحْ",
+    "اشْرَحِي",
+    "اشْرَحْنَ",
+    "مُفِيدٌ"
+   ],
+   "bn": "স্যার, আমাদের এই শব্দটা বুঝিয়ে দিন।",
+   "en": "Sir, explain this word to us."
+  },
+  {
+   "w": "junayh",
+   "a": "اشْتَرَيْتُ هَذَا الْمُشْطَ",
+   "b": "",
+   "o": [
+    "بِجُنَيْهَيْنِ.",
+    "بِجُنَيْهَانِ.",
+    "يَذْبَحُ.",
+    "كِلَاهُمَا."
+   ],
+   "bn": "আমি এই চিরুনিটা দুই পাউন্ডে কিনেছি।",
+   "en": "I bought this comb for two pounds."
+  },
+  {
+   "w": "kafa",
+   "a": "جُنَيْهٌ وَاحِدٌ",
+   "b": ".",
+   "o": [
+    "يَكْفِي",
+    "لِصٌّ",
+    "مِخَدَّةٌ",
+    "اشْرَحْ"
+   ],
+   "bn": "এক পাউন্ডই যথেষ্ট।",
+   "en": "One pound is enough."
+  },
+  {
+   "w": "mufid",
+   "a": "هَذَا الْكِتَابُ",
+   "b": "جِدًّا.",
+   "o": [
+    "مُفِيدٌ",
+    "مُفِيدَةٌ",
+    "ذَبَحَ",
+    "أَحَدُهُمَا"
+   ],
+   "bn": "এই বইটা খুব উপকারী।",
+   "en": "This book is very useful."
+  },
+  {
+   "w": "ahaduhuma",
+   "a": "فِي الْفَصْلِ بَابَانِ،",
+   "b": "كَبِيرٌ وَالْآخَرُ صَغِيرٌ.",
+   "o": [
+    "أَحَدُهُمَا",
+    "إِحْدَاهُمَا",
+    "كِلَاهُمَا",
+    "الْأُخْرَى"
+   ],
+   "bn": "ক্লাসরুমে দুটো দরজা আছে, একটা বড় আর অন্যটা ছোট।",
+   "en": "The classroom has two doors, one big and the other small."
+  },
+  {
+   "w": "ihdahuma",
+   "a": "لِي أُخْتَانِ،",
+   "b": "طَالِبَةٌ وَالْأُخْرَى طَبِيبَةٌ.",
+   "o": [
+    "إِحْدَاهُمَا",
+    "أَحَدُهُمَا",
+    "الْآخَرُ",
+    "لِصٌّ"
+   ],
+   "bn": "আমার দুই বোন আছে, একজন ছাত্রী আর অন্যজন ডাক্তার।",
+   "en": "I have two sisters, one a student and the other a doctor."
+  },
+  {
+   "w": "kilahuma",
+   "a": "عِنْدِي كِتَابَانِ،",
+   "b": "مُفِيدٌ.",
+   "o": [
+    "كِلَاهُمَا",
+    "ذَبَحَ",
+    "اشْرَحْ",
+    "مَرَايَا"
+   ],
+   "bn": "আমার কাছে দুটো বই আছে, দুটোই উপকারী।",
+   "en": "I have two books; both of them are useful."
+  },
+  {
+   "w": "zirr",
+   "a": "فِي قَمِيصِي خَمْسَةُ",
+   "b": ".",
+   "o": [
+    "أَزْرَارٍ",
+    "أَزْرَارٌ",
+    "زِرٌّ",
+    "ذَبَحُوا"
+   ],
+   "bn": "আমার জামায় পাঁচটা বোতাম আছে।",
+   "en": "There are five buttons on my shirt."
+  },
+  {
+   "w": "mirah",
+   "a": "نَظَرَتْ فَاطِمَةُ فِي",
+   "b": ".",
+   "o": [
+    "الْمِرْآةِ",
+    "الْمِرْآةُ",
+    "يَشْرَحُ",
+    "كِلَاهُمَا"
+   ],
+   "bn": "ফাতিমা আয়নায় তাকাল।",
+   "en": "Fatimah looked into the mirror."
+  }
+ ]
+}

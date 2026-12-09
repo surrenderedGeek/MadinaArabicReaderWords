@@ -1,0 +1,1052 @@
+{
+ "book": 3,
+ "lesson": 5,
+ "title": {
+  "en": "The doer and the object",
+  "bn": "ফায়েল (কর্তা) ও মাফউল বিহি (কর্ম)"
+ },
+ "focus": {
+  "en": "A verbal sentence begins with a verb. Its doer, the fāʿil, is marfūʿ, and the object, al-mafʿūl bihi, is manṣūb: فَتَحَ الْوَلَدُ الْبَابَ. With a noun fāʿil after it the verb stays singular (خَرَجَ الطُّلَّابُ), but a second verb takes the plural ending: خَرَجَ الطُّلَّابُ وَذَهَبُوا. The object can be a pronoun joined to the verb: فَتَحْتُهُ، فَتَحْتُهَا.",
+  "bn": "ফে'লিয়া বাক্য ক্রিয়া দিয়ে শুরু হয়। কাজটি যে করে সে ফায়েল, সে মারফূ'; আর যার ওপর কাজ হয় সে মাফউল বিহি, সে মানসূব: فَتَحَ الْوَلَدُ الْبَابَ। ক্রিয়ার পরে বিশেষ্য ফায়েল এলে ক্রিয়া একবচন থাকে (خَرَجَ الطُّلَّابُ), কিন্তু দ্বিতীয় ক্রিয়া বহুবচনের চিহ্ন নেয়: خَرَجَ الطُّلَّابُ وَذَهَبُوا। মাফউল বিহি ক্রিয়ার সাথে যুক্ত সর্বনামও হতে পারে: فَتَحْتُهُ، فَتَحْتُهَا।"
+ },
+ "words": {
+  "tin": {
+   "ar": "تِينٌ",
+   "bn": "ডুমুর",
+   "en": "figs",
+   "t": "n",
+   "g": "m"
+  },
+  "jawab": {
+   "ar": "جَوَابٌ",
+   "bn": "উত্তর, জবাব",
+   "en": "answer",
+   "t": "n",
+   "g": "m",
+   "pl": "أَجْوِبَةٌ"
+  },
+  "hayya": {
+   "ar": "حَيَّةٌ",
+   "bn": "সাপ",
+   "en": "snake",
+   "t": "n",
+   "g": "f",
+   "pl": "حَيَّاتٌ"
+  },
+  "baqqal": {
+   "ar": "بَقَّالٌ",
+   "bn": "মুদি দোকানদার",
+   "en": "grocer",
+   "t": "n",
+   "g": "m"
+  },
+  "asa": {
+   "ar": "عَصًا",
+   "bn": "লাঠি",
+   "en": "stick",
+   "t": "n",
+   "g": "f",
+   "note_en": "With ال: الْعَصَا; with a pronoun: عَصَاهُ، عَصَاكَ. The ending does not change for case.",
+   "note_bn": "ال সহ: الْعَصَا; সর্বনাম সহ: عَصَاهُ، عَصَاكَ। কারক বদলালেও শেষটা বদলায় না।"
+  },
+  "dakakin": {
+   "ar": "دَكَاكِينُ",
+   "bn": "দোকানগুলো",
+   "en": "shops",
+   "t": "n",
+   "g": "m",
+   "sg": "دُكَّانٌ",
+   "note_en": "A diptote: no tanwin.",
+   "note_bn": "গাইরে মুনসারিফ: তানবীন হয় না।"
+  },
+  "kasara": {
+   "ar": "كَسَرَ",
+   "bn": "ভাঙা",
+   "en": "to break",
+   "t": "v",
+   "pres": "يَكْسِرُ",
+   "mas": "كَسْرٌ"
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "t": "v",
+   "pres": "يَسْمَعُ",
+   "mas": "سَمْعٌ"
+  },
+  "fahima": {
+   "ar": "فَهِمَ",
+   "bn": "বোঝা",
+   "en": "to understand",
+   "t": "v",
+   "pres": "يَفْهَمُ",
+   "mas": "فَهْمٌ",
+   "note_en": "The middle radical has kasrah in the past: فَهِمَ.",
+   "note_bn": "অতীতকালে মাঝের অক্ষরে যের: فَهِمَ।"
+  },
+  "shariba": {
+   "ar": "شَرِبَ",
+   "bn": "পান করা",
+   "en": "to drink",
+   "t": "v",
+   "pres": "يَشْرَبُ",
+   "mas": "شُرْبٌ"
+  },
+  "hafiza": {
+   "ar": "حَفِظَ",
+   "bn": "মুখস্থ করা",
+   "en": "to memorise",
+   "t": "v",
+   "pres": "يَحْفَظُ",
+   "mas": "حِفْظٌ"
+  },
+  "daraba": {
+   "ar": "ضَرَبَ",
+   "bn": "মারা, আঘাত করা",
+   "en": "to hit, to beat",
+   "t": "v",
+   "pres": "يَضْرِبُ",
+   "mas": "ضَرْبٌ"
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "t": "v",
+   "pres": "يَأْكُلُ",
+   "mas": "أَكْلٌ"
+  },
+  "ghasala": {
+   "ar": "غَسَلَ",
+   "bn": "ধোয়া",
+   "en": "to wash",
+   "t": "v",
+   "pres": "يَغْسِلُ",
+   "mas": "غَسْلٌ"
+  },
+  "qatala": {
+   "ar": "قَتَلَ",
+   "bn": "মেরে ফেলা, হত্যা করা",
+   "en": "to kill",
+   "t": "v",
+   "pres": "يَقْتُلُ",
+   "mas": "قَتْلٌ"
+  },
+  "jayyidan": {
+   "ar": "جَيِّدًا",
+   "bn": "ভালোভাবে",
+   "en": "well",
+   "t": "p"
+  },
+  "fataha": {
+   "ar": "فَتَحَ",
+   "bn": "খোলা",
+   "en": "to open",
+   "t": "v",
+   "pres": "يَفْتَحُ",
+   "mas": "فَتْحٌ"
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "t": "v",
+   "pres": "يَكْتُبُ",
+   "mas": "كِتَابَةٌ"
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "t": "v",
+   "pres": "يَقْرَأُ",
+   "mas": "قِرَاءَةٌ"
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "t": "v",
+   "pres": "يَسْأَلُ",
+   "mas": "سُؤَالٌ"
+  },
+  "kabura": {
+   "ar": "كَبُرَ",
+   "bn": "বড় হওয়া",
+   "en": "to grow big, to grow up",
+   "t": "v",
+   "pres": "يَكْبُرُ",
+   "mas": "كِبَرٌ",
+   "note_en": "The middle radical has dammah in the past: كَبُرَ.",
+   "note_bn": "অতীতকালে মাঝের অক্ষরে পেশ: كَبُرَ।"
+  },
+  "sura": {
+   "ar": "سُورَةٌ",
+   "bn": "সূরা",
+   "en": "surah (chapter of the Qur'an)",
+   "t": "n",
+   "g": "f"
+  },
+  "mudira": {
+   "ar": "مُدِيرَةٌ",
+   "bn": "প্রধান শিক্ষিকা, পরিচালিকা",
+   "en": "headmistress, (woman) director",
+   "t": "n",
+   "g": "f"
+  },
+  "fail": {
+   "ar": "الْفَاعِلُ",
+   "bn": "কর্তা (ফায়েল)",
+   "en": "the subject (doer of the action)",
+   "t": "n",
+   "g": "m",
+   "note_en": "Always marfu': ذَهَبَ بِلَالٌ.",
+   "note_bn": "সবসময় মারফূ': ذَهَبَ بِلَالٌ।"
+  },
+  "maful_bih": {
+   "ar": "الْمَفْعُولُ بِهِ",
+   "bn": "কর্ম (মাফউল বিহি)",
+   "en": "the object",
+   "t": "n",
+   "g": "m",
+   "note_en": "Always mansub: فَتَحَ الْوَلَدُ الْبَابَ.",
+   "note_bn": "সবসময় মানসূব: فَتَحَ الْوَلَدُ الْبَابَ।"
+  }
+ },
+ "known": {
+  "abbas": {
+   "ar": "عَبَّاسٌ",
+   "bn": "আব্বাস",
+   "en": "Abbas",
+   "b": 1,
+   "l": 5
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "shari": {
+   "ar": "شَارِعٌ",
+   "bn": "রাস্তা",
+   "en": "street",
+   "b": 1,
+   "l": 5
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "anzaf": {
+   "ar": "أَنْظَفُ",
+   "bn": "বেশি পরিষ্কার, সবচেয়ে পরিষ্কার",
+   "en": "cleaner, cleanest",
+   "b": 3,
+   "l": 3
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "zawja": {
+   "ar": "زَوْجَةٌ",
+   "bn": "স্ত্রী",
+   "en": "wife",
+   "b": 2,
+   "l": 3
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার, তাকে (পুরুষ)",
+   "en": "his, him, it",
+   "b": 1,
+   "l": 10
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, মাদরাসা",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "hamza": {
+   "ar": "حَمْزَةُ",
+   "bn": "হামযা",
+   "en": "Hamzah",
+   "b": 1,
+   "l": 10
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "dhakiyy": {
+   "ar": "ذَكِيٌّ",
+   "bn": "বুদ্ধিমান",
+   "en": "intelligent, clever",
+   "b": 3,
+   "l": 1
+  },
+  "adhan": {
+   "ar": "أَذَانٌ",
+   "bn": "আযান",
+   "en": "adhan, call to prayer",
+   "b": 2,
+   "l": 5
+  },
+  "fajr": {
+   "ar": "الْفَجْرُ",
+   "bn": "ফজর, ভোর",
+   "en": "dawn; Fajr",
+   "b": 1,
+   "l": 3
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "যাওয়া",
+   "en": "to go",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "ফিরে আসা",
+   "en": "to return",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "khubz": {
+   "ar": "خُبْزٌ",
+   "bn": "রুটি",
+   "en": "bread",
+   "b": 1,
+   "l": 3
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "বসা",
+   "en": "to sit",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "qahwa": {
+   "ar": "قَهْوَةٌ",
+   "bn": "কফি",
+   "en": "coffee",
+   "b": 1,
+   "l": 6
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4,
+   "verb": "دَخَلَ"
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ams": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "khal": {
+   "ar": "خَالٌ",
+   "bn": "মামা",
+   "en": "maternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "b": 1,
+   "l": 5
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "টেবিল, ডেস্ক",
+   "en": "desk",
+   "b": 1,
+   "l": 1
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার, তাকে (স্ত্রী)",
+   "en": "her, it",
+   "b": 1,
+   "l": 10
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে, এটা (স্ত্রী)",
+   "en": "she, it",
+   "b": 1,
+   "l": 4
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "at, near",
+   "b": 1,
+   "l": 9
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "tawila": {
+   "ar": "طَوِيلَةٌ",
+   "bn": "লম্বা (স্ত্রী)",
+   "en": "long, tall (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "দিয়ে, -এ",
+   "en": "with, at",
+   "b": 1,
+   "l": 10
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয়",
+   "en": "is not",
+   "b": 3,
+   "l": 2
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি (পুরুষ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "mindil": {
+   "ar": "مِنْدِيلٌ",
+   "bn": "রুমাল",
+   "en": "handkerchief",
+   "b": 1,
+   "l": 1
+  },
+  "aswad": {
+   "ar": "أَسْوَدُ",
+   "bn": "কালো",
+   "en": "black",
+   "b": 2,
+   "l": 12
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "ওপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "sabbura": {
+   "ar": "سَبُّورَةٌ",
+   "bn": "বোর্ড, ব্ল্যাকবোর্ড",
+   "en": "blackboard",
+   "b": 1,
+   "l": 8
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "lianna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "laalla": {
+   "ar": "لَعَلَّ",
+   "bn": "হয়তো, আশা করি",
+   "en": "perhaps, I hope",
+   "b": 3,
+   "l": 1
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "inab": {
+   "ar": "عِنَبٌ",
+   "bn": "আঙুর",
+   "en": "grapes",
+   "b": 3,
+   "l": 3
+  },
+  "mawz": {
+   "ar": "مَوْزٌ",
+   "bn": "কলা",
+   "en": "bananas",
+   "b": 3,
+   "l": 3
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "fil": {
+   "ar": "فِعْلٌ",
+   "bn": "ক্রিয়া (ফে'ল)",
+   "en": "verb",
+   "b": 3,
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "حَيَّةٌ فِي الدُّكَّانِ",
+   "bn": "দোকানে সাপ",
+   "en": "A snake in the shop"
+  },
+  "lines": [
+   {
+    "ar": "عَبَّاسٌ|abbas بَقَّالٌ،|baqqal وَدُكَّانُهُ|wa+dukkan+hu قَرِيبٌ|qarib مِنَ|min الْمَسْجِدِ.|masjid",
+    "bn": "আব্বাস একজন মুদি দোকানদার, আর তার দোকান মসজিদের কাছে।",
+    "en": "Abbas is a grocer, and his shop is near the mosque."
+   },
+   {
+    "ar": "فِي|fi الشَّارِعِ|shari دَكَاكِينُ|dakakin كَثِيرَةٌ،|kathir وَدُكَّانُ|wa+dukkan عَبَّاسٍ|abbas أَنْظَفُ|anzaf دُكَّانٍ|dukkan فِيهِ.|fihi",
+    "bn": "রাস্তায় অনেক দোকান আছে, আর আব্বাসের দোকানটাই সেখানে সবচেয়ে পরিষ্কার।",
+    "en": "There are many shops in the street, and Abbas’s shop is the cleanest shop in it."
+   },
+   {
+    "ar": "زَوْجَتُهُ|zawja+hu زَيْنَبُ|zaynab مُدِيرَةُ|mudira مَدْرَسَةٍ،|madrasa وَابْنُ|wa+ibn أُخْتِهِ|ukht+hu حَمْزَةُ|hamza طَالِبٌ|talib ذَكِيٌّ.|dhakiyy",
+    "bn": "তার স্ত্রী যায়নাব একটি স্কুলের প্রধান শিক্ষিকা, আর তার ভাগ্নে হামযা একজন বুদ্ধিমান ছাত্র।",
+    "en": "His wife Zaynab is the headmistress of a school, and his nephew Hamzah is a clever student."
+   },
+   {
+    "ar": "سَمِعَ|samia عَبَّاسٌ|abbas أَذَانَ|adhan الْفَجْرِ|fajr وَذَهَبَ|wa+dhahaba إِلَى|ila الْمَسْجِدِ.|masjid",
+    "bn": "আব্বাস ফজরের আযান শুনল এবং মসজিদে গেল।",
+    "en": "Abbas heard the Fajr adhan and went to the mosque."
+   },
+   {
+    "ar": "بَعْدَ|bada الصَّلَاةِ|salah رَجَعَ|rajaa وَفَتَحَ|wa+fataha الدُّكَّانَ.|dukkan فِيهِ|fihi عِنَبٌ|inab وَمَوْزٌ|wa+mawz وَتِينٌ|wa+tin وَخُبْزٌ.|khubz",
+    "bn": "নামাযের পরে সে ফিরে এসে দোকান খুলল। দোকানে আঙুর, কলা, ডুমুর আর রুটি আছে।",
+    "en": "After the prayer he came back and opened the shop. In it there are grapes, bananas, figs and bread."
+   },
+   {
+    "ar": "جَلَسَ|jalasa عَبَّاسٌ|abbas وَشَرِبَ|wa+shariba قَهْوَةً،|qahwa وَأَكَلَ|wa+akala خُبْزًا.|khubz",
+    "bn": "আব্বাস বসল, কফি পান করল আর রুটি খেল।",
+    "en": "Abbas sat down, drank some coffee and ate some bread."
+   },
+   {
+    "ar": "دَخَلَ|dakhala حَمْزَةُ|hamza الدُّكَّانَ،|dukkan وَقَالَ|wa+qala عَبَّاسٌ:|abbas «كَبُرْتَ|kabura يَا|ya حَمْزَةُ!»|hamza",
+    "bn": "হামযা দোকানে ঢুকল, আর আব্বাস বলল, «হামযা, তুমি তো বড় হয়ে গেছ!»",
+    "en": "Hamzah came into the shop, and Abbas said, “You have grown big, Hamzah!”"
+   },
+   {
+    "ar": "أَكَلَ|akala حَمْزَةُ|hamza عِنَبًا،|inab وَقَالَ|wa+qala عَبَّاسٌ:|abbas «يَا|ya حَمْزَةُ،|hamza رَأَيْتُ|raa حَيَّةً|hayya فِي|fi الدُّكَّانِ|dukkan أَمْسِ!»|ams",
+    "bn": "হামযা কিছু আঙুর খেল, আর আব্বাস বলল, «হামযা, আমি গতকাল দোকানে একটা সাপ দেখেছি!»",
+    "en": "Hamzah ate some grapes, and Abbas said, “Hamzah, I saw a snake in the shop yesterday!”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «أَيْنَ|ayna رَأَيْتَهَا|raa+ha يَا|ya خَالِي؟»|khal+i قَالَ:|qala «تَحْتَ|tahta الْمَكْتَبِ،|maktab وَمَا|wa+ma_neg قَتَلْتُهَا.»|qatala+ha",
+    "bn": "হামযা বলল, «মামা, ওটা কোথায় দেখেছেন?» সে বলল, «টেবিলের নিচে, আর আমি ওটাকে মারিনি।»",
+    "en": "Hamzah said, “Where did you see it, uncle?” He said, “Under the desk, and I did not kill it.”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «وَأَيْنَ|wa+ayna عَصَاكَ؟»|asa+ka قَالَ|qala عَبَّاسٌ:|abbas «هِيَ|hiya هُنَا|huna عِنْدَ|inda الْبَابِ.»|bab",
+    "bn": "হামযা বলল, «আর আপনার লাঠি কোথায়?» আব্বাস বলল, «ওটা এখানে, দরজার কাছে।»",
+    "en": "Hamzah said, “And where is your stick?” Abbas said, “It is here, by the door.”"
+   },
+   {
+    "ar": "رَأَى|raa عَبَّاسٌ|abbas حَيَّةً|hayya طَوِيلَةً|tawila تَحْتَ|tahta الْمَكْتَبِ!|maktab",
+    "bn": "আব্বাস টেবিলের নিচে একটা লম্বা সাপ দেখল!",
+    "en": "Abbas saw a long snake under the desk!"
+   },
+   {
+    "ar": "ضَرَبَ|daraba عَبَّاسٌ|abbas الْحَيَّةَ|hayya بِالْعَصَا،|bi+asa وَضَرَبَهَا،|wa+daraba+ha وَضَرَبَهَا!|wa+daraba+ha",
+    "bn": "আব্বাস লাঠি দিয়ে সাপটাকে মারল, আবার মারল, আবার মারল!",
+    "en": "Abbas hit the snake with the stick, and hit it, and hit it!"
+   },
+   {
+    "ar": "وَكَسَرَ|wa+kasara عَصَاهُ.|asa+hu قَالَ:|qala «قَتَلْتُهَا!|qatala+ha قَتَلْتُ|qatala الْحَيَّةَ!»|hayya",
+    "bn": "আর সে তার লাঠিটা ভেঙে ফেলল। সে বলল, «আমি ওটাকে মেরে ফেলেছি! সাপটাকে মেরে ফেলেছি!»",
+    "en": "And he broke his stick. He said, “I killed it! I killed the snake!”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «يَا|ya خَالِي،|khal+i هَذِهِ|hadhihi لَيْسَتْ|laysa بِحَيَّةٍ!|bi+hayya هَذَا|hadha مِنْدِيلُكَ|mindil+ka الْأَسْوَدُ!»|aswad",
+    "bn": "হামযা বলল, «মামা, এটা তো সাপ নয়! এটা আপনার কালো রুমাল!»",
+    "en": "Hamzah said, “Uncle, this is not a snake! This is your black handkerchief!”"
+   },
+   {
+    "ar": "قَالَ|qala عَبَّاسٌ:|abbas «زَوْجَتِي|zawja+i غَسَلَتْهُ|ghasala+hu أَمْسِ،|ams وَأَنَا|wa+ana قَتَلْتُهُ|qatala+hu الْيَوْمَ!»|alyawma",
+    "bn": "আব্বাস বলল, «আমার স্ত্রী গতকাল ওটা ধুয়েছিল, আর আমি আজ ওটাকে মেরে ফেললাম!»",
+    "en": "Abbas said, “My wife washed it yesterday, and today I killed it!”"
+   },
+   {
+    "ar": "فِي|fi الْمَدْرَسَةِ|madrasa قَرَأَ|qaraa الطُّلَّابُ|tullab سُورَةَ|sura التِّينِ|tin وَحَفِظُوهَا|wa+hafiza+ha جَيِّدًا.|jayyidan",
+    "bn": "স্কুলে ছাত্ররা সূরা আত-তীন পড়ল এবং ভালোভাবে মুখস্থ করল।",
+    "en": "At school the students read Surat at-Tin and memorised it well."
+   },
+   {
+    "ar": "وَكَتَبَ|wa+kataba الْمُدَرِّسُ|mudarris عَلَى|ala السَّبُّورَةِ:|sabbura «ضَرَبَ|daraba الْبَقَّالُ|baqqal الْحَيَّةَ.»|hayya",
+    "bn": "আর শিক্ষক বোর্ডে লিখলেন: «মুদি দোকানদার সাপটাকে মারল।»",
+    "en": "And the teacher wrote on the board: “The grocer hit the snake.”"
+   },
+   {
+    "ar": "سَأَلَ|saala الْمُدَرِّسُ|mudarris الطُّلَّابَ:|tullab «مَا|ma الْفِعْلُ؟|fil وَمَا|wa+ma الْفَاعِلُ؟|fail وَمَا|wa+ma الْمَفْعُولُ|maful_bih بِهِ؟»|maful_bih",
+    "bn": "শিক্ষক ছাত্রদের জিজ্ঞেস করলেন, «ক্রিয়া কোনটা? কর্তা কোনটা? আর কর্ম কোনটা?»",
+    "en": "The teacher asked the students, “What is the verb? What is the subject? And what is the object?”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «الْفِعْلُ|fil ضَرَبَ،|daraba وَالْفَاعِلُ|wa+fail الْبَقَّالُ،|baqqal وَلَكِنِ|wa+lakin الْمَفْعُولُ|maful_bih بِهِ|maful_bih لَيْسَ|laysa بِحَيَّةٍ!»|bi+hayya",
+    "bn": "হামযা বলল, «ক্রিয়া হলো ضَرَبَ, কর্তা হলো মুদি দোকানদার, কিন্তু কর্মটা সাপ নয়!»",
+    "en": "Hamzah said, “The verb is ضَرَبَ, the subject is the grocer, but the object is not a snake!”"
+   },
+   {
+    "ar": "سَأَلَ|saala الْمُدَرِّسُ:|mudarris «لِمَاذَا؟»|limadha قَالَ|qala حَمْزَةُ:|hamza «لِأَنَّ|lianna خَالِي|khal+i ضَرَبَ|daraba مِنْدِيلَهُ|mindil+hu بِالْعَصَا!»|bi+asa",
+    "bn": "শিক্ষক জিজ্ঞেস করলেন, «কেন?» হামযা বলল, «কারণ আমার মামা লাঠি দিয়ে তাঁর রুমালটাকে মেরেছেন!»",
+    "en": "The teacher asked, “Why?” Hamzah said, “Because my uncle hit his handkerchief with the stick!”"
+   },
+   {
+    "ar": "فَهِمَ|fahima الْمُدَرِّسُ|mudarris الْجَوَابَ،|jawab وَقَالَ:|wa+qala «جَوَابٌ|jawab جَيِّدٌ،|jayyid وَلَكِنْ|wa+lakin أَيْنَ|ayna الْحَيَّةُ؟»|hayya",
+    "bn": "শিক্ষক উত্তরটা বুঝলেন এবং বললেন, «ভালো উত্তর, কিন্তু সাপটা কোথায়?»",
+    "en": "The teacher understood the answer and said, “A good answer, but where is the snake?”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «لَعَلَّهَا|laalla+ha فِي|fi دُكَّانِ|dukkan خَالِي|khal+i الْآنَ!»|alana",
+    "bn": "হামযা বলল, «হয়তো ওটা এখন আমার মামার দোকানেই আছে!»",
+    "en": "Hamzah said, “Perhaps it is in my uncle’s shop right now!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا ضَرَبَ عَبَّاسٌ بِالْعَصَا؟",
+   "bn": "আব্বাস লাঠি দিয়ে কী মারল?",
+   "en": "What did Abbas hit with the stick?",
+   "o": [
+    "مِنْدِيلَهُ",
+    "حَمْزَةَ",
+    "الْبَابَ",
+    "الْخُبْزَ"
+   ]
+  },
+  {
+   "q": "مَنْ غَسَلَ الْمِنْدِيلَ الْأَسْوَدَ؟",
+   "bn": "কালো রুমালটা কে ধুয়েছিল?",
+   "en": "Who washed the black handkerchief?",
+   "o": [
+    "زَوْجَةُ عَبَّاسٍ",
+    "حَمْزَةُ",
+    "عَبَّاسٌ",
+    "الْمُدَرِّسُ"
+   ]
+  },
+  {
+   "q": "أَيَّ سُورَةٍ حَفِظَ الطُّلَّابُ؟",
+   "bn": "ছাত্ররা কোন সূরা মুখস্থ করল?",
+   "en": "Which surah did the students memorise?",
+   "o": [
+    "سُورَةَ التِّينِ",
+    "سُورَةَ الْفَجْرِ",
+    "سُورَةَ الْبَقَرَةِ",
+    "سُورَةَ الْقَمَرِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "fataha",
+   "a": "",
+   "b": "الْبَقَّالُ الدُّكَّانَ.",
+   "o": [
+    "فَتَحَ",
+    "شَرِبَ",
+    "فَهِمَ",
+    "سَمِعَ"
+   ],
+   "bn": "মুদি দোকানদার দোকান খুলল।",
+   "en": "The grocer opened the shop."
+  },
+  {
+   "w": "shariba",
+   "a": "",
+   "b": "الضَّيْفُ الْقَهْوَةَ.",
+   "o": [
+    "شَرِبَ",
+    "كَتَبَ",
+    "قَتَلَ",
+    "حَفِظَ"
+   ],
+   "bn": "মেহমান কফি পান করলেন।",
+   "en": "The guest drank the coffee."
+  },
+  {
+   "w": "akala",
+   "a": "",
+   "b": "حَامِدٌ الْخُبْزَ.",
+   "o": [
+    "أَكَلَ",
+    "سَمِعَ",
+    "قَرَأَ",
+    "دَخَلَ"
+   ],
+   "bn": "হামিদ রুটি খেল।",
+   "en": "Hamid ate the bread."
+  },
+  {
+   "w": "ghasala",
+   "a": "",
+   "b": "أُمِّي الْقُمْصَانَ.",
+   "o": [
+    "غَسَلَتْ",
+    "غَسَلُوا",
+    "شَرِبَتْ",
+    "أَكَلَتْ"
+   ],
+   "bn": "আমার মা জামাগুলো ধুলেন।",
+   "en": "My mother washed the shirts."
+  },
+  {
+   "w": "hafiza",
+   "a": "الطُّلَّابُ",
+   "b": "السُّورَةَ.",
+   "o": [
+    "حَفِظُوا",
+    "حَفِظَ",
+    "حَفِظْنَ",
+    "حَفِظْتَ"
+   ],
+   "bn": "ছাত্ররা সূরাটি মুখস্থ করল।",
+   "en": "The students memorised the surah."
+  },
+  {
+   "w": "kasara",
+   "a": "مَنْ",
+   "b": "الْقَلَمَ؟",
+   "o": [
+    "كَسَرَ",
+    "شَرِبَ",
+    "سَمِعَ",
+    "أَكَلَ"
+   ],
+   "bn": "কলমটা কে ভাঙল?",
+   "en": "Who broke the pen?"
+  },
+  {
+   "w": "samia",
+   "a": "",
+   "b": "النَّاسُ الْأَذَانَ.",
+   "o": [
+    "سَمِعَ",
+    "سَمِعُوا",
+    "أَكَلَ",
+    "كَسَرَ"
+   ],
+   "bn": "লোকেরা আযান শুনল।",
+   "en": "The people heard the adhan."
+  },
+  {
+   "w": "qatala",
+   "a": "",
+   "b": "الرَّجُلُ الْحَيَّةَ بِالْعَصَا.",
+   "o": [
+    "قَتَلَ",
+    "شَرِبَ",
+    "فَهِمَ",
+    "قَرَأَ"
+   ],
+   "bn": "লোকটি লাঠি দিয়ে সাপটাকে মেরে ফেলল।",
+   "en": "The man killed the snake with the stick."
+  },
+  {
+   "w": "hayya",
+   "a": "قَتَلَ الرَّجُلُ",
+   "b": "بِالْحَجَرِ.",
+   "o": [
+    "الْحَيَّةَ",
+    "الْحَيَّةُ",
+    "الْخُبْزَ",
+    "السُّؤَالَ"
+   ],
+   "bn": "লোকটি পাথর দিয়ে সাপটাকে মেরে ফেলল।",
+   "en": "The man killed the snake with the stone."
+  },
+  {
+   "w": "jawab",
+   "a": "كَتَبَ الطَّالِبُ",
+   "b": "عَلَى السَّبُّورَةِ.",
+   "o": [
+    "الْجَوَابَ",
+    "الْجَوَابُ",
+    "الْمَوْزَ",
+    "الْعَصَا"
+   ],
+   "bn": "ছাত্রটি বোর্ডে উত্তরটা লিখল।",
+   "en": "The student wrote the answer on the board."
+  },
+  {
+   "w": "fahima",
+   "a": "مَا",
+   "b": "الدَّرْسَ، لِأَنَّهُ صَعْبٌ.",
+   "o": [
+    "فَهِمْتُ",
+    "شَرِبْتُ",
+    "أَكَلْتُ",
+    "غَسَلْتُ"
+   ],
+   "bn": "আমি পাঠটা বুঝিনি, কারণ ওটা কঠিন।",
+   "en": "I did not understand the lesson, because it is difficult."
+  },
+  {
+   "w": "baqqal",
+   "a": "فَتَحَ",
+   "b": "دُكَّانَهُ بَعْدَ الْفَجْرِ.",
+   "o": [
+    "الْبَقَّالُ",
+    "الْبَقَّالَ",
+    "الْعِنَبُ",
+    "التِّينُ"
+   ],
+   "bn": "মুদি দোকানদার ফজরের পরে তার দোকান খুলল।",
+   "en": "The grocer opened his shop after Fajr."
+  },
+  {
+   "w": "sura",
+   "a": "حَفِظَ إِبْرَاهِيمُ",
+   "b": "التِّينِ.",
+   "o": [
+    "سُورَةَ",
+    "سُورَةُ",
+    "دُكَّانَ",
+    "عَصَا"
+   ],
+   "bn": "ইবরাহীম সূরা আত-তীন মুখস্থ করল।",
+   "en": "Ibrahim memorised Surat at-Tin."
+  },
+  {
+   "w": "qaraa",
+   "a": "",
+   "b": "الطُّلَّابُ الدَّرْسَ وَكَتَبُوا.",
+   "o": [
+    "قَرَأَ",
+    "قَرَؤُوا",
+    "أَكَلَ",
+    "شَرِبَ"
+   ],
+   "bn": "ছাত্ররা পাঠটা পড়ল এবং লিখল।",
+   "en": "The students read the lesson and wrote."
+  }
+ ]
+}

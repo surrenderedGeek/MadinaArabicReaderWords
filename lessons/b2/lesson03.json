@@ -1,0 +1,1215 @@
+{
+ "book": 2,
+ "lesson": 3,
+ "title": {
+  "en": "These and those: plurals",
+  "bn": "এরা ও ওরা: বহুবচন"
+ },
+ "focus": {
+  "en": "Nouns and adjectives have plurals: the sound masculine plural ends in ـُونَ (مُدَرِّسُونَ), the sound feminine plural in ـَاتٌ (طَالِبَاتٌ), and broken plurals change the word inside (رَجُلٌ → رِجَالٌ). For people, هَؤُلَاءِ means “these” and أُولَئِكَ “those”; هُمْ and هُنَّ mean “they” and, attached, “their” (بَيْتُهُمْ). You also learn ذَهَبُوا and ذَهَبْنَ (they went) and بَعْضُهُمْ (some of them).",
+  "bn": "বিশেষ্য ও বিশেষণের বহুবচন হয়: সালিম পুংলিঙ্গ বহুবচনের শেষে ـُونَ (مُدَرِّسُونَ), সালিম স্ত্রীলিঙ্গ বহুবচনের শেষে ـَاتٌ (طَالِبَاتٌ), আর ভাঙা বহুবচনে শব্দের ভেতরের গঠন বদলে যায় (رَجُلٌ → رِجَالٌ)। মানুষের জন্য هَؤُلَاءِ মানে “এরা”, أُولَئِكَ মানে “ওরা”; هُمْ ও هُنَّ মানে “তারা”, আর যুক্ত হলে “তাদের” (بَيْتُهُمْ)। এ পাঠে আরও আছে ذَهَبُوا ও ذَهَبْنَ (তারা গেল) এবং بَعْضُهُمْ (তাদের কেউ কেউ)।"
+ },
+ "words": {
+  "hawulai": {
+   "ar": "هَؤُلَاءِ",
+   "bn": "এরা (কাছের, বহুবচন)",
+   "en": "these (plural, m. and f.)",
+   "t": "r",
+   "note_en": "Plural of both هَذَا and هَذِهِ, used for people: هَؤُلَاءِ طُلَّابٌ، هَؤُلَاءِ طَالِبَاتٌ. Said hā'ulā'i.",
+   "note_bn": "هَذَا ও هَذِهِ দুটোরই বহুবচন, মানুষের জন্য: هَؤُلَاءِ طُلَّابٌ، هَؤُلَاءِ طَالِبَاتٌ। উচ্চারণ হা-উলা-ই।"
+  },
+  "ulaika": {
+   "ar": "أُولَئِكَ",
+   "bn": "ওরা (দূরের, বহুবচন)",
+   "en": "those (plural, m. and f.)",
+   "t": "r",
+   "note_en": "Plural of ذَلِكَ and تِلْكَ. The و is not pronounced: ulā'ika.",
+   "note_bn": "ذَلِكَ ও تِلْكَ-এর বহুবচন। و উচ্চারিত হয় না: উলা-ইকা।"
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "t": "r",
+   "note_en": "Also attached as “their”: بَيْتُهُمْ their house, بَعْضُهُمْ some of them. Used for people only.",
+   "note_bn": "যুক্ত হয়ে “তাদের” অর্থও দেয়: بَيْتُهُمْ তাদের বাড়ি, بَعْضُهُمْ তাদের কেউ কেউ। শুধু মানুষের জন্য।"
+  },
+  "hunna": {
+   "ar": "هُنَّ",
+   "bn": "তারা (স্ত্রী); তাদের (স্ত্রী)",
+   "en": "they (f.); their (f.)",
+   "t": "r",
+   "note_en": "Plural of هِيَ. Attached: بَيْتُهُنَّ their house, بَعْضُهُنَّ some of them.",
+   "note_bn": "هِيَ-এর বহুবচন। যুক্ত রূপ: بَيْتُهُنَّ তাদের বাড়ি, بَعْضُهُنَّ তাদের কেউ কেউ।"
+  },
+  "bad": {
+   "ar": "بَعْضٌ",
+   "bn": "কিছু, কেউ কেউ",
+   "en": "some, part of",
+   "t": "n",
+   "g": "m",
+   "note_en": "بَعْضُهُمْ مُدَرِّسُونَ وَبَعْضُهُمْ مُهَنْدِسُونَ: some of them are teachers and some are engineers.",
+   "note_bn": "بَعْضُهُمْ مُدَرِّسُونَ وَبَعْضُهُمْ مُهَنْدِسُونَ: তাদের কেউ শিক্ষক, কেউ প্রকৌশলী।"
+  },
+  "dhahabu": {
+   "ar": "ذَهَبُوا",
+   "bn": "তারা গেল (পুরুষ)",
+   "en": "they went (m.)",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "The final alif is written but not pronounced: dhahabū.",
+   "note_bn": "শেষের আলিফ লেখা হয় কিন্তু উচ্চারিত হয় না: যাহাবূ।"
+  },
+  "dhahabna": {
+   "ar": "ذَهَبْنَ",
+   "bn": "তারা গেল (স্ত্রী)",
+   "en": "they went (f.)",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "kharaju": {
+   "ar": "خَرَجُوا",
+   "bn": "তারা বের হলো (পুরুষ)",
+   "en": "they went out (m.)",
+   "t": "v",
+   "verb": "خَرَجَ"
+  },
+  "kharajna": {
+   "ar": "خَرَجْنَ",
+   "bn": "তারা বের হলো (স্ত্রী)",
+   "en": "they went out (f.)",
+   "t": "v",
+   "verb": "خَرَجَ"
+  },
+  "jalasu": {
+   "ar": "جَلَسُوا",
+   "bn": "তারা বসল (পুরুষ)",
+   "en": "they sat (m.)",
+   "t": "v",
+   "verb": "جَلَسَ"
+  },
+  "jalasna": {
+   "ar": "جَلَسْنَ",
+   "bn": "তারা বসল (স্ত্রী)",
+   "en": "they sat (f.)",
+   "t": "v",
+   "verb": "جَلَسَ"
+  },
+  "qarya": {
+   "ar": "قَرْيَةٌ",
+   "bn": "গ্রাম",
+   "en": "village",
+   "t": "n",
+   "g": "f"
+  },
+  "haql": {
+   "ar": "حَقْلٌ",
+   "bn": "খেত, মাঠ",
+   "en": "field",
+   "t": "n",
+   "g": "m",
+   "pl": "حُقُولٌ"
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "t": "n",
+   "g": "m",
+   "note_en": "Always used with ال and treated as plural: النَّاسُ هُنَا.",
+   "note_bn": "সবসময় ال-সহ আসে এবং বহুবচন হিসেবে ব্যবহৃত হয়।"
+  },
+  "matam": {
+   "ar": "مَطْعَمٌ",
+   "bn": "রেস্তোরাঁ, খাবার ঘর",
+   "en": "restaurant, dining hall",
+   "t": "n",
+   "g": "m"
+  },
+  "malab": {
+   "ar": "مَلْعَبٌ",
+   "bn": "খেলার মাঠ",
+   "en": "playground",
+   "t": "n",
+   "g": "m"
+  },
+  "ibtidaiyya": {
+   "ar": "الِابْتِدَائِيَّةُ",
+   "bn": "প্রাথমিক",
+   "en": "primary",
+   "t": "a",
+   "note_en": "الْمَدْرَسَةُ الِابْتِدَائِيَّةُ: the primary school.",
+   "note_bn": "الْمَدْرَسَةُ الِابْتِدَائِيَّةُ: প্রাথমিক বিদ্যালয়।"
+  },
+  "zawja": {
+   "ar": "زَوْجَةٌ",
+   "bn": "স্ত্রী (বউ)",
+   "en": "wife",
+   "t": "n",
+   "g": "f",
+   "pl": "زَوْجَاتٌ"
+  },
+  "imraa": {
+   "ar": "امْرَأَةٌ",
+   "bn": "মহিলা, নারী",
+   "en": "woman",
+   "t": "n",
+   "g": "f",
+   "pl": "نِسَاءٌ",
+   "note_en": "With ال: الْمَرْأَةُ (no alif). The plural نِسَاءٌ comes from a different root.",
+   "note_bn": "ال-সহ: الْمَرْأَةُ (আলিফ ছাড়া)। বহুবচন نِسَاءٌ ভিন্ন মূল থেকে আসে।"
+  },
+  "ustadha": {
+   "ar": "أُسْتَاذَةٌ",
+   "bn": "শিক্ষিকা, অধ্যাপিকা",
+   "en": "lady professor, lady teacher",
+   "t": "n",
+   "g": "f"
+  },
+  "jabal": {
+   "ar": "جَبَلٌ",
+   "bn": "পাহাড়",
+   "en": "mountain",
+   "t": "n",
+   "g": "m",
+   "pl": "جِبَالٌ"
+  },
+  "hajj": {
+   "ar": "حَاجٌّ",
+   "bn": "হাজি",
+   "en": "pilgrim",
+   "t": "n",
+   "g": "m",
+   "pl": "حُجَّاجٌ"
+  },
+  "turkiya": {
+   "ar": "تُرْكِيَا",
+   "bn": "তুরস্ক",
+   "en": "Turkey",
+   "t": "c"
+  },
+  "zakariyya": {
+   "ar": "زَكَرِيَّا",
+   "bn": "যাকারিয়া",
+   "en": "Zakariyya",
+   "t": "m"
+  },
+  "mustafa": {
+   "ar": "الْمُصْطَفَى",
+   "bn": "মুস্তফা",
+   "en": "Mustafa",
+   "t": "m",
+   "note_en": "The book writes it with ال; when calling him: يَا مُصْطَفَى.",
+   "note_bn": "বইয়ে ال-সহ লেখা; ডাকার সময়: يَا مُصْطَفَى।"
+  },
+  "layla": {
+   "ar": "لَيْلَى",
+   "bn": "লায়লা",
+   "en": "Layla",
+   "t": "m"
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "t": "n",
+   "g": "m",
+   "sg": "طَالِبٌ"
+  },
+  "rijal": {
+   "ar": "رِجَالٌ",
+   "bn": "পুরুষেরা, লোকেরা",
+   "en": "men",
+   "t": "n",
+   "g": "m",
+   "sg": "رَجُلٌ"
+  },
+  "fitya": {
+   "ar": "فِتْيَةٌ",
+   "bn": "যুবকেরা",
+   "en": "young men",
+   "t": "n",
+   "g": "m",
+   "sg": "فَتًى"
+  },
+  "tujjar": {
+   "ar": "تُجَّارٌ",
+   "bn": "ব্যবসায়ীরা",
+   "en": "merchants",
+   "t": "n",
+   "g": "m",
+   "sg": "تَاجِرٌ"
+  },
+  "awlad": {
+   "ar": "أَوْلَادٌ",
+   "bn": "ছেলেরা",
+   "en": "boys",
+   "t": "n",
+   "g": "m",
+   "sg": "وَلَدٌ"
+  },
+  "abna": {
+   "ar": "أَبْنَاءٌ",
+   "bn": "ছেলেরা, পুত্রগণ",
+   "en": "sons",
+   "t": "n",
+   "g": "m",
+   "sg": "ابْنٌ"
+  },
+  "amam": {
+   "ar": "أَعْمَامٌ",
+   "bn": "চাচারা",
+   "en": "paternal uncles",
+   "t": "n",
+   "g": "m",
+   "sg": "عَمٌّ"
+  },
+  "ikhwa": {
+   "ar": "إِخْوَةٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "t": "n",
+   "g": "m",
+   "sg": "أَخٌ"
+  },
+  "azwaj": {
+   "ar": "أَزْوَاجٌ",
+   "bn": "স্বামীরা",
+   "en": "husbands",
+   "t": "n",
+   "g": "m",
+   "sg": "زَوْجٌ"
+  },
+  "asma": {
+   "ar": "أَسْمَاءٌ",
+   "bn": "নামগুলো",
+   "en": "names",
+   "t": "n",
+   "g": "m",
+   "sg": "اسْمٌ"
+  },
+  "duyuf": {
+   "ar": "ضُيُوفٌ",
+   "bn": "মেহমানরা",
+   "en": "guests",
+   "t": "n",
+   "g": "m",
+   "sg": "ضَيْفٌ"
+  },
+  "shuyukh": {
+   "ar": "شُيُوخٌ",
+   "bn": "বৃদ্ধ লোকেরা, শায়খগণ",
+   "en": "old men, learned men",
+   "t": "n",
+   "g": "m",
+   "sg": "شَيْخٌ"
+  },
+  "nujum": {
+   "ar": "نُجُومٌ",
+   "bn": "তারাগুলো",
+   "en": "stars",
+   "t": "n",
+   "g": "m",
+   "sg": "نَجْمٌ"
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "t": "n",
+   "g": "m",
+   "sg": "كِتَابٌ"
+  },
+  "aqlam": {
+   "ar": "أَقْلَامٌ",
+   "bn": "কলমগুলো",
+   "en": "pens",
+   "t": "n",
+   "g": "m",
+   "sg": "قَلَمٌ"
+  },
+  "asdiqa": {
+   "ar": "أَصْدِقَاءُ",
+   "bn": "বন্ধুরা",
+   "en": "friends",
+   "t": "n",
+   "g": "m",
+   "sg": "صَدِيقٌ",
+   "note_en": "No tanwin: it ends in ـَاءُ.",
+   "note_bn": "তানবীন হয় না: শেষে ـَاءُ।"
+  },
+  "zumala": {
+   "ar": "زُمَلَاءُ",
+   "bn": "সহপাঠীরা, সহকর্মীরা",
+   "en": "classmates, colleagues",
+   "t": "n",
+   "g": "m",
+   "sg": "زَمِيلٌ",
+   "note_en": "No tanwin: it ends in ـَاءُ.",
+   "note_bn": "তানবীন হয় না: শেষে ـَاءُ।"
+  },
+  "atibba": {
+   "ar": "أَطِبَّاءُ",
+   "bn": "ডাক্তাররা",
+   "en": "doctors",
+   "t": "n",
+   "g": "m",
+   "sg": "طَبِيبٌ",
+   "note_en": "No tanwin: it ends in ـَاءُ.",
+   "note_bn": "তানবীন হয় না: শেষে ـَاءُ।"
+  },
+  "mudarrisun": {
+   "ar": "مُدَرِّسُونَ",
+   "bn": "শিক্ষকেরা",
+   "en": "teachers",
+   "t": "n",
+   "g": "m",
+   "sg": "مُدَرِّسٌ",
+   "note_en": "Sound masculine plural: add ـُونَ to the singular.",
+   "note_bn": "সালিম পুংলিঙ্গ বহুবচন: একবচনের শেষে ـُونَ যোগ হয়।"
+  },
+  "muhandisun": {
+   "ar": "مُهَنْدِسُونَ",
+   "bn": "প্রকৌশলীরা",
+   "en": "engineers",
+   "t": "n",
+   "g": "m",
+   "sg": "مُهَنْدِسٌ"
+  },
+  "fallahun": {
+   "ar": "فَلَّاحُونَ",
+   "bn": "কৃষকেরা",
+   "en": "farmers",
+   "t": "n",
+   "g": "m",
+   "sg": "فَلَّاحٌ"
+  },
+  "muslimun": {
+   "ar": "مُسْلِمُونَ",
+   "bn": "মুসলিমরা",
+   "en": "Muslims (m.)",
+   "t": "a",
+   "sg": "مُسْلِمٌ"
+  },
+  "mujtahidun": {
+   "ar": "مُجْتَهِدُونَ",
+   "bn": "পরিশ্রমী (বহুবচন)",
+   "en": "hardworking (pl.)",
+   "t": "a",
+   "sg": "مُجْتَهِدٌ"
+  },
+  "judud": {
+   "ar": "جُدُدٌ",
+   "bn": "নতুন (বহুবচন)",
+   "en": "new (pl.)",
+   "t": "a",
+   "sg": "جَدِيدٌ"
+  },
+  "tiwal": {
+   "ar": "طِوَالٌ",
+   "bn": "লম্বা (বহুবচন)",
+   "en": "tall (pl.)",
+   "t": "a",
+   "sg": "طَوِيلٌ"
+  },
+  "qisar": {
+   "ar": "قِصَارٌ",
+   "bn": "খাটো (বহুবচন)",
+   "en": "short (pl.)",
+   "t": "a",
+   "sg": "قَصِيرٌ"
+  },
+  "kibar": {
+   "ar": "كِبَارٌ",
+   "bn": "বড় (বহুবচন)",
+   "en": "big, older (pl.)",
+   "t": "a",
+   "sg": "كَبِيرٌ"
+  },
+  "sighar": {
+   "ar": "صِغَارٌ",
+   "bn": "ছোট (বহুবচন)",
+   "en": "small, young (pl.)",
+   "t": "a",
+   "sg": "صَغِيرٌ"
+  },
+  "fuqara": {
+   "ar": "فُقَرَاءُ",
+   "bn": "গরিব (বহুবচন)",
+   "en": "poor (pl.)",
+   "t": "a",
+   "sg": "فَقِيرٌ",
+   "note_en": "No tanwin: it ends in ـَاءُ.",
+   "note_bn": "তানবীন হয় না: শেষে ـَاءُ।"
+  },
+  "aghniya": {
+   "ar": "أَغْنِيَاءُ",
+   "bn": "ধনী (বহুবচন)",
+   "en": "rich (pl.)",
+   "t": "a",
+   "sg": "غَنِيٌّ",
+   "note_en": "No tanwin: it ends in ـَاءُ.",
+   "note_bn": "তানবীন হয় না: শেষে ـَاءُ।"
+  },
+  "talibat": {
+   "ar": "طَالِبَاتٌ",
+   "bn": "ছাত্রীরা",
+   "en": "female students",
+   "t": "n",
+   "g": "f",
+   "sg": "طَالِبَةٌ",
+   "note_en": "Sound feminine plural: ـَةٌ becomes ـَاتٌ.",
+   "note_bn": "সালিম স্ত্রীলিঙ্গ বহুবচন: ـَةٌ হয়ে যায় ـَاتٌ।"
+  },
+  "tabibat": {
+   "ar": "طَبِيبَاتٌ",
+   "bn": "মহিলা ডাক্তাররা",
+   "en": "women doctors",
+   "t": "n",
+   "g": "f",
+   "sg": "طَبِيبَةٌ"
+  },
+  "mudarrisat": {
+   "ar": "مُدَرِّسَاتٌ",
+   "bn": "শিক্ষিকারা",
+   "en": "women teachers",
+   "t": "n",
+   "g": "f",
+   "sg": "مُدَرِّسَةٌ"
+  },
+  "muhandisat": {
+   "ar": "مُهَنْدِسَاتٌ",
+   "bn": "মহিলা প্রকৌশলীরা",
+   "en": "women engineers",
+   "t": "n",
+   "g": "f",
+   "sg": "مُهَنْدِسَةٌ"
+  },
+  "mumarridat": {
+   "ar": "مُمَرِّضَاتٌ",
+   "bn": "নার্সরা",
+   "en": "nurses",
+   "t": "n",
+   "g": "f",
+   "sg": "مُمَرِّضَةٌ"
+  },
+  "muslimat": {
+   "ar": "مُسْلِمَاتٌ",
+   "bn": "মুসলিম নারীরা",
+   "en": "Muslims (f.)",
+   "t": "a",
+   "sg": "مُسْلِمَةٌ"
+  },
+  "banat": {
+   "ar": "بَنَاتٌ",
+   "bn": "মেয়েরা, কন্যারা",
+   "en": "girls, daughters",
+   "t": "n",
+   "g": "f",
+   "sg": "بِنْتٌ",
+   "note_en": "Irregular: بِنْتٌ → بَنَاتٌ.",
+   "note_bn": "অনিয়মিত: بِنْتٌ → بَنَاتٌ।"
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "t": "n",
+   "g": "f",
+   "sg": "أُخْتٌ",
+   "note_en": "Irregular: أُخْتٌ → أَخَوَاتٌ.",
+   "note_bn": "অনিয়মিত: أُخْتٌ → أَخَوَاتٌ।"
+  },
+  "fatayat": {
+   "ar": "فَتَيَاتٌ",
+   "bn": "তরুণীরা",
+   "en": "young women, girls",
+   "t": "n",
+   "g": "f",
+   "sg": "فَتَاةٌ",
+   "note_en": "Irregular: فَتَاةٌ → فَتَيَاتٌ.",
+   "note_bn": "অনিয়মিত: فَتَاةٌ → فَتَيَاتٌ।"
+  },
+  "zamilat": {
+   "ar": "زَمِيلَاتٌ",
+   "bn": "সহপাঠিনীরা",
+   "en": "classmates (f.)",
+   "t": "n",
+   "g": "f",
+   "sg": "زَمِيلَةٌ"
+  },
+  "ammat": {
+   "ar": "عَمَّاتٌ",
+   "bn": "ফুফুরা",
+   "en": "paternal aunts",
+   "t": "n",
+   "g": "f",
+   "sg": "عَمَّةٌ"
+  },
+  "khalat": {
+   "ar": "خَالَاتٌ",
+   "bn": "খালারা",
+   "en": "maternal aunts",
+   "t": "n",
+   "g": "f",
+   "sg": "خَالَةٌ"
+  }
+ },
+ "known": {
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রী)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী); এর",
+   "en": "her; its (feminine)",
+   "b": 1,
+   "l": 10
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "yasir": {
+   "ar": "يَاسِرٌ",
+   "bn": "ইয়াসির",
+   "en": "Yasir",
+   "b": 1,
+   "l": 4
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওটি (স্ত্রী)",
+   "en": "that (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "বৃদ্ধ লোক, শায়খ",
+   "en": "old man, shaykh",
+   "b": 1,
+   "l": 5
+  },
+  "qasir": {
+   "ar": "قَصِيرٌ",
+   "bn": "খাটো",
+   "en": "short",
+   "b": 1,
+   "l": 3
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "riyadh": {
+   "ar": "الرِّيَاضُ",
+   "bn": "রিয়াদ",
+   "en": "Riyadh",
+   "b": 1,
+   "l": 10
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটি (পুরুষ)",
+   "en": "that (masculine)",
+   "b": 1,
+   "l": 2
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যিনি (পুরুষ)",
+   "en": "who, which (masculine)",
+   "b": 1,
+   "l": 9
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "wazir": {
+   "ar": "وَزِيرٌ",
+   "bn": "মন্ত্রী",
+   "en": "minister",
+   "b": 1,
+   "l": 5
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "fallah": {
+   "ar": "فَلَّاحٌ",
+   "bn": "কৃষক",
+   "en": "farmer",
+   "b": 1,
+   "l": 6
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে, সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য, -এর",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "b": 1,
+   "l": 9
+  },
+  "daif": {
+   "ar": "ضَعِيفٌ",
+   "bn": "দুর্বল",
+   "en": "weak",
+   "b": 2,
+   "l": 2
+  },
+  "qawiyy": {
+   "ar": "قَوِيٌّ",
+   "bn": "শক্তিশালী",
+   "en": "strong",
+   "b": 2,
+   "l": 2
+  },
+  "wuzara": {
+   "ar": "وُزَرَاءُ",
+   "bn": "মন্ত্রীরা",
+   "en": "ministers",
+   "b": 2,
+   "l": 2
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "مَنْ أُولَئِكَ الرِّجَالُ؟",
+   "bn": "ওই লোকগুলো কারা?",
+   "en": "Who are those men?"
+  },
+  "lines": [
+   {
+    "ar": "هَذِهِ|hadhihi قَرْيَةٌ|qarya جَمِيلَةٌ.|jamila فِيهَا|fi+ha مَسْجِدٌ|masjid وَمَطْعَمٌ|wa+matam وَمَلْعَبٌ.|wa+malab",
+    "bn": "এটি একটি সুন্দর গ্রাম। এখানে একটি মসজিদ, একটি রেস্তোরাঁ আর একটি খেলার মাঠ আছে।",
+    "en": "This is a beautiful village. In it there is a mosque, a restaurant and a playground."
+   },
+   {
+    "ar": "النَّاسُ|nas فِي|fi الْقَرْيَةِ|qarya فَلَّاحُونَ،|fallahun وَبَعْضُهُمْ|wa+bad+hum تُجَّارٌ.|tujjar هُمْ|hum مُسْلِمُونَ|muslimun مُجْتَهِدُونَ.|mujtahidun",
+    "bn": "গ্রামের লোকেরা কৃষক, আর তাদের কেউ কেউ ব্যবসায়ী। তারা পরিশ্রমী মুসলিম।",
+    "en": "The people in the village are farmers, and some of them are merchants. They are hardworking Muslims."
+   },
+   {
+    "ar": "الْفَلَّاحُونَ|fallahun فِي|fi الْحُقُولِ،|haql وَأَبْنَاؤُهُمْ|wa+abna+hum فِي|fi الْمَدْرَسَةِ|madrasa الِابْتِدَائِيَّةِ.|ibtidaiyya",
+    "bn": "কৃষকেরা খেতে, আর তাদের ছেলেরা প্রাথমিক বিদ্যালয়ে।",
+    "en": "The farmers are in the fields, and their sons are in the primary school."
+   },
+   {
+    "ar": "زَكَرِيَّا|zakariyya وَالْمُصْطَفَى|wa+mustafa وَيَاسِرٌ|wa+yasir طُلَّابٌ|tullab فِي|fi تِلْكَ|tilka الْمَدْرَسَةِ.|madrasa هُمْ|hum زُمَلَاءُ|zumala وَأَصْدِقَاءُ.|wa+asdiqa",
+    "bn": "যাকারিয়া, মুস্তফা আর ইয়াসির ওই স্কুলের ছাত্র। তারা সহপাঠী, আবার বন্ধুও।",
+    "en": "Zakariyya, Mustafa and Yasir are students in that school. They are classmates and friends."
+   },
+   {
+    "ar": "الْيَوْمَ|alyawma خَرَجُوا|kharaju مِنَ|min الْفَصْلِ|fasl وَذَهَبُوا|wa+dhahabu إِلَى|ila الْمَلْعَبِ.|malab الْمَلْعَبُ|malab قَرِيبٌ|qarib مِنَ|min الْمَطْعَمِ.|matam",
+    "bn": "আজ তারা ক্লাস থেকে বের হয়ে খেলার মাঠে গেল। মাঠটা রেস্তোরাঁর কাছেই।",
+    "en": "Today they went out of the classroom and went to the playground. The playground is near the restaurant."
+   },
+   {
+    "ar": "أَمَامَ|amama الْمَطْعَمِ|matam رِجَالٌ|rijal طِوَالٌ،|tiwal وَمَعَهُمْ|wa+maa+hum شَيْخٌ|shaykh قَصِيرٌ.|qasir",
+    "bn": "রেস্তোরাঁর সামনে কয়েকজন লম্বা লোক, আর তাদের সাথে একজন খাটো বৃদ্ধ।",
+    "en": "In front of the restaurant there are some tall men, and with them is a short old man."
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «مَنْ|man أُولَئِكَ|ulaika الرِّجَالُ؟|rijal أَهُمْ|a+hum تُجَّارٌ؟»|tujjar",
+    "bn": "ইয়াসির: «ওই লোকগুলো কারা? ওরা কি ব্যবসায়ী?»",
+    "en": "Yasir: “Who are those men? Are they merchants?”"
+   },
+   {
+    "ar": "الْمُصْطَفَى:|mustafa «لَا،|la هُمْ|hum أَغْنِيَاءُ.|aghniya أُولَئِكَ|ulaika وُزَرَاءُ|wuzara مِنَ|min الرِّيَاضِ!»|riyadh",
+    "bn": "মুস্তফা: «না, ওরা ধনী লোক। ওরা রিয়াদের মন্ত্রী!»",
+    "en": "Mustafa: “No, they are rich. Those are ministers from Riyadh!”"
+   },
+   {
+    "ar": "زَكَرِيَّا:|zakariyya «وَمَنْ|wa+man ذَلِكَ|dhalika الشَّيْخُ|shaykh الَّذِي|alladhi مَعَهُمْ؟|maa+hum أَهُوَ|a+huwa وَزِيرٌ|wazir أَيْضًا؟»|aydan",
+    "bn": "যাকারিয়া: «আর ওদের সাথের ওই বৃদ্ধ লোকটি কে? তিনিও কি মন্ত্রী?»",
+    "en": "Zakariyya: “And who is that old man who is with them? Is he a minister too?”"
+   },
+   {
+    "ar": "الْأَوْلَادُ|awlad الصِّغَارُ|sighar ذَهَبُوا|dhahabu إِلَى|ila الشَّيْخِ.|shaykh يَاسِرٌ:|yasir «يَا|ya عَمِّي،|amm+i مَنْ|man هَؤُلَاءِ|hawulai الرِّجَالُ؟»|rijal",
+    "bn": "ছোট ছেলেরা বৃদ্ধের কাছে গেল। ইয়াসির: «চাচা, এই লোকগুলো কারা?»",
+    "en": "The young boys went to the old man. Yasir: “Uncle, who are these men?”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «هَؤُلَاءِ|hawulai أَبْنَائِي.|abna+i بَعْضُهُمْ|bad+hum أَطِبَّاءُ،|atibba وَبَعْضُهُمْ|wa+bad+hum مُهَنْدِسُونَ.»|muhandisun",
+    "bn": "বৃদ্ধ: «এরা আমার ছেলে। ওদের কেউ ডাক্তার, আর কেউ প্রকৌশলী।»",
+    "en": "The old man: “These are my sons. Some of them are doctors, and some of them are engineers.”"
+   },
+   {
+    "ar": "«وَأَنَا|wa+ana فَلَّاحٌ|fallah مِنْ|min هَذِهِ|hadhihi الْقَرْيَةِ.|qarya حَقْلِي|haql+i هُنَاكَ،|hunaka أَمَامَ|amama الْمَسْجِدِ.»|masjid",
+    "bn": "«আর আমি এই গ্রামেরই একজন কৃষক। আমার খেত ওখানে, মসজিদের সামনে।»",
+    "en": "“And I am a farmer from this village. My field is over there, in front of the mosque.”"
+   },
+   {
+    "ar": "الْمُصْطَفَى:|mustafa «يَا|ya عَمِّي،|amm+i أَنْتَ|anta فَلَّاحٌ،|fallah وَأَبْنَاؤُكَ|wa+abna+ka أَطِبَّاءُ|atibba وَمُهَنْدِسُونَ؟»|wa+muhandisun",
+    "bn": "মুস্তফা: «চাচা, আপনি কৃষক, আর আপনার ছেলেরা ডাক্তার আর প্রকৌশলী?»",
+    "en": "Mustafa: “Uncle, you are a farmer, and your sons are doctors and engineers?”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «نَعَمْ.|naam أَنَا|ana شَيْخٌ|shaykh ضَعِيفٌ،|daif وَأَبْنَائِي|wa+abna+i رِجَالٌ|rijal أَقْوِيَاءُ.|qawiyy الْحَمْدُ|hamd لِلَّهِ.»|li+allah",
+    "bn": "বৃদ্ধ: «হ্যাঁ। আমি দুর্বল বুড়ো মানুষ, আর আমার ছেলেরা শক্তিশালী পুরুষ। আলহামদুলিল্লাহ।»",
+    "en": "The old man: “Yes. I am a weak old man, and my sons are strong men. Praise be to Allah.”"
+   },
+   {
+    "ar": "زَكَرِيَّا:|zakariyya «وَمَنْ|wa+man أُولَئِكَ|ulaika النِّسَاءُ|imraa فِي|fi الْمَطْعَمِ؟»|matam",
+    "bn": "যাকারিয়া: «আর রেস্তোরাঁয় ওই মহিলারা কারা?»",
+    "en": "Zakariyya: “And who are those women in the restaurant?”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «هُنَّ|hunna بَنَاتِي|banat+i وَزَوْجَاتُ|wa+zawja أَبْنَائِي.|abna+i بَعْضُهُنَّ|bad+hunna طَبِيبَاتٌ،|tabibat وَبَعْضُهُنَّ|wa+bad+hunna مُدَرِّسَاتٌ.»|mudarrisat",
+    "bn": "বৃদ্ধ: «ওরা আমার মেয়েরা আর আমার ছেলেদের বউরা। ওদের কেউ ডাক্তার, আর কেউ শিক্ষিকা।»",
+    "en": "The old man: “They are my daughters and my sons’ wives. Some of them are doctors, and some of them are teachers.”"
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «وَأَيْنَ|wa+ayna زَوْجَتُكَ|zawja+ka يَا|ya عَمِّي؟»|amm+i الشَّيْخُ:|shaykh «هِيَ|hiya فِي|fi الْبَيْتِ|bayt مَعَ|maa أَخَوَاتِي.»|akhawat+i",
+    "bn": "ইয়াসির: «আর চাচা, আপনার স্ত্রী কোথায়?» বৃদ্ধ: «সে বাড়িতে, আমার বোনদের সাথে।»",
+    "en": "Yasir: “And where is your wife, uncle?” The old man: “She is at home with my sisters.”"
+   },
+   {
+    "ar": "النِّسَاءُ|imraa خَرَجْنَ|kharajna مِنَ|min الْمَطْعَمِ|matam وَذَهَبْنَ|wa+dhahabna إِلَى|ila بَيْتِ|bayt الشَّيْخِ.|shaykh",
+    "bn": "মহিলারা রেস্তোরাঁ থেকে বের হয়ে বৃদ্ধের বাড়িতে গেলেন।",
+    "en": "The women went out of the restaurant and went to the old man’s house."
+   },
+   {
+    "ar": "وَأَبْنَاءُ|wa+abna الشَّيْخِ|shaykh جَلَسُوا|jalasu مَعَ|maa الْأَوْلَادِ|awlad أَمَامَ|amama الْمَطْعَمِ.|matam",
+    "bn": "আর বৃদ্ধের ছেলেরা রেস্তোরাঁর সামনে ছেলেদের সাথে বসলেন।",
+    "en": "And the old man’s sons sat with the boys in front of the restaurant."
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «يَا|ya مُصْطَفَى،|mustafa أَيْنَ|ayna الْوُزَرَاءُ؟»|wuzara",
+    "bn": "ইয়াসির: «মুস্তফা, মন্ত্রীরা কোথায়?»",
+    "en": "Yasir: “Mustafa, where are the ministers?”"
+   },
+   {
+    "ar": "الْمُصْطَفَى:|mustafa «الْوُزَرَاءُ|wuzara فِي|fi الرِّيَاضِ!|riyadh وَهَؤُلَاءِ|wa+hawulai أَبْنَاءُ|abna فَلَّاحٍ|fallah مُجْتَهِدٍ.»|mujtahid",
+    "bn": "মুস্তফা: «মন্ত্রীরা তো রিয়াদে! আর এরা একজন পরিশ্রমী কৃষকের ছেলে।»",
+    "en": "Mustafa: “The ministers are in Riyadh! And these are the sons of a hardworking farmer.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ أُولَئِكَ الرِّجَالُ الطِّوَالُ؟",
+   "bn": "ওই লম্বা লোকগুলো কারা?",
+   "en": "Who are those tall men?",
+   "o": [
+    "أَبْنَاءُ الشَّيْخِ",
+    "وُزَرَاءُ مِنَ الرِّيَاضِ",
+    "تُجَّارٌ مِنَ الْقَرْيَةِ",
+    "طُلَّابٌ فِي الْمَدْرَسَةِ"
+   ]
+  },
+  {
+   "q": "مَنِ الشَّيْخُ الْقَصِيرُ؟",
+   "bn": "খাটো বৃদ্ধ লোকটি কে?",
+   "en": "Who is the short old man?",
+   "o": [
+    "فَلَّاحٌ مِنَ الْقَرْيَةِ",
+    "وَزِيرٌ مِنَ الرِّيَاضِ",
+    "تَاجِرٌ فِي الْمَطْعَمِ",
+    "مُدَرِّسٌ فِي الْمَدْرَسَةِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ زَوْجَةُ الشَّيْخِ؟",
+   "bn": "বৃদ্ধের স্ত্রী কোথায়?",
+   "en": "Where is the old man’s wife?",
+   "o": [
+    "فِي الْبَيْتِ",
+    "فِي الْمَطْعَمِ",
+    "فِي الْحُقُولِ",
+    "فِي الْمَلْعَبِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "hawulai",
+   "a": "مَنْ",
+   "b": "الرِّجَالُ؟ هُمْ ضُيُوفٌ.",
+   "o": [
+    "هَؤُلَاءِ",
+    "هَذَا",
+    "هَذِهِ",
+    "تِلْكَ"
+   ],
+   "bn": "এই লোকগুলো কারা? তারা মেহমান।",
+   "en": "Who are these men? They are guests."
+  },
+  {
+   "w": "ulaika",
+   "a": "",
+   "b": "النِّسَاءُ أُمَّهَاتُ الطَّالِبَاتِ.",
+   "o": [
+    "أُولَئِكَ",
+    "ذَلِكَ",
+    "هُوَ",
+    "أَنَا"
+   ],
+   "bn": "ওই মহিলারা ছাত্রীদের মা।",
+   "en": "Those women are the students’ mothers."
+  },
+  {
+   "w": "hum",
+   "a": "أَيْنَ الطُّلَّابُ؟",
+   "b": "فِي الْمَلْعَبِ.",
+   "o": [
+    "هُمْ",
+    "هُنَّ",
+    "هِيَ",
+    "هُوَ"
+   ],
+   "bn": "ছাত্ররা কোথায়? তারা খেলার মাঠে।",
+   "en": "Where are the students? They are in the playground."
+  },
+  {
+   "w": "hunna",
+   "a": "أَيْنَ الْبَنَاتُ؟",
+   "b": "فِي الْمَطْبَخِ.",
+   "o": [
+    "هُنَّ",
+    "هُمْ",
+    "هُوَ",
+    "أَنْتَ"
+   ],
+   "bn": "মেয়েরা কোথায়? তারা রান্নাঘরে।",
+   "en": "Where are the girls? They are in the kitchen."
+  },
+  {
+   "w": "dhahabu",
+   "a": "أَيْنَ التُّجَّارُ؟",
+   "b": "إِلَى السُّوقِ.",
+   "o": [
+    "ذَهَبُوا",
+    "ذَهَبْنَ",
+    "ذَهَبَتْ",
+    "ذَهَبْتِ"
+   ],
+   "bn": "ব্যবসায়ীরা কোথায়? তারা বাজারে গেছে।",
+   "en": "Where are the merchants? They went to the market."
+  },
+  {
+   "w": "dhahabna",
+   "a": "أَيْنَ الطَّالِبَاتُ؟",
+   "b": "إِلَى الْمَكْتَبَةِ.",
+   "o": [
+    "ذَهَبْنَ",
+    "ذَهَبُوا",
+    "ذَهَبَ",
+    "ذَهَبْتَ"
+   ],
+   "bn": "ছাত্রীরা কোথায়? তারা লাইব্রেরিতে গেছে।",
+   "en": "Where are the female students? They went to the library."
+  },
+  {
+   "w": "bad",
+   "a": "أَيْنَ الطُّلَّابُ؟",
+   "b": "فِي الْفَصْلِ وَبَعْضُهُمْ فِي الْمَلْعَبِ.",
+   "o": [
+    "بَعْضُهُمْ",
+    "بَعْضُهُنَّ",
+    "ذَهَبُوا",
+    "مَعَ"
+   ],
+   "bn": "ছাত্ররা কোথায়? তাদের কেউ ক্লাসে, আর কেউ খেলার মাঠে।",
+   "en": "Where are the students? Some of them are in the classroom and some are in the playground."
+  },
+  {
+   "w": "qarya",
+   "a": "بَيْتُ الْفَلَّاحِ فِي",
+   "b": "صَغِيرَةٍ.",
+   "o": [
+    "قَرْيَةٍ",
+    "هَؤُلَاءِ",
+    "هُمْ",
+    "ذَهَبُوا"
+   ],
+   "bn": "কৃষকের বাড়ি একটি ছোট গ্রামে।",
+   "en": "The farmer’s house is in a small village."
+  },
+  {
+   "w": "haql",
+   "a": "الْفَلَّاحُونَ فِي",
+   "b": ".",
+   "o": [
+    "الْحُقُولِ",
+    "هُنَّ",
+    "جَلَسُوا",
+    "ذَهَبُوا"
+   ],
+   "bn": "কৃষকেরা খেতে।",
+   "en": "The farmers are in the fields."
+  },
+  {
+   "w": "matam",
+   "a": "الطُّلَّابُ ذَهَبُوا إِلَى",
+   "b": ".",
+   "o": [
+    "الْمَطْعَمِ",
+    "خَرَجُوا",
+    "بَعْضُ",
+    "هُمْ"
+   ],
+   "bn": "ছাত্ররা খাবার ঘরে গেল।",
+   "en": "The students went to the dining hall."
+  },
+  {
+   "w": "nas",
+   "a": "مَنْ هَؤُلَاءِ",
+   "b": "؟ هُمْ حُجَّاجٌ.",
+   "o": [
+    "النَّاسُ",
+    "الْمَطْعَمُ",
+    "هُمْ",
+    "ذَهَبُوا"
+   ],
+   "bn": "এই লোকজন কারা? তারা হাজি।",
+   "en": "Who are these people? They are pilgrims."
+  },
+  {
+   "w": "tullab",
+   "a": "هَؤُلَاءِ",
+   "b": "جُدُدٌ.",
+   "o": [
+    "طُلَّابٌ",
+    "طَالِبٌ",
+    "طَالِبَةٌ",
+    "ذَهَبُوا"
+   ],
+   "bn": "এরা নতুন ছাত্র।",
+   "en": "These are new students."
+  },
+  {
+   "w": "mujtahidun",
+   "a": "هُمْ طُلَّابٌ",
+   "b": ".",
+   "o": [
+    "مُجْتَهِدُونَ",
+    "مُجْتَهِدٌ",
+    "مُجْتَهِدَةٌ",
+    "مُجْتَهِدَاتٌ"
+   ],
+   "bn": "তারা পরিশ্রমী ছাত্র।",
+   "en": "They are hardworking students."
+  },
+  {
+   "w": "imraa",
+   "a": "مَنْ هَذِهِ",
+   "b": "؟ هِيَ أُمُّ يَاسِرٍ.",
+   "o": [
+    "الْمَرْأَةُ",
+    "الْقَرْيَةُ",
+    "الرَّجُلُ",
+    "النِّسَاءُ"
+   ],
+   "bn": "এই মহিলা কে? তিনি ইয়াসিরের মা।",
+   "en": "Who is this woman? She is Yasir’s mother."
+  }
+ ]
+}

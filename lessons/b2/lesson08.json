@@ -1,0 +1,858 @@
+{
+ "book": 2,
+ "lesson": 8,
+ "title": {
+  "en": "Two of each: the dual",
+  "bn": "দুটি করে: দ্বিবচন"
+ },
+ "focus": {
+  "en": "Arabic has a dual for exactly two: the noun ends in -āni, and an adjective after it is dual too: كِتَابٌ → كِتَابَانِ, سَيَّارَةٌ → سَيَّارَتَانِ صَغِيرَتَانِ. هَذَا becomes هَذَانِ, هَذِهِ becomes هَاتَانِ, and هُوَ / هِيَ become هُمَا. كَمْ (how many) takes a singular noun in the accusative: كَمْ كِتَابًا؟ كَمْ سَيَّارَةً؟",
+  "bn": "আরবিতে ঠিক দুইয়ের জন্য আলাদা রূপ আছে, দ্বিবচন: বিশেষ্যের শেষে ‘-আনি’ যোগ হয়, আর পরের বিশেষণও দ্বিবচন হয়: كِتَابٌ → كِتَابَانِ, سَيَّارَةٌ → سَيَّارَتَانِ صَغِيرَتَانِ। هَذَا হয় هَذَانِ, هَذِهِ হয় هَاتَانِ, আর هُوَ / هِيَ হয় هُمَا। كَمْ (কত, কয়টি)-এর পরে বিশেষ্য একবচন ও মানসূব হয়: كَمْ كِتَابًا؟ كَمْ سَيَّارَةً؟"
+ },
+ "words": {
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "t": "p",
+   "note_en": "The noun after it is singular and accusative: كَمْ كِتَابًا؟ how many books? A noun with ة takes no extra alif: كَمْ سَيَّارَةً؟",
+   "note_bn": "এর পরের বিশেষ্য একবচন ও মানসূব (যবর) হয়: كَمْ كِتَابًا؟ কয়টি বই? ة-যুক্ত শব্দে বাড়তি আলিফ বসে না: كَمْ سَيَّارَةً؟"
+  },
+  "hadhani": {
+   "ar": "هَذَانِ",
+   "bn": "এই দুটি, এই দুজন (পুরুষ)",
+   "en": "these two (masculine)",
+   "t": "r",
+   "note_en": "Dual of هَذَا: هَذَانِ كِتَابَانِ these are two books.",
+   "note_bn": "هَذَا-এর দ্বিবচন: هَذَانِ كِتَابَانِ এ দুটি বই।"
+  },
+  "hatani": {
+   "ar": "هَاتَانِ",
+   "bn": "এই দুটি, এই দুজন (স্ত্রী)",
+   "en": "these two (feminine)",
+   "t": "r",
+   "note_en": "Dual of هَذِهِ: هَاتَانِ سَيَّارَتَانِ these are two cars.",
+   "note_bn": "هَذِهِ-এর দ্বিবচন: هَاتَانِ سَيَّارَتَانِ এ দুটি গাড়ি।"
+  },
+  "huma": {
+   "ar": "هُمَا",
+   "bn": "তারা দুজন, ওই দুটি",
+   "en": "they two (dual)",
+   "t": "r",
+   "note_en": "Dual of هُوَ and هِيَ, for people and things: هُمَا طَالِبَانِ.",
+   "note_bn": "هُوَ ও هِيَ-এর দ্বিবচন, মানুষ ও বস্তু দুটোর জন্য: هُمَا طَالِبَانِ।"
+  },
+  "akhawani": {
+   "ar": "أَخَوَانِ",
+   "sg": "أَخٌ",
+   "bn": "দুই ভাই",
+   "en": "two brothers",
+   "t": "n",
+   "g": "m",
+   "note_en": "A و comes back in the dual of أَخٌ.",
+   "note_bn": "أَخٌ-এর দ্বিবচনে একটি و ফিরে আসে।"
+  },
+  "darrajatani": {
+   "ar": "دَرَّاجَتَانِ",
+   "sg": "دَرَّاجَةٌ",
+   "bn": "দুটি সাইকেল",
+   "en": "two bicycles",
+   "t": "n",
+   "g": "f",
+   "note_en": "Dual of a word with ة: the ة becomes ت before انِ.",
+   "note_bn": "ة-যুক্ত শব্দের দ্বিবচনে ة বদলে ت হয়, তারপর انِ বসে।"
+  },
+  "id": {
+   "ar": "عِيدٌ",
+   "bn": "ঈদ, উৎসব",
+   "en": "festival, Eid",
+   "t": "n",
+   "g": "m",
+   "note_en": "Dual: عِيدَانِ two Eids.",
+   "note_bn": "দ্বিবচন: عِيدَانِ দুই ঈদ।"
+  },
+  "id_fitr": {
+   "ar": "عِيدُ الْفِطْرِ",
+   "bn": "ঈদুল ফিতর",
+   "en": "Eid al-Fitr",
+   "t": "x"
+  },
+  "id_adha": {
+   "ar": "عِيدُ الْأَضْحَى",
+   "bn": "ঈদুল আযহা",
+   "en": "Eid al-Adha",
+   "t": "x",
+   "note_en": "الْأَضْحَى never changes its ending.",
+   "note_bn": "الْأَضْحَى-এর শেষ অংশ কখনো বদলায় না।"
+  },
+  "sana": {
+   "ar": "سَنَةٌ",
+   "bn": "বছর",
+   "en": "year",
+   "t": "n",
+   "g": "f",
+   "note_en": "Sun letter: السَّنَةُ (as-sanah).",
+   "note_bn": "সূর্য-অক্ষর: السَّنَةُ (আস-সানাহ)।"
+  },
+  "ajala": {
+   "ar": "عَجَلَةٌ",
+   "pl": "عَجَلَاتٌ",
+   "bn": "চাকা",
+   "en": "wheel",
+   "t": "n",
+   "g": "f"
+  },
+  "hayy": {
+   "ar": "حَيٌّ",
+   "pl": "أَحْيَاءٌ",
+   "bn": "মহল্লা, পাড়া",
+   "en": "district, neighbourhood",
+   "t": "n",
+   "g": "m"
+  },
+  "riyal": {
+   "ar": "رِيَالٌ",
+   "pl": "رِيَالَاتٌ",
+   "bn": "রিয়াল",
+   "en": "riyal (money)",
+   "t": "n",
+   "g": "m"
+  },
+  "raka": {
+   "ar": "رَكْعَةٌ",
+   "pl": "رَكَعَاتٌ",
+   "bn": "রাকাত",
+   "en": "rak'ah (unit of prayer)",
+   "t": "n",
+   "g": "f",
+   "note_en": "The ك has sukun in the singular and fathah in the plural.",
+   "note_bn": "একবচনে ك-তে সাকিন, বহুবচনে যবর।"
+  },
+  "mistara": {
+   "ar": "مِسْطَرَةٌ",
+   "pl": "مَسَاطِرُ",
+   "bn": "স্কেল, রুলার",
+   "en": "ruler (for drawing lines)",
+   "t": "n",
+   "g": "f"
+  }
+ },
+ "known": {
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "ibrahim": {
+   "ar": "إِبْرَاهِيمُ",
+   "bn": "ইবরাহীম",
+   "en": "Ibrahim",
+   "b": 2,
+   "l": 4
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য, -এর",
+   "en": "for, belonging to",
+   "b": 1,
+   "l": 6
+  },
+  "muslim": {
+   "ar": "مُسْلِمٌ",
+   "bn": "মুসলিম",
+   "en": "Muslim",
+   "b": 1,
+   "l": 6
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "নামাজ",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "darraja": {
+   "ar": "دَرَّاجَةٌ",
+   "bn": "সাইকেল",
+   "en": "bicycle",
+   "b": 1,
+   "l": 6
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "rakhis": {
+   "ar": "رَخِيصٌ",
+   "bn": "সস্তা",
+   "en": "cheap",
+   "b": 2,
+   "l": 7
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক, একটি",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "maksur": {
+   "ar": "مَكْسُورٌ",
+   "bn": "ভাঙা",
+   "en": "broken",
+   "b": 1,
+   "l": 3
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এলো",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "amina": {
+   "ar": "آمِنَةُ",
+   "bn": "আমিনা",
+   "en": "Aminah",
+   "b": 1,
+   "l": 4
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসা, বসে আছে",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কামরা, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (স্ত্রী)",
+   "en": "your (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "faqir": {
+   "ar": "فَقِيرٌ",
+   "bn": "গরিব",
+   "en": "poor",
+   "b": 1,
+   "l": 3
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "mata": {
+   "ar": "مَتَى",
+   "bn": "কখন",
+   "en": "when",
+   "b": 2,
+   "l": 5
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "zakariyya": {
+   "ar": "زَكَرِيَّا",
+   "bn": "জাকারিয়া",
+   "en": "Zakariyya",
+   "b": 2,
+   "l": 3
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি, আমার পছন্দ",
+   "en": "I love, I like",
+   "b": 2,
+   "l": 1,
+   "verb": "أَحَبَّ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "رِيَالَاتُ الْعِيدِ",
+   "bn": "ঈদের রিয়াল",
+   "en": "The Eid riyals"
+  },
+  "lines": [
+   {
+    "ar": "زَكَرِيَّا|zakariyya وَحَامِدٌ|wa+hamid أَخَوَانِ.|akhawani هُمَا|huma مِنْ|min حَيٍّ|hayy جَمِيلٍ|jamil فِي|fi الْمَدِينَةِ|madina الْمُنَوَّرَةِ.|madina",
+    "bn": "জাকারিয়া আর হামিদ দুই ভাই। তারা দুজন মদীনা মুনাওয়ারার একটি সুন্দর মহল্লার।",
+    "en": "Zakariyya and Hamid are two brothers. They are from a beautiful district in Madinah."
+   },
+   {
+    "ar": "أَبُو|ab زَكَرِيَّا|zakariyya وَحَامِدٍ|wa+hamid تَاجِرٌ|tajir فِي|fi السُّوقِ،|suq وَاسْمُهُ|wa+ism+hu إِبْرَاهِيمُ.|ibrahim",
+    "bn": "জাকারিয়া ও হামিদের বাবা বাজারের একজন ব্যবসায়ী, তাঁর নাম ইবরাহীম।",
+    "en": "The father of Zakariyya and Hamid is a merchant in the market, and his name is Ibrahim."
+   },
+   {
+    "ar": "الْيَوْمَ|alyawma عِيدُ|id_fitr الْفِطْرِ.|id_fitr ذَهَبَ|dhahaba إِبْرَاهِيمُ|ibrahim إِلَى|ila الْمَسْجِدِ،|masjid وَمَعَهُ|wa+maa+hu الْأَخَوَانِ.|akhawani",
+    "bn": "আজ ঈদুল ফিতর। ইবরাহীম মসজিদে গেলেন, তাঁর সাথে দুই ভাই।",
+    "en": "Today is Eid al-Fitr. Ibrahim went to the mosque, and the two brothers were with him."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «يَا|ya أَبِي،|ab+i أَفِي|a+fi السَّنَةِ|sana عِيدٌ|id وَاحِدٌ؟»|wahid إِبْرَاهِيمُ:|ibrahim «لَا،|la لِلْمُسْلِمِ|li+muslim عِيدَانِ:|id عِيدُ|id_fitr الْفِطْرِ|id_fitr وَعِيدُ|wa+id_adha الْأَضْحَى.»|id_adha",
+    "bn": "হামিদ: «আব্বু, বছরে কি একটাই ঈদ?» ইবরাহীম: «না, মুসলিমের দুটি ঈদ: ঈদুল ফিতর আর ঈদুল আযহা।»",
+    "en": "Hamid: “Dad, is there only one Eid in a year?” Ibrahim: “No, a Muslim has two Eids: Eid al-Fitr and Eid al-Adha.”"
+   },
+   {
+    "ar": "زَكَرِيَّا:|zakariyya «كَمْ|kam رَكْعَةً|raka فِي|fi صَلَاةِ|salah الْعِيدِ؟»|id حَامِدٌ:|hamid «فِيهَا|fi+ha رَكْعَتَانِ.»|raka",
+    "bn": "জাকারিয়া: «ঈদের নামাজে কয় রাকাত?» হামিদ: «এতে দুই রাকাত।»",
+    "en": "Zakariyya: “How many rak'ahs are there in the Eid prayer?” Hamid: “There are two rak'ahs in it.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja إِبْرَاهِيمُ|ibrahim مِنَ|min الْمَسْجِدِ|masjid بَعْدَ|bada الصَّلَاةِ،|salah وَمَعَهُ|wa+maa+hu زَكَرِيَّا|zakariyya وَحَامِدٌ.|wa+hamid",
+    "bn": "নামাজের পর ইবরাহীম মসজিদ থেকে বের হলেন, সাথে জাকারিয়া আর হামিদ।",
+    "en": "Ibrahim came out of the mosque after the prayer, with Zakariyya and Hamid."
+   },
+   {
+    "ar": "إِبْرَاهِيمُ:|ibrahim «يَا|ya زَكَرِيَّا،|zakariyya هَذَانِ|hadhani رِيَالَانِ|riyal لَكَ.|li+ka وَيَا|wa+ya حَامِدُ،|hamid هَذَانِ|hadhani رِيَالَانِ|riyal لَكَ|li+ka أَيْضًا.»|aydan",
+    "bn": "ইবরাহীম: «জাকারিয়া, এই দুই রিয়াল তোমার। আর হামিদ, এই দুই রিয়াল তোমারও।»",
+    "en": "Ibrahim: “Zakariyya, these two riyals are for you. And Hamid, these two riyals are for you too.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba الْأَخَوَانِ|akhawani إِلَى|ila دُكَّانٍ|dukkan كَبِيرٍ|kabir فِي|fi السُّوقِ.|suq فِيهِ|fi+hu دَرَّاجَتَانِ:|darrajatani دَرَّاجَةٌ|darraja كَبِيرَةٌ|kabir وَدَرَّاجَةٌ|wa+darraja صَغِيرَةٌ.|saghir",
+    "bn": "দুই ভাই বাজারের একটি বড় দোকানে গেল। সেখানে দুটি সাইকেল: একটি বড় সাইকেল আর একটি ছোট সাইকেল।",
+    "en": "The two brothers went to a big shop in the market. In it there are two bicycles: a big bicycle and a small bicycle."
+   },
+   {
+    "ar": "التَّاجِرُ:|tajir «هَاتَانِ|hatani الدَّرَّاجَتَانِ|darrajatani رَخِيصَتَانِ|rakhis جِدًّا!»|jiddan",
+    "bn": "দোকানি: «এই সাইকেল দুটো খুব সস্তা!»",
+    "en": "The shopkeeper: “These two bicycles are very cheap!”"
+   },
+   {
+    "ar": "زَكَرِيَّا:|zakariyya «أُحِبُّ|uhibbu الدَّرَّاجَةَ|darraja الصَّغِيرَةَ.»|saghir التَّاجِرُ:|tajir «لَهَا|li+ha عَجَلَةٌ|ajala وَاحِدَةٌ!»|wahid",
+    "bn": "জাকারিয়া: «আমার ছোট সাইকেলটা পছন্দ।» দোকানি: «এর একটাই চাকা!»",
+    "en": "Zakariyya: “I like the small bicycle.” The shopkeeper: “It has one wheel!”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «وَالدَّرَّاجَةُ|wa+darraja الْكَبِيرَةُ؟»|kabir التَّاجِرُ:|tajir «لَهَا|li+ha عَجَلَتَانِ،|ajala وَهُمَا|wa+huma مَكْسُورَتَانِ!»|maksur",
+    "bn": "হামিদ: «আর বড় সাইকেলটা?» দোকানি: «এর দুটো চাকা, আর দুটোই ভাঙা!»",
+    "en": "Hamid: “And the big bicycle?” The shopkeeper: “It has two wheels, and they are both broken!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja الْأَخَوَانِ|akhawani مِنَ|min الدُّكَّانِ.|dukkan فِي|fi دُكَّانٍ|dukkan صَغِيرٍ|saghir هُنَاكَ|hunaka مِسْطَرَتَانِ|mistara جَمِيلَتَانِ.|jamil",
+    "bn": "দুই ভাই দোকান থেকে বের হলো। সেখানে একটি ছোট দোকানে দুটি সুন্দর স্কেল আছে।",
+    "en": "The two brothers went out of the shop. In a small shop there, there are two beautiful rulers."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «يَا|ya عَمِّي،|amm+i هَذَانِ|hadhani رِيَالَانِ|riyal لَكَ،|li+ka وَالْمِسْطَرَتَانِ|wa+mistara لِأُخْتِي.»|li+ukht+i",
+    "bn": "হামিদ: «চাচা, এই দুই রিয়াল আপনার, আর স্কেল দুটো আমার বোনের জন্য।»",
+    "en": "Hamid: “Uncle, these two riyals are for you, and the two rulers are for my sister.”"
+   },
+   {
+    "ar": "رَجَعَ|rajaa الْأَخَوَانِ|akhawani إِلَى|ila الْبَيْتِ.|bayt إِبْرَاهِيمُ|ibrahim وَآمِنَةُ|wa+amina جَالِسَانِ|jalis فِي|fi الْغُرْفَةِ.|ghurfa",
+    "bn": "দুই ভাই বাড়ি ফিরে এলো। ইবরাহীম আর আমিনা ঘরে বসে আছেন।",
+    "en": "The two brothers returned home. Ibrahim and Aminah are sitting in the room."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «يَا|ya آمِنَةُ،|amina هَاتَانِ|hatani الْمِسْطَرَتَانِ|mistara لَكِ.»|li+ki آمِنَةُ:|amina «هُمَا|huma جَمِيلَتَانِ|jamil جِدًّا!»|jiddan",
+    "bn": "হামিদ: «আমিনা, এই স্কেল দুটো তোমার জন্য।» আমিনা: «দুটোই খুব সুন্দর!»",
+    "en": "Hamid: “Aminah, these two rulers are for you.” Aminah: “They are very beautiful!”"
+   },
+   {
+    "ar": "آمِنَةُ:|amina «يَا|ya حَامِدُ،|hamid أَعِنْدَكَ|a+inda+ka رِيَالٌ|riyal الْآنَ؟»|alana حَامِدٌ:|hamid «لَا،|la مَا|ma_neg عِنْدِي|inda+i رِيَالٌ.»|riyal",
+    "bn": "আমিনা: «হামিদ, এখন তোমার কাছে কি কোনো রিয়াল আছে?» হামিদ: «না, আমার কাছে একটা রিয়ালও নেই।»",
+    "en": "Aminah: “Hamid, do you have a riyal now?” Hamid: “No, I don’t have a single riyal.”"
+   },
+   {
+    "ar": "زَكَرِيَّا:|zakariyya «وَأَنَا|wa+ana عِنْدِي|inda+i رِيَالَانِ،|riyal وَهُمَا|wa+huma لِفَقِيرٍ|li+faqir فِي|fi حَيِّنَا.»|hayy+na",
+    "bn": "জাকারিয়া: «আর আমার কাছে দুই রিয়াল আছে, ওই দুটো আমাদের মহল্লার এক গরিব মানুষের জন্য।»",
+    "en": "Zakariyya: “And I have two riyals, and they are for a poor man in our district.”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «يَا|ya أَبِي،|ab+i مَتَى|mata عِيدُ|id_adha الْأَضْحَى؟»|id_adha إِبْرَاهِيمُ:|ibrahim «لِمَاذَا|limadha يَا|ya حَامِدُ؟»|hamid",
+    "bn": "হামিদ: «আব্বু, ঈদুল আযহা কবে?» ইবরাহীম: «কেন, হামিদ?»",
+    "en": "Hamid: “Dad, when is Eid al-Adha?” Ibrahim: “Why, Hamid?”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «فِي|fi عِيدِ|id_adha الْأَضْحَى|id_adha رِيَالَانِ|riyal لِي|li+i أَيْضًا!»|aydan",
+    "bn": "হামিদ: «ঈদুল আযহাতেও তো আমার জন্য দুই রিয়াল!»",
+    "en": "Hamid: “On Eid al-Adha there are two riyals for me too!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "كَمْ رَكْعَةً فِي صَلَاةِ الْعِيدِ؟",
+   "bn": "ঈদের নামাজে কয় রাকাত?",
+   "en": "How many rak'ahs are there in the Eid prayer?",
+   "o": [
+    "رَكْعَتَانِ",
+    "رَكْعَةٌ وَاحِدَةٌ",
+    "عَجَلَتَانِ",
+    "رِيَالَانِ"
+   ]
+  },
+  {
+   "q": "كَمْ عَجَلَةً لِلدَّرَّاجَةِ الصَّغِيرَةِ؟",
+   "bn": "ছোট সাইকেলটার কয়টা চাকা?",
+   "en": "How many wheels does the small bicycle have?",
+   "o": [
+    "عَجَلَةٌ وَاحِدَةٌ",
+    "عَجَلَتَانِ",
+    "رَكْعَتَانِ",
+    "مِسْطَرَتَانِ"
+   ]
+  },
+  {
+   "q": "عِنْدَ زَكَرِيَّا رِيَالَانِ. لِمَنْ هُمَا؟",
+   "bn": "জাকারিয়ার কাছে দুই রিয়াল আছে। ওই দুটো কার জন্য?",
+   "en": "Zakariyya has two riyals. Who are they for?",
+   "o": [
+    "لِفَقِيرٍ فِي الْحَيِّ",
+    "لِأُخْتِهِ",
+    "لِأَبِيهِ",
+    "لِلتَّاجِرِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "kam",
+   "a": "",
+   "b": "دَفْتَرًا فِي حَقِيبَتِكَ؟",
+   "o": [
+    "كَمْ",
+    "أَيْنَ",
+    "مَنْ",
+    "هَذَا"
+   ],
+   "bn": "তোমার ব্যাগে কয়টা খাতা?",
+   "en": "How many notebooks are in your bag?"
+  },
+  {
+   "w": "raka",
+   "a": "فِي صَلَاةِ الْعِيدِ",
+   "b": ".",
+   "o": [
+    "رَكْعَتَانِ",
+    "عَجَلَتَانِ",
+    "رِيَالَانِ",
+    "هَاتَانِ"
+   ],
+   "bn": "ঈদের নামাজে দুই রাকাত।",
+   "en": "There are two rak'ahs in the Eid prayer."
+  },
+  {
+   "w": "ajala",
+   "a": "لِلدَّرَّاجَةِ",
+   "b": ".",
+   "o": [
+    "عَجَلَتَانِ",
+    "رَكْعَتَانِ",
+    "عِيدَانِ",
+    "هَذَانِ"
+   ],
+   "bn": "সাইকেলের দুটি চাকা।",
+   "en": "A bicycle has two wheels."
+  },
+  {
+   "w": "sana",
+   "a": "فِي",
+   "b": "عِيدَانِ.",
+   "o": [
+    "السَّنَةِ",
+    "الْعَجَلَةِ",
+    "الْمِسْطَرَةِ",
+    "الرَّكْعَةِ"
+   ],
+   "bn": "বছরে দুটি ঈদ।",
+   "en": "There are two Eids in a year."
+  },
+  {
+   "w": "id",
+   "a": "صَلَاةُ",
+   "b": "رَكْعَتَانِ.",
+   "o": [
+    "الْعِيدِ",
+    "الْعَجَلَةِ",
+    "الرِّيَالِ",
+    "الْمِسْطَرَةِ"
+   ],
+   "bn": "ঈদের নামাজ দুই রাকাত।",
+   "en": "The Eid prayer is two rak'ahs."
+  },
+  {
+   "w": "id_adha",
+   "a": "عِيدُ",
+   "b": "بَعْدَ عِيدِ الْفِطْرِ.",
+   "o": [
+    "الْأَضْحَى",
+    "الْفِطْرِ",
+    "الرِّيَالِ",
+    "الْمِسْطَرَةِ"
+   ],
+   "bn": "ঈদুল আযহা ঈদুল ফিতরের পরে।",
+   "en": "Eid al-Adha is after Eid al-Fitr."
+  },
+  {
+   "w": "hayy",
+   "a": "بَيْتِي فِي",
+   "b": "جَمِيلٍ.",
+   "o": [
+    "حَيٍّ",
+    "رِيَالٍ",
+    "عِيدٍ",
+    "عَجَلَةٍ"
+   ],
+   "bn": "আমার বাড়ি একটি সুন্দর মহল্লায়।",
+   "en": "My house is in a beautiful district."
+  },
+  {
+   "w": "riyal",
+   "a": "كَمْ",
+   "b": "عِنْدَكَ؟",
+   "o": [
+    "رِيَالًا",
+    "رِيَالٌ",
+    "رِيَالَانِ",
+    "رِيَالٍ"
+   ],
+   "bn": "তোমার কাছে কয় রিয়াল আছে?",
+   "en": "How many riyals do you have?"
+  },
+  {
+   "w": "mistara",
+   "a": "هَذِهِ",
+   "b": "جَدِيدَةٌ.",
+   "o": [
+    "مِسْطَرَةٌ",
+    "رِيَالٌ",
+    "حَيٌّ",
+    "عِيدٌ"
+   ],
+   "bn": "এটি একটি নতুন স্কেল।",
+   "en": "This is a new ruler."
+  },
+  {
+   "w": "hadhani",
+   "a": "",
+   "b": "قَلَمَانِ جَدِيدَانِ.",
+   "o": [
+    "هَذَانِ",
+    "هَاتَانِ",
+    "هَذَا",
+    "هَذِهِ"
+   ],
+   "bn": "এ দুটি নতুন কলম।",
+   "en": "These are two new pens."
+  },
+  {
+   "w": "hatani",
+   "a": "",
+   "b": "سَيَّارَتَانِ صَغِيرَتَانِ.",
+   "o": [
+    "هَاتَانِ",
+    "هَذَانِ",
+    "هَذِهِ",
+    "هَذَا"
+   ],
+   "bn": "এ দুটি ছোট গাড়ি।",
+   "en": "These are two small cars."
+  },
+  {
+   "w": "huma",
+   "a": "أَيْنَ زَكَرِيَّا وَحَامِدٌ؟",
+   "b": "فِي الْمَسْجِدِ.",
+   "o": [
+    "هُمَا",
+    "هُوَ",
+    "هِيَ",
+    "أَنْتِ"
+   ],
+   "bn": "জাকারিয়া আর হামিদ কোথায়? তারা দুজন মসজিদে।",
+   "en": "Where are Zakariyya and Hamid? They are in the mosque."
+  },
+  {
+   "w": "akhawani",
+   "a": "زَكَرِيَّا وَحَامِدٌ",
+   "b": ".",
+   "o": [
+    "أَخَوَانِ",
+    "أَخٌ",
+    "أُخْتَانِ",
+    "أَخِي"
+   ],
+   "bn": "জাকারিয়া আর হামিদ দুই ভাই।",
+   "en": "Zakariyya and Hamid are two brothers."
+  },
+  {
+   "w": "darrajatani",
+   "a": "فِي الدُّكَّانِ",
+   "b": "جَدِيدَتَانِ.",
+   "o": [
+    "دَرَّاجَتَانِ",
+    "دَرَّاجَةٌ",
+    "قَلَمَانِ",
+    "دَرَّاجَتِي"
+   ],
+   "bn": "দোকানে দুটি নতুন সাইকেল।",
+   "en": "In the shop there are two new bicycles."
+  }
+ ]
+}

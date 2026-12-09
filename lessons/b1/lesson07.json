@@ -1,0 +1,573 @@
+{
+ "book": 1,
+ "lesson": 7,
+ "title": {
+  "en": "That (feminine): tilka",
+  "bn": "ঐ (স্ত্রীলিঙ্গ): তিলকা"
+ },
+ "focus": {
+  "en": "تِلْكَ means “that” for a feminine word far away; it is the feminine of ذَلِكَ, just as هَذِهِ is the feminine of هَذَا. So we say هَذِهِ دَجَاجَةٌ (this is a hen) for something near and تِلْكَ بَطَّةٌ (that is a duck) for something far.",
+  "bn": "تِلْكَ অর্থ দূরের স্ত্রীলিঙ্গ জিনিসের জন্য «ওটা»; এটি ذَلِكَ-এর স্ত্রীলিঙ্গ, যেমন هَذِهِ হলো هَذَا-এর স্ত্রীলিঙ্গ। তাই কাছের জিনিসের জন্য বলি هَذِهِ دَجَاجَةٌ (এটা মুরগি), আর দূরের জিনিসের জন্য تِلْكَ بَطَّةٌ (ওটা হাঁস)।"
+ },
+ "words": {
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওটা, ঐ (স্ত্রীলিঙ্গ, দূরের)",
+   "en": "that (feminine)",
+   "t": "r",
+   "note_en": "Feminine of ذَلِكَ; points to something far away.",
+   "note_bn": "ذَلِكَ-এর স্ত্রীলিঙ্গ; দূরের জিনিস দেখাতে।"
+  },
+  "mumarrida": {
+   "ar": "مُمَرِّضَةٌ",
+   "bn": "নার্স (মহিলা)",
+   "en": "nurse",
+   "t": "n",
+   "g": "f"
+  },
+  "muadhdhin": {
+   "ar": "مُؤَذِّنٌ",
+   "bn": "মুয়াজ্জিন",
+   "en": "mu'adhdhin, caller to prayer",
+   "t": "n",
+   "g": "m"
+  },
+  "hadiqa": {
+   "ar": "حَدِيقَةٌ",
+   "bn": "বাগান",
+   "en": "garden",
+   "t": "n",
+   "g": "f"
+  },
+  "naqa": {
+   "ar": "نَاقَةٌ",
+   "bn": "উটনী (মাদি উট)",
+   "en": "she-camel",
+   "t": "n",
+   "g": "f"
+  },
+  "batta": {
+   "ar": "بَطَّةٌ",
+   "bn": "হাঁস",
+   "en": "duck",
+   "t": "n",
+   "g": "f"
+  },
+  "bayda": {
+   "ar": "بَيْضَةٌ",
+   "bn": "ডিম",
+   "en": "egg",
+   "t": "n",
+   "g": "f"
+  },
+  "tawila": {
+   "ar": "طَوِيلَةٌ",
+   "bn": "লম্বা (স্ত্রীলিঙ্গ)",
+   "en": "tall, long (feminine)",
+   "t": "a",
+   "note_en": "Feminine of طَوِيلٌ.",
+   "note_bn": "طَوِيلٌ-এর স্ত্রীলিঙ্গ।"
+  },
+  "qasira": {
+   "ar": "قَصِيرَةٌ",
+   "bn": "খাটো, বেঁটে (স্ত্রীলিঙ্গ)",
+   "en": "short (feminine)",
+   "t": "a",
+   "note_en": "Feminine of قَصِيرٌ.",
+   "note_bn": "قَصِيرٌ-এর স্ত্রীলিঙ্গ।"
+  }
+ },
+ "known": {
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "l": 4
+  },
+  "anas": {
+   "ar": "أَنَسٌ",
+   "bn": "আনাস",
+   "en": "Anas",
+   "l": 6
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "l": 4
+  },
+  "fallah": {
+   "ar": "فَلَّاحٌ",
+   "bn": "কৃষক",
+   "en": "farmer",
+   "l": 6
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "l": 4
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "l": 6
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she",
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "l": 4
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "l": 6
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রীলিঙ্গ)",
+   "en": "beautiful (feminine)",
+   "l": 6
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "l": 6
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটা (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে (সম্বোধন)",
+   "en": "O (calling someone)",
+   "l": 5
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَاءٌ",
+   "bn": "পানি",
+   "en": "water",
+   "l": 3
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "l": 1
+  },
+  "baqara": {
+   "ar": "بَقَرَةٌ",
+   "bn": "গাভী",
+   "en": "cow",
+   "l": 6
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "l": 1
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা (পুংলিঙ্গ)",
+   "en": "that (masculine)",
+   "l": 2
+  },
+  "jamal": {
+   "ar": "جَمَلٌ",
+   "bn": "উট",
+   "en": "camel",
+   "l": 1
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "l": 5
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর (মালিকানা)",
+   "en": "belonging to, for",
+   "l": 6
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "l": 5
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "l": 1
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "l": 1
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকট",
+   "en": "near",
+   "l": 3
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "l": 4
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "l": 1
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "l": 6
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "l": 1
+  },
+  "hajar": {
+   "ar": "حَجَرٌ",
+   "bn": "পাথর",
+   "en": "stone",
+   "l": 2
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "l": 3
+  },
+  "dajaja": {
+   "ar": "دَجَاجَةٌ",
+   "bn": "মুরগি",
+   "en": "hen",
+   "l": 6
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "حَدِيقَةُ الْفَلَّاحِ",
+   "bn": "কৃষকের বাগান",
+   "en": "The farmer's garden"
+  },
+  "lines": [
+   {
+    "ar": "ذَهَبَ|dhahaba أَنَسٌ|anas إِلَى|ila حَدِيقَةِ|hadiqa الْفَلَّاحِ.|fallah",
+    "bn": "আনাস কৃষকের বাগানে গেল।",
+    "en": "Anas went to the farmer's garden."
+   },
+   {
+    "ar": "زَيْنَبُ|zaynab أُخْتُ|ukht أَنَسٍ،|anas وَهِيَ|wa+hiya فِي|fi الْحَدِيقَةِ|hadiqa أَيْضًا.|aydan الْحَدِيقَةُ|hadiqa جَمِيلَةٌ|jamila جِدًّا.|jiddan",
+    "bn": "যায়নাব আনাসের বোন, সেও বাগানে আছে। বাগানটি খুব সুন্দর।",
+    "en": "Zaynab is Anas's sister, and she is in the garden too. The garden is very beautiful."
+   },
+   {
+    "ar": "أَنَسٌ:|anas «مَا|ma هَذِهِ|hadhihi يَا|ya زَيْنَبُ؟»|zaynab زَيْنَبُ:|zaynab «هَذِهِ|hadhihi دَجَاجَةٌ.»|dajaja",
+    "bn": "আনাস: «এটা কী, যায়নাব?» যায়নাব: «এটা একটা মুরগি।»",
+    "en": "Anas: “What is this, Zaynab?” Zaynab: “This is a hen.”"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «وَمَا|wa+ma تِلْكَ؟»|tilka زَيْنَبُ:|zaynab «تِلْكَ|tilka بَطَّةٌ.|batta هِيَ|hiya فِي|fi الْمَاءِ.»|maa",
+    "bn": "আনাস: «আর ওটা কী?» যায়নাব: «ওটা একটা হাঁস। ওটা পানিতে আছে।»",
+    "en": "Anas: “And what is that?” Zaynab: “That is a duck. It is in the water.”"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «أَتِلْكَ|a+tilka بَقَرَةٌ؟»|baqara زَيْنَبُ:|zaynab «لَا،|la تِلْكَ|tilka نَاقَةٌ،|naqa وَذَلِكَ|wa+dhalika جَمَلٌ.»|jamal",
+    "bn": "আনাস: «ওটা কি গাভী?» যায়নাব: «না, ওটা উটনী, আর ওটা উট।»",
+    "en": "Anas: “Is that a cow?” Zaynab: “No, that is a she-camel, and that is a camel.”"
+   },
+   {
+    "ar": "النَّاقَةُ|naqa طَوِيلَةٌ|tawila جِدًّا.|jiddan هَذِهِ|hadhihi بَقَرَةُ|baqara الْفَلَّاحِ،|fallah وَهِيَ|wa+hiya قَصِيرَةٌ.|qasira",
+    "bn": "উটনীটি খুব লম্বা। এটা কৃষকের গাভী, আর এটা বেঁটে।",
+    "en": "The she-camel is very tall. This is the farmer's cow, and it is short."
+   },
+   {
+    "ar": "أَنَسٌ:|anas «وَمَا|wa+ma هَذِهِ؟»|hadhihi زَيْنَبُ:|zaynab «هَذِهِ|hadhihi بَيْضَةٌ.|bayda هِيَ|hiya تَحْتَ|tahta الدَّجَاجَةِ.»|dajaja",
+    "bn": "আনাস: «আর এটা কী?» যায়নাব: «এটা একটা ডিম। এটা মুরগির নিচে।»",
+    "en": "Anas: “And what is this?” Zaynab: “This is an egg. It is under the hen.”"
+   },
+   {
+    "ar": "زَيْنَبُ:|zaynab «الْبَيْضَةُ|bayda لِلدَّجَاجَةِ،|li+dajaja وَالدَّجَاجَةُ|wa+dajaja لِلْفَلَّاحِ.»|li+fallah",
+    "bn": "যায়নাব: «ডিমটা মুরগির, আর মুরগিটা কৃষকের।»",
+    "en": "Zaynab: “The egg belongs to the hen, and the hen belongs to the farmer.”"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «وَتِلْكَ|wa+tilka بَيْضَةٌ|bayda أَيْضًا!|aydan هِيَ|hiya هُنَاكَ.»|hunaka",
+    "bn": "আনাস: «আর ওটাও একটা ডিম! ওটা ওখানে।»",
+    "en": "Anas: “And that is an egg too! It is over there.”"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «مَنْ|man ذَلِكَ؟»|dhalika زَيْنَبُ:|zaynab «ذَلِكَ|dhalika بِلَالٌ.|bilal هُوَ|huwa مُؤَذِّنُ|muadhdhin الْمَسْجِدِ.»|masjid",
+    "bn": "আনাস: «উনি কে?» যায়নাব: «উনি বিলাল। তিনি মসজিদের মুয়াজ্জিন।»",
+    "en": "Anas: “Who is that?” Zaynab: “That is Bilal. He is the mu'adhdhin of the mosque.”"
+   },
+   {
+    "ar": "الْمَسْجِدُ|masjid قَرِيبٌ.|qarib خَرَجَ|kharaja أَنَسٌ|anas مِنَ|min الْحَدِيقَةِ|hadiqa وَذَهَبَ|wa+dhahaba إِلَى|ila الْمَسْجِدِ.|masjid",
+    "bn": "মসজিদটি কাছেই। আনাস বাগান থেকে বের হলো এবং মসজিদে গেল।",
+    "en": "The mosque is near. Anas went out of the garden and went to the mosque."
+   },
+   {
+    "ar": "وَذَهَبَ|wa+dhahaba أَنَسٌ|anas إِلَى|ila الْبَيْتِ.|bayt زَيْنَبُ|zaynab فِي|fi الْبَيْتِ|bayt أَيْضًا.|aydan",
+    "bn": "আর আনাস বাড়িতে গেল। যায়নাবও বাড়িতে আছে।",
+    "en": "And Anas went home. Zaynab is at home too."
+   },
+   {
+    "ar": "أُمُّ|umm أَنَسٍ|anas مُمَرِّضَةٌ.|mumarrida هِيَ|hiya فِي|fi الْبَيْتِ.|bayt",
+    "bn": "আনাসের মা একজন নার্স। তিনি বাড়িতে আছেন।",
+    "en": "Anas's mother is a nurse. She is at home."
+   },
+   {
+    "ar": "أَنَسٌ:|anas «هَذِهِ|hadhihi بَيْضَةٌ|bayda مِنْ|min حَدِيقَةِ|hadiqa الْفَلَّاحِ!»|fallah",
+    "bn": "আনাস: «এটা কৃষকের বাগানের একটা ডিম!»",
+    "en": "Anas: “This is an egg from the farmer's garden!”"
+   },
+   {
+    "ar": "أُمُّ|umm أَنَسٍ:|anas «بَيْضَةٌ؟|bayda لَا|la يَا|ya أَنَسُ،|anas هَذَا|hadha حَجَرٌ!»|hajar",
+    "bn": "আনাসের মা: «ডিম? না আনাস, এটা তো পাথর!»",
+    "en": "Anas's mother: “An egg? No, Anas, this is a stone!”"
+   },
+   {
+    "ar": "زَيْنَبُ:|zaynab «الْبَيْضَةُ|bayda تَحْتَ|tahta الدَّجَاجَةِ،|dajaja وَالْحَجَرُ|wa+hajar فِي|fi يَدِ|yad أَنَسٍ!»|anas",
+    "bn": "যায়নাব: «ডিমটা মুরগির নিচে, আর পাথরটা আনাসের হাতে!»",
+    "en": "Zaynab: “The egg is under the hen, and the stone is in Anas's hand!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَا تِلْكَ فِي الْمَاءِ؟",
+   "bn": "পানিতে ওটা কী?",
+   "en": "What is that in the water?",
+   "o": [
+    "بَطَّةٌ",
+    "دَجَاجَةٌ",
+    "نَاقَةٌ",
+    "بَقَرَةٌ"
+   ]
+  },
+  {
+   "q": "مَنْ بِلَالٌ؟",
+   "bn": "বিলাল কে?",
+   "en": "Who is Bilal?",
+   "o": [
+    "مُؤَذِّنُ الْمَسْجِدِ",
+    "طَبِيبٌ",
+    "فَلَّاحٌ",
+    "تَاجِرٌ"
+   ]
+  },
+  {
+   "q": "مَا فِي يَدِ أَنَسٍ؟",
+   "bn": "আনাসের হাতে কী?",
+   "en": "What is in Anas's hand?",
+   "o": [
+    "حَجَرٌ",
+    "بَيْضَةٌ",
+    "قَلَمٌ",
+    "مِفْتَاحٌ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "tilka",
+   "a": "هَذَا جَمَلٌ،",
+   "b": "نَاقَةٌ.",
+   "o": [
+    "وَتِلْكَ",
+    "وَذَلِكَ",
+    "وَهَذَا",
+    "وَهُوَ"
+   ],
+   "bn": "এটা উট, আর ওটা উটনী।",
+   "en": "This is a camel, and that is a she-camel."
+  },
+  {
+   "w": "tilka",
+   "a": "هَذِهِ دَجَاجَةٌ،",
+   "b": "بَطَّةٌ.",
+   "o": [
+    "وَتِلْكَ",
+    "وَذَلِكَ",
+    "وَهَذَا",
+    "وَهُوَ"
+   ],
+   "bn": "এটা মুরগি, আর ওটা হাঁস।",
+   "en": "This is a hen, and that is a duck."
+  },
+  {
+   "w": "tilka",
+   "a": "",
+   "b": "مُمَرِّضَةٌ، وَذَلِكَ مُؤَذِّنٌ.",
+   "o": [
+    "تِلْكَ",
+    "ذَلِكَ",
+    "هَذَا",
+    "هُوَ"
+   ],
+   "bn": "উনি একজন নার্স, আর উনি একজন মুয়াজ্জিন।",
+   "en": "That is a nurse, and that is a mu'adhdhin."
+  },
+  {
+   "w": "batta",
+   "a": "تِلْكَ",
+   "b": "، وَهِيَ فِي الْمَاءِ.",
+   "o": [
+    "بَطَّةٌ",
+    "جَمَلٌ",
+    "دِيكٌ",
+    "كَلْبٌ"
+   ],
+   "bn": "ওটা একটা হাঁস, আর ওটা পানিতে আছে।",
+   "en": "That is a duck, and it is in the water."
+  },
+  {
+   "w": "bayda",
+   "a": "هَذِهِ",
+   "b": "الدَّجَاجَةِ.",
+   "o": [
+    "بَيْضَةُ",
+    "نَاقَةُ",
+    "مُمَرِّضَةُ",
+    "مَسْجِدُ"
+   ],
+   "bn": "এটা মুরগির ডিম।",
+   "en": "This is the hen's egg."
+  },
+  {
+   "w": "naqa",
+   "a": "تِلْكَ",
+   "b": "، وَذَلِكَ جَمَلٌ.",
+   "o": [
+    "نَاقَةٌ",
+    "حِمَارٌ",
+    "حِصَانٌ",
+    "دِيكٌ"
+   ],
+   "bn": "ওটা উটনী, আর ওটা উট।",
+   "en": "That is a she-camel, and that is a camel."
+  },
+  {
+   "w": "muadhdhin",
+   "a": "بِلَالٌ",
+   "b": "الْمَسْجِدِ.",
+   "o": [
+    "مُؤَذِّنُ",
+    "مُمَرِّضَةُ",
+    "بَيْضَةُ",
+    "نَاقَةُ"
+   ],
+   "bn": "বিলাল মসজিদের মুয়াজ্জিন।",
+   "en": "Bilal is the mu'adhdhin of the mosque."
+  },
+  {
+   "w": "mumarrida",
+   "a": "أُمُّ أَنَسٍ",
+   "b": "، وَهِيَ فِي الْبَيْتِ.",
+   "o": [
+    "مُمَرِّضَةٌ",
+    "مُؤَذِّنٌ",
+    "بَطَّةٌ",
+    "بَيْضَةٌ"
+   ],
+   "bn": "আনাসের মা একজন নার্স, আর তিনি বাড়িতে আছেন।",
+   "en": "Anas's mother is a nurse, and she is at home."
+  },
+  {
+   "w": "hadiqa",
+   "a": "الْبَقَرَةُ فِي",
+   "b": "الْفَلَّاحِ.",
+   "o": [
+    "حَدِيقَةِ",
+    "بَيْضَةِ",
+    "دَجَاجَةِ",
+    "بَطَّةِ"
+   ],
+   "bn": "গাভীটি কৃষকের বাগানে আছে।",
+   "en": "The cow is in the farmer's garden."
+  },
+  {
+   "w": "tawila",
+   "a": "النَّاقَةُ",
+   "b": "جِدًّا.",
+   "o": [
+    "طَوِيلَةٌ",
+    "طَوِيلٌ",
+    "كَبِيرٌ",
+    "مُؤَذِّنٌ"
+   ],
+   "bn": "উটনীটি খুব লম্বা।",
+   "en": "The she-camel is very tall."
+  },
+  {
+   "w": "qasira",
+   "a": "الْجَمَلُ طَوِيلٌ، وَالْبَقَرَةُ",
+   "b": ".",
+   "o": [
+    "قَصِيرَةٌ",
+    "قَصِيرٌ",
+    "طَوِيلٌ",
+    "صَغِيرٌ"
+   ],
+   "bn": "উটটি লম্বা, আর গাভীটি বেঁটে।",
+   "en": "The camel is tall, and the cow is short."
+  }
+ ]
+}

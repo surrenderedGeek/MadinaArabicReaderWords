@@ -1,0 +1,791 @@
+{
+ "book": 2,
+ "lesson": 13,
+ "title": {
+  "en": "Diptotes in the genitive",
+  "bn": "মাজরূর অবস্থায় গাইরে মুনসারিফ"
+ },
+ "focus": {
+  "en": "A diptote never takes tanwin, and in the genitive it takes a fathah instead of a kasrah: مِنْ أَحْمَدَ, كِتَابُ زَيْنَبَ. This happens after a preposition and when the diptote is the second word of an idafah. With ال or as the first word of an idafah it takes kasrah as usual: فِي الْمَسَاجِدِ.",
+  "bn": "গাইরে মুনসারিফ শব্দে কখনো তানবীন হয় না, আর মাজরূর অবস্থায় যেরের বদলে যবর হয়: مِنْ أَحْمَدَ, كِتَابُ زَيْنَبَ। এটা হয় হরফে জারের পরে এবং ইদাফার দ্বিতীয় শব্দ (মুদাফ ইলাইহি) হলে। ال থাকলে বা ইদাফার প্রথম শব্দ (মুদাফ) হলে স্বাভাবিকভাবে যের হয়: فِي الْمَسَاجِدِ।"
+ },
+ "words": {
+  "washintun": {
+   "ar": "وَاشِنْطُنُ",
+   "bn": "ওয়াশিংটন",
+   "en": "Washington",
+   "t": "c",
+   "note_en": "A diptote: no tanwin, and fathah in the genitive: مِنْ وَاشِنْطُنَ.",
+   "note_bn": "গাইরে মুনসারিফ: তানবীন হয় না, মাজরূর অবস্থায় যবর হয়: مِنْ وَاشِنْطُنَ।"
+  },
+  "bayt_abyad": {
+   "ar": "الْبَيْتُ الْأَبْيَضُ",
+   "bn": "হোয়াইট হাউস",
+   "en": "the White House",
+   "t": "c",
+   "note_en": "With ال the diptote أَبْيَضُ takes kasrah again: مِنَ الْبَيْتِ الْأَبْيَضِ.",
+   "note_bn": "ال থাকলে أَبْيَضُ আবার যের নেয়: مِنَ الْبَيْتِ الْأَبْيَضِ।"
+  },
+  "hati": {
+   "ar": "هَاتِ",
+   "bn": "দাও, এনে দাও",
+   "en": "give (me), bring (said to a man)",
+   "t": "x",
+   "note_en": "A command to one man (to a woman: هَاتِي). What is asked for is accusative: هَاتِ الْكِتَابَ.",
+   "note_bn": "একজন পুরুষকে আদেশ (নারীকে: هَاتِي)। যা চাওয়া হয় তা মানসূব হয়: هَاتِ الْكِتَابَ।"
+  },
+  "luwis": {
+   "ar": "لُوِيسُ",
+   "bn": "লুইস",
+   "en": "Lewis",
+   "t": "m"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "ahmad": {
+   "ar": "أَحْمَدُ",
+   "bn": "আহমাদ",
+   "en": "Ahmad",
+   "b": 2,
+   "l": 11
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, its",
+   "b": 1,
+   "l": 10
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "amrika": {
+   "ar": "أَمْرِيكَا",
+   "bn": "আমেরিকা",
+   "en": "America",
+   "b": 1,
+   "l": 8
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "masajid": {
+   "ar": "مَسَاجِدُ",
+   "bn": "মসজিদগুলো",
+   "en": "mosques",
+   "b": 2,
+   "l": 12,
+   "sg": "مَسْجِدٌ"
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী); এর",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "kathira": {
+   "ar": "كَثِيرَةٌ",
+   "bn": "অনেক",
+   "en": "many (feminine)",
+   "b": 2,
+   "l": 7
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "tabib": {
+   "ar": "طَبِيبٌ",
+   "bn": "ডাক্তার",
+   "en": "doctor",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটা",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "istanbul": {
+   "ar": "إِصْطَنْبُولُ",
+   "bn": "ইস্তাম্বুল",
+   "en": "Istanbul",
+   "b": 2,
+   "l": 4
+  },
+  "dhahabat": {
+   "ar": "ذَهَبَتْ",
+   "bn": "সে (স্ত্রী) গেল",
+   "en": "she went",
+   "b": 2,
+   "l": 2,
+   "verb": "ذَهَبَ"
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "makka": {
+   "ar": "مَكَّةُ",
+   "bn": "মক্কা",
+   "en": "Makkah",
+   "b": 2,
+   "l": 12
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এলো",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "daqaiq": {
+   "ar": "دَقَائِقُ",
+   "bn": "মিনিটগুলো",
+   "en": "minutes",
+   "b": 2,
+   "l": 12,
+   "sg": "دَقِيقَةٌ"
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "টেবিল, ডেস্ক",
+   "en": "desk",
+   "b": 1,
+   "l": 1
+  },
+  "miftah": {
+   "ar": "مِفْتَاحٌ",
+   "bn": "চাবি",
+   "en": "key",
+   "b": 1,
+   "l": 1
+  },
+  "ahmar": {
+   "ar": "أَحْمَرُ",
+   "bn": "লাল",
+   "en": "red",
+   "b": 2,
+   "l": 12
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, -এর জন্য",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা, এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "uthman": {
+   "ar": "عُثْمَانُ",
+   "bn": "উসমান",
+   "en": "Uthman",
+   "b": 2,
+   "l": 12
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, স্যার",
+   "en": "teacher",
+   "b": 1,
+   "l": 5
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "baghdad": {
+   "ar": "بَغْدَادُ",
+   "bn": "বাগদাদ",
+   "en": "Baghdad",
+   "b": 2,
+   "l": 12
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "yusuf": {
+   "ar": "يُوسُفُ",
+   "bn": "ইউসুফ",
+   "en": "Yusuf",
+   "b": 2,
+   "l": 4
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "b": 1,
+   "l": 3
+  },
+  "taif": {
+   "ar": "الطَّائِفُ",
+   "bn": "তায়েফ",
+   "en": "Taif",
+   "b": 1,
+   "l": 10
+  },
+  "lawn": {
+   "ar": "لَوْنٌ",
+   "bn": "রং",
+   "en": "colour",
+   "b": 2,
+   "l": 11
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks",
+   "b": 2,
+   "l": 9
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "b": 1,
+   "l": 9
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْمِفْتَاحُ الْأَحْمَرُ",
+   "bn": "লাল চাবি",
+   "en": "The red key"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi فَصْلِ|fasl أَحْمَدَ|ahmad طَالِبٌ|talib جَدِيدٌ،|jadid اسْمُهُ|ism+hu لُوِيسُ.|luwis",
+    "bn": "আহমাদের ক্লাসে একজন নতুন ছাত্র আছে, তার নাম লুইস।",
+    "en": "There is a new student in Ahmad’s class; his name is Lewis."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «مِنْ|min أَيْنَ|ayna أَنْتَ|anta يَا|ya لُوِيسُ؟»|luwis قَالَ|qala لُوِيسُ:|luwis «أَنَا|ana مِنْ|min وَاشِنْطُنَ|washintun فِي|fi أَمْرِيكَا.»|amrika",
+    "bn": "শিক্ষক বললেন, «লুইস, তুমি কোথাকার?» লুইস বলল, «আমি আমেরিকার ওয়াশিংটন থেকে এসেছি।»",
+    "en": "The teacher said, “Where are you from, Lewis?” Lewis said, “I am from Washington in America.”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ:|ahmad «أَفِي|a+fi وَاشِنْطُنَ|washintun مَسَاجِدُ؟»|masajid",
+    "bn": "আহমাদ বলল, «ওয়াশিংটনে কি মসজিদ আছে?»",
+    "en": "Ahmad said, “Are there mosques in Washington?”"
+   },
+   {
+    "ar": "قَالَ|qala لُوِيسُ:|luwis «نَعَمْ،|naam فِيهَا|fi+ha مَسَاجِدُ|masajid كَثِيرَةٌ.|kathira وَبَيْتِي|wa+bayt+i قَرِيبٌ|qarib مِنَ|min الْبَيْتِ|bayt_abyad الْأَبْيَضِ.»|bayt_abyad",
+    "bn": "লুইস বলল, «হ্যাঁ, সেখানে অনেক মসজিদ আছে। আর আমার বাড়ি হোয়াইট হাউসের কাছে।»",
+    "en": "Lewis said, “Yes, there are many mosques there. And my house is near the White House.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «وَأَيْنَ|wa+ayna أَبُوكَ؟»|ab+ka قَالَ|qala لُوِيسُ:|luwis «أَبِي|ab+i طَبِيبٌ،|tabib وَهُوَ|wa+huwa الْآنَ|alana فِي|fi إِصْطَنْبُولَ.»|istanbul",
+    "bn": "শিক্ষক বললেন, «তোমার বাবা কোথায়?» লুইস বলল, «আমার বাবা ডাক্তার, তিনি এখন ইস্তাম্বুলে।»",
+    "en": "The teacher said, “And where is your father?” Lewis said, “My father is a doctor, and he is in Istanbul now.”"
+   },
+   {
+    "ar": "قَالَ|qala لُوِيسُ:|luwis «وَذَهَبَتْ|wa+dhahabat أُمِّي|umm+i إِلَى|ila مَكَّةَ|makka مَعَ|maa أُخْتِي،|ukht+i وَأَنَا|wa+ana هُنَا|huna عِنْدَ|inda عَمِّي.»|amm+i",
+    "bn": "লুইস বলল, «আর আমার মা আমার বোনকে নিয়ে মক্কায় গেছেন, আর আমি এখানে চাচার কাছে আছি।»",
+    "en": "Lewis said, “And my mother went to Makkah with my sister, and I am here with my uncle.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja الْمُدَرِّسُ|mudarris مِنَ|min الْفَصْلِ|fasl إِلَى|ila سَيَّارَتِهِ،|sayyara+hu وَرَجَعَ|wa+rajaa بَعْدَ|bada دَقَائِقَ.|daqaiq",
+    "bn": "শিক্ষক ক্লাস থেকে বের হয়ে তাঁর গাড়ির কাছে গেলেন, আর কয়েক মিনিট পরে ফিরে এলেন।",
+    "en": "The teacher went out of the class to his car, and came back a few minutes later."
+   },
+   {
+    "ar": "وَعَلَى|wa+ala مَكْتَبِهِ|maktab+hu مِفْتَاحٌ|miftah أَحْمَرُ.|ahmar قَالَ|qala الْمُدَرِّسُ:|mudarris «لِمَنْ|li+man هَذَا|hadha الْمِفْتَاحُ؟»|miftah",
+    "bn": "তাঁর টেবিলের ওপর একটা লাল চাবি। শিক্ষক বললেন, «এই চাবিটা কার?»",
+    "en": "On his desk there is a red key. The teacher said, “Whose is this key?”"
+   },
+   {
+    "ar": "قَالَ|qala عُثْمَانُ:|uthman «هَاتِ|hati يَا|ya أُسْتَاذُ!|ustadh هُوَ|huwa مِفْتَاحُ|miftah سَيَّارَةِ|sayyara أَبِي.»|ab+i",
+    "bn": "উসমান বলল, «স্যার, দিন! এটা আমার বাবার গাড়ির চাবি।»",
+    "en": "Uthman said, “Give it here, sir! It is the key of my father’s car.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «وَأَيْنَ|wa+ayna أَبُوكَ|ab+ka يَا|ya عُثْمَانُ؟»|uthman قَالَ:|qala «ذَهَبَ|dhahaba إِلَى|ila بَغْدَادَ،|baghdad وَسَيَّارَتُهُ|wa+sayyara+hu مَعَهُ.»|maa+hu",
+    "bn": "শিক্ষক বললেন, «উসমান, তোমার বাবা কোথায়?» সে বলল, «তিনি বাগদাদে গেছেন, গাড়িটাও তাঁর সাথে।»",
+    "en": "The teacher said, “And where is your father, Uthman?” He said, “He went to Baghdad, and his car is with him.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «السَّيَّارَةُ|sayyara فِي|fi بَغْدَادَ،|baghdad وَمِفْتَاحُهَا|wa+miftah+ha هُنَا؟|huna لَا|la يَا|ya عُثْمَانُ!»|uthman",
+    "bn": "শিক্ষক বললেন, «গাড়ি বাগদাদে, আর তার চাবি এখানে? না, উসমান!»",
+    "en": "The teacher said, “The car is in Baghdad, and its key is here? No, Uthman!”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «هَاتِ|hati يَا|ya أُسْتَاذُ!|ustadh هُوَ|huwa مِفْتَاحُ|miftah بَيْتِ|bayt يُوسُفَ،|yusuf وَيُوسُفُ|wa+yusuf صَدِيقِي.»|sadiq+i",
+    "bn": "হামিদ বলল, «স্যার, দিন! এটা ইউসুফের বাড়ির চাবি, আর ইউসুফ আমার বন্ধু।»",
+    "en": "Hamid said, “Give it here, sir! It is the key of Yusuf’s house, and Yusuf is my friend.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «وَأَيْنَ|wa+ayna يُوسُفُ؟»|yusuf قَالَ|qala حَامِدٌ:|hamid «ذَهَبَ|dhahaba إِلَى|ila الطَّائِفِ|taif مَعَ|maa عَمِّهِ.»|amm+hu",
+    "bn": "শিক্ষক বললেন, «ইউসুফ কোথায়?» হামিদ বলল, «সে তার চাচার সাথে তায়েফে গেছে।»",
+    "en": "The teacher said, “And where is Yusuf?” Hamid said, “He went to Taif with his uncle.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «يُوسُفُ|yusuf فِي|fi الطَّائِفِ،|taif وَمِفْتَاحُ|wa+miftah بَيْتِهِ|bayt+hu هُنَا؟|huna لَا|la يَا|ya حَامِدُ!»|hamid",
+    "bn": "শিক্ষক বললেন, «ইউসুফ তায়েফে, আর তার বাড়ির চাবি এখানে? না, হামিদ!»",
+    "en": "The teacher said, “Yusuf is in Taif, and the key of his house is here? No, Hamid!”"
+   },
+   {
+    "ar": "قَالَ|qala لُوِيسُ:|luwis «يَا|ya أُسْتَاذُ،|ustadh مَا|ma لَوْنُ|lawn مِفْتَاحِ|miftah سَيَّارَتِكَ؟»|sayyara+ka",
+    "bn": "লুইস বলল, «স্যার, আপনার গাড়ির চাবির রং কী?»",
+    "en": "Lewis said, “Sir, what colour is the key of your car?”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «لَوْنُهُ|lawn+hu أَحْمَرُ.|ahmar أَحْمَرُ؟|ahmar هَذَا|hadha مِفْتَاحِي!»|miftah+i",
+    "bn": "শিক্ষক বললেন, «এর রং লাল। লাল? এটা তো আমার চাবি!»",
+    "en": "The teacher said, “Its colour is red. Red? This is my key!”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «شُكْرًا|shukran يَا|ya لُوِيسُ!|luwis أَنْتَ|anta طَالِبٌ|talib مُجْتَهِدٌ.»|mujtahid",
+    "bn": "শিক্ষক বললেন, «ধন্যবাদ, লুইস! তুমি একজন পরিশ্রমী ছাত্র।»",
+    "en": "The teacher said, “Thank you, Lewis! You are a hardworking student.”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ|ahmad لِلُوِيسَ:|li+luwis «أَنْتَ|anta صَدِيقِي|sadiq+i الْجَدِيدُ!»|jadid",
+    "bn": "আহমাদ লুইসকে বলল, «তুমি আমার নতুন বন্ধু!»",
+    "en": "Ahmad said to Lewis, “You are my new friend!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ لُوِيسُ؟",
+   "bn": "লুইস কোথাকার?",
+   "en": "Where is Lewis from?",
+   "o": [
+    "مِنْ وَاشِنْطُنَ",
+    "مِنْ إِصْطَنْبُولَ",
+    "مِنْ بَغْدَادَ",
+    "مِنَ الطَّائِفِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ أَبُو لُوِيسَ الْآنَ؟",
+   "bn": "লুইসের বাবা এখন কোথায়?",
+   "en": "Where is Lewis’s father now?",
+   "o": [
+    "فِي إِصْطَنْبُولَ",
+    "فِي مَكَّةَ",
+    "فِي بَغْدَادَ",
+    "فِي الطَّائِفِ"
+   ]
+  },
+  {
+   "q": "لِمَنْ هَذَا الْمِفْتَاحُ الْأَحْمَرُ؟",
+   "bn": "লাল চাবিটা কার?",
+   "en": "Whose is the red key?",
+   "o": [
+    "لِلْمُدَرِّسِ",
+    "لِعُثْمَانَ",
+    "لِحَامِدٍ",
+    "لِيُوسُفَ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "hati",
+   "a": "",
+   "b": "الْقَلَمَ الْأَحْمَرَ.",
+   "o": [
+    "هَاتِ",
+    "جَلَسَ",
+    "رَجَعَ",
+    "ذَهَبَ"
+   ],
+   "bn": "লাল কলমটা দাও।",
+   "en": "Give (me) the red pen."
+  },
+  {
+   "w": "hati",
+   "a": "",
+   "b": "مِفْتَاحَ السَّيَّارَةِ.",
+   "o": [
+    "هَاتِ",
+    "خَرَجَ",
+    "جَلَسَ",
+    "رَجَعَ"
+   ],
+   "bn": "গাড়ির চাবিটা দাও।",
+   "en": "Give (me) the car key."
+  },
+  {
+   "w": "hati",
+   "a": "قَالَ الْمُدَرِّسُ:",
+   "b": "دَفْتَرَكَ.",
+   "o": [
+    "هَاتِ",
+    "ذَهَبَ",
+    "مِنْ",
+    "فِي"
+   ],
+   "bn": "শিক্ষক বললেন: তোমার খাতাটা দাও।",
+   "en": "The teacher said: Give (me) your notebook."
+  },
+  {
+   "w": "hati",
+   "a": "",
+   "b": "الْمَفَاتِيحَ الْجَدِيدَةَ.",
+   "o": [
+    "هَاتِ",
+    "ذَهَبْتُ",
+    "جَلَسْتُ",
+    "خَرَجْتُ"
+   ],
+   "bn": "নতুন চাবিগুলো দাও।",
+   "en": "Give (me) the new keys."
+  },
+  {
+   "w": "washintun",
+   "a": "أَبِي طَبِيبٌ فِي",
+   "b": ".",
+   "o": [
+    "وَاشِنْطُنَ",
+    "وَاشِنْطُنِ",
+    "وَاشِنْطُنٍ",
+    "وَاشِنْطُنُ"
+   ],
+   "bn": "আমার বাবা ওয়াশিংটনে ডাক্তার।",
+   "en": "My father is a doctor in Washington."
+  },
+  {
+   "w": "washintun",
+   "a": "مَسَاجِدُ",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "وَاشِنْطُنَ",
+    "وَاشِنْطُنِ",
+    "وَاشِنْطُنٌ",
+    "وَاشِنْطُنُ"
+   ],
+   "bn": "ওয়াশিংটনের মসজিদ অনেক।",
+   "en": "Washington’s mosques are many."
+  },
+  {
+   "w": "washintun",
+   "a": "",
+   "b": "مَدِينَةٌ كَبِيرَةٌ.",
+   "o": [
+    "وَاشِنْطُنُ",
+    "وَاشِنْطُنٌ",
+    "وَاشِنْطُنِ",
+    "وَاشِنْطُنٍ"
+   ],
+   "bn": "ওয়াশিংটন একটি বড় শহর।",
+   "en": "Washington is a big city."
+  },
+  {
+   "w": "washintun",
+   "a": "ذَهَبَ أَبِي إِلَى",
+   "b": ".",
+   "o": [
+    "وَاشِنْطُنَ",
+    "وَاشِنْطُنِ",
+    "وَاشِنْطُنٍ",
+    "وَاشِنْطُنٌ"
+   ],
+   "bn": "আমার বাবা ওয়াশিংটনে গেলেন।",
+   "en": "My father went to Washington."
+  },
+  {
+   "w": "bayt_abyad",
+   "a": "الْبَيْتُ",
+   "b": "فِي وَاشِنْطُنَ.",
+   "o": [
+    "الْأَبْيَضُ",
+    "الْأَبْيَضِ",
+    "الْأَبْيَضَ",
+    "أَبْيَضَ"
+   ],
+   "bn": "হোয়াইট হাউস ওয়াশিংটনে।",
+   "en": "The White House is in Washington."
+  },
+  {
+   "w": "bayt_abyad",
+   "a": "بَيْتُ لُوِيسَ قَرِيبٌ مِنَ",
+   "b": ".",
+   "o": [
+    "الْبَيْتِ الْأَبْيَضِ",
+    "الْبَيْتُ الْأَبْيَضُ",
+    "الْبَيْتَ الْأَبْيَضَ",
+    "الْبَيْتِ الْأَبْيَضَ"
+   ],
+   "bn": "লুইসের বাড়ি হোয়াইট হাউসের কাছে।",
+   "en": "Lewis’s house is near the White House."
+  },
+  {
+   "w": "bayt_abyad",
+   "a": "",
+   "b": "فِي أَمْرِيكَا.",
+   "o": [
+    "الْبَيْتُ الْأَبْيَضُ",
+    "الْبَيْتِ الْأَبْيَضِ",
+    "الْبَيْتَ الْأَبْيَضِ",
+    "الْبَيْتُ الْأَبْيَضٌ"
+   ],
+   "bn": "হোয়াইট হাউস আমেরিকায়।",
+   "en": "The White House is in America."
+  },
+  {
+   "w": "hati",
+   "a": "أَيْنَ الْكِتَابُ الْجَدِيدُ؟",
+   "b": "الْكِتَابَ.",
+   "o": [
+    "هَاتِ",
+    "هُنَا",
+    "خَرَجَ",
+    "أَيْنَ"
+   ],
+   "bn": "নতুন বইটা কোথায়? বইটা দাও।",
+   "en": "Where is the new book? Give (me) the book."
+  }
+ ]
+}

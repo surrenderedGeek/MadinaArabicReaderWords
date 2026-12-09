@@ -1,0 +1,1311 @@
+{
+ "book": 6,
+ "lesson": 1,
+ "title": {
+  "en": "Declension and indeclinability",
+  "bn": "ই'রাব ও বিনা"
+ },
+ "focus": {
+  "en": "A noun is either مُعْرَبٌ (its ending changes with the word that governs it) or مَبْنِيٌّ (its ending is fixed, like هَؤُلَاءِ). The primary endings are ضَمَّةٌ (raf‘), فَتْحَةٌ (nasb) and كَسْرَةٌ (jarr): جَاءَ الْمُدَرِّسُ، سَأَلْتُ الْمُدَرِّسَ. Some nouns take secondary endings (the Five Nouns, the dual, the sound plurals, the diptote), and some show no ending at all because it is latent, like الْفَتَى. Verbs: the past and the imperative are fixed, only the present changes with its moods.",
+  "bn": "শব্দ হয় مُعْرَبٌ (যে শব্দকে প্রভাবিত করে তার কারণে শেষ অবস্থা বদলায়) অথবা مَبْنِيٌّ (শেষ অবস্থা স্থির থাকে, যেমন هَؤُلَاءِ)। মূল চিহ্ন তিনটি: ضَمَّةٌ (রফ'), فَتْحَةٌ (নসব) ও كَسْرَةٌ (জর): جَاءَ الْمُدَرِّسُ، سَأَلْتُ الْمُدَرِّسَ। কিছু শব্দ গৌণ চিহ্ন নেয় (পাঁচ ইসম, দ্বিবচন, সালিম বহুবচন, গাইরে মুনসারিফ), আর কিছু শব্দের শেষ চিহ্ন উহ্য থাকে বলে দেখা যায় না, যেমন الْفَتَى। ক্রিয়ার মধ্যে অতীত ও আদেশ স্থির, শুধু বর্তমানকাল (মুদারি') বিভিন্ন অবস্থায় বদলায়।"
+ },
+ "words": {
+  "taghayyara": {
+   "ar": "تَغَيَّرَ",
+   "bn": "পরিবর্তিত হওয়া",
+   "en": "to change (become different)",
+   "t": "v",
+   "pres": "يَتَغَيَّرُ",
+   "mas": "تَغَيُّرٌ"
+  },
+  "zahara": {
+   "ar": "ظَهَرَ",
+   "bn": "প্রকাশ পাওয়া, দেখা যাওয়া",
+   "en": "to appear, to show",
+   "t": "v",
+   "pres": "يَظْهَرُ",
+   "mas": "ظُهُورٌ"
+  },
+  "mayyaza": {
+   "ar": "مَيَّزَ",
+   "bn": "আলাদা করা, পার্থক্য করা",
+   "en": "to distinguish, to sort out",
+   "t": "v",
+   "pres": "يُمَيِّزُ",
+   "mas": "تَمْيِيزٌ"
+  },
+  "bashara": {
+   "ar": "بَاشَرَ",
+   "bn": "সরাসরি যুক্ত হওয়া",
+   "en": "to be directly attached to",
+   "t": "v",
+   "pres": "يُبَاشِرُ",
+   "mas": "مُبَاشَرَةٌ"
+  },
+  "hadhafa": {
+   "ar": "حَذَفَ",
+   "bn": "বাদ দেওয়া",
+   "en": "to omit, to drop",
+   "t": "v",
+   "pres": "يَحْذِفُ",
+   "mas": "حَذْفٌ"
+  },
+  "ittasala": {
+   "ar": "اتَّصَلَ",
+   "bn": "যোগাযোগ করা; যুক্ত হওয়া",
+   "en": "to contact, get in touch with; to be attached",
+   "t": "v",
+   "pres": "يَتَّصِلُ",
+   "mas": "اتِّصَالٌ"
+  },
+  "thabata": {
+   "ar": "ثَبَتَ",
+   "bn": "টিকে থাকা, অটল থাকা",
+   "en": "to remain, to stay firm",
+   "t": "v",
+   "pres": "يَثْبُتُ",
+   "mas": "ثُبُوتٌ"
+  },
+  "nahwi": {
+   "ar": "نُحَاةٌ",
+   "bn": "ব্যাকরণবিদগণ",
+   "en": "grammarians",
+   "t": "n",
+   "g": "m",
+   "sg": "نَحْوِيٌّ"
+  },
+  "fia": {
+   "ar": "فِئَةٌ",
+   "bn": "দল, শ্রেণি",
+   "en": "group, class, category",
+   "t": "n",
+   "g": "f",
+   "pl": "فِئَاتٌ"
+  },
+  "jan": {
+   "ar": "جَانٍ",
+   "bn": "অপরাধী, আসামি",
+   "en": "criminal, culprit",
+   "t": "n",
+   "g": "m",
+   "pl": "جُنَاةٌ",
+   "note_en": "With ال: الْجَانِي.",
+   "note_bn": "ال থাকলে: الْجَانِي।"
+  },
+  "aqrab": {
+   "ar": "أَقْرَبُ",
+   "bn": "আত্মীয়",
+   "en": "relative, kinsman",
+   "t": "n",
+   "g": "m",
+   "pl": "أَقَارِبُ",
+   "note_en": "Another plural: أَقْرَبُونَ.",
+   "note_bn": "আরেকটি বহুবচন: أَقْرَبُونَ।"
+  },
+  "afa": {
+   "ar": "أَفْعًى",
+   "bn": "বিষধর সাপ",
+   "en": "viper",
+   "t": "n",
+   "g": "f",
+   "pl": "أَفَاعٍ",
+   "note_en": "Ends in long ā; with ال: الْأَفْعَى.",
+   "note_bn": "শেষে লম্বা আ-কার; ال থাকলে: الْأَفْعَى।"
+  },
+  "muttaqin": {
+   "ar": "مُتَّقٍ",
+   "bn": "আল্লাহভীরু, মুত্তাকী",
+   "en": "god-fearing, pious",
+   "t": "a",
+   "pl": "مُتَّقُونَ",
+   "note_en": "With ال: الْمُتَّقِي; plural الْمُتَّقُونَ.",
+   "note_bn": "ال থাকলে: الْمُتَّقِي; বহুবচন الْمُتَّقُونَ।"
+  },
+  "harr": {
+   "ar": "حَرٌّ",
+   "bn": "গরম, তাপ",
+   "en": "heat",
+   "t": "n",
+   "g": "m"
+  },
+  "hinaidhin": {
+   "ar": "حِينَئِذٍ",
+   "bn": "তখন, সেই সময়",
+   "en": "at that time, then",
+   "t": "p"
+  },
+  "mutlaqan": {
+   "ar": "مُطْلَقًا",
+   "bn": "একেবারে, মোটেই",
+   "en": "absolutely, at all",
+   "t": "p"
+  },
+  "ma_ada": {
+   "ar": "مَا عَدَا",
+   "bn": "ছাড়া, ব্যতীত",
+   "en": "except",
+   "t": "p",
+   "note_en": "The excepted noun is accusative: مَا عَدَا حَامِدًا.",
+   "note_bn": "যাকে বাদ দেওয়া হয় সে মানসূব হয়: مَا عَدَا حَامِدًا।"
+  },
+  "jarha": {
+   "ar": "جَرْحَى",
+   "bn": "আহত ব্যক্তিরা",
+   "en": "wounded people",
+   "t": "n",
+   "g": "m",
+   "sg": "جَرِيحٌ"
+  },
+  "ghafur": {
+   "ar": "غَفُورٌ",
+   "bn": "অত্যন্ত ক্ষমাশীল",
+   "en": "all-forgiving",
+   "t": "a"
+  },
+  "qaid": {
+   "ar": "قَاعِدٌ",
+   "bn": "বসা অবস্থায়",
+   "en": "sitting",
+   "t": "a"
+  },
+  "nafs": {
+   "ar": "نَفْسٌ",
+   "bn": "নিজে, স্বয়ং",
+   "en": "self (used for emphasis)",
+   "t": "n",
+   "g": "f",
+   "note_en": "نَفْسُهُ = himself, follows the case of the word it stresses.",
+   "note_bn": "نَفْسُهُ = সে নিজে; যে শব্দকে জোর দেয় তার ই'রাব নেয়।"
+  },
+  "qiraa": {
+   "ar": "قِرَاءَةٌ",
+   "bn": "পড়া, পাঠ",
+   "en": "reading",
+   "t": "n",
+   "g": "f"
+  },
+  "khawf": {
+   "ar": "خَوْفٌ",
+   "bn": "ভয়",
+   "en": "fear",
+   "t": "n",
+   "g": "m"
+  },
+  "bina": {
+   "ar": "بِنَاءٌ",
+   "bn": "বিনা (শব্দের শেষ অপরিবর্তিত থাকা)",
+   "en": "indeclinability (a fixed ending)",
+   "t": "n",
+   "g": "m"
+  },
+  "murab": {
+   "ar": "مُعْرَبٌ",
+   "bn": "মু'রাব (শেষ অবস্থা বদলায় এমন)",
+   "en": "declinable (its ending changes)",
+   "t": "a"
+  },
+  "maqsur": {
+   "ar": "الْمَقْصُورُ",
+   "bn": "মাকসূর (লম্বা আ-কারে শেষ হওয়া শব্দ)",
+   "en": "noun ending in long ā",
+   "t": "n",
+   "g": "m",
+   "note_en": "Examples: الْفَتَى، الْعَصَا. No ending shows.",
+   "note_bn": "যেমন: الْفَتَى، الْعَصَا। শেষের হরকত দেখা যায় না।"
+  },
+  "manqus": {
+   "ar": "الْمَنْقُوصُ",
+   "bn": "মানকূস (মূল ي-তে শেষ হওয়া শব্দ)",
+   "en": "noun ending in original yā’",
+   "t": "n",
+   "g": "m",
+   "note_en": "Examples: الْقَاضِي، الْمُحَامِي.",
+   "note_bn": "যেমন: الْقَاضِي، الْمُحَامِي।"
+  },
+  "asma_khamsa": {
+   "ar": "الْأَسْمَاءُ الْخَمْسَةُ",
+   "bn": "পাঁচ ইসম (আসমায়ে খামসা)",
+   "en": "the Five Nouns",
+   "t": "x",
+   "note_en": "أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ.",
+   "note_bn": "أَبُوكَ، أَخُوكَ، حَمُوكَ، فُوكَ، ذُو مَالٍ।"
+  },
+  "zahir": {
+   "ar": "ظَاهِرٌ",
+   "bn": "প্রকাশ্য, দৃশ্যমান",
+   "en": "apparent, visible",
+   "t": "a"
+  },
+  "muqaddar": {
+   "ar": "مُقَدَّرٌ",
+   "bn": "উহ্য, অনুক্ত",
+   "en": "latent, assumed (not shown)",
+   "t": "a"
+  },
+  "asli": {
+   "ar": "أَصْلِيٌّ",
+   "bn": "মূল, প্রধান",
+   "en": "primary, original",
+   "t": "a"
+  },
+  "farii": {
+   "ar": "فَرْعِيٌّ",
+   "bn": "শাখাগত, গৌণ",
+   "en": "secondary",
+   "t": "a"
+  },
+  "mudaf": {
+   "ar": "مُضَافٌ",
+   "bn": "মুযাফ (ইযাফার প্রথম শব্দ)",
+   "en": "first term of an iDafah",
+   "t": "n",
+   "g": "m"
+  },
+  "mudaf_ilayhi": {
+   "ar": "مُضَافٌ إِلَيْهِ",
+   "bn": "মুযাফ ইলাইহি (ইযাফার দ্বিতীয় শব্দ)",
+   "en": "second term of an iDafah",
+   "t": "x"
+  },
+  "tabi": {
+   "ar": "تَابِعٌ",
+   "bn": "অনুগামী শব্দ (তাবি')",
+   "en": "follower, dependent noun",
+   "t": "n",
+   "g": "m",
+   "pl": "تَوَابِعُ",
+   "note_en": "The four dependents: النَّعْتُ، التَّوْكِيدُ، الْعَطْفُ، الْبَدَلُ.",
+   "note_bn": "চার তাবি': النَّعْتُ، التَّوْكِيدُ، الْعَطْفُ، الْبَدَلُ।"
+  },
+  "tawkid": {
+   "ar": "تَوْكِيدٌ",
+   "bn": "তাকীদ (জোর দেওয়া)",
+   "en": "emphasis",
+   "t": "n",
+   "g": "m"
+  },
+  "mustathna": {
+   "ar": "مُسْتَثْنًى",
+   "bn": "মুস্তাসনা (বাদ দেওয়া শব্দ)",
+   "en": "the excepted noun",
+   "t": "n",
+   "g": "m"
+  },
+  "munada": {
+   "ar": "مُنَادًى",
+   "bn": "মুনাদা (যাকে ডাকা হয়)",
+   "en": "the called one (vocative)",
+   "t": "n",
+   "g": "m"
+  },
+  "maful_mutlaq": {
+   "ar": "الْمَفْعُولُ الْمُطْلَقُ",
+   "bn": "মাফউলে মুতলাক",
+   "en": "the absolute object (cognate accusative)",
+   "t": "x"
+  },
+  "naib_fail": {
+   "ar": "نَائِبُ الْفَاعِلِ",
+   "bn": "নায়িবুল ফায়েল (কর্তার স্থলাভিষিক্ত)",
+   "en": "subject of the passive verb",
+   "t": "x"
+  },
+  "mahall": {
+   "ar": "مَحَلٌّ",
+   "bn": "স্থান; অবস্থান",
+   "en": "place; grammatical position",
+   "t": "n",
+   "g": "m",
+   "note_en": "فِي مَحَلِّ رَفْعٍ = in the position of raf‘.",
+   "note_bn": "فِي مَحَلِّ رَفْعٍ = রফ'-এর অবস্থানে।"
+  },
+  "murakkab": {
+   "ar": "مُرَكَّبٌ",
+   "bn": "যৌগিক",
+   "en": "compound",
+   "t": "a"
+  },
+  "mamul": {
+   "ar": "مَعْمُولٌ",
+   "bn": "মা'মূল (যার শেষ বদলায়)",
+   "en": "the word that is affected by an ‘āmil",
+   "t": "n",
+   "g": "m"
+  },
+  "taqdir": {
+   "ar": "تَقْدِيرٌ",
+   "bn": "তাকদীর (উহ্য ধরা)",
+   "en": "assumption (taking an ending as latent)",
+   "t": "n",
+   "g": "m"
+  },
+  "tamyiz": {
+   "ar": "التَّمْيِيزُ",
+   "bn": "তামঈয (অস্পষ্ট শব্দকে স্পষ্ট করা)",
+   "en": "specification (tamyiz)",
+   "t": "x"
+  },
+  "maful_lahu": {
+   "ar": "الْمَفْعُولُ لِأَجْلِهِ",
+   "bn": "মাফউলে লি-আজলিহি (কারণবাচক কর্ম)",
+   "en": "the object of purpose or reason",
+   "t": "x"
+  },
+  "maful_maahu": {
+   "ar": "الْمَفْعُولُ مَعَهُ",
+   "bn": "মাফউলে মাআহু (সঙ্গবাচক কর্ম)",
+   "en": "the object of accompaniment",
+   "t": "x"
+  },
+  "hamu": {
+   "ar": "حَمٌ",
+   "bn": "স্বামীর পুরুষ আত্মীয় (যেমন শ্বশুর, দেবর)",
+   "en": "a male relative of one's husband",
+   "t": "n",
+   "g": "m",
+   "note_en": "The book prints it with a pronoun: حَمُوكَ (your in-law).",
+   "note_bn": "বইয়ে সর্বনামসহ আছে: حَمُوكَ (তোমার শ্বশুর/দেবর)।"
+  },
+  "ghurub": {
+   "ar": "غُرُوبٌ",
+   "bn": "অস্ত যাওয়া",
+   "en": "setting (of the sun)",
+   "t": "n",
+   "g": "m",
+   "note_en": "غُرُوبُ الشَّمْسِ = sunset.",
+   "note_bn": "غُرُوبُ الشَّمْسِ = সূর্যাস্ত।"
+  },
+  "safara": {
+   "ar": "سَافَرَ",
+   "bn": "সফর করা, ভ্রমণ করা",
+   "en": "to travel",
+   "t": "v",
+   "pres": "يُسَافِرُ",
+   "mas": "مُسَافَرَةٌ"
+  },
+  "layl": {
+   "ar": "لَيْلًا",
+   "bn": "রাতে",
+   "en": "by night",
+   "t": "p"
+  },
+  "ahabba": {
+   "ar": "أَحَبَّ",
+   "bn": "ভালোবাসা",
+   "en": "to love",
+   "t": "v",
+   "pres": "يُحِبُّ"
+  }
+ },
+ "known": {
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "adad": {
+   "ar": "عَدَدٌ",
+   "bn": "সংখ্যা",
+   "en": "number",
+   "b": 5,
+   "l": 4
+  },
+  "afal_khamsa": {
+   "ar": "الْأَفْعَالُ الْخَمْسَةُ",
+   "bn": "আফআলে খামসা (পাঁচটি ক্রিয়ারূপ)",
+   "en": "the five verb forms",
+   "b": 5,
+   "l": 10
+  },
+  "ahada_ashar": {
+   "ar": "أَحَدَ عَشَرَ",
+   "bn": "এগারো (পুং)",
+   "en": "eleven (masculine)",
+   "b": 3,
+   "l": 3
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "b": 3,
+   "l": 9
+  },
+  "ajaba": {
+   "ar": "أَجَابَ",
+   "bn": "উত্তর দেওয়া",
+   "en": "to answer",
+   "b": 4,
+   "l": 7
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "alama": {
+   "ar": "عَلَامَةٌ",
+   "bn": "চিহ্ন",
+   "en": "sign, mark",
+   "b": 3,
+   "l": 8
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "alim": {
+   "ar": "عَالِمٌ",
+   "bn": "আলেম, জ্ঞানী ব্যক্তি",
+   "en": "scholar",
+   "b": 2,
+   "l": 2
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "an": {
+   "ar": "عَنْ",
+   "bn": "থেকে (দূরে)",
+   "en": "from, away from",
+   "b": 3,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "asma": {
+   "ar": "أَسْمَاءٌ",
+   "bn": "নামগুলো",
+   "en": "names",
+   "b": 2,
+   "l": 3
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "bad": {
+   "ar": "بَعْضٌ",
+   "bn": "কিছু, কেউ কেউ",
+   "en": "some, part of",
+   "b": 2,
+   "l": 3
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "b": 1,
+   "l": 5
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "damma": {
+   "ar": "الضَّمَّةُ",
+   "bn": "পেশ (যম্মা)",
+   "en": "the dammah (the vowel -u)",
+   "b": 4,
+   "l": 8
+  },
+  "darasa": {
+   "ar": "دَرَسَ",
+   "bn": "পড়াশোনা করা, অধ্যয়ন করা",
+   "en": "to study",
+   "b": 4,
+   "l": 1
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ, পড়া",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "fahima": {
+   "ar": "فَهِمَ",
+   "bn": "বোঝা",
+   "en": "to understand",
+   "b": 3,
+   "l": 5
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু, মাত্র",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "hashim": {
+   "ar": "هَاشِمٌ",
+   "bn": "হাশিম",
+   "en": "Hashim",
+   "b": 3,
+   "l": 1
+  },
+  "hawulai": {
+   "ar": "هَؤُلَاءِ",
+   "bn": "এরা (কাছের, বহুবচন)",
+   "en": "these (plural, m. and f.)",
+   "b": 2,
+   "l": 3
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "huma": {
+   "ar": "هُمَا",
+   "bn": "তারা দুজন, ওই দুটি",
+   "en": "they two (dual)",
+   "b": 2,
+   "l": 8
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "irab": {
+   "ar": "الْإِعْرَابُ",
+   "bn": "ই'রাব (শব্দের শেষের অবস্থা: রফ', নসব, জর)",
+   "en": "case (i‘rāb): marfu‘, mansub or majrur",
+   "b": 5,
+   "l": 11
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kalima": {
+   "ar": "كَلِمَةٌ",
+   "bn": "শব্দ",
+   "en": "word",
+   "b": 2,
+   "l": 10
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but (a sister of إِنَّ)",
+   "b": 3,
+   "l": 3
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক; মুদারিকে মাজযূম করে)",
+   "en": "did not (with the jussive present)",
+   "b": 5,
+   "l": 1
+  },
+  "lan": {
+   "ar": "لَنْ",
+   "bn": "না (ভবিষ্যৎ অস্বীকারে)",
+   "en": "will not (negates the future)",
+   "b": 4,
+   "l": 9
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "mabni": {
+   "ar": "مَبْنِيٌّ",
+   "bn": "মাবনী (অপরিবর্তনীয়)",
+   "en": "indeclinable, fixed (does not change)",
+   "b": 4,
+   "l": 8
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who (for people)",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "mithal": {
+   "ar": "مِثَالٌ",
+   "bn": "উদাহরণ",
+   "en": "example",
+   "b": 3,
+   "l": 1
+  },
+  "mithl": {
+   "ar": "مِثْلٌ",
+   "bn": "মতো, অনুরূপ",
+   "en": "like, the like of",
+   "b": 4,
+   "l": 8
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "প্রধান শিক্ষক, পরিচালক",
+   "en": "headmaster, director",
+   "b": 1,
+   "l": 4
+  },
+  "muhamin": {
+   "ar": "مُحَامٍ",
+   "bn": "আইনজীবী, উকিল",
+   "en": "lawyer",
+   "b": 3,
+   "l": 1
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "b": 1,
+   "l": 9
+  },
+  "mujtahidun": {
+   "ar": "مُجْتَهِدُونَ",
+   "bn": "পরিশ্রমী (বহুবচন)",
+   "en": "hardworking (pl.)",
+   "b": 2,
+   "l": 3
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝানোর অব্যয় (করবে)",
+   "en": "will (particle of the future)",
+   "b": 4,
+   "l": 1
+  },
+  "sab": {
+   "ar": "صَعْبٌ",
+   "bn": "কঠিন",
+   "en": "difficult",
+   "b": 1,
+   "l": 9
+  },
+  "sabbura": {
+   "ar": "سَبُّورَةٌ",
+   "bn": "বোর্ড, ব্ল্যাকবোর্ড",
+   "en": "blackboard",
+   "b": 1,
+   "l": 8
+  },
+  "sahl": {
+   "ar": "سَهْلٌ",
+   "bn": "সহজ",
+   "en": "easy",
+   "b": 1,
+   "l": 9
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3
+  },
+  "ukhra": {
+   "ar": "أُخْرَى",
+   "bn": "আরেকটি, অন্য (স্ত্রী)",
+   "en": "another, other (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "uktub": {
+   "ar": "اُكْتُبْ",
+   "bn": "লেখো (একজন পুরুষকে)",
+   "en": "write! (to one man)",
+   "b": 4,
+   "l": 4
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "wadin": {
+   "ar": "وَادٍ",
+   "bn": "উপত্যকা",
+   "en": "valley",
+   "b": 3,
+   "l": 1
+  },
+  "wala": {
+   "ar": "وَلَا",
+   "bn": "আর … ও না",
+   "en": "nor",
+   "b": 5,
+   "l": 1
+  },
+  "waw": {
+   "ar": "الْوَاوُ",
+   "bn": "ওয়াও (و) বর্ণ",
+   "en": "the letter wāw (و)",
+   "b": 3,
+   "l": 8
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْأَفْعَى فِي الْوَادِي",
+   "bn": "উপত্যকার সাপ",
+   "en": "The Viper in the Valley"
+  },
+  "lines": [
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «الْيَوْمَ|alyawma دَرْسُنَا|dars+na عَنِ|an الْإِعْرَابِ|irab وَالْبِنَاءِ.»|wa+bina",
+    "bn": "শিক্ষক বললেন, «আজ আমাদের পাঠ ই'রাব ও বিনা নিয়ে।»",
+    "en": "The teacher said, “Today our lesson is about declension and indeclinability.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «هَذَا|hadha صَعْبٌ|sab يَا|ya أُسْتَاذُ!|ustadh لِمَاذَا|limadha تَتَغَيَّرُ|taghayyara الْكَلِمَاتُ؟»|kalima",
+    "bn": "বিলাল বলল, «এটা কঠিন, উস্তাদ! শব্দগুলো কেন বদলে যায়?»",
+    "en": "Bilal said, “This is hard, teacher! Why do words change?”"
+   },
+   {
+    "ar": "أَجَابَ|ajaba الْمُدَرِّسُ:|mudarris «بَعْضُ|bad الْكَلِمَاتِ|kalima مُعْرَبٌ|murab وَبَعْضُهَا|wa+bad+ha مَبْنِيٌّ.|mabni الْمُعْرَبُ|murab يَتَغَيَّرُ|taghayyara وَالْمَبْنِيُّ|wa+mabni يَثْبُتُ|thabata وَلَا|wala يَتَغَيَّرُ.»|taghayyara",
+    "bn": "শিক্ষক উত্তর দিলেন, «কিছু শব্দ মু'রাব, আর কিছু মাবনী। মু'রাব বদলায়, আর মাবনী টিকে থাকে, বদলায় না।»",
+    "en": "The teacher answered, “Some words are declinable and some are indeclinable. The declinable changes; the indeclinable stays and does not change.”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «أَنَا|ana أُمَيِّزُ|mayyaza الْمُعْرَبَ|murab مِنَ|min الْمَبْنِيِّ،|mabni وَهَذَا|wa+hadha سَهْلٌ.»|sahl",
+    "bn": "হামিদ বলল, «আমি মু'রাবকে মাবনী থেকে আলাদা করতে পারি, আর এটা সহজ।»",
+    "en": "Hamid said, “I can tell the declinable from the indeclinable, and this is easy.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «هُنَاكَ|hunaka فِئَةٌ|fia مِنَ|min الْأَسْمَاءِ،|asma وَهِيَ|wa+hiya الْأَسْمَاءُ|asma_khamsa الْخَمْسَةُ:|asma_khamsa أَبُوكَ|ab+ka وَأَخُوكَ.»|wa+akh+ka",
+    "bn": "শিক্ষক বললেন, «ইসমের একটি শ্রেণি আছে, সেটি হলো পাঁচ ইসম: আবূকা ও আখূকা।»",
+    "en": "The teacher said, “There is a group of nouns, namely the Five Nouns: your father and your brother.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «وَهُنَاكَ|wa+hunaka فِئَةٌ|fia أُخْرَى:|ukhra الْأَفْعَالُ|afal_khamsa الْخَمْسَةُ،|afal_khamsa مِثْلُ|mithl يَكْتُبُونَ|kataba وَتَكْتُبَانِ.»|wa+kataba",
+    "bn": "তারপর তিনি বললেন, «আরেকটি শ্রেণিও আছে: পাঁচ ফে'ল, যেমন ইয়াকতুবূন ও তাকতুবান।»",
+    "en": "Then he said, “And there is another group: the Five Verbs, such as ‘they write’ and ‘you two write’.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «أَنَا|ana لَا|la أَفْهَمُ|fahima مُطْلَقًا|mutlaqan يَا|ya أُسْتَاذُ!»|ustadh",
+    "bn": "বিলাল বলল, «আমি মোটেই বুঝছি না, উস্তাদ!»",
+    "en": "Bilal said, “I don’t understand at all, teacher!”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «اكْتُبْ|uktub يَا|ya بِلَالُ|bilal مِثَالًا|mithal عَلَى|ala السَّبُّورَةِ،|sabbura وَحِينَئِذٍ|wa+hinaidhin سَتَفْهَمُ.»|sa+fahima",
+    "bn": "শিক্ষক বললেন, «বিলাল, বোর্ডে একটি উদাহরণ লেখো, তখন তুমি বুঝবে।»",
+    "en": "The teacher said, “Bilal, write an example on the board, and then you will understand.”"
+   },
+   {
+    "ar": "كَتَبَ|kataba بِلَالٌ:|bilal «رَأَيْتُ|raa أَفْعًى|afa فِي|fi الْوَادِي.»|wadin",
+    "bn": "বিলাল লিখল, «আমি উপত্যকায় একটি বিষধর সাপ দেখেছি।»",
+    "en": "Bilal wrote, “I saw a viper in the valley.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «الْأَفْعَى|afa اسْمٌ|ism مَقْصُورٌ،|maqsur وَالْوَادِي|wa+wadin اسْمٌ|ism مَنْقُوصٌ.|manqus وَالْعَلَامَةُ|wa+alama فِيهِمَا|fi+huma مُقَدَّرَةٌ،|muqaddar وَفِي|wa+fi الْمُدَرِّسِ|mudarris ظَاهِرَةٌ.»|zahir",
+    "bn": "শিক্ষক বললেন, «আল-আফআ (সাপ) একটি মাকসূর ইসম, আর আল-ওয়াদী (উপত্যকা) একটি মানকূস ইসম। উভয়ের চিহ্ন উহ্য, আর আল-মুদাররিসের চিহ্ন প্রকাশ্য।»",
+    "en": "The teacher said, “‘Viper’ is a noun ending in long ā, and ‘valley’ is a noun ending in yā’. The ending in both is latent, but in ‘teacher’ it is visible.”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «الْعَلَامَةُ|alama لَمْ|lam تَظْهَرْ،|zahara وَلَكِنَّ|wa+lakinna الْأَفْعَى|afa ظَهَرَتْ|zahara فِي|fi الْوَادِي!»|wadin",
+    "bn": "হাশিম বলল, «চিহ্নটি প্রকাশ পায়নি, কিন্তু সাপটি উপত্যকায় ঠিকই প্রকাশ পেয়েছে!»",
+    "en": "Hashim said, “The ending did not appear, but the viper did appear in the valley!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الطُّلَّابُ،|tullab وَقَالَ|wa+qala الْمُدَرِّسُ:|mudarris «الْأَفْعَى|afa فِي|fi الْمِثَالِ|mithal فَقَطْ،|faqat وَلَيْسَتْ|wa+laysa فِي|fi الْوَادِي!»|wadin",
+    "bn": "ছাত্ররা হেসে উঠল, আর শিক্ষক বললেন, «সাপটি শুধু উদাহরণে আছে, উপত্যকায় নয়!»",
+    "en": "The students laughed, and the teacher said, “The viper is only in the example, not in the valley!”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «يَا|ya أُسْتَاذُ،|ustadh مَا|ma الْمُضَافُ؟|mudaf وَمَا|wa+ma الْمُضَافُ|mudaf_ilayhi إِلَيْهِ؟»|mudaf_ilayhi",
+    "bn": "হামিদ বলল, «উস্তাদ, মুযাফ কী? আর মুযাফ ইলাইহি কী?»",
+    "en": "Hamid said, “Teacher, what is the first term of an iDafah? And what is the second term?”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «مِثَالٌ:|mithal بَيْتُ|bayt الْمُحَامِي.|muhamin بَيْتُ|bayt مُضَافٌ،|mudaf وَالْمُحَامِي|wa+muhamin مُضَافٌ|mudaf_ilayhi إِلَيْهِ.»|mudaf_ilayhi",
+    "bn": "শিক্ষক বললেন, «উদাহরণ: উকিলের বাড়ি। বাইত মুযাফ, আর উকিল মুযাফ ইলাইহি।»",
+    "en": "The teacher said, “An example: the lawyer’s house. ‘House’ is the first term, and ‘the lawyer’ is the second term.”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «يَا|ya أُسْتَاذُ،|ustadh مَنِ|man النُّحَاةُ؟»|nahwi",
+    "bn": "হামিদ বলল, «উস্তাদ, নুহাত কারা?»",
+    "en": "Hamid said, “Teacher, who are the grammarians?”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «هُمْ|hum عُلَمَاءُ|alim يَدْرُسُونَ|darasa الْإِعْرَابَ|irab وَالْبِنَاءَ.»|wa+bina",
+    "bn": "শিক্ষক বললেন, «তাঁরা আলেম, যাঁরা ই'রাব ও বিনা নিয়ে পড়াশোনা করেন।»",
+    "en": "The teacher said, “They are scholars who study declension and indeclinability.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «وَهُنَاكَ|wa+hunaka التَّوَابِعُ،|tabi مِثْلُ|mithl التَّوْكِيدِ:|tawkid جَاءَ|jaa الْمُدِيرُ|mudir نَفْسُهُ.»|nafs+hu",
+    "bn": "তারপর তিনি বললেন, «আর আছে তাবি'গুলো, যেমন তাকীদ: প্রধান শিক্ষক নিজেই এসেছেন।»",
+    "en": "Then he said, “And there are the dependent nouns, such as emphasis: the headmaster himself came.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «الضَّمَّةُ|damma عَلَامَةٌ|alama أَصْلِيَّةٌ،|asli وَالْوَاوُ|wa+waw عَلَامَةٌ|alama فَرْعِيَّةٌ|farii فِي|fi الْأَسْمَاءِ|asma_khamsa الْخَمْسَةِ.»|asma_khamsa",
+    "bn": "শিক্ষক বললেন, «যম্মা মূল চিহ্ন, আর ওয়াও পাঁচ ইসমে গৌণ চিহ্ন।»",
+    "en": "The teacher said, “The dammah is a primary ending, and the wāw is a secondary ending in the Five Nouns.”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala أَيْضًا:|aydan «أَحَدَ|ahada_ashar عَشَرَ|ahada_ashar عَدَدٌ|adad مُرَكَّبٌ|murakkab مَبْنِيٌّ.»|mabni",
+    "bn": "তিনি আরও বললেন, «এগারো একটি যৌগিক সংখ্যা, আর তা মাবনী।»",
+    "en": "He also said, “Eleven is a compound number, and it is indeclinable.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «هَؤُلَاءِ|hawulai مَبْنِيٌّ،|mabni وَلَهُ|wa+li+hu مَحَلٌّ|mahall مِنَ|min الْإِعْرَابِ.»|irab",
+    "bn": "শিক্ষক বললেন, «হাউলাআ মাবনী, তবে ই'রাবে তার একটি অবস্থান আছে।»",
+    "en": "The teacher said, “‘These’ is indeclinable, but it has a position in the analysis of endings.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «الْآنَ|alana أَفْهَمُ!|fahima الْمُعْرَبُ|murab يَتَغَيَّرُ،|taghayyara وَلَكِنَّ|wa+lakinna الْمَبْنِيَّ|mabni لَا|la يَتَغَيَّرُ.»|taghayyara",
+    "bn": "বিলাল বলল, «এখন বুঝেছি! মু'রাব বদলায়, কিন্তু মাবনী বদলায় না।»",
+    "en": "Bilal said, “Now I understand! The declinable changes, but the indeclinable does not change.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «أَحْسَنْتَ!|ahsanta كُلُّ|kull الطُّلَّابِ|tullab مُجْتَهِدُونَ|mujtahidun الْيَوْمَ،|alyawma مَا|ma_ada عَدَا|ma_ada هَاشِمًا.|hashim هَاشِمٌ|hashim هُنَا|huna مُسْتَثْنًى.»|mustathna",
+    "bn": "শিক্ষক বললেন, «সাবাশ! আজ সব ছাত্র পরিশ্রমী, হাশিম ছাড়া। এখানে হাশিম মুস্তাসনা।»",
+    "en": "The teacher said, “Well done! All the students are hardworking today, except Hashim. Here Hashim is the excepted noun.”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «أَنَا|ana مُجْتَهِدٌ،|mujtahid وَلَكِنَّ|wa+lakinna خَوْفِي|khawf+i مِنَ|min الْأَفْعَى|afa مَبْنِيٌّ:|mabni ثَبَتَ|thabata وَلَمْ|wa+lam يَتَغَيَّرْ!»|taghayyara",
+    "bn": "হাশিম বলল, «আমি পরিশ্রমী, কিন্তু সাপের ভয় আমার মাবনী: টিকে আছে, একটুও বদলায়নি!»",
+    "en": "Hashim said, “I am hardworking, but my fear of the viper is indeclinable: it stayed and did not change!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْمُدَرِّسُ،|mudarris وَقَالَ|wa+qala هَاشِمٌ:|hashim «وَلَنْ|wa+lan أَذْهَبَ|dhahaba إِلَى|ila الْوَادِي|wadin فِي|fi الْحَرِّ|harr أَيْضًا!»|aydan",
+    "bn": "শিক্ষক হেসে ফেললেন, আর হাশিম বলল, «আর গরমের মধ্যে আমি উপত্যকায়ও যাব না!»",
+    "en": "The teacher laughed, and Hashim said, “And I will not go to the valley in the heat either!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا كَتَبَ بِلَالٌ عَلَى السَّبُّورَةِ؟",
+   "bn": "বিলাল বোর্ডে কী লিখল?",
+   "en": "What did Bilal write on the board?",
+   "o": [
+    "رَأَيْتُ أَفْعًى فِي الْوَادِي.",
+    "ذَهَبْتُ إِلَى مَكَّةَ.",
+    "هَذَا كِتَابُ حَامِدٍ.",
+    "أَنَا طَالِبٌ جَدِيدٌ."
+   ]
+  },
+  {
+   "q": "مَنْ قَالَ: «أَنَا لَا أَفْهَمُ مُطْلَقًا»؟",
+   "bn": "কে বলেছিল, «আমি মোটেই বুঝছি না»?",
+   "en": "Who said, “I don’t understand at all”?",
+   "o": [
+    "بِلَالٌ",
+    "حَامِدٌ",
+    "هَاشِمٌ",
+    "الْمُدَرِّسُ"
+   ]
+  },
+  {
+   "q": "مَاذَا يَفْعَلُ الْمَبْنِيُّ؟",
+   "bn": "মাবনী কী করে?",
+   "en": "What does the indeclinable word do?",
+   "o": [
+    "يَثْبُتُ وَلَا يَتَغَيَّرُ.",
+    "يَتَغَيَّرُ دَائِمًا.",
+    "يَذْهَبُ إِلَى الْمَدْرَسَةِ.",
+    "يَكْتُبُ عَلَى السَّبُّورَةِ."
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "thabata",
+   "a": "الْمَبْنِيُّ",
+   "b": "وَلَا يَتَغَيَّرُ.",
+   "o": [
+    "يَثْبُتُ",
+    "يَذْهَبُ",
+    "يَكْتُبُ",
+    "يَجْلِسُ"
+   ],
+   "bn": "মাবনী টিকে থাকে, বদলায় না।",
+   "en": "The indeclinable word stays and does not change."
+  },
+  {
+   "w": "mayyaza",
+   "a": "أَنَا",
+   "b": "الْمُعْرَبَ مِنَ الْمَبْنِيِّ.",
+   "o": [
+    "أُمَيِّزُ",
+    "أَذْهَبُ",
+    "أَجْلِسُ",
+    "أَخْرُجُ"
+   ],
+   "bn": "আমি মু'রাবকে মাবনী থেকে আলাদা করি।",
+   "en": "I distinguish the declinable from the indeclinable."
+  },
+  {
+   "w": "zahara",
+   "a": "",
+   "b": "الشَّمْسُ فِي الصَّبَاحِ.",
+   "o": [
+    "ظَهَرَتِ",
+    "ظَهَرُوا",
+    "ظَهَرْنَ",
+    "ظَهَرْتُ"
+   ],
+   "bn": "সকালে সূর্য দেখা দিল।",
+   "en": "The sun appeared in the morning."
+  },
+  {
+   "w": "fia",
+   "a": "هَذِهِ",
+   "b": "مِنَ الْأَسْمَاءِ.",
+   "o": [
+    "فِئَةٌ",
+    "سَبُّورَةٌ",
+    "سَيَّارَةٌ",
+    "حَقِيبَةٌ"
+   ],
+   "bn": "এটি ইসমের একটি শ্রেণি।",
+   "en": "This is a group of nouns."
+  },
+  {
+   "w": "harr",
+   "a": "نَشْرَبُ الْمَاءَ فِي",
+   "b": "",
+   "o": [
+    "الْحَرِّ",
+    "الْقَلَمِ",
+    "الْبَابِ",
+    "الدَّفْتَرِ"
+   ],
+   "bn": "গরমে আমরা পানি পান করি।",
+   "en": "We drink water in the heat."
+  },
+  {
+   "w": "afa",
+   "a": "خَافَ بِلَالٌ مِنَ",
+   "b": "",
+   "o": [
+    "الْأَفْعَى",
+    "الْقَلَمِ",
+    "السَّبُّورَةِ",
+    "الدَّفْتَرِ"
+   ],
+   "bn": "বিলাল সাপকে ভয় পেল।",
+   "en": "Bilal was afraid of the viper."
+  },
+  {
+   "w": "khawf",
+   "a": "عِنْدِي",
+   "b": "مِنَ الْأَفْعَى.",
+   "o": [
+    "خَوْفٌ",
+    "قَلَمٌ",
+    "بَابٌ",
+    "كِتَابٌ"
+   ],
+   "bn": "সাপের প্রতি আমার ভয় আছে।",
+   "en": "I have a fear of the viper."
+  },
+  {
+   "w": "mutlaqan",
+   "a": "لَا أَفْهَمُ هَذَا",
+   "b": "",
+   "o": [
+    "مُطْلَقًا",
+    "قَلَمًا",
+    "بَابًا",
+    "حَقِيبَةً"
+   ],
+   "bn": "আমি এটা মোটেই বুঝি না।",
+   "en": "I don’t understand this at all."
+  },
+  {
+   "w": "ma_ada",
+   "a": "جَاءَ الطُّلَّابُ كُلُّهُمْ",
+   "b": "حَامِدًا.",
+   "o": [
+    "مَا عَدَا",
+    "فِي",
+    "عَلَى",
+    "مَعَ"
+   ],
+   "bn": "হামিদ ছাড়া সব ছাত্র এল।",
+   "en": "All the students came except Hamid."
+  },
+  {
+   "w": "nafs",
+   "a": "جَاءَ الْمُدِيرُ",
+   "b": "",
+   "o": [
+    "نَفْسُهُ",
+    "نَفْسَهُ",
+    "نَفْسِهِ",
+    "نَفْسُهَا"
+   ],
+   "bn": "প্রধান শিক্ষক নিজেই এলেন।",
+   "en": "The headmaster himself came."
+  },
+  {
+   "w": "bina",
+   "a": "الْمَبْنِيُّ فِيهِ",
+   "b": "وَلَيْسَ فِيهِ إِعْرَابٌ.",
+   "o": [
+    "بِنَاءٌ",
+    "قَلَمٌ",
+    "بَابٌ",
+    "طَعَامٌ"
+   ],
+   "bn": "মাবনীতে বিনা আছে, ই'রাব নেই।",
+   "en": "The indeclinable word has a fixed ending and no declension."
+  },
+  {
+   "w": "hinaidhin",
+   "a": "اكْتُبْ هَذَا الْمِثَالَ،",
+   "b": "سَتَفْهَمُ.",
+   "o": [
+    "وَحِينَئِذٍ",
+    "وَأَمْسِ",
+    "وَقَبْلَ",
+    "وَفِي"
+   ],
+   "bn": "এই উদাহরণটি লেখো, তখন বুঝবে।",
+   "en": "Write this example, and then you will understand."
+  },
+  {
+   "w": "mudaf",
+   "a": "بَيْتُ",
+   "b": "وَالْمُدَرِّسُ مُضَافٌ إِلَيْهِ.",
+   "o": [
+    "مُضَافٌ",
+    "مَرِيضٌ",
+    "جَدِيدٌ",
+    "كَبِيرٌ"
+   ],
+   "bn": "বাইত মুযাফ, আর শিক্ষক মুযাফ ইলাইহি।",
+   "en": "‘House’ is the first term, and ‘the teacher’ is the second term."
+  }
+ ]
+}

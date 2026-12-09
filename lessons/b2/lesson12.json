@@ -1,0 +1,998 @@
+{
+ "book": 2,
+ "lesson": 12,
+ "title": {
+  "en": "Words without tanwin",
+  "bn": "তানবীন ছাড়া শব্দ"
+ },
+ "focus": {
+  "en": "Some nouns and adjectives never take tanwin: they are diptotes (الْمَمْنُوعُ مِنَ الصَّرْفِ). Colours on the pattern أَفْعَلُ (قَلَمٌ أَحْمَرُ), names like عُثْمَانُ and جُدَّةُ, adjectives like شَبْعَانُ and plurals like مَسَاجِدُ and مَفَاتِيحُ end in a single dammah. You also meet قَالَ (he said) and قَالَتْ (she said).",
+  "bn": "কিছু বিশেষ্য ও বিশেষণ কখনো তানবীন নেয় না; এদের বলে মামনূ‘ মিনাস-সারফ (الْمَمْنُوعُ مِنَ الصَّرْفِ)। أَفْعَلُ ওজনের রং (قَلَمٌ أَحْمَرُ), عُثْمَانُ ও جُدَّةُ-এর মতো নাম, شَبْعَانُ-এর মতো বিশেষণ এবং مَسَاجِدُ ও مَفَاتِيحُ-এর মতো বহুবচনের শেষে শুধু একটি পেশ থাকে। এ পাঠে আরও আছে قَالَ (সে বলল) ও قَالَتْ (সে (মেয়ে) বলল)।"
+ },
+ "words": {
+  "ahmar": {
+   "ar": "أَحْمَرُ",
+   "bn": "লাল",
+   "en": "red",
+   "t": "a",
+   "note_en": "Diptote: never takes tanwin. قَلَمٌ أَحْمَرُ a red pen.",
+   "note_bn": "তানবীন নেয় না। قَلَمٌ أَحْمَرُ একটি লাল কলম।"
+  },
+  "azraq": {
+   "ar": "أَزْرَقُ",
+   "bn": "নীল",
+   "en": "blue",
+   "t": "a",
+   "note_en": "Diptote: never takes tanwin. قَمِيصٌ أَزْرَقُ a blue shirt.",
+   "note_bn": "তানবীন নেয় না। قَمِيصٌ أَزْرَقُ একটি নীল জামা।"
+  },
+  "akhdar": {
+   "ar": "أَخْضَرُ",
+   "bn": "সবুজ",
+   "en": "green",
+   "t": "a",
+   "note_en": "Diptote: never takes tanwin. بَابٌ أَخْضَرُ a green door.",
+   "note_bn": "তানবীন নেয় না। بَابٌ أَخْضَرُ একটি সবুজ দরজা।"
+  },
+  "aswad": {
+   "ar": "أَسْوَدُ",
+   "bn": "কালো",
+   "en": "black",
+   "t": "a",
+   "note_en": "Diptote: never takes tanwin. مِفْتَاحٌ أَسْوَدُ a black key.",
+   "note_bn": "তানবীন নেয় না। مِفْتَاحٌ أَسْوَدُ একটি কালো চাবি।"
+  },
+  "asfar": {
+   "ar": "أَصْفَرُ",
+   "bn": "হলুদ",
+   "en": "yellow",
+   "t": "a",
+   "note_en": "Diptote: never takes tanwin. مِنْدِيلٌ أَصْفَرُ a yellow handkerchief.",
+   "note_bn": "তানবীন নেয় না। مِنْدِيلٌ أَصْفَرُ একটি হলুদ রুমাল।"
+  },
+  "abyad": {
+   "ar": "أَبْيَضُ",
+   "bn": "সাদা",
+   "en": "white",
+   "t": "a",
+   "note_en": "Diptote: never takes tanwin. فِنْجَانٌ أَبْيَضُ a white tea cup.",
+   "note_bn": "তানবীন নেয় না। فِنْجَانٌ أَبْيَضُ একটি সাদা চায়ের কাপ।"
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "t": "v",
+   "verb": "قَالَ",
+   "note_en": "The words said follow a colon: قَالَ عُثْمَانُ: «...»",
+   "note_bn": "যা বলা হয় তা কোলনের পরে আসে: قَالَ عُثْمَانُ: «...»"
+  },
+  "qalat": {
+   "ar": "قَالَتْ",
+   "bn": "সে (মেয়ে) বলল",
+   "en": "she said",
+   "t": "v",
+   "verb": "قَالَ"
+  },
+  "baghdad": {
+   "ar": "بَغْدَادُ",
+   "bn": "বাগদাদ",
+   "en": "Baghdad",
+   "t": "c",
+   "note_en": "City in Iraq. A non-Arabic name: no tanwin.",
+   "note_bn": "ইরাকের শহর। অনারবি নাম: তানবীন নেই।"
+  },
+  "jidda": {
+   "ar": "جُدَّةُ",
+   "bn": "জেদ্দা",
+   "en": "Jeddah",
+   "t": "c",
+   "note_en": "Feminine place name: no tanwin.",
+   "note_bn": "স্ত্রীবাচক স্থানের নাম: তানবীন নেই।"
+  },
+  "makka": {
+   "ar": "مَكَّةُ",
+   "bn": "মক্কা",
+   "en": "Makkah",
+   "t": "c",
+   "note_en": "Feminine place name: no tanwin.",
+   "note_bn": "স্ত্রীবাচক স্থানের নাম: তানবীন নেই।"
+  },
+  "finjan": {
+   "ar": "فِنْجَانٌ",
+   "bn": "চায়ের কাপ",
+   "en": "tea cup",
+   "t": "n",
+   "g": "m",
+   "pl": "فَنَاجِينُ",
+   "note_en": "The plural فَنَاجِينُ is a diptote.",
+   "note_bn": "বহুবচন فَنَاجِينُ তানবীন নেয় না।"
+  },
+  "daqiqa": {
+   "ar": "دَقِيقَةٌ",
+   "bn": "মিনিট",
+   "en": "minute",
+   "t": "n",
+   "g": "f",
+   "pl": "دَقَائِقُ",
+   "note_en": "The plural دَقَائِقُ is a diptote.",
+   "note_bn": "বহুবচন دَقَائِقُ তানবীন নেয় না।"
+  },
+  "mafatih": {
+   "ar": "مَفَاتِيحُ",
+   "bn": "চাবিগুলো",
+   "en": "keys",
+   "t": "n",
+   "g": "m",
+   "sg": "مِفْتَاحٌ",
+   "note_en": "Diptote plural: مَفَاتِيحُ كَثِيرَةٌ.",
+   "note_bn": "তানবীনহীন বহুবচন: مَفَاتِيحُ كَثِيرَةٌ।"
+  },
+  "masajid": {
+   "ar": "مَسَاجِدُ",
+   "bn": "মসজিদগুলো",
+   "en": "mosques",
+   "t": "n",
+   "g": "m",
+   "sg": "مَسْجِدٌ",
+   "note_en": "Diptote plural: مَسَاجِدُ كَبِيرَةٌ.",
+   "note_bn": "তানবীনহীন বহুবচন: مَسَاجِدُ كَبِيرَةٌ।"
+  },
+  "madaris": {
+   "ar": "مَدَارِسُ",
+   "bn": "স্কুলগুলো",
+   "en": "schools",
+   "t": "n",
+   "g": "f",
+   "sg": "مَدْرَسَةٌ",
+   "note_en": "Diptote plural: مَدَارِسُ جَدِيدَةٌ.",
+   "note_bn": "তানবীনহীন বহুবচন: مَدَارِسُ جَدِيدَةٌ।"
+  },
+  "qalil": {
+   "ar": "قَلِيلٌ",
+   "bn": "অল্প, কম",
+   "en": "few, little",
+   "t": "a"
+  },
+  "shaban": {
+   "ar": "شَبْعَانُ",
+   "bn": "পেট ভরা, তৃপ্ত",
+   "en": "full (after eating)",
+   "t": "a",
+   "note_en": "Pattern فَعْلَانُ, like جَوْعَانُ: no tanwin.",
+   "note_bn": "جَوْعَانُ-এর মতো فَعْلَانُ ওজন: তানবীন নেই।"
+  },
+  "uthman": {
+   "ar": "عُثْمَانُ",
+   "bn": "উসমান",
+   "en": "Uthman",
+   "t": "m"
+  },
+  "affan": {
+   "ar": "عَفَّانُ",
+   "bn": "আফফান",
+   "en": "Affan",
+   "t": "m"
+  },
+  "sufyan": {
+   "ar": "سُفْيَانُ",
+   "bn": "সুফইয়ান",
+   "en": "Sufyan",
+   "t": "m"
+  },
+  "marwan": {
+   "ar": "مَرْوَانُ",
+   "bn": "মারওয়ান",
+   "en": "Marwan",
+   "t": "m"
+  },
+  "numan": {
+   "ar": "نُعْمَانُ",
+   "bn": "নু‘মান",
+   "en": "Nu'man",
+   "t": "m"
+  },
+  "anwar": {
+   "ar": "أَنْوَرُ",
+   "bn": "আনওয়ার",
+   "en": "Anwar",
+   "t": "m"
+  },
+  "akbar": {
+   "ar": "أَكْبَرُ",
+   "bn": "আকবর",
+   "en": "Akbar",
+   "t": "m"
+  },
+  "ahsan": {
+   "ar": "أَحْسَنُ",
+   "bn": "আহসান",
+   "en": "Ahsan",
+   "t": "m"
+  }
+ },
+ "known": {
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "ghaniyy": {
+   "ar": "غَنِيٌّ",
+   "bn": "ধনী",
+   "en": "rich",
+   "b": 1,
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, him",
+   "b": 1,
+   "l": 10
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her; it (f.)",
+   "b": 1,
+   "l": 10
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য, -এর",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "-তে, মধ্যে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag",
+   "b": 1,
+   "l": 5
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "খুব, অনেক",
+   "en": "very much",
+   "b": 2,
+   "l": 11
+  },
+  "miftah": {
+   "ar": "مِفْتَاحٌ",
+   "bn": "চাবি",
+   "en": "key",
+   "b": 1,
+   "l": 1
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "b": 1,
+   "l": 3
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "iraq": {
+   "ar": "الْعِرَاقُ",
+   "bn": "ইরাক",
+   "en": "Iraq",
+   "b": 1,
+   "l": 5
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে; এটা (পুং)",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "dayf": {
+   "ar": "ضَيْفٌ",
+   "bn": "মেহমান",
+   "en": "guest",
+   "b": 1,
+   "l": 3
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "jawan": {
+   "ar": "جَوْعَانُ",
+   "bn": "ক্ষুধার্ত",
+   "en": "hungry",
+   "b": 1,
+   "l": 9
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি, পছন্দ করি",
+   "en": "I love, I like",
+   "b": 2,
+   "l": 1
+  },
+  "shay": {
+   "ar": "شَايٌ",
+   "bn": "চা",
+   "en": "tea",
+   "b": 1,
+   "l": 6
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "dhahabat": {
+   "ar": "ذَهَبَتْ",
+   "bn": "সে (মেয়ে) গেল",
+   "en": "she went",
+   "b": 2,
+   "l": 2
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "matbakh": {
+   "ar": "مَطْبَخٌ",
+   "bn": "রান্নাঘর",
+   "en": "kitchen",
+   "b": 1,
+   "l": 4
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এলো",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "ঘর, কামরা",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "am": {
+   "ar": "أَمْ",
+   "bn": "নাকি",
+   "en": "or (in questions)",
+   "b": 2,
+   "l": 11
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "b": 1,
+   "l": 5
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যা, যে",
+   "en": "who, which (masculine singular)",
+   "b": 1,
+   "l": 9
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "-তে, দিকে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "manadil": {
+   "ar": "مَنَادِيلُ",
+   "bn": "রুমালগুলো",
+   "en": "handkerchiefs",
+   "b": 2,
+   "l": 7
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "أَيْنَ الْمِفْتَاحُ الْأَسْوَدُ؟",
+   "bn": "কালো চাবিটা কোথায়?",
+   "en": "Where is the black key?"
+  },
+  "lines": [
+   {
+    "ar": "عُثْمَانُ|uthman تَاجِرٌ|tajir غَنِيٌّ،|ghaniyy وَمَدِينَتُهُ|wa+madina+hu جُدَّةُ.|jidda لَهُ|li+hu ابْنٌ|ibn وَبِنْتٌ:|wa+bint أَنْوَرُ|anwar وَزَيْنَبُ.|wa+zaynab",
+    "bn": "উসমান একজন ধনী ব্যবসায়ী, তার শহর জেদ্দা। তার এক ছেলে আর এক মেয়ে: আনওয়ার আর যায়নাব।",
+    "en": "Uthman is a rich merchant, and his city is Jeddah. He has a son and a daughter: Anwar and Zaynab."
+   },
+   {
+    "ar": "فِي|fi حَقِيبَتِهِ|haqiba+hu مَفَاتِيحُ|mafatih كَثِيرَةٌ:|kathir مِفْتَاحُ|miftah الْبَيْتِ،|bayt وَمِفْتَاحُ|wa+miftah الدُّكَّانِ،|dukkan وَمِفْتَاحُ|wa+miftah السَّيَّارَةِ.|sayyara",
+    "bn": "তার ব্যাগে অনেকগুলো চাবি: বাড়ির চাবি, দোকানের চাবি আর গাড়ির চাবি।",
+    "en": "In his bag there are many keys: the house key, the shop key and the car key."
+   },
+   {
+    "ar": "مِفْتَاحُ|miftah الْبَيْتِ|bayt أَبْيَضُ،|abyad وَمِفْتَاحُ|wa+miftah الدُّكَّانِ|dukkan أَصْفَرُ،|asfar وَمِفْتَاحُ|wa+miftah السَّيَّارَةِ|sayyara أَسْوَدُ.|aswad",
+    "bn": "বাড়ির চাবিটা সাদা, দোকানের চাবিটা হলুদ আর গাড়ির চাবিটা কালো।",
+    "en": "The house key is white, the shop key is yellow and the car key is black."
+   },
+   {
+    "ar": "صَدِيقُهُ|sadiq+hu سُفْيَانُ|sufyan مِنَ|min الْعِرَاقِ،|iraq وَمَدِينَتُهُ|wa+madina+hu بَغْدَادُ.|baghdad الْيَوْمَ|alyawma هُوَ|huwa ضَيْفٌ|dayf عِنْدَهُ.|inda+hu",
+    "bn": "তার বন্ধু সুফইয়ান ইরাকের লোক, তার শহর বাগদাদ। আজ সে উসমানের বাড়িতে মেহমান।",
+    "en": "His friend Sufyan is from Iraq, and his city is Baghdad. Today he is Uthman's guest."
+   },
+   {
+    "ar": "قَالَ|qala سُفْيَانُ:|sufyan «بَغْدَادُ|baghdad مَدِينَةٌ|madina كَبِيرَةٌ،|kabir فِيهَا|fi+ha مَسَاجِدُ|masajid كَثِيرَةٌ|kathir وَمَدَارِسُ|wa+madaris كَثِيرَةٌ.»|kathir",
+    "bn": "সুফইয়ান বলল: «বাগদাদ একটা বড় শহর, সেখানে অনেক মসজিদ আর অনেক স্কুল আছে।»",
+    "en": "Sufyan said: “Baghdad is a big city; it has many mosques and many schools.”"
+   },
+   {
+    "ar": "قَالَ|qala عُثْمَانُ:|uthman «وَجُدَّةُ|wa+jidda أَيْضًا.|aydan أَأَنْتَ|a+anta جَوْعَانُ|jawan يَا|ya سُفْيَانُ؟»|sufyan",
+    "bn": "উসমান বলল: «জেদ্দাতেও আছে। সুফইয়ান, তুমি কি ক্ষুধার্ত?»",
+    "en": "Uthman said: “So does Jeddah. Are you hungry, Sufyan?”"
+   },
+   {
+    "ar": "قَالَ|qala سُفْيَانُ:|sufyan «لَا،|la أَنَا|ana شَبْعَانُ،|shaban الْحَمْدُ|hamd لِلَّهِ.|li+allah وَلَكِنْ|wa+lakin أُحِبُّ|uhibbu الشَّايَ|shay كَثِيرًا.»|kathiran",
+    "bn": "সুফইয়ান বলল: «না, আলহামদুলিল্লাহ, আমার পেট ভরা। তবে চা আমার খুব পছন্দ।»",
+    "en": "Sufyan said: “No, I am full, praise be to Allah. But I like tea very much.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba عُثْمَانُ|uthman إِلَى|ila الْمَطْبَخِ.|matbakh فِي|fi الْمَطْبَخِ|matbakh فَنَاجِينُ|finjan كَثِيرَةٌ،|kathir وَالشَّايُ|wa+shay قَلِيلٌ.|qalil",
+    "bn": "উসমান রান্নাঘরে গেল। রান্নাঘরে অনেক চায়ের কাপ, কিন্তু চা অল্প।",
+    "en": "Uthman went to the kitchen. In the kitchen there are many tea cups, and only a little tea."
+   },
+   {
+    "ar": "رَجَعَ|rajaa عُثْمَانُ،|uthman وَفِي|wa+fi يَدِهِ|yad+hu فِنْجَانَانِ:|finjan فِنْجَانٌ|finjan أَحْمَرُ|ahmar وَفِنْجَانٌ|wa+finjan أَخْضَرُ.|akhdar",
+    "bn": "উসমান ফিরে এলো, তার হাতে দুটো কাপ: একটা লাল কাপ আর একটা সবুজ কাপ।",
+    "en": "Uthman came back with two cups in his hand: a red cup and a green cup."
+   },
+   {
+    "ar": "قَالَ|qala أَنْوَرُ:|anwar «يَا|ya أَبِي،|ab+i الْفِنْجَانُ|finjan الْأَحْمَرُ|ahmar لِي!»|li+i قَالَ|qala عُثْمَانُ:|uthman «لَا|la يَا|ya أَنْوَرُ،|anwar هُوَ|huwa لِضَيْفِنَا.»|li+dayf+na",
+    "bn": "আনওয়ার বলল: «আব্বু, লাল কাপটা আমার!» উসমান বলল: «না আনওয়ার, ওটা আমাদের মেহমানের।»",
+    "en": "Anwar said: “Dad, the red cup is mine!” Uthman said: “No, Anwar, it is for our guest.”"
+   },
+   {
+    "ar": "بَعْدَ|bada الشَّايِ|shay قَالَ|qala عُثْمَانُ:|uthman «مَكَّةُ|makka قَرِيبَةٌ،|qarib وَالسَّيَّارَةُ|wa+sayyara أَمَامَ|amama الْبَيْتِ.»|bayt",
+    "bn": "চা খাওয়ার পর উসমান বলল: «মক্কা কাছেই, আর গাড়িটা বাড়ির সামনে।»",
+    "en": "After the tea Uthman said: “Makkah is near, and the car is in front of the house.”"
+   },
+   {
+    "ar": "قَالَ|qala سُفْيَانُ:|sufyan «أُحِبُّ|uhibbu مَكَّةَ|makka كَثِيرًا!»|kathiran",
+    "bn": "সুফইয়ান বলল: «মক্কা আমার খুব প্রিয়!»",
+    "en": "Sufyan said: “I love Makkah very much!”"
+   },
+   {
+    "ar": "قَالَ|qala عُثْمَانُ:|uthman «فِي|fi حَقِيبَتِي|haqiba+i مَنَادِيلُ،|manadil وَمِفْتَاحٌ|wa+miftah أَبْيَضُ،|abyad وَمِفْتَاحٌ|wa+miftah أَصْفَرُ،|asfar وَلَكِنْ|wa+lakin مَا|ma_neg فِيهَا|fi+ha مِفْتَاحٌ|miftah أَسْوَدُ!»|aswad",
+    "bn": "উসমান বলল: «আমার ব্যাগে রুমাল আছে, একটা সাদা চাবি আছে, একটা হলুদ চাবি আছে, কিন্তু কালো চাবি তো নেই!»",
+    "en": "Uthman said: “In my bag there are handkerchiefs, a white key and a yellow key, but there is no black key in it!”"
+   },
+   {
+    "ar": "قَالَ|qala سُفْيَانُ:|sufyan «أَيْنَ|ayna مِفْتَاحُ|miftah السَّيَّارَةِ؟|sayyara أَهُوَ|a+huwa فِي|fi الْغُرْفَةِ|ghurfa أَمْ|am فِي|fi الْمَطْبَخِ؟»|matbakh",
+    "bn": "সুফইয়ান বলল: «গাড়ির চাবিটা কোথায়? ঘরে, নাকি রান্নাঘরে?»",
+    "en": "Sufyan said: “Where is the car key? Is it in the room or in the kitchen?”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba عُثْمَانُ|uthman إِلَى|ila الْغُرْفَةِ،|ghurfa وَرَجَعَ|wa+rajaa بَعْدَ|bada دَقِيقَةٍ.|daqiqa مَا|ma_neg مَعَهُ|maa+hu مِفْتَاحٌ.|miftah",
+    "bn": "উসমান ঘরে গেল, এক মিনিট পরে ফিরে এলো। তার সাথে কোনো চাবি নেই।",
+    "en": "Uthman went to the room and came back after a minute. He has no key with him."
+   },
+   {
+    "ar": "ذَهَبَتْ|dhahabat زَيْنَبُ|zaynab إِلَى|ila الْمَطْبَخِ.|matbakh هُنَاكَ|hunaka مِفْتَاحٌ|miftah أَزْرَقُ|azraq تَحْتَ|tahta فِنْجَانٍ.|finjan",
+    "bn": "যায়নাব রান্নাঘরে গেল। সেখানে একটা কাপের নিচে একটা নীল চাবি।",
+    "en": "Zaynab went to the kitchen. There, under a cup, is a blue key."
+   },
+   {
+    "ar": "قَالَتْ|qalat زَيْنَبُ:|zaynab «يَا|ya أَبِي،|ab+i أَهَذَا|a+hadha مِفْتَاحُكَ؟»|miftah+ka قَالَ|qala عُثْمَانُ:|uthman «لَا،|la هَذَا|hadha مِفْتَاحٌ|miftah أَزْرَقُ،|azraq وَمِفْتَاحِي|wa+miftah+i أَسْوَدُ.»|aswad",
+    "bn": "যায়নাব বলল: «আব্বু, এটা কি তোমার চাবি?» উসমান বলল: «না, এটা তো নীল চাবি, আর আমার চাবিটা কালো।»",
+    "en": "Zaynab said: “Dad, is this your key?” Uthman said: “No, this is a blue key, and my key is black.”"
+   },
+   {
+    "ar": "قَالَ|qala أَنْوَرُ:|anwar «يَا|ya أَبِي،|ab+i مَا|ma هَذَا|hadha الَّذِي|alladhi فِي|fi جَيْبِكَ؟»|jayb+ka",
+    "bn": "আনওয়ার বলল: «আব্বু, তোমার পকেটে ওটা কী?»",
+    "en": "Anwar said: “Dad, what is this in your pocket?”"
+   },
+   {
+    "ar": "فِي|fi جَيْبِهِ|jayb+hu مِفْتَاحٌ|miftah أَسْوَدُ:|aswad مِفْتَاحُ|miftah السَّيَّارَةِ!|sayyara",
+    "bn": "তার পকেটে একটা কালো চাবি: গাড়ির চাবি!",
+    "en": "In his pocket is a black key: the car key!"
+   },
+   {
+    "ar": "قَالَ|qala عُثْمَانُ:|uthman «الْحَمْدُ|hamd لِلَّهِ!»|li+allah وَخَرَجَ|wa+kharaja الرَّجُلَانِ|rajul إِلَى|ila السَّيَّارَةِ.|sayyara",
+    "bn": "উসমান বলল: «আলহামদুলিল্লাহ!» তারপর দুজন গাড়ির দিকে বেরিয়ে গেল।",
+    "en": "Uthman said: “Praise be to Allah!” And the two men went out to the car."
+   },
+   {
+    "ar": "قَالَ|qala أَنْوَرُ:|anwar «وَالْفِنْجَانُ|wa+finjan الْأَحْمَرُ|ahmar لِي|li+i الْآنَ!»|alana",
+    "bn": "আনওয়ার বলল: «আর লাল কাপটা এখন আমার!»",
+    "en": "Anwar said: “And now the red cup is mine!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ سُفْيَانُ؟",
+   "bn": "সুফইয়ান কোথাকার?",
+   "en": "Where is Sufyan from?",
+   "o": [
+    "مِنَ الْعِرَاقِ",
+    "مِنَ الْهِنْدِ",
+    "مِنَ الصِّينِ",
+    "مِنَ الْيَابَانِ"
+   ]
+  },
+  {
+   "q": "مَا لَوْنُ الْمِفْتَاحِ الَّذِي فِي الْمَطْبَخِ؟",
+   "bn": "রান্নাঘরের চাবিটার রং কী?",
+   "en": "What colour is the key in the kitchen?",
+   "o": [
+    "أَزْرَقُ",
+    "أَسْوَدُ",
+    "أَبْيَضُ",
+    "أَصْفَرُ"
+   ]
+  },
+  {
+   "q": "أَيْنَ مِفْتَاحُ السَّيَّارَةِ يَا عُثْمَانُ؟",
+   "bn": "উসমান, গাড়ির চাবিটা কোথায়?",
+   "en": "Uthman, where is the car key?",
+   "o": [
+    "فِي جَيْبِي",
+    "فِي حَقِيبَتِي",
+    "فِي الْمَطْبَخِ",
+    "تَحْتَ الْفِنْجَانِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "ahmar",
+   "a": "هَذَا قَلَمٌ",
+   "b": ".",
+   "o": [
+    "أَحْمَرُ",
+    "أَحْمَرٌ",
+    "قَالَ",
+    "مَفَاتِيحُ"
+   ],
+   "bn": "এটা একটা লাল কলম।",
+   "en": "This is a red pen."
+  },
+  {
+   "w": "abyad",
+   "a": "اللَّبَنُ",
+   "b": ".",
+   "o": [
+    "أَبْيَضُ",
+    "أَبْيَضٌ",
+    "دَقِيقَةٌ",
+    "قَالَتْ"
+   ],
+   "bn": "দুধ সাদা।",
+   "en": "Milk is white."
+  },
+  {
+   "w": "aswad",
+   "a": "مِفْتَاحُ السَّيَّارَةِ",
+   "b": ".",
+   "o": [
+    "أَسْوَدُ",
+    "أَسْوَدٌ",
+    "مَدَارِسُ",
+    "قَالَ"
+   ],
+   "bn": "গাড়ির চাবিটা কালো।",
+   "en": "The car key is black."
+  },
+  {
+   "w": "azraq",
+   "a": "قَمِيصِي الْجَدِيدُ",
+   "b": ".",
+   "o": [
+    "أَزْرَقُ",
+    "أَزْرَقٌ",
+    "فَنَاجِينُ",
+    "قَالَتْ"
+   ],
+   "bn": "আমার নতুন জামাটা নীল।",
+   "en": "My new shirt is blue."
+  },
+  {
+   "w": "qala",
+   "a": "",
+   "b": "عُثْمَانُ: «أَنَا جَوْعَانُ.»",
+   "o": [
+    "قَالَ",
+    "قَالَتْ",
+    "مَفَاتِيحُ",
+    "أَبْيَضُ"
+   ],
+   "bn": "উসমান বলল: «আমি ক্ষুধার্ত।»",
+   "en": "Uthman said: “I am hungry.”"
+  },
+  {
+   "w": "qalat",
+   "a": "",
+   "b": "زَيْنَبُ: «هَذَا مِفْتَاحِي.»",
+   "o": [
+    "قَالَتْ",
+    "قَالَ",
+    "دَقِيقَةٌ",
+    "أَزْرَقُ"
+   ],
+   "bn": "যায়নাব বলল: «এটা আমার চাবি।»",
+   "en": "Zaynab said: “This is my key.”"
+  },
+  {
+   "w": "finjan",
+   "a": "فِي الْمَطْبَخِ",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "فَنَاجِينُ",
+    "فِنْجَانٌ",
+    "قَالَتْ",
+    "أَصْفَرُ"
+   ],
+   "bn": "রান্নাঘরে অনেক চায়ের কাপ আছে।",
+   "en": "There are many tea cups in the kitchen."
+  },
+  {
+   "w": "daqiqa",
+   "a": "رَجَعَ أَبِي بَعْدَ",
+   "b": ".",
+   "o": [
+    "دَقِيقَةٍ",
+    "شَبْعَانُ",
+    "أَسْوَدُ",
+    "قَالَ"
+   ],
+   "bn": "আমার বাবা এক মিনিট পরে ফিরে এলেন।",
+   "en": "My father came back after a minute."
+  },
+  {
+   "w": "mafatih",
+   "a": "فِي جَيْبِي",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "مَفَاتِيحُ",
+    "مِفْتَاحٌ",
+    "قَالَ",
+    "أَبْيَضُ"
+   ],
+   "bn": "আমার পকেটে অনেক চাবি আছে।",
+   "en": "There are many keys in my pocket."
+  },
+  {
+   "w": "masajid",
+   "a": "فِي مَدِينَتِنَا",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "مَسَاجِدُ",
+    "مَسْجِدٌ",
+    "قَالَتْ",
+    "أَبْيَضُ"
+   ],
+   "bn": "আমাদের শহরে অনেক মসজিদ আছে।",
+   "en": "There are many mosques in our city."
+  },
+  {
+   "w": "madaris",
+   "a": "تِلْكَ",
+   "b": "كَبِيرَةٌ.",
+   "o": [
+    "مَدَارِسُ",
+    "مَسْجِدٌ",
+    "قَالَ",
+    "أَحْمَرُ"
+   ],
+   "bn": "ওগুলো বড় বড় স্কুল।",
+   "en": "Those are big schools."
+  },
+  {
+   "w": "qalil",
+   "a": "فِي الثَّلَّاجَةِ لَبَنٌ",
+   "b": ".",
+   "o": [
+    "قَلِيلٌ",
+    "مَسَاجِدُ",
+    "مَكَّةُ",
+    "قَالَتْ"
+   ],
+   "bn": "ফ্রিজে অল্প দুধ আছে।",
+   "en": "There is a little milk in the fridge."
+  },
+  {
+   "w": "shaban",
+   "a": "أَنَا",
+   "b": "، الْحَمْدُ لِلَّهِ.",
+   "o": [
+    "شَبْعَانُ",
+    "شَبْعَانٌ",
+    "مَسَاجِدُ",
+    "قَالَ"
+   ],
+   "bn": "আলহামদুলিল্লাহ, আমার পেট ভরা।",
+   "en": "I am full, praise be to Allah."
+  }
+ ]
+}

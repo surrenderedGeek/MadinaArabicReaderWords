@@ -1,0 +1,853 @@
+{
+ "book": 2,
+ "lesson": 1,
+ "title": {
+  "en": "My house",
+  "bn": "আমার বাড়ি"
+ },
+ "focus": {
+  "en": "This revision lesson adds فِيهِ (in it, for a masculine noun) and فِيهَا (in it, for a feminine noun): مَنْ فِي الْغُرْفَةِ؟ فِيهَا أَخِي. It also teaches أُحِبُّ (I love) and تُحِبُّ (you love); the object takes fathah, أُحِبُّ اللَّهَ, except when ـي is attached: أُحِبُّ أَبِي.",
+  "bn": "এই পুনরালোচনার পাঠে নতুন আছে فِيهِ (এতে, পুংলিঙ্গ বিশেষ্যের জন্য) ও فِيهَا (এতে, স্ত্রীলিঙ্গ বিশেষ্যের জন্য): مَنْ فِي الْغُرْفَةِ؟ فِيهَا أَخِي। আরও আছে أُحِبُّ (আমি ভালোবাসি) ও تُحِبُّ (তুমি ভালোবাসো); কর্মের শেষে যবর হয়, أُحِبُّ اللَّهَ, তবে ـي যুক্ত থাকলে হয় না: أُحِبُّ أَبِي।"
+ },
+ "words": {
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে (পুংলিঙ্গ)",
+   "en": "in it (masculine)",
+   "t": "p",
+   "note_en": "فِي + هِ, for a masculine noun: مَنْ فِي الْبَيْتِ؟ فِيهِ أَبِي.",
+   "note_bn": "فِي + هِ, পুংলিঙ্গ বিশেষ্যের জন্য: مَنْ فِي الْبَيْتِ؟ فِيهِ أَبِي।"
+  },
+  "fiha": {
+   "ar": "فِيهَا",
+   "bn": "এতে, এর ভেতরে (স্ত্রীলিঙ্গ)",
+   "en": "in it (feminine)",
+   "t": "p",
+   "note_en": "فِي + هَا, for a feminine noun: مَنْ فِي الْغُرْفَةِ؟ فِيهَا أَخِي.",
+   "note_bn": "فِي + هَا, স্ত্রীলিঙ্গ বিশেষ্যের জন্য: مَنْ فِي الْغُرْفَةِ؟ فِيهَا أَخِي।"
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি, আমার ভালো লাগে",
+   "en": "I love, I like",
+   "t": "v",
+   "verb": "أَحَبَّ",
+   "note_en": "The object takes fathah: أُحِبُّ اللَّهَ. With ـي it does not show: أُحِبُّ أَبِي.",
+   "note_bn": "কর্মের শেষে যবর হয়: أُحِبُّ اللَّهَ। ـي যুক্ত থাকলে তা দেখা যায় না: أُحِبُّ أَبِي।"
+  },
+  "tuhibbu": {
+   "ar": "تُحِبُّ",
+   "bn": "তুমি ভালোবাসো (পুরুষ)",
+   "en": "you love, you like (masculine)",
+   "t": "v",
+   "verb": "أَحَبَّ",
+   "note_en": "Question: أَتُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ؟ Do you love Arabic?",
+   "note_bn": "প্রশ্ন: أَتُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ؟ তুমি কি আরবি ভালোবাসো?"
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "t": "p",
+   "note_en": "Used before a verb: مَاذَا تُحِبُّ؟ What do you like? Also مَاذَا فِي الْحَقِيبَةِ؟",
+   "note_bn": "ক্রিয়ার আগে আসে: مَاذَا تُحِبُّ؟ তুমি কী পছন্দ করো? আবার: مَاذَا فِي الْحَقِيبَةِ؟"
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone, someone",
+   "t": "n",
+   "g": "m",
+   "note_en": "مَا فِيهِ أَحَدٌ: there is no one in it.",
+   "note_bn": "مَا فِيهِ أَحَدٌ: এতে কেউ নেই।"
+  },
+  "nabiyy": {
+   "ar": "نَبِيٌّ",
+   "bn": "নবী",
+   "en": "prophet",
+   "t": "n",
+   "g": "m",
+   "note_en": "النَّبِيُّ: the Prophet (peace and blessings be upon him). أُحِبُّ النَّبِيَّ.",
+   "note_bn": "النَّبِيُّ: নবী (সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম)। أُحِبُّ النَّبِيَّ।"
+  },
+  "suad": {
+   "ar": "سُعَادُ",
+   "bn": "সুআদ",
+   "en": "Su'ad",
+   "t": "m"
+  }
+ },
+ "known": {
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his; him",
+   "b": 1,
+   "l": 10
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "b": 1,
+   "l": 8
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "zamil": {
+   "ar": "زَمِيلٌ",
+   "bn": "সহপাঠী, সহকর্মী",
+   "en": "classmate, colleague",
+   "b": 1,
+   "l": 10
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "b": 1,
+   "l": 5
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "nazif": {
+   "ar": "نَظِيفٌ",
+   "bn": "পরিষ্কার",
+   "en": "clean",
+   "b": 1,
+   "l": 3
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who (for people)",
+   "b": 1,
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কামরা, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসা",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "kursi": {
+   "ar": "كُرْسِيٌّ",
+   "bn": "চেয়ার",
+   "en": "chair",
+   "b": 1,
+   "l": 1
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওটি, ওই (স্ত্রী)",
+   "en": "that (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "taliba": {
+   "ar": "طَالِبَةٌ",
+   "bn": "ছাত্রী",
+   "en": "student (female)",
+   "b": 1,
+   "l": 6
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "b": 1,
+   "l": 9
+  },
+  "matbakh": {
+   "ar": "مَطْبَخٌ",
+   "bn": "রান্নাঘর",
+   "en": "kitchen",
+   "b": 1,
+   "l": 4
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "hadiqa": {
+   "ar": "حَدِيقَةٌ",
+   "bn": "বাগান",
+   "en": "garden",
+   "b": 1,
+   "l": 7
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "টেবিল, লেখার ডেস্ক",
+   "en": "desk, writing table",
+   "b": 1,
+   "l": 1
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "nafidha": {
+   "ar": "نَافِذَةٌ",
+   "bn": "জানালা",
+   "en": "window",
+   "b": 1,
+   "l": 6
+  },
+  "maftuh": {
+   "ar": "مَفْتُوحٌ",
+   "bn": "খোলা",
+   "en": "open",
+   "b": 1,
+   "l": 3
+  },
+  "quran": {
+   "ar": "الْقُرْآنُ",
+   "bn": "কুরআন",
+   "en": "the Qur'an",
+   "b": 1,
+   "l": 3
+  },
+  "kitab": {
+   "ar": "كِتَابٌ",
+   "bn": "বই",
+   "en": "book",
+   "b": 1,
+   "l": 1
+  },
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "b": 1,
+   "l": 9
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি ভাষা",
+   "en": "Arabic (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "salla": {
+   "ar": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "bn": "সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম",
+   "en": "peace and blessings be upon him",
+   "b": 1,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "samak": {
+   "ar": "سَمَكٌ",
+   "bn": "মাছ",
+   "en": "fish",
+   "b": 1,
+   "l": 3
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "ladhidh": {
+   "ar": "لَذِيذٌ",
+   "bn": "সুস্বাদু",
+   "en": "delicious",
+   "b": 1,
+   "l": 3
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "ghada": {
+   "ar": "غَدَاءٌ",
+   "bn": "দুপুরের খাবার",
+   "en": "lunch",
+   "b": 1,
+   "l": 3
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "qitt": {
+   "ar": "قِطٌّ",
+   "bn": "বিড়াল",
+   "en": "cat",
+   "b": 1,
+   "l": 1
+  },
+  "fam": {
+   "ar": "فَمٌ",
+   "bn": "মুখ",
+   "en": "mouth",
+   "b": 1,
+   "l": 3
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "qamar": {
+   "ar": "قَمَرٌ",
+   "bn": "চাঁদ",
+   "en": "moon",
+   "b": 1,
+   "l": 3
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "مَنْ فِي الْمَطْبَخِ؟",
+   "bn": "রান্নাঘরে কে?",
+   "en": "Who is in the kitchen?"
+  },
+  "lines": [
+   {
+    "ar": "حَامِدٌ|hamid طَالِبٌ|talib فِي|fi الْجَامِعَةِ.|jamia بَيْتُهُ|bayt+hu خَلْفَ|khalfa الْمَسْجِدِ.|masjid",
+    "bn": "হামিদ বিশ্ববিদ্যালয়ের ছাত্র। তার বাড়ি মসজিদের পেছনে।",
+    "en": "Hamid is a student at the university. His house is behind the mosque."
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba زَمِيلُهُ|zamil+hu بِلَالٌ|bilal إِلَى|ila بَيْتِ|bayt حَامِدٍ.|hamid",
+    "bn": "তার সহপাঠী বিলাল হামিদের বাড়িতে গেল।",
+    "en": "His classmate Bilal went to Hamid's house."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «هَذَا|hadha بَيْتِي|bayt+i يَا|ya بِلَالُ.|bilal هُوَ|huwa صَغِيرٌ|saghir وَنَظِيفٌ.»|wa+nazif",
+    "bn": "হামিদ: «বিলাল, এটা আমার বাড়ি। এটা ছোট আর পরিষ্কার।»",
+    "en": "Hamid: “This is my house, Bilal. It is small and clean.”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «مَنْ|man فِي|fi هَذِهِ|hadhihi الْغُرْفَةِ؟»|ghurfa حَامِدٌ:|hamid «فِيهَا|fiha أَبِي،|ab+i وَهُوَ|wa+huwa جَالِسٌ|jalis عَلَى|ala الْكُرْسِيِّ.»|kursi",
+    "bn": "বিলাল: «এই কামরায় কে আছে?» হামিদ: «এতে আমার বাবা আছেন, তিনি চেয়ারে বসে আছেন।»",
+    "en": "Bilal: “Who is in this room?” Hamid: “My father is in it, and he is sitting on the chair.”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «وَمَنْ|wa+man فِي|fi تِلْكَ|tilka الْغُرْفَةِ|ghurfa الصَّغِيرَةِ؟»|saghir حَامِدٌ:|hamid «فِيهَا|fiha أُخْتِي|ukht+i سُعَادُ.|suad هِيَ|hiya طَالِبَةٌ|taliba مُجْتَهِدَةٌ.»|mujtahid",
+    "bn": "বিলাল: «আর ওই ছোট কামরায় কে?» হামিদ: «এতে আমার বোন সুআদ। সে পরিশ্রমী ছাত্রী।»",
+    "en": "Bilal: “And who is in that small room?” Hamid: “My sister Su'ad is in it. She is a hardworking student.”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «وَمَنْ|wa+man فِي|fi الْمَطْبَخِ؟»|matbakh حَامِدٌ:|hamid «مَا|ma_neg فِيهِ|fihi أَحَدٌ.|ahad أُمِّي|umm+i فِي|fi الْحَدِيقَةِ.»|hadiqa",
+    "bn": "বিলাল: «আর রান্নাঘরে কে?» হামিদ: «ওখানে কেউ নেই। আমার মা বাগানে।»",
+    "en": "Bilal: “And who is in the kitchen?” Hamid: “There is no one in it. My mother is in the garden.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba حَامِدٌ|hamid مَعَ|maa زَمِيلِهِ|zamil+hu إِلَى|ila غُرْفَتِهِ.|ghurfa+hu فِيهَا|fiha مَكْتَبٌ|maktab كَبِيرٌ|kabir وَنَافِذَةٌ|wa+nafidha مَفْتُوحَةٌ.|maftuh",
+    "bn": "হামিদ তার সহপাঠীকে নিয়ে নিজের কামরায় গেল। তাতে একটা বড় টেবিল আর একটা খোলা জানালা আছে।",
+    "en": "Hamid went with his classmate to his room. In it there is a big desk and an open window."
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «مَاذَا|madha عَلَى|ala الْمَكْتَبِ؟»|maktab حَامِدٌ:|hamid «عَلَى|ala الْمَكْتَبِ|maktab الْقُرْآنُ،|quran وَكِتَابُ|wa+kitab اللُّغَةِ|lugha الْعَرَبِيَّةِ.»|arabiyya",
+    "bn": "বিলাল: «টেবিলের ওপর কী?» হামিদ: «টেবিলের ওপর কুরআন আর আরবি ভাষার বই।»",
+    "en": "Bilal: “What is on the desk?” Hamid: “On the desk are the Qur'an and the Arabic language book.”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «مَاذَا|madha تُحِبُّ|tuhibbu يَا|ya حَامِدُ؟»|hamid حَامِدٌ:|hamid «أُحِبُّ|uhibbu الْقُرْآنَ،|quran وَأُحِبُّ|wa+uhibbu اللُّغَةَ|lugha الْعَرَبِيَّةَ.»|arabiyya",
+    "bn": "বিলাল: «হামিদ, তুমি কী ভালোবাসো?» হামিদ: «আমি কুরআন ভালোবাসি, আর আরবি ভাষা ভালোবাসি।»",
+    "en": "Bilal: “What do you love, Hamid?” Hamid: “I love the Qur'an, and I love the Arabic language.”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «وَمَنْ|wa+man تُحِبُّ؟»|tuhibbu حَامِدٌ:|hamid «أُحِبُّ|uhibbu اللَّهَ،|allah وَأُحِبُّ|wa+uhibbu النَّبِيَّ|nabiyy صَلَّى|salla اللَّهُ|salla عَلَيْهِ|salla وَسَلَّمَ.»|salla",
+    "bn": "বিলাল: «আর তুমি কাকে ভালোবাসো?» হামিদ: «আমি আল্লাহকে ভালোবাসি, আর নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে ভালোবাসি।»",
+    "en": "Bilal: “And whom do you love?” Hamid: “I love Allah, and I love the Prophet, peace and blessings be upon him.”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «وَأَنَا|wa+ana أُحِبُّ|uhibbu السَّمَكَ!|samak أَفِي|a+fi بَيْتِكَ|bayt+ka سَمَكٌ؟»|samak",
+    "bn": "বিলাল: «আর আমি মাছ ভালোবাসি! তোমার বাড়িতে কি মাছ আছে?»",
+    "en": "Bilal: “And I love fish! Is there fish in your house?”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «نَعَمْ،|naam فِي|fi الْمَطْبَخِ|matbakh سَمَكٌ|samak لَذِيذٌ|ladhidh لِلْغَدَاءِ.»|li+ghada",
+    "bn": "হামিদ: «হ্যাঁ, রান্নাঘরে দুপুরের খাবারের জন্য মজার মাছ আছে।»",
+    "en": "Hamid: “Yes, in the kitchen there is delicious fish for lunch.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba حَامِدٌ|hamid وَبِلَالٌ|wa+bilal إِلَى|ila الْمَطْبَخِ.|matbakh بَابُ|bab الْمَطْبَخِ|matbakh مَفْتُوحٌ.|maftuh",
+    "bn": "হামিদ আর বিলাল রান্নাঘরে গেল। রান্নাঘরের দরজা খোলা।",
+    "en": "Hamid and Bilal went to the kitchen. The kitchen door is open."
+   },
+   {
+    "ar": "فِي|fi الْمَطْبَخِ|matbakh قِطٌّ|qitt صَغِيرٌ،|saghir وَفِي|wa+fi فَمِهِ|fam+hu سَمَكٌ!|samak",
+    "bn": "রান্নাঘরে একটা ছোট বিড়াল, আর তার মুখে মাছ!",
+    "en": "In the kitchen there is a small cat, and there is fish in its mouth!"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «مَا|ma_neg فِيهِ|fihi أَحَدٌ؟|ahad وَمَنْ|wa+man هَذَا|hadha يَا|ya حَامِدُ؟»|hamid",
+    "bn": "বিলাল: «ওখানে কেউ নেই? তাহলে এ কে, হামিদ?»",
+    "en": "Bilal: “No one in it? So who is this, Hamid?”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «هَذَا|hadha قِطُّ|qitt أُخْتِي|ukht+i سُعَادَ،|suad وَاسْمُهُ|wa+ism+hu قَمَرٌ.»|qamar",
+    "bn": "হামিদ: «এটা আমার বোন সুআদের বিড়াল, ওর নাম কামার।»",
+    "en": "Hamid: “This is my sister Su'ad's cat, and its name is Qamar (Moon).”"
+   },
+   {
+    "ar": "بِلَالٌ:|bilal «أَتُحِبُّ|a+tuhibbu الْقِطَّ|qitt يَا|ya حَامِدُ؟»|hamid حَامِدٌ:|hamid «نَعَمْ،|naam أُحِبُّ|uhibbu الْقِطَّ،|qitt وَأُحِبُّ|wa+uhibbu السَّمَكَ|samak أَيْضًا!»|aydan",
+    "bn": "বিলাল: «হামিদ, তুমি কি বিড়ালটাকে ভালোবাসো?» হামিদ: «হ্যাঁ, বিড়ালটাকে ভালোবাসি, আর মাছও ভালোবাসি!»",
+    "en": "Bilal: “Do you love the cat, Hamid?” Hamid: “Yes, I love the cat, and I love fish too!”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «الْآنَ|alana مَا|ma_neg عِنْدِي|inda+i غَدَاءٌ!»|ghada بِلَالٌ:|bilal «فِي|fi السُّوقِ|suq سَمَكٌ|samak لَذِيذٌ.»|ladhidh",
+    "bn": "হামিদ: «এখন আমার দুপুরের খাবার নেই!» বিলাল: «বাজারে মজার মাছ আছে।»",
+    "en": "Hamid: “Now I have no lunch!” Bilal: “There is delicious fish in the market.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja حَامِدٌ|hamid مَعَ|maa زَمِيلِهِ|zamil+hu إِلَى|ila السُّوقِ.|suq",
+    "bn": "হামিদ তার সহপাঠীর সাথে বাজারের দিকে বের হলো।",
+    "en": "Hamid went out with his classmate to the market."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ فِي الْغُرْفَةِ الصَّغِيرَةِ؟",
+   "bn": "ছোট কামরায় কে আছে?",
+   "en": "Who is in the small room?",
+   "o": [
+    "سُعَادُ",
+    "بِلَالٌ",
+    "أَبُو حَامِدٍ",
+    "أُمُّ حَامِدٍ"
+   ]
+  },
+  {
+   "q": "أَيْنَ أُمُّ حَامِدٍ؟",
+   "bn": "হামিদের মা কোথায়?",
+   "en": "Where is Hamid's mother?",
+   "o": [
+    "فِي الْحَدِيقَةِ",
+    "فِي الْمَطْبَخِ",
+    "فِي السُّوقِ",
+    "فِي الْمَسْجِدِ"
+   ]
+  },
+  {
+   "q": "مَاذَا فِي فَمِ الْقِطِّ؟",
+   "bn": "বিড়ালের মুখে কী?",
+   "en": "What is in the cat's mouth?",
+   "o": [
+    "سَمَكٌ",
+    "خُبْزٌ",
+    "تُفَّاحٌ",
+    "قَلَمٌ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "fihi",
+   "a": "مَنْ فِي الْمَسْجِدِ؟",
+   "b": "الْإِمَامُ.",
+   "o": [
+    "فِيهِ",
+    "فِيهَا",
+    "مَاذَا",
+    "أُحِبُّ"
+   ],
+   "bn": "মসজিদে কে আছে? সেখানে ইমাম আছেন।",
+   "en": "Who is in the mosque? The imam is in it."
+  },
+  {
+   "w": "fihi",
+   "a": "مَنْ فِي الْفَصْلِ؟ مَا",
+   "b": "أَحَدٌ.",
+   "o": [
+    "فِيهِ",
+    "فِيهَا",
+    "أُحِبُّ",
+    "تُحِبُّ"
+   ],
+   "bn": "ক্লাসরুমে কে আছে? সেখানে কেউ নেই।",
+   "en": "Who is in the classroom? There is no one in it."
+  },
+  {
+   "w": "fiha",
+   "a": "مَنْ فِي الْغُرْفَةِ؟",
+   "b": "أُخْتِي.",
+   "o": [
+    "فِيهَا",
+    "فِيهِ",
+    "تُحِبُّ",
+    "مَاذَا"
+   ],
+   "bn": "কামরায় কে আছে? সেখানে আমার বোন আছে।",
+   "en": "Who is in the room? My sister is in it."
+  },
+  {
+   "w": "fiha",
+   "a": "مَاذَا فِي الْحَقِيبَةِ؟",
+   "b": "كِتَابِي.",
+   "o": [
+    "فِيهَا",
+    "فِيهِ",
+    "أُحِبُّ",
+    "أَحَدٌ"
+   ],
+   "bn": "ব্যাগে কী আছে? তাতে আমার বই আছে।",
+   "en": "What is in the bag? My book is in it."
+  },
+  {
+   "w": "ahad",
+   "a": "مَنْ فِي الْمَطْبَخِ؟ مَا فِيهِ",
+   "b": "",
+   "o": [
+    "أَحَدٌ",
+    "مَاذَا",
+    "تُحِبُّ",
+    "فِيهَا"
+   ],
+   "bn": "রান্নাঘরে কে আছে? সেখানে কেউ নেই।",
+   "en": "Who is in the kitchen? There is no one in it."
+  },
+  {
+   "w": "ahad",
+   "a": "أَفِي الْمَسْجِدِ",
+   "b": "الْآنَ؟",
+   "o": [
+    "أَحَدٌ",
+    "أُحِبُّ",
+    "مَاذَا",
+    "فِيهِ"
+   ],
+   "bn": "এখন কি মসজিদে কেউ আছে?",
+   "en": "Is there anyone in the mosque now?"
+  },
+  {
+   "w": "uhibbu",
+   "a": "أَنَا",
+   "b": "اللَّهَ.",
+   "o": [
+    "أُحِبُّ",
+    "تُحِبُّ",
+    "فِيهِ",
+    "أَحَدٌ"
+   ],
+   "bn": "আমি আল্লাহকে ভালোবাসি।",
+   "en": "I love Allah."
+  },
+  {
+   "w": "uhibbu",
+   "a": "أَتُحِبُّ الْقِطَّ؟ نَعَمْ،",
+   "b": "الْقِطَّ.",
+   "o": [
+    "أُحِبُّ",
+    "تُحِبُّ",
+    "مَاذَا",
+    "فِيهَا"
+   ],
+   "bn": "তুমি কি বিড়ালটাকে ভালোবাসো? হ্যাঁ, আমি বিড়ালটাকে ভালোবাসি।",
+   "en": "Do you love the cat? Yes, I love the cat."
+  },
+  {
+   "w": "tuhibbu",
+   "a": "مَاذَا",
+   "b": "يَا حَامِدُ؟",
+   "o": [
+    "تُحِبُّ",
+    "النَّبِيُّ",
+    "أَحَدٌ",
+    "مَاذَا"
+   ],
+   "bn": "হামিদ, তুমি কী ভালোবাসো?",
+   "en": "What do you love, Hamid?"
+  },
+  {
+   "w": "tuhibbu",
+   "a": "أَنْتَ",
+   "b": "اللُّغَةَ الْعَرَبِيَّةَ.",
+   "o": [
+    "تُحِبُّ",
+    "أُحِبُّ",
+    "فِيهَا",
+    "مَاذَا"
+   ],
+   "bn": "তুমি আরবি ভাষা ভালোবাসো।",
+   "en": "You love the Arabic language."
+  },
+  {
+   "w": "madha",
+   "a": "",
+   "b": "فِي الْحَقِيبَةِ؟ فِيهَا قَلَمٌ.",
+   "o": [
+    "مَاذَا",
+    "أَحَدٌ",
+    "أُحِبُّ",
+    "فِيهِ"
+   ],
+   "bn": "ব্যাগে কী আছে? তাতে একটা কলম আছে।",
+   "en": "What is in the bag? There is a pen in it."
+  },
+  {
+   "w": "madha",
+   "a": "",
+   "b": "تُحِبُّ؟ أُحِبُّ السَّمَكَ.",
+   "o": [
+    "مَاذَا",
+    "أَحَدٌ",
+    "فِيهَا",
+    "أُحِبُّ"
+   ],
+   "bn": "তুমি কী পছন্দ করো? আমি মাছ পছন্দ করি।",
+   "en": "What do you like? I like fish."
+  },
+  {
+   "w": "nabiyy",
+   "a": "أُحِبُّ",
+   "b": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.",
+   "o": [
+    "النَّبِيَّ",
+    "النَّبِيُّ",
+    "فِيهِ",
+    "مَاذَا"
+   ],
+   "bn": "আমি নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে ভালোবাসি।",
+   "en": "I love the Prophet, peace and blessings be upon him."
+  },
+  {
+   "w": "nabiyy",
+   "a": "مُحَمَّدٌ",
+   "b": "اللَّهِ.",
+   "o": [
+    "نَبِيُّ",
+    "أُحِبُّ",
+    "فِيهِ",
+    "أَحَدٌ"
+   ],
+   "bn": "মুহাম্মাদ আল্লাহর নবী।",
+   "en": "Muhammad is the Prophet of Allah."
+  }
+ ]
+}

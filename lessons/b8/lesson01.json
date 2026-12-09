@@ -1,0 +1,1318 @@
+{
+ "book": 8,
+ "lesson": 1,
+ "title": {
+  "en": "Time and place adverbs, and لَوْ",
+  "bn": "সময় ও স্থানের যারফ এবং لَوْ"
+ },
+ "focus": {
+  "en": "This lesson teaches the zarf (ظَرْفٌ), also called الْمَفْعُولُ فِيهِ: a manṣūb noun that tells the time or place of an action, as in وَصَلْتُ يَوْمَ الثُّلَاثَاءِ. Some zurūf are indeclinable (مَبْنِيٌّ), like أَيْنَ and أَمْسِ, and a word such as كُلّ, a number or an adjective can stand in for a zarf: جَلَسْتُ طَوِيلًا. It also teaches لَوْ, for a condition that was not fulfilled in the past: لَوِ اجْتَهَدْتَ لَنَجَحْتَ.",
+  "bn": "এই পাঠে যারফ (ظَرْفٌ) বা الْمَفْعُولُ فِيهِ শেখানো হয়েছে: মানসূব শব্দ, যা কাজের সময় বা স্থান বোঝায়, যেমন وَصَلْتُ يَوْمَ الثُّلَاثَاءِ। কিছু যারফ মাবনী (অপরিবর্তনীয়), যেমন أَيْنَ ও أَمْسِ; আর كُلّ-এর মতো শব্দ, সংখ্যা বা বিশেষণও যারফের জায়গায় বসতে পারে: جَلَسْتُ طَوِيلًا। এছাড়া শেখানো হয়েছে لَوْ, যা অতীতে পূর্ণ না হওয়া শর্ত বোঝায়: لَوِ اجْتَهَدْتَ لَنَجَحْتَ।"
+ },
+ "words": {
+  "rahhaba": {
+   "ar": "رَحَّبَ",
+   "bn": "স্বাগত জানানো",
+   "en": "to welcome",
+   "t": "v",
+   "pres": "يُرَحِّبُ",
+   "mas": "تَرْحِيبٌ",
+   "note_en": "Used with بِ: أُرَحِّبُ بِكُمْ, I welcome you.",
+   "note_bn": "بِ-এর সাথে ব্যবহার হয়: أُرَحِّبُ بِكُمْ, আমি তোমাদের স্বাগত জানাই।"
+  },
+  "istaqbala": {
+   "ar": "اسْتَقْبَلَ",
+   "bn": "অভ্যর্থনা জানানো, এগিয়ে গিয়ে রিসিভ করা",
+   "en": "to receive, to meet (someone arriving)",
+   "t": "v",
+   "pres": "يَسْتَقْبِلُ",
+   "mas": "اسْتِقْبَالٌ"
+  },
+  "makatha": {
+   "ar": "مَكَثَ",
+   "bn": "থাকা, অবস্থান করা",
+   "en": "to stay, to remain",
+   "t": "v",
+   "pres": "يَمْكُثُ",
+   "mas": "مَكْثٌ"
+  },
+  "labitha": {
+   "ar": "لَبِثَ",
+   "bn": "থাকা, অবস্থান করা (কিছু সময়)",
+   "en": "to stay, to remain (for a time)",
+   "t": "v",
+   "pres": "يَلْبَثُ",
+   "mas": "لُبْثٌ",
+   "note_en": "Often asked with كَمْ: كَمْ لَبِثْتَ؟ How long did you stay?",
+   "note_bn": "প্রায়ই كَمْ দিয়ে প্রশ্ন হয়: كَمْ لَبِثْتَ؟ কতদিন ছিলে?"
+  },
+  "ijtahada": {
+   "ar": "اجْتَهَدَ",
+   "bn": "কঠোর পরিশ্রম করা, চেষ্টা করা",
+   "en": "to work hard, to strive",
+   "t": "v",
+   "pres": "يَجْتَهِدُ",
+   "mas": "اجْتِهَادٌ"
+  },
+  "intazara": {
+   "ar": "انْتَظَرَ",
+   "bn": "অপেক্ষা করা",
+   "en": "to wait for",
+   "t": "v",
+   "pres": "يَنْتَظِرُ",
+   "mas": "انْتِظَارٌ"
+  },
+  "saada": {
+   "ar": "سَاعَدَ",
+   "bn": "সাহায্য করা",
+   "en": "to help",
+   "t": "v",
+   "pres": "يُسَاعِدُ",
+   "mas": "مُسَاعَدَةٌ"
+  },
+  "fata": {
+   "ar": "فَاتَ",
+   "bn": "ছুটে যাওয়া, হাতছাড়া হওয়া",
+   "en": "to be missed by, to slip away from",
+   "t": "v",
+   "pres": "يَفُوتُ",
+   "mas": "فَوْتٌ",
+   "note_en": "The thing missed is the subject: فَاتَتْنِي الطَّائِرَةُ, I missed the plane (literally: the plane slipped away from me).",
+   "note_bn": "যা ছুটে যায় সেটাই কর্তা: فَاتَتْنِي الطَّائِرَةُ, আমার বিমানটা ছুটে গেল (অর্থাৎ আমি বিমানটা মিস করলাম)।"
+  },
+  "darra": {
+   "ar": "ضَرَّ",
+   "bn": "ক্ষতি করা",
+   "en": "to harm",
+   "t": "v",
+   "pres": "يَضُرُّ",
+   "mas": "ضَرٌّ",
+   "note_en": "Its opposite is نَفَعَ (to benefit).",
+   "note_bn": "এর বিপরীত نَفَعَ (উপকার করা)।"
+  },
+  "ada": {
+   "ar": "أَدَاءٌ",
+   "bn": "আদায় করা, সম্পাদন",
+   "en": "performing, carrying out",
+   "t": "n",
+   "g": "m",
+   "note_en": "لِأَدَاءِ الْعُمْرَةِ = in order to perform the Umrah.",
+   "note_bn": "لِأَدَاءِ الْعُمْرَةِ = উমরা আদায় করার জন্য।"
+  },
+  "qayd": {
+   "ar": "قَيْدٌ",
+   "bn": "রেজিস্টার, নথিভুক্তি (তালিকা)",
+   "en": "register, enrolment record",
+   "t": "n",
+   "g": "m",
+   "note_en": "In the lesson text: طُوِيَ قَيْدُهُ, his name was struck off the register.",
+   "note_bn": "পাঠে: طُوِيَ قَيْدُهُ, তার নাম তালিকা থেকে কাটা হয়েছে।"
+  },
+  "mani": {
+   "ar": "مَانِعٌ",
+   "bn": "বাধা, আপত্তি",
+   "en": "obstacle, objection",
+   "t": "n",
+   "g": "m"
+  },
+  "mil": {
+   "ar": "مِيلٌ",
+   "bn": "মাইল",
+   "en": "mile",
+   "t": "n",
+   "g": "m"
+  },
+  "manzar": {
+   "ar": "مَنْظَرٌ",
+   "bn": "দৃশ্য",
+   "en": "sight, scene",
+   "t": "n",
+   "g": "m"
+  },
+  "imtina": {
+   "ar": "امْتِنَاعٌ",
+   "bn": "না ঘটা, বিরত থাকা",
+   "en": "failure to happen, refraining",
+   "t": "n",
+   "g": "m",
+   "note_en": "حَرْفُ امْتِنَاعٍ لِامْتِنَاعٍ is the grammar name of لَوْ: one thing fails to happen because of another.",
+   "note_bn": "حَرْفُ امْتِنَاعٍ لِامْتِنَاعٍ হলো لَوْ-এর ব্যাকরণগত নাম: একটি জিনিস না ঘটার কারণে আরেকটি না ঘটা।"
+  },
+  "tilawa": {
+   "ar": "تِلَاوَةٌ",
+   "bn": "তিলাওয়াত (সুন্দরভাবে পড়া)",
+   "en": "recitation",
+   "t": "n",
+   "g": "f"
+  },
+  "daraja": {
+   "ar": "دَرَجَةٌ",
+   "bn": "নম্বর, গ্রেড, স্তর",
+   "en": "grade, mark, degree",
+   "t": "n",
+   "g": "f",
+   "pl": "دَرَجَاتٌ"
+  },
+  "zarf_adv": {
+   "ar": "ظَرْفٌ",
+   "bn": "যারফ (সময় বা স্থানের ক্রিয়াবিশেষণ)",
+   "en": "adverb of time or place (zarf)",
+   "t": "n",
+   "g": "m",
+   "pl": "ظُرُوفٌ",
+   "note_en": "A new meaning: the app already has ظَرْفٌ as an envelope. In grammar, ظُرُوفٌ are the adverbs of time and place.",
+   "note_bn": "নতুন অর্থ: অ্যাপে ظَرْفٌ আগে খাম অর্থে এসেছে। ব্যাকরণে ظُرُوفٌ হলো সময় ও স্থানের ক্রিয়াবিশেষণ।"
+  },
+  "musafir": {
+   "ar": "مُسَافِرٌ",
+   "bn": "সফররত, মুসাফির",
+   "en": "travelling, a traveller",
+   "t": "a",
+   "note_en": "Active participle of سَافَرَ: الْمُدَرِّسُ مُسَافِرٌ.",
+   "note_bn": "سَافَرَ-এর ইসমে ফায়েল: الْمُدَرِّسُ مُسَافِرٌ (শিক্ষক সফরে আছেন)।"
+  },
+  "fasid": {
+   "ar": "فَاسِدٌ",
+   "bn": "পচা, নষ্ট",
+   "en": "rotten, spoiled",
+   "t": "a"
+  },
+  "mumtaz": {
+   "ar": "مُمْتَازٌ",
+   "bn": "চমৎকার, অসাধারণ",
+   "en": "excellent",
+   "t": "a",
+   "note_en": "Feminine: مُمْتَازَةٌ.",
+   "note_bn": "স্ত্রীলিঙ্গ: مُمْتَازَةٌ।"
+  },
+  "khali": {
+   "ar": "خَالٍ",
+   "bn": "খালি, ফাঁকা",
+   "en": "empty, vacant",
+   "t": "a",
+   "note_en": "The final ي is dropped when it has tanwin (like غَالٍ). Feminine: خَالِيَةٌ. Not the same as خَالٌ, maternal uncle.",
+   "note_bn": "তানবীন থাকলে শেষের ي পড়ে যায় (غَالٍ-এর মতো)। স্ত্রীলিঙ্গ: خَالِيَةٌ। خَالٌ (মামা) থেকে আলাদা শব্দ।"
+  },
+  "shidad": {
+   "ar": "شِدَادٌ",
+   "bn": "শক্ত, শক্তিশালী (বহুবচন)",
+   "en": "strong (plural)",
+   "t": "a",
+   "sg": "شَدِيدٌ",
+   "note_en": "Broken plural of شَدِيدٌ: رِجَالٌ شِدَادٌ, strong men.",
+   "note_bn": "شَدِيدٌ-এর ভাঙা বহুবচন: رِجَالٌ شِدَادٌ, শক্তসমর্থ পুরুষেরা।"
+  },
+  "law": {
+   "ar": "لَوْ",
+   "bn": "যদি (যা ঘটেনি তার শর্ত)",
+   "en": "if (unfulfilled condition: “had …, would have …”)",
+   "t": "p",
+   "note_en": "Followed by a past verb, then the answer with لَ: لَوِ اجْتَهَدْتَ لَنَجَحْتَ. A negative answer usually has مَا and no لَ.",
+   "note_bn": "এর পরে অতীতকালের ক্রিয়া আসে, জবাবে لَ বসে: لَوِ اجْتَهَدْتَ لَنَجَحْتَ। না-বোধক জবাবে সাধারণত مَا থাকে, لَ থাকে না।"
+  },
+  "thamma": {
+   "ar": "ثَمَّ",
+   "bn": "সেখানে",
+   "en": "there",
+   "t": "p",
+   "note_en": "Place adverb, indeclinable (fatḥah). Not the same as ثُمَّ, then.",
+   "note_bn": "স্থানবাচক যারফ, মাবনী (ফাতহা)। ثُمَّ (তারপর) থেকে আলাদা।"
+  },
+  "thammata": {
+   "ar": "ثَمَّةَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "t": "p",
+   "note_en": "Same meaning as ثَمَّ.",
+   "note_bn": "ثَمَّ-এর মতোই অর্থ।"
+  },
+  "jamal": {
+   "ar": "جَمَالٌ",
+   "bn": "জামাল",
+   "en": "Jamal",
+   "t": "m"
+  },
+  "singhafura": {
+   "ar": "سِنْغَافُورَةُ",
+   "bn": "সিঙ্গাপুর",
+   "en": "Singapore",
+   "t": "c",
+   "note_en": "A diptote: مِنْ سِنْغَافُورَةَ.",
+   "note_bn": "গাইরে মুনসারিফ: مِنْ سِنْغَافُورَةَ।"
+  },
+  "kuala": {
+   "ar": "كُوَالَا لَمْبُورُ",
+   "bn": "কুয়ালালামপুর",
+   "en": "Kuala Lumpur",
+   "t": "c",
+   "note_en": "A diptote: فِي كُوَالَا لَمْبُورَ.",
+   "note_bn": "গাইরে মুনসারিফ: فِي كُوَالَا لَمْبُورَ।"
+  }
+ },
+ "known": {
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ahmad": {
+   "ar": "أَحْمَدُ",
+   "bn": "আহমাদ",
+   "en": "Ahmad",
+   "b": 2,
+   "l": 11
+  },
+  "ajib": {
+   "ar": "عَجِيبٌ",
+   "bn": "অদ্ভুত, বিস্ময়কর",
+   "en": "strange, wonderful",
+   "b": 7,
+   "l": 6
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "am": {
+   "ar": "عَامٌ",
+   "bn": "বছর",
+   "en": "year",
+   "b": 4,
+   "l": 9
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "arbaa": {
+   "ar": "أَرْبَعَةٌ",
+   "bn": "চার",
+   "en": "four",
+   "b": 2,
+   "l": 9
+  },
+  "awwal": {
+   "ar": "الْأَوَّلُ",
+   "bn": "প্রথম",
+   "en": "the first",
+   "b": 3,
+   "l": 1
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "ayyam": {
+   "ar": "أَيَّامٌ",
+   "bn": "দিন (বহুবচন), দিনগুলো",
+   "en": "days",
+   "b": 2,
+   "l": 9
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "baghdad": {
+   "ar": "بَغْدَادُ",
+   "bn": "বাগদাদ",
+   "en": "Baghdad",
+   "b": 2,
+   "l": 12
+  },
+  "baka": {
+   "ar": "بَكَى",
+   "bn": "কাঁদা",
+   "en": "to cry, to weep",
+   "b": 4,
+   "l": 5
+  },
+  "baqiya": {
+   "ar": "بَقِيَ",
+   "bn": "থাকা, বাকি থাকা",
+   "en": "to remain, to stay",
+   "b": 4,
+   "l": 7
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "b": 1,
+   "l": 5
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা, ওই (দূরের জিনিস, পুংলিঙ্গ)",
+   "en": "that (masculine)",
+   "b": 1,
+   "l": 2
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "harf": {
+   "ar": "حَرْفٌ",
+   "bn": "বর্ণ, অক্ষর",
+   "en": "letter (of the alphabet)",
+   "b": 2,
+   "l": 10
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ijlis": {
+   "ar": "اِجْلِسْ",
+   "bn": "বসো (একজন পুরুষকে)",
+   "en": "sit! (to one man)",
+   "b": 4,
+   "l": 4
+  },
+  "ikhtibar": {
+   "ar": "اخْتِبَارٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination, test",
+   "b": 2,
+   "l": 5
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ (আল্লাহ চাইলে)",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8
+  },
+  "jumla": {
+   "ar": "جُمْلَةٌ",
+   "bn": "বাক্য",
+   "en": "sentence",
+   "b": 3,
+   "l": 9
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kalam": {
+   "ar": "كَلَامٌ",
+   "bn": "কথা",
+   "en": "speech, words",
+   "b": 5,
+   "l": 7
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "lada": {
+   "ar": "لَدَى",
+   "bn": "কাছে, নিকট",
+   "en": "with, at (like عِنْدَ)",
+   "b": 6,
+   "l": 2
+  },
+  "lahza": {
+   "ar": "لَحْظَةٌ",
+   "bn": "মুহূর্ত",
+   "en": "moment",
+   "b": 3,
+   "l": 9
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক; মুদারিকে মাজযূম করে)",
+   "en": "did not (with the jussive present)",
+   "b": 5,
+   "l": 1
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ, যেহেতু",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "lima": {
+   "ar": "لِمَ",
+   "bn": "কেন?",
+   "en": "why?",
+   "b": 3,
+   "l": 6
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "maful_fih": {
+   "ar": "الْمَفْعُولُ فِيهِ",
+   "bn": "মাফঊল ফীহি (সময় বা স্থানবাচক যরফ)",
+   "en": "adverb of time or place (al-maf'ul fihi)",
+   "b": 4,
+   "l": 2
+  },
+  "makan": {
+   "ar": "مَكَانٌ",
+   "bn": "জায়গা, স্থান",
+   "en": "place",
+   "b": 5,
+   "l": 9
+  },
+  "makka": {
+   "ar": "مَكَّةُ",
+   "bn": "মক্কা",
+   "en": "Makkah",
+   "b": 2,
+   "l": 12
+  },
+  "maqad": {
+   "ar": "مَقْعَدٌ",
+   "bn": "আসন, সিট",
+   "en": "seat",
+   "b": 4,
+   "l": 5
+  },
+  "marida": {
+   "ar": "مَرِضَ",
+   "bn": "অসুস্থ হওয়া",
+   "en": "to fall sick",
+   "b": 5,
+   "l": 9
+  },
+  "marra": {
+   "ar": "مَرَّ",
+   "bn": "অতিক্রম করা, পাশ দিয়ে যাওয়া",
+   "en": "to pass (by)",
+   "b": 5,
+   "l": 9
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "masha": {
+   "ar": "مَشَى",
+   "bn": "হাঁটা",
+   "en": "to walk",
+   "b": 3,
+   "l": 7
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "mubakkiran": {
+   "ar": "مُبَكِّرًا",
+   "bn": "তাড়াতাড়ি, সকাল সকাল",
+   "en": "early",
+   "b": 3,
+   "l": 10
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "rijal": {
+   "ar": "رِجَالٌ",
+   "bn": "পুরুষেরা, লোকেরা",
+   "en": "men",
+   "b": 2,
+   "l": 3
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "safara": {
+   "ar": "سَافَرَ",
+   "bn": "সফর করা, ভ্রমণ করা",
+   "en": "to travel",
+   "b": 6,
+   "l": 1
+  },
+  "sahih": {
+   "ar": "صَحِيحٌ",
+   "bn": "সঠিক, সত্য",
+   "en": "correct, true",
+   "b": 3,
+   "l": 7
+  },
+  "samaha": {
+   "ar": "سَمَحَ",
+   "bn": "অনুমতি দেওয়া",
+   "en": "to permit",
+   "b": 4,
+   "l": 7
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "b": 2,
+   "l": 4
+  },
+  "sual": {
+   "ar": "سُؤَالٌ",
+   "bn": "প্রশ্ন",
+   "en": "question",
+   "b": 2,
+   "l": 9
+  },
+  "taakhkhara": {
+   "ar": "تَأَخَّرَ",
+   "bn": "দেরি করা",
+   "en": "to be late",
+   "b": 6,
+   "l": 3
+  },
+  "taam": {
+   "ar": "طَعَامٌ",
+   "bn": "খাবার",
+   "en": "food",
+   "b": 4,
+   "l": 9
+  },
+  "taira": {
+   "ar": "طَائِرَةٌ",
+   "bn": "বিমান, উড়োজাহাজ",
+   "en": "airplane",
+   "b": 2,
+   "l": 6
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "umra": {
+   "ar": "عُمْرَةٌ",
+   "bn": "উমরা",
+   "en": "Umrah (the lesser pilgrimage)",
+   "b": 4,
+   "l": 9
+  },
+  "usbu": {
+   "ar": "أُسْبُوعٌ",
+   "bn": "সপ্তাহ",
+   "en": "week",
+   "b": 2,
+   "l": 5
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "utla": {
+   "ar": "عُطْلَةٌ",
+   "bn": "ছুটি",
+   "en": "holiday",
+   "b": 4,
+   "l": 7
+  },
+  "utlat_sayf": {
+   "ar": "عُطْلَةُ الصَّيْفِ",
+   "bn": "গ্রীষ্মের ছুটি",
+   "en": "summer holidays",
+   "b": 4,
+   "l": 8
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "wasala": {
+   "ar": "وَصَلَ",
+   "bn": "পৌঁছানো",
+   "en": "to arrive",
+   "b": 5,
+   "l": 6
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "zaman": {
+   "ar": "زَمَانٌ",
+   "bn": "সময়, কাল",
+   "en": "period of time",
+   "b": 6,
+   "l": 4
+  },
+  "zubayr": {
+   "ar": "الزُّبَيْرُ",
+   "bn": "আয-যুবাইর",
+   "en": "az-Zubayr",
+   "b": 6,
+   "l": 2
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْيَوْمُ الْأَوَّلُ",
+   "bn": "প্রথম দিন",
+   "en": "The First Day"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi الْيَوْمِ|yawm الْأَوَّلِ|awwal مِنَ|min الْعَامِ|am الْجَدِيدِ|jadid جَلَسَ|jalasa الطُّلَّابُ|tullab فِي|fi الْفَصْلِ|fasl وَانْتَظَرُوا|wa+intazara الْأُسْتَاذَ.|ustadh",
+    "bn": "নতুন বছরের প্রথম দিনে ছাত্ররা ক্লাসে বসে শিক্ষকের জন্য অপেক্ষা করল।",
+    "en": "On the first day of the new year the students sat in the classroom and waited for the teacher."
+   },
+   {
+    "ar": "جَاءَ|jaa الْأُسْتَاذُ|ustadh وَقَالَ:|wa+qala «أُرَحِّبُ|rahhaba بِكُمْ.|bi+kum أَيْنَ|ayna سَافَرْتُمْ|safara فِي|fi عُطْلَةِ|utlat_sayf الصَّيْفِ؟»|utlat_sayf",
+    "bn": "শিক্ষক এলেন এবং বললেন: «তোমাদের স্বাগত জানাই। গ্রীষ্মের ছুটিতে তোমরা কোথায় সফর করেছ?»",
+    "en": "The teacher came and said: “I welcome you. Where did you travel in the summer holiday?”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ:|ahmad «ذَهَبْتُ|dhahaba إِلَى|ila مَكَّةَ|makka لِأَدَاءِ|li+ada الْعُمْرَةِ،|umra وَلَبِثْتُ|wa+labitha ثَمَّةَ|thammata أُسْبُوعًا.»|usbu",
+    "bn": "আহমাদ বলল: «আমি উমরা আদায় করতে মক্কায় গিয়েছিলাম এবং সেখানে এক সপ্তাহ ছিলাম।»",
+    "en": "Ahmad said: “I went to Makkah to perform the Umrah, and I stayed there a week.”"
+   },
+   {
+    "ar": "قَالَ|qala الزُّبَيْرُ:|zubayr «وَأَنَا|wa+ana سَافَرْتُ|safara إِلَى|ila بَغْدَادَ،|baghdad وَمَكَثْتُ|wa+makatha هُنَاكَ|hunaka أَرْبَعَةَ|arbaa أَيَّامٍ.»|ayyam",
+    "bn": "যুবাইর বলল: «আর আমি বাগদাদে সফর করেছি এবং সেখানে চার দিন থেকেছি।»",
+    "en": "Az-Zubayr said: “And I travelled to Baghdad and stayed there four days.”"
+   },
+   {
+    "ar": "سَأَلَ|saala الْأُسْتَاذُ|ustadh حَامِدًا:|hamid «أَسَافَرْتَ؟»|a+safara قَالَ|qala حَامِدٌ:|hamid «لَا،|la لَسْتُ|laysa بِمُسَافِرٍ.|bi+musafir بَقِيتُ|baqiya فِي|fi الْبَيْتِ|bayt وَسَاعَدْتُ|wa+saada أُمِّي.»|umm+i",
+    "bn": "শিক্ষক হামিদকে জিজ্ঞেস করলেন: «তুমি কি সফর করেছ?» হামিদ বলল: «না, আমি সফরে ছিলাম না। আমি বাড়িতেই থেকেছি আর মাকে সাহায্য করেছি।»",
+    "en": "The teacher asked Hamid: “Did you travel?” Hamid said: “No, I was not travelling. I stayed at home and helped my mother.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «وَأَنَا|wa+ana مَشَيْتُ|masha كُلَّ|kull يَوْمٍ|yawm مِيلًا|mil إِلَى|ila الْمَسْجِدِ.»|masjid",
+    "bn": "বিলাল বলল: «আর আমি প্রতিদিন মসজিদ পর্যন্ত এক মাইল হেঁটেছি।»",
+    "en": "Bilal said: “And I walked a mile to the mosque every day.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma سَمِعَ|samia الطُّلَّابُ|tullab تِلَاوَةَ|tilawa عَلِيٍّ.|ali",
+    "bn": "তারপর ছাত্ররা আলীর তিলাওয়াত শুনল।",
+    "en": "Then the students listened to Ali’s recitation."
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «أَيْنَ|ayna جَمَالٌ؟|jamal مَقْعَدُهُ|maqad+hu خَالٍ.»|khali",
+    "bn": "শিক্ষক বললেন: «জামাল কোথায়? তার আসনটা খালি।»",
+    "en": "The teacher said: “Where is Jamal? His seat is empty.”"
+   },
+   {
+    "ar": "وَبَعْدَ|wa+bada لَحْظَةٍ|lahza دَخَلَ|dakhala جَمَالٌ|jamal الْفَصْلَ.|fasl",
+    "bn": "একটু পরেই জামাল ক্লাসে ঢুকল।",
+    "en": "A moment later Jamal entered the classroom."
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لَوْ|law جِئْتَ|jaa مُبَكِّرًا|mubakkiran مَا|ma فَاتَتْكَ|fata+ka تِلَاوَةُ|tilawa عَلِيٍّ.»|ali",
+    "bn": "শিক্ষক বললেন: «তুমি আগে এলে আলীর তিলাওয়াত তোমার ছুটে যেত না।»",
+    "en": "The teacher said: “Had you come early, you would not have missed Ali’s recitation.”"
+   },
+   {
+    "ar": "قَالَ|qala جَمَالٌ:|jamal «وَصَلْتُ|wasala الْآنَ|alana مِنْ|min سِنْغَافُورَةَ،|singhafura وَتَأَخَّرَتِ|wa+taakhkhara الطَّائِرَةُ|taira لِأَنَّ|li_anna رَجُلًا|rajul أَكَلَ|akala فِيهَا|fi+ha طَعَامًا|taam فَاسِدًا|fasid فَمَرِضَ.»|fa+marida",
+    "bn": "জামাল বলল: «আমি এইমাত্র সিঙ্গাপুর থেকে পৌঁছেছি। বিমান দেরি করেছে, কারণ এক লোক বিমানে পচা খাবার খেয়ে অসুস্থ হয়ে পড়েছিল।»",
+    "en": "Jamal said: “I have just arrived from Singapore. The plane was late because a man ate rotten food on it and fell ill.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لَوْ|law قُلْتَ|qala لِي|li+i أَمْسِ|amsi لَاسْتَقْبَلْتُكَ|li+istaqbala+ka فِي|fi الْمَطَارِ.»|matar",
+    "bn": "শিক্ষক বললেন: «তুমি গতকাল আমাকে বললে আমি বিমানবন্দরে তোমাকে স্বাগত জানাতাম।»",
+    "en": "The teacher said: “Had you told me yesterday, I would have met you at the airport.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «الطَّعَامُ|taam الْفَاسِدُ|fasid يَضُرُّ|darra النَّاسَ.|nas كَمْ|kam لَبِثْتَ|labitha ثَمَّ؟»|thamma",
+    "bn": "শিক্ষক বললেন: «পচা খাবার মানুষের ক্ষতি করে। সেখানে তুমি কতদিন ছিলে?»",
+    "en": "The teacher said: “Rotten food harms people. How long did you stay there?”"
+   },
+   {
+    "ar": "قَالَ|qala جَمَالٌ:|jamal «لَبِثْتُ|labitha ثَمَّ|thamma شَهْرًا،|shahr وَمَرَرْتُ|wa+marra بِكُوَالَا|bi+kuala لَمْبُورَ،|kuala وَرَأَيْتُ|wa+raa رِجَالًا|rijal شِدَادًا|shidad يَبْكُونَ|baka فِي|fi الْمَطَارِ.»|matar",
+    "bn": "জামাল বলল: «আমি সেখানে এক মাস ছিলাম, কুয়ালালামপুর হয়ে এসেছি, আর বিমানবন্দরে কয়েকজন শক্তসমর্থ পুরুষকে কাঁদতে দেখেছি।»",
+    "en": "Jamal said: “I stayed there a month, I passed through Kuala Lumpur, and I saw strong men crying at the airport.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لِمَ|lima بَكَوْا؟»|baka قَالَ|qala جَمَالٌ:|jamal «لِأَنَّ|li_anna الطَّائِرَةَ|taira فَاتَتْهُمْ.|fata+hum كَانَ|kana ذَلِكَ|dhalika مَنْظَرًا|manzar عَجِيبًا!»|ajib",
+    "bn": "শিক্ষক বললেন: «তারা কাঁদল কেন?» জামাল বলল: «কারণ তাদের বিমানটা ছুটে গিয়েছিল। দৃশ্যটা ছিল অদ্ভুত!»",
+    "en": "The teacher said: “Why did they cry?” Jamal said: “Because they had missed their plane. It was a strange sight!”"
+   },
+   {
+    "ar": "قَالَ|qala جَمَالٌ:|jamal «أَتَسْمَحُ|a+samaha لِي|li+i أَنْ|an_sub أَجْلِسَ؟|jalasa لَدَيَّ|lada+i سُؤَالٌ:|sual أَفِي|a+fi قَيْدِ|qayd الطُّلَّابِ|tullab اسْمِي؟»|ism+i",
+    "bn": "জামাল বলল: «আমি কি বসতে পারি? আমার একটা প্রশ্ন আছে: আমার নাম কি ছাত্রদের রেজিস্টারে আছে?»",
+    "en": "Jamal said: “May I sit down? I have a question: is my name in the students’ register?”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «اجْلِسْ،|ijlis لَيْسَ|laysa عِنْدِي|inda+i مَانِعٌ.|mani نَعَمْ،|naam اسْمُكَ|ism+ka فِي|fi الْقَيْدِ.»|qayd",
+    "bn": "শিক্ষক বললেন: «বসো, আমার কোনো আপত্তি নেই। হ্যাঁ, তোমার নাম রেজিস্টারে আছে।»",
+    "en": "The teacher said: “Sit down, I have no objection. Yes, your name is in the register.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لَوْ|law حَرْفُ|harf امْتِنَاعٍ|imtina لِامْتِنَاعٍ.|li+imtina لَمْ|lam تَجِئْ|jaa مُبَكِّرًا|mubakkiran فَفَاتَتْكَ|fa+fata+ka التِّلَاوَةُ.»|tilawa",
+    "bn": "শিক্ষক বললেন: «“লাও” হলো ‘একটা না ঘটার কারণে আরেকটা না ঘটা’ বোঝানোর অব্যয়। তুমি আগে আসোনি, তাই তিলাওয়াতটা তোমার ছুটে গেছে।»",
+    "en": "The teacher said: “لَوْ is a particle of ‘one thing failing because of another’. You did not come early, so you missed the recitation.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «مَا|ma الْمَفْعُولُ|maful_fih فِيهِ|maful_fih فِي|fi جُمْلَةِ|jumla جَمَالٍ:|jamal وَصَلْتُ|wasala الْآنَ؟»|alana",
+    "bn": "শিক্ষক বললেন: «জামালের বাক্যে মাফ‘ঊল ফীহি কোনটি: ‘আমি এখন পৌঁছেছি’?»",
+    "en": "The teacher said: “What is the mafʿūl fīhi in Jamal’s sentence: ‘I arrived just now’?”"
+   },
+   {
+    "ar": "قَالَ|qala الزُّبَيْرُ:|zubayr «الْآنَ|alana ظَرْفُ|zarf_adv زَمَانٍ.»|zaman قَالَ|qala الْأُسْتَاذُ:|ustadh «صَحِيحٌ.|sahih وَمَا|wa+ma ظَرْفُ|zarf_adv الْمَكَانِ|makan فِي|fi كَلَامِ|kalam أَحْمَدَ؟»|ahmad",
+    "bn": "যুবাইর বলল: «‘এখন’ সময়ের যারফ।» শিক্ষক বললেন: «ঠিক। আর আহমাদের কথায় স্থানের যারফ কোনটি?»",
+    "en": "Az-Zubayr said: “‘Now’ is a zarf of time.” The teacher said: “Correct. And what is the zarf of place in Ahmad’s words?”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «ثَمَّةَ|thammata ظَرْفُ|zarf_adv مَكَانٍ.»|makan قَالَ|qala الْأُسْتَاذُ:|ustadh «غَدًا|ghadan اخْتِبَارٌ|ikhtibar فِي|fi الْمَفْعُولِ|maful_fih فِيهِ.»|maful_fih",
+    "bn": "বিলাল বলল: «‘সেখানে’ স্থানের যারফ।» শিক্ষক বললেন: «কাল মাফ‘ঊল ফীহি-এর ওপর পরীক্ষা।»",
+    "en": "Bilal said: “‘There’ is a zarf of place.” The teacher said: “Tomorrow there is a test on the mafʿūl fīhi.”"
+   },
+   {
+    "ar": "قَالَ|qala جَمَالٌ:|jamal «لَوِ|law اجْتَهَدْتُ|ijtahada فِي|fi الْعُطْلَةِ|utla لَكَانَتْ|li+kana دَرَجَتِي|daraja+i مُمْتَازَةً.»|mumtaz",
+    "bn": "জামাল বলল: «ছুটিতে আমি পরিশ্রম করলে আমার নম্বর চমৎকার হতো।»",
+    "en": "Jamal said: “Had I worked hard in the holiday, my mark would have been excellent.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «اجْتَهِدْ|ijtahada هَذَا|hadha الْمَسَاءَ|masa إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah ضَحِكَ|dahika الطُّلَّابُ.|tullab",
+    "bn": "শিক্ষক বললেন: «আজ সন্ধ্যায় পরিশ্রম করো, ইনশাআল্লাহ।» ছাত্ররা হেসে উঠল।",
+    "en": "The teacher said: “Work hard this evening, God willing.” The students laughed."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ تَأَخَّرَ فِي الْيَوْمِ الْأَوَّلِ؟",
+   "bn": "প্রথম দিনে কে দেরি করল?",
+   "en": "Who was late on the first day?",
+   "o": [
+    "جَمَالٌ",
+    "أَحْمَدُ",
+    "حَامِدٌ",
+    "بِلَالٌ"
+   ]
+  },
+  {
+   "q": "أَيْنَ لَبِثَ أَحْمَدُ أُسْبُوعًا؟",
+   "bn": "আহমাদ এক সপ্তাহ কোথায় ছিল?",
+   "en": "Where did Ahmad stay for a week?",
+   "o": [
+    "فِي مَكَّةَ",
+    "فِي بَغْدَادَ",
+    "فِي سِنْغَافُورَةَ",
+    "فِي الْبَيْتِ"
+   ]
+  },
+  {
+   "q": "لِمَ تَأَخَّرَتِ الطَّائِرَةُ؟",
+   "bn": "বিমান দেরি করল কেন?",
+   "en": "Why was the plane late?",
+   "o": [
+    "لِأَنَّ رَجُلًا أَكَلَ طَعَامًا فَاسِدًا",
+    "لِأَنَّ الْمُدَرِّسَ مَرِيضٌ",
+    "لِأَنَّ جَمَالًا كَانَ فِي مَكَّةَ",
+    "لِأَنَّ الْحَافِلَةَ فَاتَتْهُمْ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "law",
+   "a": "",
+   "b": "ذَهَبْتَ مُبَكِّرًا مَا فَاتَتْكَ الْحَافِلَةُ.",
+   "o": [
+    "لَوْ",
+    "مِنْ",
+    "ثُمَّ",
+    "عَلَى"
+   ],
+   "bn": "তুমি আগে গেলে বাসটা তোমার ছুটে যেত না।",
+   "en": "Had you gone early, you would not have missed the bus."
+  },
+  {
+   "w": "rahhaba",
+   "a": "",
+   "b": "الْمُدَرِّسُ بِالطُّلَّابِ الْجُدُدِ.",
+   "o": [
+    "رَحَّبَ",
+    "رَحَّبُوا",
+    "رَحَّبْنَ",
+    "رَحَّبْتِ"
+   ],
+   "bn": "শিক্ষক নতুন ছাত্রদের স্বাগত জানালেন।",
+   "en": "The teacher welcomed the new students."
+  },
+  {
+   "w": "istaqbala",
+   "a": "",
+   "b": "الْأَبُ ابْنَهُ فِي الْمَطَارِ.",
+   "o": [
+    "اسْتَقْبَلَ",
+    "اسْتَقْبَلُوا",
+    "اسْتَقْبَلْنَ",
+    "اسْتَقْبَلْتُ"
+   ],
+   "bn": "বাবা বিমানবন্দরে তার ছেলেকে স্বাগত জানালেন।",
+   "en": "The father received his son at the airport."
+  },
+  {
+   "w": "makatha",
+   "a": "",
+   "b": "أَحْمَدُ فِي مَكَّةَ أُسْبُوعًا.",
+   "o": [
+    "مَكَثَ",
+    "مَكَثُوا",
+    "مَكَثْنَ",
+    "مَكَثْتُ"
+   ],
+   "bn": "আহমাদ মক্কায় এক সপ্তাহ থাকল।",
+   "en": "Ahmad stayed in Makkah for a week."
+  },
+  {
+   "w": "labitha",
+   "a": "كَمْ",
+   "b": "فِي بَغْدَادَ يَا خَالِدُ؟",
+   "o": [
+    "لَبِثْتَ",
+    "لَبِثْتُ",
+    "لَبِثَتْ",
+    "لَبِثْنَ"
+   ],
+   "bn": "খালিদ, তুমি বাগদাদে কতদিন ছিলে?",
+   "en": "How long did you stay in Baghdad, Khalid?"
+  },
+  {
+   "w": "saada",
+   "a": "أَنْتَ",
+   "b": "أُمَّكَ كَثِيرًا.",
+   "o": [
+    "سَاعَدْتَ",
+    "سَاعَدْتُ",
+    "سَاعَدَتْ",
+    "سَاعَدْنَ"
+   ],
+   "bn": "তুমি তোমার মাকে অনেক সাহায্য করেছ।",
+   "en": "You helped your mother a lot."
+  },
+  {
+   "w": "fata",
+   "a": "التِّلَاوَةُ",
+   "b": "",
+   "o": [
+    "فَاتَتْنِي",
+    "فَاتَنِي",
+    "فَاتُونِي",
+    "فُتُّ"
+   ],
+   "bn": "তিলাওয়াতটা আমার ছুটে গেল।",
+   "en": "I missed the recitation."
+  },
+  {
+   "w": "darra",
+   "a": "الطَّعَامُ الْفَاسِدُ",
+   "b": "النَّاسَ.",
+   "o": [
+    "يَضُرُّ",
+    "تَضُرُّ",
+    "يَضُرُّونَ",
+    "أَضُرُّ"
+   ],
+   "bn": "পচা খাবার মানুষের ক্ষতি করে।",
+   "en": "Rotten food harms people."
+  },
+  {
+   "w": "fasid",
+   "a": "لَا آكُلُ طَعَامًا",
+   "b": ".",
+   "o": [
+    "فَاسِدًا",
+    "فَاسِدٌ",
+    "فَاسِدَةً",
+    "فَاسِدٍ"
+   ],
+   "bn": "আমি পচা খাবার খাই না।",
+   "en": "I do not eat rotten food."
+  },
+  {
+   "w": "mil",
+   "a": "مَشَيْتُ",
+   "b": "إِلَى الْمَسْجِدِ.",
+   "o": [
+    "مِيلًا",
+    "مِيلٌ",
+    "مِيلٍ",
+    "الْمِيلِ"
+   ],
+   "bn": "আমি মসজিদ পর্যন্ত এক মাইল হেঁটেছি।",
+   "en": "I walked a mile to the mosque."
+  },
+  {
+   "w": "khali",
+   "a": "مَقْعَدُ جَمَالٍ",
+   "b": ".",
+   "o": [
+    "خَالٍ",
+    "خَالِيَةٌ",
+    "خَالِيَانِ",
+    "خَالِيَتَانِ"
+   ],
+   "bn": "জামালের আসনটা খালি।",
+   "en": "Jamal’s seat is empty."
+  },
+  {
+   "w": "thamma",
+   "a": "لَبِثْتُ",
+   "b": "أُسْبُوعًا.",
+   "o": [
+    "ثَمَّ",
+    "مِنْ",
+    "عَلَى",
+    "لَوْ"
+   ],
+   "bn": "আমি সেখানে এক সপ্তাহ ছিলাম।",
+   "en": "I stayed there a week."
+  },
+  {
+   "w": "mumtaz",
+   "a": "دَرَجَتُكَ",
+   "b": "يَا بِلَالُ.",
+   "o": [
+    "مُمْتَازَةٌ",
+    "مُمْتَازٌ",
+    "مُمْتَازُونَ",
+    "مُمْتَازَاتٌ"
+   ],
+   "bn": "বিলাল, তোমার নম্বর চমৎকার।",
+   "en": "Your mark is excellent, Bilal."
+  },
+  {
+   "w": "tilawa",
+   "a": "سَمِعْنَا",
+   "b": "الْقَارِئِ.",
+   "o": [
+    "تِلَاوَةَ",
+    "تِلَاوَةٌ",
+    "تِلَاوَةِ",
+    "التِّلَاوَةَ"
+   ],
+   "bn": "আমরা কারীর তিলাওয়াত শুনলাম।",
+   "en": "We heard the reader’s recitation."
+  }
+ ]
+}

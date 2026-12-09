@@ -1,0 +1,1278 @@
+{
+ "book": 3,
+ "lesson": 6,
+ "title": {
+  "en": "Dhahabti, anna and 11–20 (f.)",
+  "bn": "ذَهَبْتِ, أَنَّ ও ১১–২০ (স্ত্রীলিঙ্গ)"
+ },
+ "focus": {
+  "en": "Past verbs for “you” (one woman) end in ـْتِ: ذَهَبْتِ “you went”; unvowelled ذهبت can also be ذَهَبَتْ, ذَهَبْتَ or ذَهَبْتُ. With a feminine counted noun, 11 and 12 agree in both parts (إِحْدَى عَشْرَةَ طَالِبَةً) and 13–19 drop the ة of the first part (ثَلَاثَ عَشْرَةَ طَالِبَةً). After أَظُنُّ “I think” comes أَنَّ, a sister of إِنَّ: أَظُنُّ أَنَّ حَامِدًا مَرِيضٌ.",
+  "bn": "একজন নারীকে “তুমি” বলতে অতীত ক্রিয়ার শেষে ـْتِ হয়: ذَهَبْتِ “তুমি গেলে”; হরকত ছাড়া ذهبت আবার ذَهَبَتْ, ذَهَبْتَ বা ذَهَبْتُ-ও হতে পারে। স্ত্রীলিঙ্গ গণিত বিশেষ্যের সাথে ১১ ও ১২-এর দুই অংশই মিলে যায় (إِحْدَى عَشْرَةَ طَالِبَةً), আর ১৩–১৯-এ প্রথম অংশে ة থাকে না (ثَلَاثَ عَشْرَةَ طَالِبَةً)। أَظُنُّ “আমার মনে হয়”-এর পরে আসে أَنَّ, যা إِنَّ-এর বোন: أَظُنُّ أَنَّ حَامِدًا مَرِيضٌ।"
+ },
+ "words": {
+  "imara": {
+   "ar": "عِمَارَةٌ",
+   "bn": "দালান, বহুতল ভবন",
+   "en": "building, block of flats",
+   "t": "n",
+   "g": "f",
+   "pl": "عَمَائِرُ"
+  },
+  "shaqqa": {
+   "ar": "شَقَّةٌ",
+   "bn": "ফ্ল্যাট",
+   "en": "flat, apartment",
+   "t": "n",
+   "g": "f",
+   "pl": "شُقَقٌ"
+  },
+  "suwar": {
+   "ar": "سُوَرٌ",
+   "bn": "সূরাগুলো",
+   "en": "surahs",
+   "t": "n",
+   "g": "f",
+   "sg": "سُورَةٌ"
+  },
+  "asnan": {
+   "ar": "أَسْنَانٌ",
+   "bn": "দাঁতগুলো",
+   "en": "teeth",
+   "t": "n",
+   "g": "f",
+   "sg": "سِنٌّ"
+  },
+  "ayah": {
+   "ar": "آيَةٌ",
+   "bn": "আয়াত",
+   "en": "verse (of the Qur'an), ayah",
+   "t": "n",
+   "g": "f",
+   "pl": "آيَاتٌ",
+   "note_en": "Feminine, so with 13 to 19 the first part has no ة: ثَلَاثَ عَشْرَةَ آيَةً.",
+   "note_bn": "স্ত্রীলিঙ্গ, তাই ১৩ থেকে ১৯-এ প্রথম অংশে ة থাকে না: ثَلَاثَ عَشْرَةَ آيَةً।"
+  },
+  "bunayya": {
+   "ar": "يَا بُنَيَّ",
+   "bn": "ও আমার ছোট্ট ছেলে! (আদর করে)",
+   "en": "O my little son!",
+   "t": "x",
+   "note_en": "بُنَيٌّ is a little ابْنٌ; with ي (my) it becomes بُنَيَّ.",
+   "note_bn": "بُنَيٌّ মানে ছোট্ট ছেলে (ابْنٌ থেকে); ي (আমার) যোগে হয় بُنَيَّ।"
+  },
+  "kawa": {
+   "ar": "كَوَى",
+   "bn": "ইস্ত্রি করা",
+   "en": "to iron",
+   "t": "v",
+   "pres": "يَكْوِي",
+   "mas": "كَيٌّ",
+   "note_en": "كَوَيْتُ I ironed, كَوَيْتِ you (f.) ironed, كَوَتْ she ironed.",
+   "note_bn": "كَوَيْتُ আমি ইস্ত্রি করলাম, كَوَيْتِ তুমি (নারী) ইস্ত্রি করলে, كَوَتْ সে (নারী) ইস্ত্রি করল।"
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be pleased, to be glad",
+   "t": "v",
+   "pres": "يَفْرَحُ",
+   "mas": "فَرَحٌ",
+   "note_en": "Pleased with someone: فَرِحَ بِـ (فَرِحْتُ بِكَ I was pleased with you).",
+   "note_bn": "কারো উপর খুশি হওয়া: فَرِحَ بِـ (فَرِحْتُ بِكَ আমি তোমার উপর খুশি হলাম)।"
+  },
+  "khadim": {
+   "ar": "خَادِمٌ",
+   "bn": "খাদেম, কাজের লোক (পুরুষ বা নারী)",
+   "en": "servant (man or woman)",
+   "t": "n",
+   "g": "m",
+   "note_en": "The same word is used for a man and for a woman.",
+   "note_bn": "পুরুষ ও নারী দুজনের জন্যই একই শব্দ।"
+  },
+  "zadaka": {
+   "ar": "زَادَكَ اللَّهُ عِلْمًا",
+   "bn": "আল্লাহ তোমার জ্ঞান বাড়িয়ে দিন!",
+   "en": "May Allah increase your knowledge!",
+   "t": "x",
+   "note_en": "To a woman: زَادَكِ اللَّهُ عِلْمًا.",
+   "note_bn": "নারীকে বলতে: زَادَكِ اللَّهُ عِلْمًا।"
+  },
+  "fahimtuhu": {
+   "ar": "فَهِمْتُهُ جَيِّدًا",
+   "bn": "আমি এটা ভালোভাবে বুঝেছি",
+   "en": "I have understood it well",
+   "t": "x"
+  },
+  "fiqh": {
+   "ar": "الْفِقْهُ",
+   "bn": "ফিকহ (ইসলামি আইনশাস্ত্র)",
+   "en": "fiqh, Islamic jurisprudence",
+   "t": "n",
+   "g": "m"
+  },
+  "quran_karim": {
+   "ar": "الْقُرْآنُ الْكَرِيمُ",
+   "bn": "আল-কুরআনুল কারীম, সম্মানিত কুরআন",
+   "en": "the Noble Qur'an",
+   "t": "x"
+  },
+  "surat_rahman": {
+   "ar": "سُورَةُ الرَّحْمَنِ",
+   "bn": "সূরা আর-রহমান",
+   "en": "Surat al-Rahman",
+   "t": "x"
+  },
+  "surat_hadid": {
+   "ar": "سُورَةُ الْحَدِيدِ",
+   "bn": "সূরা আল-হাদীদ",
+   "en": "Surat al-Hadid",
+   "t": "x"
+  },
+  "surat_naba": {
+   "ar": "سُورَةُ النَّبَإِ",
+   "bn": "সূরা আন-নাবা",
+   "en": "Surat al-Naba'",
+   "t": "x"
+  },
+  "hati_f": {
+   "ar": "هَاتِي",
+   "bn": "দাও, এনে দাও (একজন নারীকে)",
+   "en": "give!, bring! (said to a woman)",
+   "t": "x"
+  },
+  "hatu": {
+   "ar": "هَاتُوا",
+   "bn": "তোমরা দাও, এনে দাও (পুরুষদের)",
+   "en": "give!, bring! (said to men)",
+   "t": "x"
+  },
+  "hatina": {
+   "ar": "هَاتِينَ",
+   "bn": "তোমরা দাও, এনে দাও (নারীদের)",
+   "en": "give!, bring! (said to women)",
+   "t": "x"
+  },
+  "azunnu": {
+   "ar": "أَظُنُّ",
+   "bn": "আমার মনে হয়, আমি ধারণা করি",
+   "en": "I think",
+   "t": "v",
+   "verb": "ظَنَّ",
+   "note_en": "Followed by أَنَّ: أَظُنُّ أَنَّهُ مَرِيضٌ.",
+   "note_bn": "পরে আসে أَنَّ: أَظُنُّ أَنَّهُ مَرِيضٌ।"
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "t": "p",
+   "note_en": "A sister of إِنَّ: the noun after it is mansub (أَظُنُّ أَنَّ حَامِدًا مَرِيضٌ). After قَالَ use إِنَّ.",
+   "note_bn": "إِنَّ-এর বোন: পরের ইসম মানসূব হয় (أَظُنُّ أَنَّ حَامِدًا مَرِيضٌ)। قَالَ-এর পরে إِنَّ বসে।"
+  },
+  "lima": {
+   "ar": "لِمَ",
+   "bn": "কেন?",
+   "en": "why?",
+   "t": "p",
+   "note_en": "Same as لِمَاذَا.",
+   "note_bn": "لِمَاذَا-এর মতোই।"
+  },
+  "limah": {
+   "ar": "لِمَهْ",
+   "bn": "কেন? (একা বললে)",
+   "en": "why? (said on its own)",
+   "t": "p",
+   "note_en": "When لِمَ stands alone a هـ is added (هَاءُ السَّكْتِ).",
+   "note_bn": "لِمَ একা বসলে শেষে ه যোগ হয় (هَاءُ السَّكْتِ)।"
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "t": "p",
+   "note_en": "Written joined to the next word: فَفَرِحَ.",
+   "note_bn": "পরের শব্দের সাথে যুক্ত করে লেখা হয়: فَفَرِحَ।"
+  },
+  "qita": {
+   "ar": "قِطْعَةٌ",
+   "bn": "টুকরা",
+   "en": "piece",
+   "t": "n",
+   "g": "f"
+  },
+  "mutab": {
+   "ar": "مُتْعَبٌ",
+   "bn": "ক্লান্ত",
+   "en": "tired",
+   "t": "a"
+  },
+  "ghaib": {
+   "ar": "غَائِبٌ",
+   "bn": "অনুপস্থিত",
+   "en": "absent",
+   "t": "a"
+  },
+  "la_adri": {
+   "ar": "لَا أَدْرِي",
+   "bn": "আমি জানি না",
+   "en": "I don't know",
+   "t": "x"
+  },
+  "jawa": {
+   "ar": "جَوْعَى",
+   "bn": "ক্ষুধার্ত (নারী)",
+   "en": "hungry (feminine)",
+   "t": "a",
+   "note_en": "Feminine of جَوْعَانُ (pattern فَعْلَى).",
+   "note_bn": "جَوْعَانُ-এর স্ত্রীলিঙ্গ (فَعْلَى ওজনে)।"
+  },
+  "jiya": {
+   "ar": "جِيَاعٌ",
+   "bn": "ক্ষুধার্ত (বহুবচন)",
+   "en": "hungry (plural)",
+   "t": "a",
+   "sg": "جَوْعَانُ",
+   "note_en": "For men and for women: الرِّجَالُ جِيَاعٌ، النِّسَاءُ جِيَاعٌ.",
+   "note_bn": "পুরুষ ও নারী উভয়ের জন্য: الرِّجَالُ جِيَاعٌ، النِّسَاءُ جِيَاعٌ।"
+  },
+  "atsha": {
+   "ar": "عَطْشَى",
+   "bn": "তৃষ্ণার্ত (নারী)",
+   "en": "thirsty (feminine)",
+   "t": "a"
+  },
+  "itash": {
+   "ar": "عِطَاشٌ",
+   "bn": "তৃষ্ণার্ত (বহুবচন)",
+   "en": "thirsty (plural)",
+   "t": "a",
+   "sg": "عَطْشَانُ"
+  },
+  "shaba": {
+   "ar": "شَبْعَى",
+   "bn": "পেট ভরা, তৃপ্ত (নারী)",
+   "en": "full, satisfied (feminine)",
+   "t": "a"
+  },
+  "shibaa": {
+   "ar": "شِبَاعٌ",
+   "bn": "পেট ভরা, তৃপ্ত (বহুবচন)",
+   "en": "full, satisfied (plural)",
+   "t": "a",
+   "sg": "شَبْعَانُ"
+  },
+  "ghadba": {
+   "ar": "غَضْبَى",
+   "bn": "রাগান্বিত (নারী)",
+   "en": "angry (feminine)",
+   "t": "a"
+  },
+  "ghidab": {
+   "ar": "غِضَابٌ",
+   "bn": "রাগান্বিত (বহুবচন)",
+   "en": "angry (plural)",
+   "t": "a",
+   "sg": "غَضْبَانُ"
+  },
+  "kusala": {
+   "ar": "كُسَالَى",
+   "bn": "অলস (বহুবচন)",
+   "en": "lazy (plural)",
+   "t": "a",
+   "sg": "كَسْلَانُ",
+   "note_en": "Plural of both كَسْلَانُ and كَسْلَى.",
+   "note_bn": "كَسْلَانُ ও كَسْلَى দুটিরই বহুবচন।"
+  },
+  "marfu": {
+   "ar": "مَرْفُوعٌ",
+   "bn": "মারফূ (রফ‘ অবস্থায়)",
+   "en": "marfu' (in the nominative case)",
+   "t": "a",
+   "note_en": "كِتَابٌ is marfu', كِتَابًا mansub, كِتَابٍ majrur.",
+   "note_bn": "كِتَابٌ মারফূ, كِتَابًا মানসূব, كِتَابٍ মাজরূর।"
+  },
+  "mansub": {
+   "ar": "مَنْصُوبٌ",
+   "bn": "মানসূব (নসব অবস্থায়)",
+   "en": "mansub (in the accusative case)",
+   "t": "a"
+  },
+  "majrur": {
+   "ar": "مَجْرُورٌ",
+   "bn": "মাজরূর (জর অবস্থায়)",
+   "en": "majrur (in the genitive case)",
+   "t": "a"
+  },
+  "madud": {
+   "ar": "مَعْدُودٌ",
+   "bn": "মা'দূদ (গণিত বিশেষ্য, যা গোনা হয়)",
+   "en": "ma'dud, the counted noun (after a number)",
+   "t": "n",
+   "g": "m"
+  },
+  "thalath_ashrata": {
+   "ar": "ثَلَاثَ عَشْرَةَ",
+   "bn": "তেরো (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "thirteen (with a feminine noun)",
+   "t": "u",
+   "note_en": "13 to 19: the first part has no ة, the second is عَشْرَةَ (ش with sukun).",
+   "note_bn": "১৩ থেকে ১৯: প্রথম অংশে ة নেই, দ্বিতীয় অংশ عَشْرَةَ (ش-এ সুকূন)।"
+  },
+  "arba_ashrata": {
+   "ar": "أَرْبَعَ عَشْرَةَ",
+   "bn": "চৌদ্দ (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "fourteen (with a feminine noun)",
+   "t": "u"
+  },
+  "khams_ashrata": {
+   "ar": "خَمْسَ عَشْرَةَ",
+   "bn": "পনেরো (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "fifteen (with a feminine noun)",
+   "t": "u"
+  },
+  "sitt_ashrata": {
+   "ar": "سِتَّ عَشْرَةَ",
+   "bn": "ষোলো (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "sixteen (with a feminine noun)",
+   "t": "u"
+  },
+  "sab_ashrata": {
+   "ar": "سَبْعَ عَشْرَةَ",
+   "bn": "সতেরো (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "seventeen (with a feminine noun)",
+   "t": "u"
+  },
+  "thamani_ashrata": {
+   "ar": "ثَمَانِيَ عَشْرَةَ",
+   "bn": "আঠারো (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "eighteen (with a feminine noun)",
+   "t": "u"
+  },
+  "tis_ashrata": {
+   "ar": "تِسْعَ عَشْرَةَ",
+   "bn": "উনিশ (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "nineteen (with a feminine noun)",
+   "t": "u"
+  },
+  "barira": {
+   "ar": "بَرِيرَةُ",
+   "bn": "বারীরা",
+   "en": "Barirah",
+   "t": "m"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "fiha": {
+   "ar": "فِيهَا",
+   "bn": "তাতে, এর মধ্যে",
+   "en": "in it (feminine)",
+   "b": 2,
+   "l": 1
+  },
+  "ishrun": {
+   "ar": "عِشْرُونَ",
+   "bn": "বিশ",
+   "en": "twenty",
+   "b": 3,
+   "l": 3
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from, of",
+   "b": 1,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী); এর",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "yunus": {
+   "ar": "يُونُسُ",
+   "bn": "ইউনুস",
+   "en": "Yunus",
+   "b": 2,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "khadija": {
+   "ar": "خَدِيجَةُ",
+   "bn": "খাদিজা",
+   "en": "Khadijah",
+   "b": 1,
+   "l": 4
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা; তাদের",
+   "en": "they; their",
+   "b": 2,
+   "l": 3
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "qumsan": {
+   "ar": "قُمْصَانٌ",
+   "bn": "জামাগুলো",
+   "en": "shirts",
+   "b": 2,
+   "l": 7,
+   "sg": "قَمِيصٌ"
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "ayyu": {
+   "ar": "أَيُّ",
+   "bn": "কোন",
+   "en": "which",
+   "b": 2,
+   "l": 4
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5,
+   "verb": "قَرَأَ"
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "hafiza": {
+   "ar": "حَفِظَ",
+   "bn": "মুখস্থ করা",
+   "en": "to memorise",
+   "b": 3,
+   "l": 5,
+   "verb": "حَفِظَ"
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "দিয়ে, -এ",
+   "en": "with, at",
+   "b": 1,
+   "l": 10
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার; আমাকে",
+   "en": "my; me",
+   "b": 1,
+   "l": 10
+  },
+  "ustadha": {
+   "ar": "أُسْتَاذَةٌ",
+   "bn": "শিক্ষিকা",
+   "en": "lady teacher",
+   "b": 2,
+   "l": 3
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক, খুব",
+   "en": "very much, a lot",
+   "b": 2,
+   "l": 11
+  },
+  "kayfa": {
+   "ar": "كَيْفَ",
+   "bn": "কেমন",
+   "en": "how",
+   "b": 2,
+   "l": 2
+  },
+  "zamil": {
+   "ar": "زَمِيلٌ",
+   "bn": "সহপাঠী",
+   "en": "classmate",
+   "b": 1,
+   "l": 10
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (নারী)",
+   "en": "your (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "suad": {
+   "ar": "سُعَادُ",
+   "bn": "সুআদ",
+   "en": "Su'ad",
+   "b": 2,
+   "l": 1
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (নারী)",
+   "en": "she",
+   "b": 1,
+   "l": 4
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "laalla": {
+   "ar": "لَعَلَّ",
+   "bn": "হয়তো, আশা করি",
+   "en": "perhaps, I hope",
+   "b": 3,
+   "l": 1
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তাকে, তার, এটা",
+   "en": "him, his, it",
+   "b": 1,
+   "l": 10
+  },
+  "malab": {
+   "ar": "مَلْعَبٌ",
+   "bn": "খেলার মাঠ",
+   "en": "playground",
+   "b": 2,
+   "l": 3
+  },
+  "nisf": {
+   "ar": "نِصْفٌ",
+   "bn": "অর্ধেক, আধা",
+   "en": "half",
+   "b": 2,
+   "l": 9
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘণ্টা, ঘড়ি",
+   "en": "hour, watch",
+   "b": 1,
+   "l": 4
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "ahada_ashara": {
+   "ar": "أَحَدَ عَشَرَ",
+   "bn": "এগারো (পুংলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "eleven (with a masculine noun)",
+   "b": 3,
+   "l": 3
+  },
+  "walad": {
+   "ar": "وَلَدٌ",
+   "bn": "ছেলে",
+   "en": "boy",
+   "b": 1,
+   "l": 1
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "antum": {
+   "ar": "أَنْتُمْ",
+   "bn": "তোমরা",
+   "en": "you (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ, একজন",
+   "en": "someone, one",
+   "b": 2,
+   "l": 1
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our; us",
+   "b": 2,
+   "l": 4
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5,
+   "verb": "أَكَلَ"
+  },
+  "ghada": {
+   "ar": "غَدَاءٌ",
+   "bn": "দুপুরের খাবার",
+   "en": "lunch",
+   "b": 1,
+   "l": 3
+  },
+  "khubz": {
+   "ar": "خُبْزٌ",
+   "bn": "রুটি",
+   "en": "bread",
+   "b": 1,
+   "l": 3
+  },
+  "shay": {
+   "ar": "شَايٌ",
+   "bn": "চা",
+   "en": "tea",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা, এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "তাতে, এর মধ্যে",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "shariba": {
+   "ar": "شَرِبَ",
+   "bn": "পান করা",
+   "en": "to drink",
+   "b": 3,
+   "l": 5,
+   "verb": "شَرِبَ"
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "finjan": {
+   "ar": "فِنْجَانٌ",
+   "bn": "চায়ের কাপ",
+   "en": "tea cup",
+   "b": 2,
+   "l": 12
+  },
+  "matbakh": {
+   "ar": "مَطْبَخٌ",
+   "bn": "রান্নাঘর",
+   "en": "kitchen",
+   "b": 1,
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওই, সেই (স্ত্রী)",
+   "en": "that (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "qawiyy": {
+   "ar": "قَوِيٌّ",
+   "bn": "শক্তিশালী",
+   "en": "strong",
+   "b": 2,
+   "l": 2
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "awlad": {
+   "ar": "أَوْلَادٌ",
+   "bn": "ছেলেরা",
+   "en": "boys",
+   "b": 2,
+   "l": 3,
+   "sg": "وَلَدٌ"
+  },
+  "asdiqa": {
+   "ar": "أَصْدِقَاءُ",
+   "bn": "বন্ধুরা",
+   "en": "friends",
+   "b": 2,
+   "l": 3,
+   "sg": "صَدِيقٌ"
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "mashaallah": {
+   "ar": "مَا شَاءَ اللَّهُ",
+   "bn": "মাশাআল্লাহ! (আল্লাহ যা চান; প্রশংসা ও বিস্ময়ে বলা হয়)",
+   "en": "what Allah wills! (said in admiration)",
+   "b": 3,
+   "l": 3
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও! (পুরুষকে)",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "ithnata_ashrata": {
+   "ar": "اثْنَتَا عَشْرَةَ",
+   "bn": "বারো (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "twelve (with a feminine noun)",
+   "b": 3,
+   "l": 3
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْخُبْزُ وَالْأَوْلَادُ الْجِيَاعُ",
+   "bn": "রুটি আর ক্ষুধার্ত ছেলেরা",
+   "en": "The bread and the hungry boys"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi الْمَدِينَةِ|madina عِمَارَةٌ|imara كَبِيرَةٌ،|kabir فِيهَا|fiha عِشْرُونَ|ishrun شَقَّةً.|shaqqa",
+    "bn": "শহরে একটি বড় দালান আছে, তাতে বিশটি ফ্ল্যাট।",
+    "en": "In the city there is a big building with twenty flats in it."
+   },
+   {
+    "ar": "فِي|fi شَقَّةٍ|shaqqa مِنْهَا|min+ha أُمُّ|umm يُونُسَ،|yunus وَابْنُهَا|wa+ibn+ha يُونُسُ،|yunus وَبِنْتُهَا|wa+bint+ha خَدِيجَةُ،|khadija وَخَادِمُهُمْ|wa+khadim+hum بَرِيرَةُ.|barira",
+    "bn": "তার একটি ফ্ল্যাটে থাকেন ইউনুসের মা, তাঁর ছেলে ইউনুস, মেয়ে খাদিজা আর তাদের কাজের মেয়ে বারীরা।",
+    "en": "In one of its flats are Yunus’s mother, her son Yunus, her daughter Khadijah and their servant Barirah."
+   },
+   {
+    "ar": "رَجَعَتِ|rajaa الْأُمُّ|umm مِنَ|min السُّوقِ|suq بَعْدَ|bada صَلَاةِ|salah الْعَصْرِ،|asr فَجَاءَتْ|fa+jaa إِلَيْهَا|ila+ha خَدِيجَةُ.|khadija",
+    "bn": "আসরের নামাযের পর মা বাজার থেকে ফিরলেন, তখন খাদিজা তাঁর কাছে এল।",
+    "en": "The mother came back from the market after the Asr prayer, and Khadijah came to her."
+   },
+   {
+    "ar": "الْأُمُّ:|umm «يَا|ya بَرِيرَةُ،|barira أَكَوَيْتِ|a+kawa قُمْصَانَ|qumsan يُونُسَ؟»|yunus بَرِيرَةُ:|barira «نَعَمْ،|naam كَوَيْتُهَا|kawa+ha كُلَّهَا.»|kull+ha",
+    "bn": "মা: «বারীরা, ইউনুসের জামাগুলো কি ইস্ত্রি করেছ?» বারীরা: «জি, সবগুলোই ইস্ত্রি করেছি।»",
+    "en": "Mother: “Barirah, did you iron Yunus’s shirts?” Barirah: “Yes, I ironed all of them.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «أَيَّ|ayyu دَرْسٍ|dars قَرَأْتِ|qaraa الْيَوْمَ|alyawma يَا|ya خَدِيجَةُ؟»|khadija",
+    "bn": "মা: «খাদিজা, আজ কোন পাঠ পড়েছ?»",
+    "en": "Mother: “Which lesson did you read today, Khadijah?”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «قَرَأْتُ|qaraa دَرْسًا|dars فِي|fi الْفِقْهِ،|fiqh وَفَهِمْتُهُ|wa+fahimtuhu جَيِّدًا.»|fahimtuhu",
+    "bn": "খাদিজা: «ফিকহের একটা পাঠ পড়েছি, আর সেটা ভালোভাবে বুঝেছি।»",
+    "en": "Khadijah: “I read a lesson in fiqh, and I understood it well.”"
+   },
+   {
+    "ar": "«وَحَفِظْتُ|wa+hafiza ثَلَاثَ|thalath_ashrata عَشْرَةَ|thalath_ashrata آيَةً|ayah مِنْ|min سُورَةِ|surat_hadid الْحَدِيدِ،|surat_hadid فَفَرِحَتْ|fa+fariha بِي|bi+i الْأُسْتَاذَةُ|ustadha كَثِيرًا.»|kathiran",
+    "bn": "«আর সূরা আল-হাদীদের তেরোটি আয়াত মুখস্থ করেছি, তাই শিক্ষিকা আমার উপর খুব খুশি হয়েছেন।»",
+    "en": "“And I memorised thirteen ayahs of Surat al-Hadid, so the teacher was very pleased with me.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «مَا|mashaallah شَاءَ|mashaallah اللَّهُ!|mashaallah زَادَكِ|zadaka اللَّهُ|zadaka عِلْمًا|zadaka يَا|ya بِنْتِي.»|bint+i",
+    "bn": "মা: «মাশাআল্লাহ! আল্লাহ তোমার জ্ঞান বাড়িয়ে দিন, মা আমার।»",
+    "en": "Mother: “Ma sha Allah! May Allah increase your knowledge, my daughter.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «وَكَيْفَ|wa+kayfa زَمِيلَتُكِ|zamil+ki سُعَادُ؟»|suad خَدِيجَةُ:|khadija «هِيَ|hiya غَائِبَةٌ|ghaib الْيَوْمَ.|alyawma أَظُنُّ|azunnu أَنَّهَا|anna+ha مَرِيضَةٌ.»|marid",
+    "bn": "মা: «তোমার সহপাঠী সুআদ কেমন আছে?» খাদিজা: «আজ সে অনুপস্থিত। আমার মনে হয় সে অসুস্থ।»",
+    "en": "Mother: “And how is your classmate Su’ad?” Khadijah: “She is absent today. I think she is ill.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «وَأَيْنَ|wa+ayna أَخُوكِ؟»|akh+ki خَدِيجَةُ:|khadija «لَا|la_adri أَدْرِي.|la_adri لَعَلَّهُ|laalla+hu فِي|fi الْمَلْعَبِ.»|malab",
+    "bn": "মা: «আর তোমার ভাই কোথায়?» খাদিজা: «জানি না। হয়তো খেলার মাঠে।»",
+    "en": "Mother: “And where is your brother?” Khadijah: “I don’t know. Perhaps he is at the playground.”"
+   },
+   {
+    "ar": "وَبَعْدَ|wa+bada نِصْفِ|nisf سَاعَةٍ|saa جَاءَ|jaa يُونُسُ،|yunus وَمَعَهُ|wa+maa+hu أَحَدَ|ahada_ashara عَشَرَ|ahada_ashara وَلَدًا|walad مِنْ|min أَصْدِقَائِهِ.|asdiqa+hu",
+    "bn": "আধা ঘণ্টা পরে ইউনুস এল, আর তার সাথে তার এগারোজন বন্ধু।",
+    "en": "Half an hour later Yunus came, and with him eleven boys, his friends."
+   },
+   {
+    "ar": "قَالَ|qala يُونُسُ:|yunus «يَا|ya أُمِّي،|umm+i نَحْنُ|nahnu مُتْعَبُونَ،|mutab وَنَحْنُ|wa+nahnu جِيَاعٌ|jiya وَعِطَاشٌ!»|wa+itash",
+    "bn": "ইউনুস বলল: «আম্মু, আমরা ক্লান্ত, আর আমরা ক্ষুধার্ত ও তৃষ্ণার্ত!»",
+    "en": "Yunus said: “Mother, we are tired, and we are hungry and thirsty!”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «لِمَ|lima أَنْتُمْ|antum جِيَاعٌ؟»|jiya قَالَ|qala أَحَدُ|ahad الْأَوْلَادِ:|awlad «لِأَنَّنَا|li_anna+na مَا|ma_neg أَكَلْنَا|akala الْغَدَاءَ|ghada الْيَوْمَ.»|alyawma",
+    "bn": "মা: «তোমরা ক্ষুধার্ত কেন?» ছেলেদের একজন বলল: «কারণ আজ আমরা দুপুরের খাবার খাইনি।»",
+    "en": "Mother: “Why are you hungry?” One of the boys said: “Because we did not eat lunch today.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «يَا|ya بَرِيرَةُ،|barira هَاتِي|hati_f الْخُبْزَ|khubz وَالشَّايَ|wa+shay لِلْأَوْلَادِ.»|li+awlad",
+    "bn": "মা: «বারীরা, ছেলেদের জন্য রুটি আর চা নিয়ে এসো।»",
+    "en": "Mother: “Barirah, bring the bread and the tea for the boys.”"
+   },
+   {
+    "ar": "بَرِيرَةُ:|barira «الْخُبْزُ|khubz هُنَا،|huna وَفِيهِ|wa+fihi اثْنَتَا|ithnata_ashrata عَشْرَةَ|ithnata_ashrata قِطْعَةً.»|qita",
+    "bn": "বারীরা: «রুটি এই যে, এতে বারোটি টুকরা আছে।»",
+    "en": "Barirah: “The bread is here, and there are twelve pieces in it.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «خُذْ|khudh هَذَا|hadha الْخُبْزَ|khubz يَا|bunayya بُنَيَّ.»|bunayya فَأَكَلَ|fa+akala الْأَوْلَادُ|awlad الْخُبْزَ|khubz كُلَّهُ،|kull+hu وَشَرِبُوا|wa+shariba الشَّايَ.|shay",
+    "bn": "মা: «এই রুটিগুলো নাও, বাবা।» তারপর ছেলেরা সব রুটি খেয়ে ফেলল আর চা পান করল।",
+    "en": "Mother: “Take this bread, my little son.” So the boys ate all the bread and drank the tea."
+   },
+   {
+    "ar": "قَالَ|qala الْأَوْلَادُ:|awlad «الْحَمْدُ|hamd لِلَّهِ!|li+allah نَحْنُ|nahnu الْآنَ|alana شِبَاعٌ.»|shibaa",
+    "bn": "ছেলেরা বলল: «আলহামদুলিল্লাহ! এখন আমাদের পেট ভরা।»",
+    "en": "The boys said: “Praise be to Allah! Now we are full.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «هَاتُوا|hatu الْفَنَاجِينَ|finjan يَا|ya أَوْلَادُ.»|awlad قَالَ|qala يُونُسُ:|yunus «نَحْنُ|nahnu مُتْعَبُونَ!»|mutab قَالَتِ|qala الْأُمُّ:|umm «أَنْتُمْ|antum شِبَاعٌ|shibaa وَكُسَالَى!»|wa+kusala",
+    "bn": "মা: «ছেলেরা, কাপগুলো দাও।» ইউনুস বলল: «আমরা ক্লান্ত!» মা বললেন: «তোমাদের পেট ভরা, আর তোমরা অলস!»",
+    "en": "Mother: “Bring the cups, boys.” Yunus said: “We are tired!” The mother said: “You are full, and lazy!”"
+   },
+   {
+    "ar": "وَجَاءَتْ|wa+jaa خَدِيجَةُ|khadija إِلَى|ila الْمَطْبَخِ،|matbakh وَقَالَتْ:|wa+qala «أَيْنَ|ayna الْخُبْزُ؟|khubz أَنَا|ana جَوْعَى|jawa وَعَطْشَى!»|wa+atsha",
+    "bn": "খাদিজা রান্নাঘরে এল আর বলল: «রুটি কোথায়? আমি ক্ষুধার্ত আর তৃষ্ণার্ত!»",
+    "en": "Khadijah came to the kitchen and said: “Where is the bread? I am hungry and thirsty!”"
+   },
+   {
+    "ar": "قَالَتْ|qala بَرِيرَةُ:|barira «أَكَلَهُ|akala+hu الْأَوْلَادُ|awlad كُلَّهُ!»|kull+hu فَقَالَتْ|fa+qala خَدِيجَةُ:|khadija «أَنَا|ana غَضْبَى!»|ghadba",
+    "bn": "বারীরা বলল: «ছেলেরা সবটুকু খেয়ে ফেলেছে!» তখন খাদিজা বলল: «আমার খুব রাগ হচ্ছে!»",
+    "en": "Barirah said: “The boys ate all of it!” So Khadijah said: “I am angry!”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «لِمَهْ؟»|limah خَدِيجَةُ:|khadija «لِأَنِّي|li_anna+i حَفِظْتُ|hafiza ثَلَاثَ|thalath_ashrata عَشْرَةَ|thalath_ashrata آيَةً،|ayah وَأَخِي|wa+akh+i أَكَلَ|akala خُبْزِي!»|khubz+i",
+    "bn": "মা: «কেন?» খাদিজা: «কারণ আমি তেরোটি আয়াত মুখস্থ করেছি, আর আমার ভাই আমার রুটি খেয়ে ফেলেছে!»",
+    "en": "Mother: “Why?” Khadijah: “Because I memorised thirteen ayahs, and my brother ate my bread!”"
+   },
+   {
+    "ar": "وَفِي|wa+fi تِلْكَ|tilka السَّاعَةِ|saa جَاءَ|jaa الْأَبُ،|ab وَمَعَهُ|wa+maa+hu خُبْزٌ|khubz كَثِيرٌ.|kathir",
+    "bn": "ঠিক সেই সময় বাবা এলেন, তাঁর সাথে অনেক রুটি।",
+    "en": "At that very hour the father came, and he had a lot of bread with him."
+   },
+   {
+    "ar": "فَفَرِحَتْ|fa+fariha خَدِيجَةُ|khadija بِهِ،|bi+hu وَأَكَلَتْ|wa+akala قِطْعَتَيْنِ،|qita وَقَالَتْ:|wa+qala «أَنَا|ana الْآنَ|alana شَبْعَى.»|shaba",
+    "bn": "খাদিজা তাঁকে দেখে খুশি হলো, দুই টুকরা রুটি খেল আর বলল: «এখন আমার পেট ভরা।»",
+    "en": "Khadijah was pleased with him, ate two pieces and said: “Now I am full.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «أَكَلُوا|akala الْخُبْزَ|khubz كُلَّهُ؟|kull+hu مَا|mashaallah شَاءَ|mashaallah اللَّهُ!|mashaallah أَظُنُّ|azunnu أَنَّ|anna أَسْنَانَهُمْ|asnan+hum قَوِيَّةٌ|qawiyy جِدًّا!»|jiddan",
+    "bn": "বাবা বললেন: «ওরা সব রুটি খেয়ে ফেলেছে? মাশাআল্লাহ! মনে হয় ওদের দাঁত খুব শক্ত!»",
+    "en": "The father said: “They ate all the bread? Ma sha Allah! I think their teeth are very strong!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا قَرَأَتْ خَدِيجَةُ الْيَوْمَ؟",
+   "bn": "খাদিজা আজ কী পড়েছে?",
+   "en": "What did Khadijah read today?",
+   "o": [
+    "دَرْسًا فِي الْفِقْهِ",
+    "مَجَلَّةً مِنْ بَاكِسْتَانَ",
+    "سُورَةَ الرَّحْمَنِ",
+    "كِتَابَ أَبِيهَا"
+   ]
+  },
+  {
+   "q": "كَمْ آيَةً حَفِظَتْ خَدِيجَةُ؟",
+   "bn": "খাদিজা কয়টি আয়াত মুখস্থ করেছে?",
+   "en": "How many ayahs did Khadijah memorise?",
+   "o": [
+    "ثَلَاثَ عَشْرَةَ آيَةً",
+    "سِتَّ عَشْرَةَ آيَةً",
+    "خَمْسَ عَشْرَةَ آيَةً",
+    "تِسْعَ عَشْرَةَ آيَةً"
+   ]
+  },
+  {
+   "q": "لِمَ خَدِيجَةُ غَضْبَى؟",
+   "bn": "খাদিজা রেগে গেল কেন?",
+   "en": "Why is Khadijah angry?",
+   "o": [
+    "لِأَنَّ الْأَوْلَادَ أَكَلُوا الْخُبْزَ",
+    "لِأَنَّ سُعَادَ غَائِبَةٌ",
+    "لِأَنَّ أُمَّهَا مَا رَجَعَتْ",
+    "لِأَنَّ بَرِيرَةَ مَا كَوَتِ الْقُمْصَانَ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "fariha",
+   "a": "",
+   "b": "الْمُدَرِّسُ بِالطَّالِبِ الْمُجْتَهِدِ.",
+   "o": [
+    "فَرِحَ",
+    "فَرِحَتْ",
+    "فَرِحُوا",
+    "فَرِحْنَ"
+   ],
+   "bn": "শিক্ষক পরিশ্রমী ছাত্রের উপর খুশি হলেন।",
+   "en": "The teacher was pleased with the hardworking student."
+  },
+  {
+   "w": "fariha",
+   "a": "أَفَرِحْتِ بِالْمَجَلَّةِ يَا مَرْيَمُ؟ نَعَمْ،",
+   "b": "بِهَا.",
+   "o": [
+    "فَرِحْتُ",
+    "فَرِحْتِ",
+    "فَرِحَتْ",
+    "فَرِحُوا"
+   ],
+   "bn": "মারইয়াম, তুমি কি পত্রিকাটা পেয়ে খুশি হয়েছ? হ্যাঁ, আমি এতে খুশি হয়েছি।",
+   "en": "Were you pleased with the magazine, Maryam? Yes, I was pleased with it."
+  },
+  {
+   "w": "kawa",
+   "a": "",
+   "b": "بَرِيرَةُ الْقُمْصَانَ.",
+   "o": [
+    "كَوَتْ",
+    "كَوَى",
+    "كَوَيْتُ",
+    "قِطْعَةٌ"
+   ],
+   "bn": "বারীরা জামাগুলো ইস্ত্রি করল।",
+   "en": "Barirah ironed the shirts."
+  },
+  {
+   "w": "azunnu",
+   "a": "",
+   "b": "أَنَّ الْمَكْتَبَةَ مَفْتُوحَةٌ.",
+   "o": [
+    "أَظُنُّ",
+    "لِمَ",
+    "هَاتِي",
+    "آيَةٌ"
+   ],
+   "bn": "আমার মনে হয় লাইব্রেরিটা খোলা।",
+   "en": "I think that the library is open."
+  },
+  {
+   "w": "anna",
+   "a": "أَظُنُّ",
+   "b": "الشَّايَ بَارِدٌ.",
+   "o": [
+    "أَنَّ",
+    "إِنَّ",
+    "لِمَ",
+    "خُذْ"
+   ],
+   "bn": "আমার মনে হয় চা-টা ঠান্ডা।",
+   "en": "I think that the tea is cold."
+  },
+  {
+   "w": "jawa",
+   "a": "خَدِيجَةُ",
+   "b": "وَعَطْشَى.",
+   "o": [
+    "جَوْعَى",
+    "جَوْعَانُ",
+    "جِيَاعٌ",
+    "جَاءَ"
+   ],
+   "bn": "খাদিজা ক্ষুধার্ত ও তৃষ্ণার্ত।",
+   "en": "Khadijah is hungry and thirsty."
+  },
+  {
+   "w": "kusala",
+   "a": "هَؤُلَاءِ الطُّلَّابُ",
+   "b": ".",
+   "o": [
+    "كُسَالَى",
+    "كَسْلَانُ",
+    "كَسْلَى",
+    "خَادِمٌ"
+   ],
+   "bn": "এই ছাত্ররা অলস।",
+   "en": "These students are lazy."
+  },
+  {
+   "w": "shaqqa",
+   "a": "فِي هَذِهِ الْعِمَارَةِ عِشْرُونَ",
+   "b": ".",
+   "o": [
+    "شَقَّةً",
+    "شَقَّةٌ",
+    "شُقَقٍ",
+    "شَقَّةٍ"
+   ],
+   "bn": "এই দালানে বিশটি ফ্ল্যাট আছে।",
+   "en": "In this building there are twenty flats."
+  },
+  {
+   "w": "sitt_ashrata",
+   "a": "حَفِظْتُ",
+   "b": "آيَةً.",
+   "o": [
+    "سِتَّ عَشْرَةَ",
+    "سِتَّةَ عَشَرَ",
+    "سِتَّ عَشَرَ",
+    "سِتَّةَ عَشْرَةَ"
+   ],
+   "bn": "আমি ষোলোটি আয়াত মুখস্থ করেছি।",
+   "en": "I memorised sixteen ayahs."
+  },
+  {
+   "w": "lima",
+   "a": "",
+   "b": "رَجَعْتِ يَا مَرْيَمُ؟",
+   "o": [
+    "لِمَ",
+    "لِمَهْ",
+    "أَنَّ",
+    "خُذْ"
+   ],
+   "bn": "মারইয়াম, তুমি ফিরে এলে কেন?",
+   "en": "Why did you come back, Maryam?"
+  },
+  {
+   "w": "hati_f",
+   "a": "يَا لَيْلَى،",
+   "b": "الشَّايَ.",
+   "o": [
+    "هَاتِي",
+    "هَاتِ",
+    "هَاتُوا",
+    "هَاتِينَ"
+   ],
+   "bn": "লায়লা, চা নিয়ে এসো।",
+   "en": "Layla, bring the tea."
+  },
+  {
+   "w": "hatu",
+   "a": "يَا إِخْوَانُ،",
+   "b": "كُتُبَكُمْ.",
+   "o": [
+    "هَاتُوا",
+    "هَاتِي",
+    "هَاتِينَ",
+    "هَاتِ"
+   ],
+   "bn": "ভাইয়েরা, তোমাদের বইগুলো দাও।",
+   "en": "Brothers, give (me) your books."
+  }
+ ]
+}

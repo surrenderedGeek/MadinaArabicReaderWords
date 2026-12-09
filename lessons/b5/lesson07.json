@@ -1,0 +1,1349 @@
+{
+ "book": 5,
+ "lesson": 7,
+ "title": {
+  "en": "Hollow verbs (al-ajwaf)",
+  "bn": "আজওয়াফ ক্রিয়া (মাঝের বর্ণ দুর্বল)"
+ },
+ "focus": {
+  "en": "Hollow verbs (الْأَجْوَفُ) have و or ي as their middle radical: قَالَ يَقُولُ، بَاعَ يَبِيعُ، نَامَ يَنَامُ. With endings such as ـتُ، ـتَ، ـنَا the middle letter drops, and the first radical takes dammah in a-u verbs and kasrah in the others: قُلْتُ، بِعْتُ، نِمْتُ. The middle letter also drops when the last letter is sakin, so two sakin letters do not meet: لَمْ يَقُلْ، قُلْ، لَا تَخَفْ. The lesson also teaches the oath وَاللَّهِ لَقَدْ ... and ظَنَّ with two objects: ظَنَنْتُهُ دَفْتَرِي.",
+  "bn": "আজওয়াফ ক্রিয়ার মাঝের মূল বর্ণ و বা ي: قَالَ يَقُولُ، بَاعَ يَبِيعُ، نَامَ يَنَامُ। ـتُ، ـتَ، ـنَا ইত্যাদি সর্বনাম যুক্ত হলে মাঝের বর্ণটি পড়ে যায়, আর প্রথম মূল বর্ণে a-u দলের ক্রিয়ায় পেশ এবং অন্যগুলোতে যের হয়: قُلْتُ، بِعْتُ، نِمْتُ। শেষ বর্ণ সাকিন হলেও দুই সাকিন যেন না মেলে সেজন্য মাঝের বর্ণ পড়ে যায়: لَمْ يَقُلْ، قُلْ، لَا تَخَفْ। এ পাঠে কসম وَاللَّهِ لَقَدْ ... এবং দুই মাফউল নেয় এমন ক্রিয়া ظَنَّ-ও শেখানো হয়েছে: ظَنَنْتُهُ دَفْتَرِي।"
+ },
+ "words": {
+  "dhaaqa": {
+   "ar": "ذَاقَ",
+   "bn": "স্বাদ নেওয়া, চেখে দেখা",
+   "en": "to taste",
+   "t": "v",
+   "pres": "يَذُوقُ",
+   "mas": "ذَوْقٌ",
+   "note_en": "a-u group: ذُقْتُ (I tasted), ذُقْ (taste!).",
+   "note_bn": "a-u দল: ذُقْتُ (আমি চেখেছি), ذُقْ (চেখে দেখো!)।"
+  },
+  "taafa": {
+   "ar": "طَافَ",
+   "bn": "প্রদক্ষিণ করা, তাওয়াফ করা",
+   "en": "to go round",
+   "t": "v",
+   "pres": "يَطُوفُ",
+   "mas": "طَوَافٌ",
+   "note_en": "Used with بِ: طَافَ بِالْكَعْبَةِ.",
+   "note_bn": "بِ সহ ব্যবহৃত হয়: طَافَ بِالْكَعْبَةِ।"
+  },
+  "saama": {
+   "ar": "صَامَ",
+   "bn": "রোজা রাখা",
+   "en": "to fast",
+   "t": "v",
+   "pres": "يَصُومُ",
+   "mas": "صَوْمٌ"
+  },
+  "daara": {
+   "ar": "دَارَ",
+   "bn": "ঘোরা, চক্কর দেওয়া",
+   "en": "to turn, to go round",
+   "t": "v",
+   "pres": "يَدُورُ",
+   "mas": "دَوَرَانٌ"
+  },
+  "taaba": {
+   "ar": "تَابَ",
+   "bn": "তওবা করা",
+   "en": "to repent",
+   "t": "v",
+   "pres": "يَتُوبُ",
+   "mas": "تَوْبَةٌ",
+   "note_en": "Used with إِلَى: تَابَ إِلَى اللَّهِ.",
+   "note_bn": "إِلَى সহ ব্যবহৃত হয়: تَابَ إِلَى اللَّهِ।"
+  },
+  "baala": {
+   "ar": "بَالَ",
+   "bn": "প্রস্রাব করা",
+   "en": "to urinate",
+   "t": "v",
+   "pres": "يَبُولُ",
+   "mas": "بَوْلٌ"
+  },
+  "saara": {
+   "ar": "سَارَ",
+   "bn": "চলা, হাঁটা",
+   "en": "to walk, to go along",
+   "t": "v",
+   "pres": "يَسِيرُ",
+   "mas": "سَيْرٌ",
+   "note_en": "a-i group: سِرْتُ (I walked), سِرْ (walk!).",
+   "note_bn": "a-i দল: سِرْتُ (আমি হেঁটেছি), سِرْ (চলো!)।"
+  },
+  "kaala": {
+   "ar": "كَالَ",
+   "bn": "মাপা (পাত্র দিয়ে)",
+   "en": "to measure",
+   "t": "v",
+   "pres": "يَكِيلُ",
+   "mas": "كَيْلٌ"
+  },
+  "baa": {
+   "ar": "بَاعَ",
+   "bn": "বিক্রি করা",
+   "en": "to sell",
+   "t": "v",
+   "pres": "يَبِيعُ",
+   "mas": "بَيْعٌ"
+  },
+  "aasha": {
+   "ar": "عَاشَ",
+   "bn": "বাস করা, জীবন যাপন করা",
+   "en": "to live",
+   "t": "v",
+   "pres": "يَعِيشُ",
+   "mas": "عَيْشٌ"
+  },
+  "ghalaba": {
+   "ar": "غَلَبَ",
+   "bn": "পরাজিত করা, কাবু করা",
+   "en": "to overcome",
+   "t": "v",
+   "pres": "يَغْلِبُ",
+   "mas": "غَلَبَةٌ",
+   "note_en": "غَلَبَنِي النَّوْمُ = sleep overcame me.",
+   "note_bn": "غَلَبَنِي النَّوْمُ = ঘুম আমাকে কাবু করে ফেলল।"
+  },
+  "khaafa": {
+   "ar": "خَافَ",
+   "bn": "ভয় পাওয়া",
+   "en": "to fear, to be afraid of",
+   "t": "v",
+   "pres": "يَخَافُ",
+   "mas": "خَوْفٌ",
+   "note_en": "i-a group: خِفْتُ (I feared), لَا تَخَفْ (don't be afraid!).",
+   "note_bn": "i-a দল: خِفْتُ (আমি ভয় পেয়েছি), لَا تَخَفْ (ভয় পেয়ো না!)।"
+  },
+  "naama": {
+   "ar": "نَامَ",
+   "bn": "ঘুমানো",
+   "en": "to sleep",
+   "t": "v",
+   "pres": "يَنَامُ",
+   "mas": "نَوْمٌ",
+   "note_en": "i-a group: نِمْتُ (I slept), لَمْ يَنَمْ (he did not sleep), نَمْ (sleep!).",
+   "note_bn": "i-a দল: نِمْتُ (আমি ঘুমিয়েছি), لَمْ يَنَمْ (সে ঘুমায়নি), نَمْ (ঘুমাও!)।"
+  },
+  "zanna": {
+   "ar": "ظَنَّ",
+   "bn": "মনে করা, ধারণা করা",
+   "en": "to think, to suppose",
+   "t": "v",
+   "pres": "يَظُنُّ",
+   "mas": "ظَنٌّ",
+   "note_en": "Takes two objects, both mansub: ظَنَنْتُهُ دَفْتَرِي = I thought it was my notebook.",
+   "note_bn": "দুটি মাফউল নেয়, দুটিই মানসূব: ظَنَنْتُهُ دَفْتَرِي = আমি ভেবেছিলাম ওটা আমার খাতা।"
+  },
+  "qultu": {
+   "ar": "قُلْتُ",
+   "verb": "قَالَ",
+   "bn": "আমি বললাম",
+   "en": "I said",
+   "t": "v"
+  },
+  "bitu": {
+   "ar": "بِعْتُ",
+   "verb": "بَاعَ",
+   "bn": "আমি বিক্রি করলাম",
+   "en": "I sold",
+   "t": "v"
+  },
+  "nimtu": {
+   "ar": "نِمْتُ",
+   "verb": "نَامَ",
+   "bn": "আমি ঘুমালাম",
+   "en": "I slept",
+   "t": "v"
+  },
+  "qul": {
+   "ar": "قُلْ",
+   "verb": "قَالَ",
+   "bn": "বলো!",
+   "en": "say! (to one man)",
+   "t": "v"
+  },
+  "bi_amr": {
+   "ar": "بِعْ",
+   "verb": "بَاعَ",
+   "bn": "বিক্রি করো!",
+   "en": "sell! (to one man)",
+   "t": "v"
+  },
+  "nam": {
+   "ar": "نَمْ",
+   "verb": "نَامَ",
+   "bn": "ঘুমাও!",
+   "en": "sleep! (to one man)",
+   "t": "v"
+  },
+  "yanbaghi": {
+   "ar": "يَنْبَغِي",
+   "bn": "উচিত, শোভনীয়",
+   "en": "it is proper",
+   "t": "x"
+  },
+  "la_yanbaghi": {
+   "ar": "لَا يَنْبَغِي",
+   "bn": "উচিত নয়, শোভা পায় না",
+   "en": "it is not proper",
+   "t": "x",
+   "note_en": "Followed by لِ + person and أَنْ + mansub verb: لَا يَنْبَغِي لِطَالِبٍ أَنْ يَغِيبَ.",
+   "note_bn": "এরপর لِ + ব্যক্তি এবং أَنْ + মানসূব ক্রিয়া আসে: لَا يَنْبَغِي لِطَالِبٍ أَنْ يَغِيبَ।"
+  },
+  "wallahi": {
+   "ar": "وَاللَّهِ",
+   "bn": "আল্লাহর কসম",
+   "en": "by Allah",
+   "t": "x",
+   "note_en": "The و of oath makes the noun majrur; an affirmative past after it takes لَقَدْ.",
+   "note_bn": "কসমের و-এর পরের শব্দ মাজরূর হয়; এরপর হ্যাঁ-বোধক অতীতকালের আগে لَقَدْ আসে।"
+  },
+  "laqad": {
+   "ar": "لَقَدْ",
+   "bn": "নিশ্চয়ই (অতীতকালে জোর দিতে)",
+   "en": "indeed (stresses a past verb)",
+   "t": "p"
+  },
+  "haythu": {
+   "ar": "حَيْثُ",
+   "bn": "যেখানে",
+   "en": "where, wherever",
+   "t": "p"
+  },
+  "shafaka": {
+   "ar": "شَفَاكَ اللَّهُ",
+   "bn": "আল্লাহ তোমাকে আরোগ্য দান করুন",
+   "en": "may Allah cure you",
+   "t": "x",
+   "note_en": "In full: شَفَاكَ اللَّهُ شِفَاءً كَامِلًا = may Allah grant you complete recovery.",
+   "note_bn": "পূর্ণ রূপ: شَفَاكَ اللَّهُ شِفَاءً كَامِلًا = আল্লাহ তোমাকে পূর্ণ আরোগ্য দান করুন।"
+  },
+  "shifa": {
+   "ar": "شِفَاءٌ",
+   "bn": "আরোগ্য, সুস্থতা",
+   "en": "cure, recovery",
+   "t": "n",
+   "g": "m"
+  },
+  "kamil": {
+   "ar": "كَامِلٌ",
+   "bn": "পূর্ণ, সম্পূর্ণ",
+   "en": "complete",
+   "t": "a"
+  },
+  "mashghul": {
+   "ar": "مَشْغُولٌ",
+   "bn": "ব্যস্ত",
+   "en": "busy",
+   "t": "a"
+  },
+  "sudaa": {
+   "ar": "صُدَاعٌ",
+   "bn": "মাথাব্যথা",
+   "en": "headache",
+   "t": "n",
+   "g": "m"
+  },
+  "muntasaf_layl": {
+   "ar": "مُنْتَصَفُ اللَّيْلِ",
+   "bn": "মধ্যরাত",
+   "en": "midnight",
+   "t": "n",
+   "g": "m"
+  },
+  "nawm": {
+   "ar": "نَوْمٌ",
+   "bn": "ঘুম",
+   "en": "sleep",
+   "t": "n",
+   "g": "m"
+  },
+  "mudda": {
+   "ar": "مُدَّةٌ",
+   "bn": "সময়কাল, মেয়াদ",
+   "en": "period (of time)",
+   "t": "n",
+   "g": "f",
+   "note_en": "لِمُدَّةِ سَاعَةٍ = for an hour.",
+   "note_bn": "لِمُدَّةِ سَاعَةٍ = এক ঘণ্টার জন্য।"
+  },
+  "kalam": {
+   "ar": "كَلَامٌ",
+   "bn": "কথা",
+   "en": "speech, words",
+   "t": "n",
+   "g": "m"
+  },
+  "dhul_qada": {
+   "ar": "ذُو الْقَعْدَةِ",
+   "bn": "জিলকদ (হিজরি মাস)",
+   "en": "Dhul-Qa'dah (a month)",
+   "t": "n",
+   "g": "m",
+   "note_en": "ذُو changes with the case: فِي ذِي الْقَعْدَةِ.",
+   "note_bn": "ذُو কারক অনুযায়ী বদলায়: فِي ذِي الْقَعْدَةِ।"
+  },
+  "asad": {
+   "ar": "أَسَدٌ",
+   "bn": "সিংহ",
+   "en": "lion",
+   "t": "n",
+   "g": "m",
+   "pl": "أُسُودٌ"
+  },
+  "ghaba_forest": {
+   "ar": "غَابَةٌ",
+   "bn": "বন, জঙ্গল",
+   "en": "forest",
+   "t": "n",
+   "g": "f"
+  },
+  "qitar": {
+   "ar": "قِطَارٌ",
+   "bn": "ট্রেন",
+   "en": "train",
+   "t": "n",
+   "g": "m"
+  },
+  "bukhar": {
+   "ar": "بُخَارٌ",
+   "bn": "বাষ্প",
+   "en": "steam",
+   "t": "n",
+   "g": "m"
+  },
+  "milh": {
+   "ar": "مِلْحٌ",
+   "bn": "লবণ",
+   "en": "salt",
+   "t": "n",
+   "g": "m"
+  },
+  "zayt": {
+   "ar": "زَيْتٌ",
+   "bn": "তেল",
+   "en": "oil",
+   "t": "n",
+   "g": "m"
+  },
+  "jubn": {
+   "ar": "جُبْنٌ",
+   "bn": "পনির",
+   "en": "cheese",
+   "t": "n",
+   "g": "m",
+   "note_en": "The vocabulary list also gives جُبْنَةٌ (a piece of cheese).",
+   "note_bn": "শব্দতালিকায় جُبْنَةٌ (এক টুকরা পনির) রূপও আছে।"
+  },
+  "zubd": {
+   "ar": "زُبْدٌ",
+   "bn": "মাখন",
+   "en": "butter",
+   "t": "n",
+   "g": "m"
+  },
+  "daqiq": {
+   "ar": "دَقِيقٌ",
+   "bn": "আটা, ময়দা",
+   "en": "flour",
+   "t": "n",
+   "g": "m"
+  },
+  "adas": {
+   "ar": "عَدَسٌ",
+   "bn": "মসুর ডাল",
+   "en": "lentils",
+   "t": "n",
+   "g": "m"
+  },
+  "bayd": {
+   "ar": "بَيْضٌ",
+   "sg": "بَيْضَةٌ",
+   "bn": "ডিম (বহুবচন)",
+   "en": "eggs",
+   "t": "n",
+   "g": "f"
+  },
+  "fakihani": {
+   "ar": "فَاكِهَانِيٌّ",
+   "bn": "ফলবিক্রেতা",
+   "en": "fruit seller",
+   "t": "n",
+   "g": "m"
+  },
+  "qabr": {
+   "ar": "قَبْرٌ",
+   "bn": "কবর",
+   "en": "grave",
+   "t": "n",
+   "g": "m",
+   "pl": "قُبُورٌ"
+  }
+ },
+ "known": {
+  "adnan": {
+   "ar": "عَدْنَانُ",
+   "bn": "আদনান",
+   "en": "Adnan",
+   "b": 5,
+   "l": 3
+  },
+  "baqqal": {
+   "ar": "بَقَّالٌ",
+   "bn": "মুদি দোকানদার",
+   "en": "grocer",
+   "b": 3,
+   "l": 5
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "jar": {
+   "ar": "جَارٌ",
+   "bn": "প্রতিবেশী",
+   "en": "neighbour",
+   "b": 4,
+   "l": 2
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, him",
+   "b": 1,
+   "l": 10
+  },
+  "uthman": {
+   "ar": "عُثْمَانُ",
+   "bn": "উসমান",
+   "en": "Uthman",
+   "b": 2,
+   "l": 12
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "yawm_sabt": {
+   "ar": "يَوْمُ السَّبْتِ",
+   "bn": "শনিবার",
+   "en": "Saturday",
+   "b": 2,
+   "l": 4
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক, খুব",
+   "en": "very much, a lot",
+   "b": 2,
+   "l": 11
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "for, to",
+   "b": 1,
+   "l": 6
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "shadid": {
+   "ar": "شَدِيدٌ",
+   "bn": "তীব্র, প্রচণ্ড",
+   "en": "severe",
+   "b": 5,
+   "l": 6
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "বসা",
+   "en": "to sit",
+   "b": 1,
+   "l": 8
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "ওপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "kursi": {
+   "ar": "كُرْسِيٌّ",
+   "bn": "চেয়ার",
+   "en": "chair",
+   "b": 1,
+   "l": 1
+  },
+  "walad": {
+   "ar": "وَلَدٌ",
+   "bn": "ছেলে",
+   "en": "boy",
+   "b": 1,
+   "l": 1
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "adam": {
+   "ar": "آدَمُ",
+   "bn": "আদম",
+   "en": "Adam",
+   "b": 2,
+   "l": 4
+  },
+  "lam_talil": {
+   "ar": "لَامُ التَّعْلِيلِ",
+   "bn": "উদ্দেশ্যবোধক লাম (যাতে, জন্য)",
+   "en": "lām of purpose (in order to)",
+   "b": 4,
+   "l": 7
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12
+  },
+  "qama": {
+   "ar": "قَامَ",
+   "bn": "দাঁড়ানো, উঠে দাঁড়ানো",
+   "en": "to stand up, to get up",
+   "b": 3,
+   "l": 7
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে (সম্বোধন)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "asif": {
+   "ar": "آسِفٌ",
+   "bn": "দুঃখিত",
+   "en": "sorry",
+   "b": 4,
+   "l": 9
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘড়ি, ঘণ্টা",
+   "en": "watch, hour",
+   "b": 1,
+   "l": 4
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু, মাত্র",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "ni": {
+   "ar": "نِي",
+   "bn": "আমাকে",
+   "en": "me",
+   "b": 3,
+   "l": 1
+  },
+  "amkana": {
+   "ar": "أَمْكَنَ",
+   "bn": "সম্ভব হওয়া",
+   "en": "to be possible",
+   "b": 4,
+   "l": 7
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, -তে",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed",
+   "b": 3,
+   "l": 1
+  },
+  "ladhidh": {
+   "ar": "لَذِيذٌ",
+   "bn": "সুস্বাদু",
+   "en": "delicious",
+   "b": 1,
+   "l": 3
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5
+  },
+  "sawt": {
+   "ar": "صَوْتٌ",
+   "bn": "আওয়াজ",
+   "en": "sound, voice",
+   "b": 4,
+   "l": 4
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "b": 1,
+   "l": 8
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "বের হওয়া",
+   "en": "to go out",
+   "b": 1,
+   "l": 4
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো",
+   "en": "to look",
+   "b": 4,
+   "l": 4
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "ফিরে আসা",
+   "en": "to return",
+   "b": 2,
+   "l": 5
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধসূচক লা (করো না)",
+   "en": "lā of prohibition (don't …!)",
+   "b": 4,
+   "l": 5
+  },
+  "waqafa": {
+   "ar": "وَقَفَ",
+   "bn": "দাঁড়ানো, থামা",
+   "en": "to stand, to stop",
+   "b": 5,
+   "l": 6
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা, সেই",
+   "en": "that",
+   "b": 1,
+   "l": 2
+  },
+  "waqt": {
+   "ar": "وَقْتٌ",
+   "bn": "সময়",
+   "en": "time",
+   "b": 4,
+   "l": 2
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "asfar": {
+   "ar": "أَصْفَرُ",
+   "bn": "হলুদ",
+   "en": "yellow",
+   "b": 2,
+   "l": 12
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয়, নেই",
+   "en": "is not",
+   "b": 3,
+   "l": 2
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "দিয়ে, -তে",
+   "en": "with, at",
+   "b": 1,
+   "l": 10
+  },
+  "qitt": {
+   "ar": "قِطٌّ",
+   "bn": "বিড়াল",
+   "en": "cat",
+   "b": 1,
+   "l": 1
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার",
+   "en": "your (m.)",
+   "b": 1,
+   "l": 10
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "kadhaba": {
+   "ar": "كَذَبَ",
+   "bn": "মিথ্যা বলা",
+   "en": "to tell a lie",
+   "b": 4,
+   "l": 5
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 3,
+   "l": 3
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এই",
+   "en": "this",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "kilab": {
+   "ar": "كِلَابٌ",
+   "bn": "কুকুরগুলো",
+   "en": "dogs",
+   "b": 2,
+   "l": 6
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "যাওয়া",
+   "en": "to go",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "qalil": {
+   "ar": "قَلِيلٌ",
+   "bn": "অল্প",
+   "en": "little, few",
+   "b": 2,
+   "l": 12
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "fa_inna": {
+   "ar": "فَإِنَّ",
+   "bn": "কারণ",
+   "en": "for, because",
+   "b": 4,
+   "l": 4
+  },
+  "mutab": {
+   "ar": "مُتْعَبٌ",
+   "bn": "ক্লান্ত",
+   "en": "tired",
+   "b": 3,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "fawakih": {
+   "ar": "فَوَاكِهُ",
+   "bn": "ফলমূল",
+   "en": "fruits",
+   "b": 5,
+   "l": 1,
+   "sg": "فَاكِهَةٌ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْأَسَدُ الْأَصْفَرُ",
+   "bn": "হলুদ সিংহ",
+   "en": "The yellow lion"
+  },
+  "lines": [
+   {
+    "ar": "عَدْنَانُ|adnan بَقَّالٌ|baqqal فِي|fi السُّوقِ.|suq يَبِيعُ|baa الْمِلْحَ|milh وَالزَّيْتَ|wa+zayt وَالْبَيْضَ|wa+bayd وَالْجُبْنَ|wa+jubn وَالدَّقِيقَ|wa+daqiq وَالْعَدَسَ.|wa+adas",
+    "bn": "আদনান বাজারের একজন মুদি দোকানদার। সে লবণ, তেল, ডিম, পনির, আটা আর মসুর ডাল বিক্রি করে।",
+    "en": "Adnan is a grocer in the market. He sells salt, oil, eggs, cheese, flour and lentils."
+   },
+   {
+    "ar": "وَجَارُهُ|wa+jar+hu عُثْمَانُ|uthman فَاكِهَانِيٌّ،|fakihani وَدُكَّانُهُ|wa+dukkan+hu أَمَامَ|amama دُكَّانِ|dukkan عَدْنَانَ.|adnan",
+    "bn": "তার প্রতিবেশী উসমান একজন ফলবিক্রেতা, আর তার দোকান আদনানের দোকানের সামনে।",
+    "en": "His neighbour Uthman is a fruit seller, and his shop is in front of Adnan’s shop."
+   },
+   {
+    "ar": "كَانَ|kana عَدْنَانُ|adnan مَشْغُولًا|mashghul يَوْمَ|yawm_sabt السَّبْتِ،|yawm_sabt فَبَاعَ|fa+baa كَثِيرًا،|kathiran وَكَالَ|wa+kaala الدَّقِيقَ|daqiq وَالْعَدَسَ|wa+adas لِلنَّاسِ.|li+nas",
+    "bn": "শনিবার আদনান ব্যস্ত ছিল। সে অনেক বিক্রি করল, আর লোকদের জন্য আটা ও ডাল মেপে দিল।",
+    "en": "On Saturday Adnan was busy. He sold a lot, and he measured out flour and lentils for the people."
+   },
+   {
+    "ar": "وَفِي|wa+fi الْمَسَاءِ|masa كَانَ|kana عِنْدَهُ|inda+hu صُدَاعٌ|sudaa شَدِيدٌ،|shadid فَنَامَ|fa+naama بَعْدَ|bada مُنْتَصَفِ|muntasaf_layl اللَّيْلِ.|muntasaf_layl",
+    "bn": "সন্ধ্যায় তার প্রচণ্ড মাথাব্যথা ছিল, তাই সে মধ্যরাতের পরে ঘুমাল।",
+    "en": "In the evening he had a bad headache, so he slept after midnight."
+   },
+   {
+    "ar": "فِي|fi الصَّبَاحِ|sabah جَاءَ|jaa عَدْنَانُ|adnan إِلَى|ila دُكَّانِهِ،|dukkan+hu وَجَلَسَ|wa+jalasa عَلَى|ala الْكُرْسِيِّ،|kursi فَغَلَبَهُ|fa+ghalaba+hu النَّوْمُ.|nawm",
+    "bn": "সকালে আদনান তার দোকানে এল, চেয়ারে বসল, আর ঘুম তাকে কাবু করে ফেলল।",
+    "en": "In the morning Adnan came to his shop and sat on the chair, and sleep overcame him."
+   },
+   {
+    "ar": "سَارَ|saara وَلَدٌ|walad صَغِيرٌ|saghir اسْمُهُ|ism+hu آدَمُ|adam إِلَى|ila الدُّكَّانِ|dukkan لِيَشْتَرِيَ|lam_talil+ishtara بَيْضًا|bayd وَجُبْنًا.|wa+jubn",
+    "bn": "আদম নামের একটি ছোট ছেলে ডিম আর পনির কিনতে হেঁটে দোকানে এল।",
+    "en": "A little boy named Adam walked to the shop to buy eggs and cheese."
+   },
+   {
+    "ar": "قَالَ|qala آدَمُ:|adam «قُمْ|qama يَا|ya عَمِّي!|amm+i أَتَنَامُ|a+naama فِي|fi الدُّكَّانِ؟»|dukkan",
+    "bn": "আদম বলল, «চাচা, উঠুন! আপনি কি দোকানে ঘুমাচ্ছেন?»",
+    "en": "Adam said, “Get up, uncle! Are you sleeping in the shop?”"
+   },
+   {
+    "ar": "قَامَ|qama عَدْنَانُ|adnan وَقَالَ:|wa+qala «أَنَا|ana آسِفٌ|asif يَا|ya آدَمُ.|adam كَانَ|kana عِنْدِي|inda+i صُدَاعٌ،|sudaa فَنِمْتُ|fa+nimtu لِمُدَّةِ|li+mudda سَاعَتَيْنِ|saa فَقَطْ.»|faqat",
+    "bn": "আদনান উঠে বলল, «আমি দুঃখিত, আদম। আমার মাথাব্যথা ছিল, তাই আমি মাত্র দুই ঘণ্টা ঘুমিয়েছি।»",
+    "en": "Adnan got up and said, “I am sorry, Adam. I had a headache, so I slept for only two hours.”"
+   },
+   {
+    "ar": "قَالَ|qala آدَمُ:|adam «شَفَاكَ|shafaka اللَّهُ|allah شِفَاءً|shifa كَامِلًا.|kamil بِعْنِي|bi_amr+ni بَيْضًا|bayd وَجُبْنًا.»|wa+jubn",
+    "bn": "আদম বলল, «আল্লাহ আপনাকে পূর্ণ আরোগ্য দান করুন। আমার কাছে কিছু ডিম আর পনির বিক্রি করুন।»",
+    "en": "Adam said, “May Allah grant you complete recovery. Sell me some eggs and cheese.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «أَيُمْكِنُنِي|a+amkana+ni أَنْ|an_sub أَذُوقَ|dhaaqa الْجُبْنَ؟»|jubn قَالَ|qala عَدْنَانُ:|adnan «نَعَمْ،|naam ذُقْهُ.»|dhaaqa+hu",
+    "bn": "তারপর সে বলল, «আমি কি পনিরটা চেখে দেখতে পারি?» আদনান বলল, «হ্যাঁ, চেখে দেখো।»",
+    "en": "Then he said, “May I taste the cheese?” Adnan said, “Yes, taste it.”"
+   },
+   {
+    "ar": "ذَاقَهُ|dhaaqa+hu آدَمُ|adam وَقَالَ:|wa+qala «إِنَّهُ|inna+hu لَذِيذٌ|ladhidh جِدًّا!»|jiddan",
+    "bn": "আদম তা চেখে বলল, «এটা খুব মজার!»",
+    "en": "Adam tasted it and said, “It is very tasty!”"
+   },
+   {
+    "ar": "ثُمَّ|thumma سَمِعَ|samia آدَمُ|adam صَوْتًا|sawt خَلْفَ|khalfa الدُّكَّانِ،|dukkan فَخَرَجَ|fa+kharaja وَنَظَرَ،|wa+nazara ثُمَّ|thumma رَجَعَ|rajaa إِلَى|ila عَدْنَانَ.|adnan",
+    "bn": "তারপর আদম দোকানের পেছনে একটা আওয়াজ শুনল। সে বের হয়ে দেখল, তারপর আদনানের কাছে ফিরে এল।",
+    "en": "Then Adam heard a sound behind the shop. He went out and looked, then came back to Adnan."
+   },
+   {
+    "ar": "قَالَ:|qala «يَا|ya عَمِّي،|amm+i وَاللَّهِ|wallahi لَقَدْ|laqad رَأَيْتُ|raa أَسَدًا|asad خَلْفَ|khalfa الدُّكَّانِ!»|dukkan",
+    "bn": "সে বলল, «চাচা, আল্লাহর কসম, আমি দোকানের পেছনে একটা সিংহ দেখেছি!»",
+    "en": "He said, “Uncle, by Allah, I saw a lion behind the shop!”"
+   },
+   {
+    "ar": "خَافَ|khaafa عَدْنَانُ|adnan كَثِيرًا|kathiran وَقَالَ:|wa+qala «لَا|la_nahiya تَخْرُجْ|kharaja يَا|ya آدَمُ.|adam قِفْ|waqafa خَلْفِي!»|khalfa+i",
+    "bn": "আদনান খুব ভয় পেল আর বলল, «বের হয়ো না, আদম। আমার পেছনে দাঁড়াও!»",
+    "en": "Adnan was very afraid and said, “Don’t go out, Adam. Stand behind me!”"
+   },
+   {
+    "ar": "فِي|fi ذَلِكَ|dhalika الْوَقْتِ|waqt جَاءَ|jaa عُثْمَانُ|uthman وَقَالَ:|wa+qala «مَاذَا|madha قُلْتَ|qala يَا|ya آدَمُ؟|adam أَأَسَدٌ|a+asad فِي|fi السُّوقِ؟»|suq",
+    "bn": "ঠিক সেই সময় উসমান এসে বলল, «কী বললে, আদম? বাজারে সিংহ?»",
+    "en": "At that moment Uthman came and said, “What did you say, Adam? A lion in the market?”"
+   },
+   {
+    "ar": "قَالَ|qala آدَمُ:|adam «نَعَمْ،|naam قُلْتُ|qultu لِعَمِّي:|li+amm+i هُنَاكَ|hunaka أَسَدٌ|asad كَبِيرٌ|kabir أَصْفَرُ!»|asfar",
+    "bn": "আদম বলল, «হ্যাঁ, আমি চাচাকে বলেছি: ওখানে একটা বড় হলুদ সিংহ আছে!»",
+    "en": "Adam said, “Yes. I told uncle: there is a big yellow lion there!”"
+   },
+   {
+    "ar": "قَالَ|qala عُثْمَانُ:|uthman «لَا|la_nahiya تَخَفْ|khaafa يَا|ya عَدْنَانُ،|adnan لَيْسَ|laysa بِأَسَدٍ،|bi+asad إِنَّهُ|inna+hu قِطِّي!»|qitt+i",
+    "bn": "উসমান বলল, «ভয় পেয়ো না, আদনান। ওটা সিংহ নয়, ওটা আমার বিড়াল!»",
+    "en": "Uthman said, “Don’t be afraid, Adnan. It is not a lion; it is my cat!”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala أَيْضًا:|aydan «الْأُسُودُ|asad تَعِيشُ|aasha فِي|fi الْغَابَةِ،|ghaba_forest وَلَيْسَ|wa+laysa فِي|fi سُوقِنَا|suq+na أُسُودٌ.»|asad",
+    "bn": "সে আরও বলল, «সিংহরা বনে থাকে, আর আমাদের বাজারে কোনো সিংহ নেই।»",
+    "en": "He also said, “Lions live in the forest, and there are no lions in our market.”"
+   },
+   {
+    "ar": "نَظَرَ|nazara عَدْنَانُ|adnan فَرَأَى|fa+raa قِطًّا|qitt كَبِيرًا|kabir أَصْفَرَ.|asfar دَارَ|daara الْقِطُّ|qitt فِي|fi الدُّكَّانِ،|dukkan ثُمَّ|thumma بَالَ|baala عِنْدَ|inda الْبَابِ!|bab",
+    "bn": "আদনান তাকিয়ে একটা বড় হলুদ বিড়াল দেখল। বিড়ালটা দোকানের ভেতর ঘুরে বেড়াল, তারপর দরজার কাছে প্রস্রাব করে দিল!",
+    "en": "Adnan looked and saw a big yellow cat. The cat went round the shop, then urinated by the door!"
+   },
+   {
+    "ar": "قَالَ|qala عَدْنَانُ:|adnan «يَا|ya عُثْمَانُ،|uthman لَا|la_yanbaghi يَنْبَغِي|la_yanbaghi لِقِطِّكَ|li+qitt+ka أَنْ|an_sub يَدْخُلَ|dakhala دُكَّانِي!»|dukkan+i",
+    "bn": "আদনান বলল, «উসমান, আমার দোকানে তোমার বিড়ালের ঢোকা উচিত নয়!»",
+    "en": "Adnan said, “Uthman, your cat should not come into my shop!”"
+   },
+   {
+    "ar": "قَالَ|qala آدَمُ:|adam «أَنَا|ana آسِفٌ|asif يَا|ya عَمِّي.|amm+i مَا|ma_neg كَذَبْتُ،|kadhaba وَلَكِنِّي|wa+lakinna+i ظَنَنْتُهُ|zanna+hu أَسَدًا!»|asad",
+    "bn": "আদম বলল, «আমি দুঃখিত, চাচা। আমি মিথ্যা বলিনি, কিন্তু আমি ওটাকে সিংহ ভেবেছিলাম!»",
+    "en": "Adam said, “I am sorry, uncle. I did not lie, but I thought it was a lion!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika عُثْمَانُ|uthman وَقَالَ:|wa+qala «هَذَا|hadha الْأَسَدُ|asad يَخَافُ|khaafa مِنَ|min الْكِلَابِ،|kilab وَيَنَامُ|wa+naama عَلَى|ala الْفَوَاكِهِ|fawakih فِي|fi دُكَّانِي!»|dukkan+i",
+    "bn": "উসমান হেসে বলল, «এই সিংহ কুকুরকে ভয় পায়, আর আমার দোকানে ফলের ওপর ঘুমায়!»",
+    "en": "Uthman laughed and said, “This lion is afraid of dogs, and it sleeps on the fruit in my shop!”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala لِعَدْنَانَ:|li+adnan «اذْهَبْ|dhahaba إِلَى|ila بَيْتِكَ|bayt+ka وَنَمْ|wa+nam قَلِيلًا|qalil يَا|ya أَخِي،|akh+i فَإِنَّكَ|fa_inna+ka مُتْعَبٌ.»|mutab",
+    "bn": "তারপর সে আদনানকে বলল, «ভাই, বাড়ি গিয়ে একটু ঘুমিয়ে নাও, কারণ তুমি ক্লান্ত।»",
+    "en": "Then he said to Adnan, “Go home and sleep a little, brother, for you are tired.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا يَبِيعُ عَدْنَانُ؟",
+   "bn": "আদনান কী বিক্রি করে?",
+   "en": "What does Adnan sell?",
+   "o": [
+    "الْمِلْحَ وَالْجُبْنَ وَالْعَدَسَ",
+    "الْفَوَاكِهَ فَقَطْ",
+    "الْكُتُبَ وَالْأَقْلَامَ",
+    "السَّيَّارَاتِ"
+   ]
+  },
+  {
+   "q": "لِمَ نَامَ عَدْنَانُ فِي الدُّكَّانِ؟",
+   "bn": "আদনান দোকানে ঘুমিয়ে পড়ল কেন?",
+   "en": "Why did Adnan fall asleep in the shop?",
+   "o": [
+    "لِأَنَّهُ كَانَ مُتْعَبًا",
+    "لِأَنَّهُ كَانَ جَوْعَانَ",
+    "لِأَنَّ الدُّكَّانَ كَانَ مُغْلَقًا",
+    "لِأَنَّهُ خَافَ مِنَ الْأَسَدِ"
+   ]
+  },
+  {
+   "q": "مَاذَا ظَنَّ آدَمُ قِطَّ عُثْمَانَ؟",
+   "bn": "আদম উসমানের বিড়ালটিকে কী ভেবেছিল?",
+   "en": "What did Adam think Uthman’s cat was?",
+   "o": [
+    "أَسَدًا",
+    "كَلْبًا",
+    "حِمَارًا",
+    "دِيكًا"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "baa",
+   "a": "الْبَقَّالُ",
+   "b": "الزَّيْتَ وَالْعَدَسَ.",
+   "o": [
+    "يَبِيعُ",
+    "يَنَامُ",
+    "يَخَافُ",
+    "يَصُومُ"
+   ],
+   "bn": "মুদি দোকানদার তেল আর ডাল বিক্রি করে।",
+   "en": "The grocer sells oil and lentils."
+  },
+  {
+   "w": "naama",
+   "a": "لَمْ",
+   "b": "أَمْسِ لِأَنِّي كُنْتُ مَرِيضًا.",
+   "o": [
+    "أَنَمْ",
+    "أَنَامُ",
+    "نِمْتُ",
+    "نَامَ"
+   ],
+   "bn": "আমি গতকাল ঘুমাইনি, কারণ আমি অসুস্থ ছিলাম।",
+   "en": "I did not sleep yesterday because I was ill."
+  },
+  {
+   "w": "khaafa",
+   "a": "لَا",
+   "b": "يَا آدَمُ، هَذَا قِطٌّ.",
+   "o": [
+    "تَخَفْ",
+    "خَفْ",
+    "خِفْتُ",
+    "خَافَ"
+   ],
+   "bn": "ভয় পেয়ো না, আদম, এটা একটা বিড়াল।",
+   "en": "Don’t be afraid, Adam, this is a cat."
+  },
+  {
+   "w": "qul",
+   "a": "يَا حَامِدُ،",
+   "b": "لِأَبِيكَ: أَنَا مَشْغُولٌ.",
+   "o": [
+    "قُلْ",
+    "قُولْ",
+    "قُولُ",
+    "يَقُلْ"
+   ],
+   "bn": "হামিদ, তোমার বাবাকে বলো: আমি ব্যস্ত।",
+   "en": "Hamid, say to your father: I am busy."
+  },
+  {
+   "w": "mashghul",
+   "a": "أَبِي",
+   "b": "الْيَوْمَ فِي دُكَّانِهِ.",
+   "o": [
+    "مَشْغُولٌ",
+    "مِلْحٌ",
+    "قِطَارٌ",
+    "عَدَسٌ"
+   ],
+   "bn": "আমার বাবা আজ তার দোকানে ব্যস্ত।",
+   "en": "My father is busy in his shop today."
+  },
+  {
+   "w": "asad",
+   "a": "رَأَيْنَا",
+   "b": "فِي حَدِيقَةِ الْحَيَوَانَاتِ.",
+   "o": [
+    "أَسَدًا",
+    "شِفَاءً",
+    "صُدَاعًا",
+    "نَوْمًا"
+   ],
+   "bn": "আমরা চিড়িয়াখানায় একটা সিংহ দেখলাম।",
+   "en": "We saw a lion at the zoo."
+  },
+  {
+   "w": "qitar",
+   "a": "ذَهَبْنَا إِلَى مَكَّةَ",
+   "b": "",
+   "o": [
+    "بِالْقِطَارِ",
+    "بِالْمِلْحِ",
+    "بِالصُّدَاعِ",
+    "بِالْعَدَسِ"
+   ],
+   "bn": "আমরা ট্রেনে করে মক্কায় গেলাম।",
+   "en": "We went to Makkah by train."
+  },
+  {
+   "w": "sudaa",
+   "a": "عِنْدِي",
+   "b": "شَدِيدٌ الْيَوْمَ.",
+   "o": [
+    "صُدَاعٌ",
+    "قِطَارٌ",
+    "زَيْتٌ",
+    "كَامِلٌ"
+   ],
+   "bn": "আজ আমার প্রচণ্ড মাথাব্যথা।",
+   "en": "I have a bad headache today."
+  },
+  {
+   "w": "taafa",
+   "a": "",
+   "b": "أَبِي بِالْكَعْبَةِ بَعْدَ صَلَاةِ الْعِشَاءِ.",
+   "o": [
+    "طَافَ",
+    "ذَاقَ",
+    "كَالَ",
+    "غَلَبَ"
+   ],
+   "bn": "আমার বাবা ইশার নামাজের পরে কাবা তাওয়াফ করলেন।",
+   "en": "My father went round the Ka'bah after the Isha prayer."
+  },
+  {
+   "w": "saama",
+   "a": "",
+   "b": "رَمَضَانَ كُلَّ سَنَةٍ.",
+   "o": [
+    "أَصُومُ",
+    "أَذُوقُ",
+    "أَبِيعُ",
+    "أَكِيلُ"
+   ],
+   "bn": "আমি প্রতি বছর রমজানের রোজা রাখি।",
+   "en": "I fast Ramadan every year."
+  },
+  {
+   "w": "taaba",
+   "a": "",
+   "b": "الرَّجُلُ إِلَى اللَّهِ وَبَكَى.",
+   "o": [
+    "تَابَ",
+    "بَاعَ",
+    "ذَاقَ",
+    "كَالَ"
+   ],
+   "bn": "লোকটি আল্লাহর কাছে তওবা করল আর কাঁদল।",
+   "en": "The man repented to Allah and wept."
+  },
+  {
+   "w": "dhaaqa",
+   "a": "",
+   "b": "أُمِّي الْعَدَسَ وَقَالَتْ: فِيهِ مِلْحٌ كَثِيرٌ.",
+   "o": [
+    "ذَاقَتْ",
+    "نَامَتْ",
+    "سَارَتْ",
+    "صَامَتْ"
+   ],
+   "bn": "আমার মা ডালটা চেখে বললেন: এতে অনেক লবণ।",
+   "en": "My mother tasted the lentils and said: there is a lot of salt in it."
+  },
+  {
+   "w": "milh",
+   "a": "لَا تَأْكُلْ",
+   "b": "كَثِيرًا.",
+   "o": [
+    "مِلْحًا",
+    "قِطَارًا",
+    "صُدَاعًا",
+    "أَسَدًا"
+   ],
+   "bn": "বেশি লবণ খেয়ো না।",
+   "en": "Don’t eat a lot of salt."
+  },
+  {
+   "w": "zanna",
+   "a": "",
+   "b": "الْقِطَّ أَسَدًا.",
+   "o": [
+    "ظَنَنْتُ",
+    "نِمْتُ",
+    "صُمْتُ",
+    "طُفْتُ"
+   ],
+   "bn": "আমি বিড়ালটাকে সিংহ ভেবেছিলাম।",
+   "en": "I thought the cat was a lion."
+  }
+ ]
+}

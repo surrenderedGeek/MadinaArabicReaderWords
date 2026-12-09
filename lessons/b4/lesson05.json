@@ -1,0 +1,1122 @@
+{
+ "book": 4,
+ "lesson": 5,
+ "title": {
+  "en": "Don't! The prohibitive lā",
+  "bn": "নিষেধের لَا: «করো না!»"
+ },
+ "focus": {
+  "en": "To say \"don't!\", put لَا before the present tense and make its last letter silent (the jussive): تَذْهَبُ → لَا تَذْهَبْ. To a woman, to men and to women it is لَا تَذْهَبِي، لَا تَذْهَبُوا، لَا تَذْهَبْنَ. The lesson also teaches كَادَ / يَكَادُ + a present verb for \"almost\" (كَادَ الْوَلَدُ يَضْحَكُ), مَا before the present for \"not right now\", إِنَّمَا \"only\", and آكُلُ / آخُذُ for \"I eat / I take\".",
+  "bn": "«করো না!» বলতে বর্তমান কালের ক্রিয়ার আগে لَا বসে, আর ক্রিয়ার শেষ অক্ষরে সুকূন হয় (মাজযূম): تَذْهَبُ → لَا تَذْهَبْ। নারীকে, পুরুষদের ও নারীদের বলতে: لَا تَذْهَبِي، لَا تَذْهَبُوا، لَا تَذْهَبْنَ। এ পাঠে আরও আছে: «প্রায়» বোঝাতে كَادَ / يَكَادُ + বর্তমান কালের ক্রিয়া (كَادَ الْوَلَدُ يَضْحَكُ), «এই মুহূর্তে না» বোঝাতে বর্তমান কালের আগে مَا, إِنَّمَا «শুধু», আর آكُلُ / آخُذُ «আমি খাই / আমি নিই»।"
+ },
+ "words": {
+  "maqad": {
+   "ar": "مَقْعَدٌ",
+   "bn": "আসন, সিট",
+   "en": "seat",
+   "t": "n",
+   "g": "m",
+   "pl": "مَقَاعِدُ"
+  },
+  "fi_athnai": {
+   "ar": "فِي أَثْنَاءِ",
+   "bn": "চলাকালে, … এর সময়ে",
+   "en": "during",
+   "t": "p",
+   "note_en": "The next noun is genitive: فِي أَثْنَاءِ الدَّرْسِ.",
+   "note_bn": "পরের বিশেষ্য মাজরূর হয়: فِي أَثْنَاءِ الدَّرْسِ।"
+  },
+  "ya_abati": {
+   "ar": "يَا أَبَتِ",
+   "bn": "হে আমার বাবা!",
+   "en": "O my father!",
+   "t": "x",
+   "note_en": "Means the same as يَا أَبِي.",
+   "note_bn": "يَا أَبِي-এর মতোই অর্থ।"
+  },
+  "kadhaba": {
+   "ar": "كَذَبَ",
+   "bn": "মিথ্যা বলা",
+   "en": "to tell a lie",
+   "t": "v",
+   "pres": "يَكْذِبُ",
+   "mas": "كَذِبٌ",
+   "note_en": "a-i group: كَذَبَ يَكْذِبُ. لَا تَكْذِبْ = Don't lie!",
+   "note_bn": "a-i শ্রেণি: كَذَبَ يَكْذِبُ। لَا تَكْذِبْ = মিথ্যা বলো না!"
+  },
+  "baka": {
+   "ar": "بَكَى",
+   "bn": "কাঁদা",
+   "en": "to cry, to weep",
+   "t": "v",
+   "pres": "يَبْكِي",
+   "mas": "بُكَاءٌ",
+   "note_en": "a-i group: بَكَى يَبْكِي. She cries: تَبْكِي.",
+   "note_bn": "a-i শ্রেণি: بَكَى يَبْكِي। সে (মেয়ে) কাঁদে: تَبْكِي।"
+  },
+  "inqalaba": {
+   "ar": "انْقَلَبَ",
+   "bn": "উল্টে যাওয়া",
+   "en": "to overturn, to turn over",
+   "t": "v",
+   "pres": "يَنْقَلِبُ",
+   "mas": "انْقِلَابٌ",
+   "note_en": "انْقَلَبَتِ السَّيَّارَةُ = The car overturned.",
+   "note_bn": "انْقَلَبَتِ السَّيَّارَةُ = গাড়িটি উল্টে গেল।"
+  },
+  "tariq": {
+   "ar": "الطَّرِيقُ",
+   "bn": "পথ, রাস্তা",
+   "en": "the way, the road",
+   "t": "n",
+   "g": "m",
+   "note_en": "فِي الطَّرِيقِ = on the way.",
+   "note_bn": "فِي الطَّرِيقِ = পথে।"
+  },
+  "innama": {
+   "ar": "إِنَّمَا",
+   "bn": "শুধু, কেবল",
+   "en": "only",
+   "t": "p",
+   "note_en": "إِنَّمَا أَنْظُرُ إِلَى الصُّوَرِ = I am only looking at the pictures.",
+   "note_bn": "إِنَّمَا أَنْظُرُ إِلَى الصُّوَرِ = আমি শুধু ছবিগুলো দেখছি।"
+  },
+  "kada": {
+   "ar": "كَادَ",
+   "bn": "প্রায় … হওয়া, উপক্রম হওয়া",
+   "en": "to be about to, almost",
+   "t": "v",
+   "pres": "يَكَادُ",
+   "mas": "كَوْدٌ",
+   "note_en": "كَادَ + a marfu' noun + a present verb: كَادَ الْوَلَدُ يَضْحَكُ = The boy almost laughed.",
+   "note_bn": "كَادَ + মারফূ বিশেষ্য + বর্তমান কালের ক্রিয়া: كَادَ الْوَلَدُ يَضْحَكُ = ছেলেটি প্রায় হেসে ফেলল।"
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধের لَا (করো না)",
+   "en": "lā of prohibition (don't …!)",
+   "t": "p",
+   "note_en": "The present verb after it loses its final ḍammah: لَا تَذْهَبْ.",
+   "note_bn": "এর পরে বর্তমান কালের ক্রিয়ার শেষের পেশ চলে গিয়ে সুকূন হয়: لَا تَذْهَبْ।"
+  },
+  "la_nafiya": {
+   "ar": "لَا النَّافِيَةُ",
+   "bn": "না-বোধক لَا (না)",
+   "en": "lā of negation (not)",
+   "t": "p",
+   "note_en": "The verb after it keeps its ḍammah: لَا أَفْهَمُ = I don't understand.",
+   "note_bn": "এর পরে ক্রিয়ার পেশ থাকে: لَا أَفْهَمُ = আমি বুঝি না।"
+  },
+  "amara": {
+   "ar": "أَمَرَ",
+   "bn": "আদেশ করা",
+   "en": "to command, to order",
+   "t": "v",
+   "pres": "يَأْمُرُ",
+   "mas": "أَمْرٌ",
+   "note_en": "\"I command\" is آمُرُ (from أَأْمُرُ). What is ordered takes بِـ: يَأْمُرُنَا بِالصَّدَقَةِ.",
+   "note_bn": "«আমি আদেশ করি» = آمُرُ (أَأْمُرُ থেকে)। যে কাজের আদেশ তার আগে بِـ বসে: يَأْمُرُنَا بِالصَّدَقَةِ।"
+  },
+  "sadaqa": {
+   "ar": "صَدَقَةٌ",
+   "bn": "সদকা, দান",
+   "en": "charity",
+   "t": "n",
+   "g": "f",
+   "pl": "صَدَقَاتٌ"
+  },
+  "niyya": {
+   "ar": "نِيَّةٌ",
+   "bn": "নিয়ত, উদ্দেশ্য",
+   "en": "intention",
+   "t": "n",
+   "g": "f",
+   "pl": "نِيَّاتٌ"
+  },
+  "tadhhab": {
+   "ar": "تَذْهَبْ",
+   "verb": "ذَهَبَ",
+   "bn": "(যেয়ো না:) لَا-এর পরে, একজন পুরুষকে",
+   "en": "(don't) go! (after لَا, to a man)",
+   "t": "v",
+   "note_en": "لَا تَذْهَبْ = Don't go! The ḍammah of تَذْهَبُ becomes a sukūn.",
+   "note_bn": "لَا تَذْهَبْ = যেয়ো না! تَذْهَبُ-এর পেশ সুকূন হয়ে যায়।"
+  },
+  "tadhhabi": {
+   "ar": "تَذْهَبِي",
+   "verb": "ذَهَبَ",
+   "bn": "(যেয়ো না:) لَا-এর পরে, একজন নারীকে",
+   "en": "(don't) go! (after لَا, to a woman)",
+   "t": "v",
+   "note_en": "لَا تَذْهَبِي يَا مَرْيَمُ. The نَ of تَذْهَبِينَ drops.",
+   "note_bn": "لَا تَذْهَبِي يَا مَرْيَمُ। تَذْهَبِينَ-এর نَ বাদ পড়ে।"
+  },
+  "tadhhabu": {
+   "ar": "تَذْهَبُوا",
+   "verb": "ذَهَبَ",
+   "bn": "(যেয়ো না:) لَا-এর পরে, পুরুষদের",
+   "en": "(don't) go! (after لَا, to men)",
+   "t": "v",
+   "note_en": "لَا تَذْهَبُوا يَا إِخْوَانُ. The نَ of تَذْهَبُونَ drops and an alif is written.",
+   "note_bn": "لَا تَذْهَبُوا يَا إِخْوَانُ। تَذْهَبُونَ-এর نَ বাদ পড়ে, আর একটি আলিফ লেখা হয়।"
+  },
+  "akulu": {
+   "ar": "آكُلُ",
+   "verb": "أَكَلَ",
+   "bn": "আমি খাই",
+   "en": "I eat",
+   "t": "v",
+   "note_en": "From أَأْكُلُ: two hamzas become آ.",
+   "note_bn": "أَأْكُلُ থেকে: দুই হামযা মিলে آ হয়।"
+  },
+  "akhudhu": {
+   "ar": "آخُذُ",
+   "verb": "أَخَذَ",
+   "bn": "আমি নিই",
+   "en": "I take",
+   "t": "v",
+   "note_en": "From أَأْخُذُ: two hamzas become آ.",
+   "note_bn": "أَأْخُذُ থেকে: দুই হামযা মিলে آ হয়।"
+  },
+  "abdurrahim": {
+   "ar": "عَبْدُ الرَّحِيمِ",
+   "bn": "আবদুর রহীম",
+   "en": "Abdur-Rahim",
+   "t": "m"
+  }
+ },
+ "known": {
+  "yawm_jumua": {
+   "ar": "يَوْمُ الْجُمُعَةِ",
+   "bn": "শুক্রবার, জুমাবার",
+   "en": "Friday",
+   "b": 4,
+   "l": 2
+  },
+  "rakiba": {
+   "ar": "رَكِبَ",
+   "bn": "চড়া, আরোহণ করা",
+   "en": "to ride, to get on (a vehicle)",
+   "b": 3,
+   "l": 10
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "awlad": {
+   "ar": "أَوْلَادٌ",
+   "bn": "ছেলেমেয়েরা, সন্তানেরা",
+   "en": "children, boys",
+   "b": 2,
+   "l": 3,
+   "sg": "وَلَدٌ"
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, him",
+   "b": 1,
+   "l": 10
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -এ",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "বসা",
+   "en": "to sit",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your, you (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা, এই",
+   "en": "this",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, তখন",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small, young",
+   "b": 1,
+   "l": 3
+  },
+  "bashir": {
+   "ar": "بَشِيرٌ",
+   "bn": "বাশীর",
+   "en": "Bashir",
+   "b": 4,
+   "l": 2
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "b": 1,
+   "l": 8
+  },
+  "bayna": {
+   "ar": "بَيْنَ",
+   "bn": "মাঝে",
+   "en": "between",
+   "b": 3,
+   "l": 7
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3,
+   "sg": "أُخْتٌ"
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যাইনাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "lima": {
+   "ar": "لِمَ",
+   "bn": "কেন",
+   "en": "why?",
+   "b": 3,
+   "l": 6
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my, me",
+   "b": 1,
+   "l": 10
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "ras": {
+   "ar": "رَأْسٌ",
+   "bn": "মাথা",
+   "en": "head",
+   "b": 1,
+   "l": 3
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "jami": {
+   "ar": "الْجَمِيعُ",
+   "bn": "সবাই",
+   "en": "everyone, all",
+   "b": 3,
+   "l": 7
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "tuffah": {
+   "ar": "تُفَّاحٌ",
+   "bn": "আপেল",
+   "en": "apples",
+   "b": 1,
+   "l": 3
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "বের হওয়া",
+   "en": "to go out",
+   "b": 1,
+   "l": 4,
+   "verb": "خَرَجَ"
+  },
+  "qitt": {
+   "ar": "قِطٌّ",
+   "bn": "বিড়াল",
+   "en": "cat",
+   "b": 1,
+   "l": 1
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 3,
+   "l": 3
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী); এর",
+   "en": "her, it",
+   "b": 1,
+   "l": 10
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "suad": {
+   "ar": "سُعَادُ",
+   "bn": "সুআদ",
+   "en": "Su'ad",
+   "b": 2,
+   "l": 1
+  },
+  "la_bas": {
+   "ar": "لَا بَأْسَ",
+   "bn": "কোনো অসুবিধা নেই",
+   "en": "no harm, never mind",
+   "b": 3,
+   "l": 4
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "at, with",
+   "b": 1,
+   "l": 9
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "shari": {
+   "ar": "شَارِعٌ",
+   "bn": "রাস্তা",
+   "en": "street",
+   "b": 1,
+   "l": 5
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "নামায, সালাত",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "antunna": {
+   "ar": "أَنْتُنَّ",
+   "bn": "তোমরা (নারী)",
+   "en": "you (feminine plural)",
+   "b": 2,
+   "l": 5
+  },
+  "banat": {
+   "ar": "بَنَاتٌ",
+   "bn": "মেয়েরা",
+   "en": "girls, daughters",
+   "b": 2,
+   "l": 3,
+   "sg": "بِنْتٌ"
+  },
+  "imraa": {
+   "ar": "امْرَأَةٌ",
+   "bn": "মহিলা, নারী",
+   "en": "woman",
+   "b": 2,
+   "l": 3
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our, us",
+   "b": 2,
+   "l": 4
+  },
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (নারী)",
+   "en": "you (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "mihrab": {
+   "ar": "مِحْرَابٌ",
+   "bn": "মিহরাব",
+   "en": "mihrab (prayer niche)",
+   "b": 1,
+   "l": 8
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "লোক, পুরুষ",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "faqir": {
+   "ar": "فَقِيرٌ",
+   "bn": "গরিব",
+   "en": "poor",
+   "b": 1,
+   "l": 3
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "riyal": {
+   "ar": "رِيَالٌ",
+   "bn": "রিয়াল",
+   "en": "riyal (money)",
+   "b": 2,
+   "l": 8
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "ma_ajmala": {
+   "ar": "مَا أَجْمَلَ",
+   "bn": "কী সুন্দর!",
+   "en": "how beautiful …!",
+   "b": 3,
+   "l": 9
+  },
+  "islam": {
+   "ar": "الْإِسْلَامُ",
+   "bn": "ইসলাম",
+   "en": "Islam",
+   "b": 2,
+   "l": 4
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "দিয়ে, -এ",
+   "en": "with, at, in",
+   "b": 1,
+   "l": 10
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "nasiya": {
+   "ar": "نَسِيَ",
+   "bn": "ভুলে যাওয়া",
+   "en": "to forget",
+   "b": 4,
+   "l": 1
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটা",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "b": 1,
+   "l": 5
+  },
+  "sarir": {
+   "ar": "سَرِيرٌ",
+   "bn": "খাট",
+   "en": "bed",
+   "b": 1,
+   "l": 1
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thank you",
+   "b": 2,
+   "l": 9
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যা (পুরুষ)",
+   "en": "who, which (masculine)",
+   "b": 1,
+   "l": 9
+  },
+  "tadhhabna": {
+   "ar": "تَذْهَبْنَ",
+   "bn": "(যেয়ো না:) لَا-এর পরে, নারীদের",
+   "en": "(don't) go! (after لَا, to women)",
+   "b": 4,
+   "l": 2,
+   "verb": "ذَهَبَ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "فِي الطَّرِيقِ إِلَى الْمَسْجِدِ",
+   "bn": "মসজিদে যাওয়ার পথে",
+   "en": "On the way to the mosque"
+  },
+  "lines": [
+   {
+    "ar": "يَوْمَ|yawm_jumua الْجُمُعَةِ|yawm_jumua رَكِبَ|rakiba حَامِدٌ|hamid وَأَوْلَادُهُ|wa+awlad+hu السَّيَّارَةَ|sayyara إِلَى|ila الْمَسْجِدِ.|masjid",
+    "bn": "জুমার দিন হামিদ ও তার ছেলেমেয়েরা গাড়িতে চড়ে মসজিদের দিকে রওনা দিল।",
+    "en": "On Friday, Hamid and his children got into the car to go to the mosque."
+   },
+   {
+    "ar": "قَالَ|qala عَبْدُ|abdurrahim الرَّحِيمِ:|abdurrahim «يَا|ya_abati أَبَتِ،|ya_abati أَأَجْلِسُ|a+jalasa مَعَكَ|maa+ka فِي|fi هَذَا|hadha الْمَقْعَدِ؟»|maqad",
+    "bn": "আবদুর রহীম বলল: «বাবা, আমি কি এই সিটে তোমার সাথে বসব?»",
+    "en": "Abdur-Rahim said: “Father, may I sit with you in this seat?”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «لَا،|la لَا|la_nahiya تَجْلِسْ|jalasa هُنَا|huna يَا|ya عَبْدَ|abdurrahim الرَّحِيمِ،|abdurrahim فَإِنَّكَ|fa+inna+ka صَغِيرٌ.|saghir هَذَا|hadha مَقْعَدُ|maqad بَشِيرٍ.»|bashir",
+    "bn": "বাবা বললেন: «না, এখানে বসো না, আবদুর রহীম, কারণ তুমি ছোট। এটা বাশীরের সিট।»",
+    "en": "The father said: “No, don't sit here, Abdur-Rahim, because you are small. This is Bashir's seat.”"
+   },
+   {
+    "ar": "فَجَلَسَ|fa+jalasa عَبْدُ|abdurrahim الرَّحِيمِ|abdurrahim خَلْفَ|khalfa أَبِيهِ|ab+hu بَيْنَ|bayna أَخَوَاتِهِ،|akhawat+hu وَبَكَى.|wa+baka",
+    "bn": "তখন আবদুর রহীম তার বাবার পেছনে বোনদের মাঝে বসল, আর কাঁদতে লাগল।",
+    "en": "So Abdur-Rahim sat behind his father between his sisters, and he cried."
+   },
+   {
+    "ar": "قَالَتْ|qala زَيْنَبُ:|zaynab «لِمَ|lima تَبْكِي|baka يَا|ya أَخِي؟»|akh+i",
+    "bn": "যাইনাব বলল: «কাঁদছ কেন, ভাই?»",
+    "en": "Zaynab said: “Why are you crying, brother?”"
+   },
+   {
+    "ar": "قَالَ:|qala «مَا|ma_neg أَنْظُرُ|nazara إِلَى|ila الطَّرِيقِ|tariq مِنْ|min هُنَا،|huna إِنَّمَا|innama أَنْظُرُ|nazara إِلَى|ila رَأْسِ|ras أَبِي!»|ab+i",
+    "bn": "সে বলল: «এখান থেকে আমি রাস্তা দেখছি না, শুধু বাবার মাথা দেখছি!»",
+    "en": "He said: “From here I'm not looking at the road, I'm only looking at Father's head!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْجَمِيعُ،|jami وَقَالَ|wa+qala بَشِيرٌ:|bashir «خُذْ|khudh مَقْعَدِي|maqad+i يَا|ya أَخِي.»|akh+i",
+    "bn": "সবাই হেসে উঠল, আর বাশীর বলল: «আমার সিটটা নাও, ভাই।»",
+    "en": "Everyone laughed, and Bashir said: “Take my seat, brother.”"
+   },
+   {
+    "ar": "فَجَلَسَ|fa+jalasa عَبْدُ|abdurrahim الرَّحِيمِ|abdurrahim مَعَ|maa أَبِيهِ|ab+hu وَقَالَ:|wa+qala «الْآنَ|alana أَنْظُرُ|nazara إِلَى|ila الطَّرِيقِ،|tariq وَآكُلُ|wa+akulu تُفَّاحًا!»|tuffah",
+    "bn": "তখন আবদুর রহীম বাবার সাথে বসল আর বলল: «এখন আমি রাস্তা দেখছি, আর আপেল খাচ্ছি!»",
+    "en": "So Abdur-Rahim sat with his father and said: “Now I'm looking at the road, and I'm eating apples!”"
+   },
+   {
+    "ar": "فِي|fi الطَّرِيقِ|tariq خَرَجَ|kharaja قِطٌّ|qitt صَغِيرٌ|saghir أَمَامَ|amama السَّيَّارَةِ،|sayyara فَكَادَتِ|fa+kada السَّيَّارَةُ|sayyara تَنْقَلِبُ.|inqalaba",
+    "bn": "পথে একটা ছোট বিড়াল গাড়ির সামনে বেরিয়ে এল, ফলে গাড়িটি প্রায় উল্টে যাচ্ছিল।",
+    "en": "On the way a little cat came out in front of the car, and the car almost overturned."
+   },
+   {
+    "ar": "وَلَكِنَّهَا|wa+lakinna+ha مَا|ma_neg انْقَلَبَتْ،|inqalaba الْحَمْدُ|hamd لِلَّهِ.|li+allah",
+    "bn": "কিন্তু তা উল্টায়নি, আলহামদুলিল্লাহ।",
+    "en": "But it did not overturn, praise be to Allah."
+   },
+   {
+    "ar": "كَادَتْ|kada سُعَادُ|suad تَبْكِي،|baka فَقَالَ|fa+qala أَبُوهَا:|ab+ha «لَا|la_bas بَأْسَ|la_bas يَا|ya بِنْتِي.»|bint+i",
+    "bn": "সুআদ প্রায় কেঁদে ফেলছিল, তখন তার বাবা বললেন: «কোনো অসুবিধা নেই, মা।»",
+    "en": "Su'ad almost cried, so her father said: “Never mind, my daughter.”"
+   },
+   {
+    "ar": "عِنْدَ|inda بَابِ|bab الْمَسْجِدِ|masjid قَالَ|qala الْأَبُ:|ab «يَا|ya أَوْلَادِي،|awlad+i لَا|la_nahiya تَذْهَبُوا|tadhhabu إِلَى|ila الشَّارِعِ|shari بَعْدَ|bada الصَّلَاةِ.»|salah",
+    "bn": "মসজিদের দরজায় বাবা বললেন: «ছেলেমেয়েরা, নামাযের পরে রাস্তায় যেয়ো না।»",
+    "en": "At the mosque door the father said: “My children, don't go to the street after the prayer.”"
+   },
+   {
+    "ar": "«وَأَنْتُنَّ|wa+antunna يَا|ya بَنَاتِي،|banat+i اجْلِسْنَ|jalasa مَعَ|maa النِّسَاءِ،|imraa وَلَا|wa+la_nahiya تَذْهَبْنَ|tadhhabna إِلَى|ila السَّيَّارَةِ|sayyara قَبْلَنَا.»|qabla+na",
+    "bn": "«আর তোমরা, মেয়েরা, মহিলাদের সাথে বসো, আর আমাদের আগে গাড়ির কাছে যেয়ো না।»",
+    "en": "“And you, my daughters, sit with the women, and don't go to the car before us.”"
+   },
+   {
+    "ar": "«وَأَنْتِ|wa+anti يَا|ya سُعَادُ،|suad لَا|la_nahiya تَذْهَبِي|tadhhabi إِلَى|ila الْبَابِ|bab فِي|fi_athnai أَثْنَاءِ|fi_athnai الصَّلَاةِ.»|salah",
+    "bn": "«আর তুমি, সুআদ, নামাযের সময় দরজার দিকে যেয়ো না।»",
+    "en": "“And you, Su'ad, don't go to the door during the prayer.”"
+   },
+   {
+    "ar": "«وَأَنْتَ|wa+anta يَا|ya عَبْدَ|abdurrahim الرَّحِيمِ،|abdurrahim اجْلِسْ|jalasa مَعِي،|maa+i وَلَا|wa+la_nahiya تَذْهَبْ|tadhhab إِلَى|ila الْمِحْرَابِ!»|mihrab",
+    "bn": "«আর তুমি, আবদুর রহীম, আমার সাথে বসো, আর মিহরাবের দিকে যেয়ো না!»",
+    "en": "“And you, Abdur-Rahim, sit with me, and don't go to the mihrab!”"
+   },
+   {
+    "ar": "بَعْدَ|bada الصَّلَاةِ|salah رَأَى|raa بَشِيرٌ|bashir رَجُلًا|rajul فَقِيرًا|faqir عِنْدَ|inda بَابِ|bab الْمَسْجِدِ.|masjid",
+    "bn": "নামাযের পরে বাশীর মসজিদের দরজার কাছে একজন গরিব লোককে দেখল।",
+    "en": "After the prayer, Bashir saw a poor man at the mosque door."
+   },
+   {
+    "ar": "أَخَذَ|akhadha رِيَالًا|riyal مِنْ|min جَيْبِهِ|jayb+hu وَقَالَ:|wa+qala «يَا|ya_abati أَبَتِ،|ya_abati هَذَا|hadha الرِّيَالُ|riyal صَدَقَةٌ|sadaqa لِهَذَا|li+hadha الرَّجُلِ.»|rajul",
+    "bn": "সে পকেট থেকে একটা রিয়াল বের করে বলল: «বাবা, এই রিয়ালটা এই লোকটার জন্য সদকা।»",
+    "en": "He took a riyal out of his pocket and said: “Father, this riyal is charity for this man.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «مَا|ma_ajmala أَجْمَلَ|ma_ajmala نِيَّتَكَ|niyya+ka يَا|ya بَشِيرُ!|bashir الْإِسْلَامُ|islam يَأْمُرُنَا|amara+na بِالصَّدَقَةِ.»|bi+sadaqa",
+    "bn": "বাবা বললেন: «তোমার নিয়ত কত সুন্দর, বাশীর! ইসলাম আমাদের সদকা করার আদেশ দেয়।»",
+    "en": "The father said: “What a beautiful intention, Bashir! Islam commands us to give charity.”"
+   },
+   {
+    "ar": "قَالَ|qala عَبْدُ|abdurrahim الرَّحِيمِ:|abdurrahim «يَا|ya_abati أَبَتِ،|ya_abati أَنَا|ana أَيْضًا|aydan عِنْدِي|inda+i رِيَالٌ،|riyal وَلَكِنِّي|wa+lakinna+i نَسِيتُهُ|nasiya+hu فِي|fi الْبَيْتِ.»|bayt",
+    "bn": "আবদুর রহীম বলল: «বাবা, আমারও একটা রিয়াল আছে, কিন্তু আমি সেটা বাড়িতে ভুলে রেখে এসেছি।»",
+    "en": "Abdur-Rahim said: “Father, I have a riyal too, but I forgot it at home.”"
+   },
+   {
+    "ar": "قَالَ|qala بَشِيرٌ:|bashir «لَا|la_nahiya تَكْذِبْ|kadhaba يَا|ya عَبْدَ|abdurrahim الرَّحِيمِ!|abdurrahim أَنْتَ|anta لَا|la_nafiya تَعْرِفُ|arafa أَيْنَ|ayna رِيَالُكَ.»|riyal+ka",
+    "bn": "বাশীর বলল: «মিথ্যা বলো না, আবদুর রহীম! তুমি জানোই না তোমার রিয়াল কোথায়।»",
+    "en": "Bashir said: “Don't lie, Abdur-Rahim! You don't know where your riyal is.”"
+   },
+   {
+    "ar": "قَالَ|qala عَبْدُ|abdurrahim الرَّحِيمِ:|abdurrahim «مَا|ma_neg كَذَبْتُ!|kadhaba أَنَا|ana أَعْرِفُ|arafa أَيْنَ|ayna هُوَ.|huwa إِنَّمَا|innama نَسِيتُهُ|nasiya+hu تَحْتَ|tahta سَرِيرِي.»|sarir+i",
+    "bn": "আবদুর রহীম বলল: «আমি মিথ্যা বলিনি! আমি জানি সেটা কোথায়। আমি শুধু সেটা আমার খাটের নিচে ভুলে রেখে এসেছি।»",
+    "en": "Abdur-Rahim said: “I didn't lie! I know where it is. I only forgot it under my bed.”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْأَبُ|ab وَقَالَ:|wa+qala «خُذْ|khudh هَذَا|hadha الرِّيَالَ|riyal لِلرَّجُلِ|li+rajul الْفَقِيرِ.»|faqir",
+    "bn": "বাবা হেসে বললেন: «গরিব লোকটার জন্য এই রিয়ালটা নাও।»",
+    "en": "The father laughed and said: “Take this riyal for the poor man.”"
+   },
+   {
+    "ar": "قَالَ|qala عَبْدُ|abdurrahim الرَّحِيمِ:|abdurrahim «شُكْرًا|shukran يَا|ya_abati أَبَتِ!|ya_abati آخُذُ|akhudhu هَذَا|hadha لِلرَّجُلِ،|li+rajul وَالرِّيَالُ|wa+riyal الَّذِي|alladhi تَحْتَ|tahta سَرِيرِي|sarir+i لِي!»|li+i",
+    "bn": "আবদুর রহীম বলল: «ধন্যবাদ, বাবা! এটা আমি লোকটার জন্য নিচ্ছি, আর খাটের নিচের রিয়ালটা আমার!»",
+    "en": "Abdur-Rahim said: “Thank you, Father! I'll take this one for the man, and the riyal under my bed is mine!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "لِمَ بَكَى عَبْدُ الرَّحِيمِ فِي السَّيَّارَةِ؟",
+   "bn": "আবদুর রহীম গাড়িতে কেন কেঁদেছিল?",
+   "en": "Why did Abdur-Rahim cry in the car?",
+   "o": [
+    "لِأَنَّهُ مَا رَأَى الطَّرِيقَ.",
+    "لِأَنَّ بَشِيرًا ضَرَبَهُ.",
+    "لِأَنَّ السَّيَّارَةَ انْقَلَبَتْ.",
+    "لِأَنَّ الْقِطَّ أَكَلَ تُفَّاحَهُ."
+   ]
+  },
+  {
+   "q": "مَاذَا خَرَجَ أَمَامَ السَّيَّارَةِ فِي الطَّرِيقِ؟",
+   "bn": "পথে গাড়ির সামনে কী বেরিয়ে এসেছিল?",
+   "en": "What came out in front of the car on the way?",
+   "o": [
+    "قِطٌّ صَغِيرٌ.",
+    "رَجُلٌ فَقِيرٌ.",
+    "كَلْبٌ كَبِيرٌ.",
+    "جَمَلٌ طَوِيلٌ."
+   ]
+  },
+  {
+   "q": "أَيْنَ رِيَالُ عَبْدِ الرَّحِيمِ؟",
+   "bn": "আবদুর রহীমের রিয়ালটা কোথায়?",
+   "en": "Where is Abdur-Rahim's riyal?",
+   "o": [
+    "تَحْتَ سَرِيرِهِ.",
+    "فِي جَيْبِهِ.",
+    "عِنْدَ بَشِيرٍ.",
+    "فِي الْمَسْجِدِ."
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "maqad",
+   "a": "اجْلِسْ فِي هَذَا",
+   "b": "يَا بِلَالُ.",
+   "o": [
+    "الْمَقْعَدِ",
+    "انْقَلَبَ",
+    "إِنَّمَا",
+    "يَكْذِبُ"
+   ],
+   "bn": "বিলাল, এই সিটে বসো।",
+   "en": "Sit in this seat, Bilal."
+  },
+  {
+   "w": "kadhaba",
+   "a": "الْمُسْلِمُ لَا",
+   "b": ".",
+   "o": [
+    "يَكْذِبُ",
+    "مَقْعَدٌ",
+    "إِنَّمَا",
+    "الطَّرِيقُ"
+   ],
+   "bn": "মুসলিম মিথ্যা বলে না।",
+   "en": "A Muslim does not lie."
+  },
+  {
+   "w": "tadhhab",
+   "a": "يَا بِلَالُ، لَا",
+   "b": "إِلَى الشَّارِعِ.",
+   "o": [
+    "تَذْهَبْ",
+    "تَذْهَبِي",
+    "تَذْهَبُوا",
+    "تَذْهَبْنَ"
+   ],
+   "bn": "বিলাল, রাস্তায় যেয়ো না।",
+   "en": "Bilal, don't go to the street."
+  },
+  {
+   "w": "tadhhabi",
+   "a": "يَا مَرْيَمُ، لَا",
+   "b": "إِلَى السُّوقِ.",
+   "o": [
+    "تَذْهَبِي",
+    "تَذْهَبْ",
+    "تَذْهَبُوا",
+    "تَذْهَبْنَ"
+   ],
+   "bn": "মারইয়াম, বাজারে যেয়ো না।",
+   "en": "Maryam, don't go to the market."
+  },
+  {
+   "w": "tadhhabu",
+   "a": "يَا إِخْوَانُ، لَا",
+   "b": "الْآنَ.",
+   "o": [
+    "تَذْهَبُوا",
+    "تَذْهَبِي",
+    "تَذْهَبْنَ",
+    "تَذْهَبْ"
+   ],
+   "bn": "ভাইয়েরা, এখন যেয়ো না।",
+   "en": "Brothers, don't go now."
+  },
+  {
+   "w": "baka",
+   "a": "لِمَ",
+   "b": "يَا أَخِي؟",
+   "o": [
+    "تَبْكِي",
+    "تَبْكِينَ",
+    "مَقْعَدٌ",
+    "إِنَّمَا"
+   ],
+   "bn": "ভাই, তুমি কাঁদছ কেন?",
+   "en": "Why are you crying, brother?"
+  },
+  {
+   "w": "kada",
+   "a": "",
+   "b": "الْجَرَسُ يَرِنُّ.",
+   "o": [
+    "يَكَادُ",
+    "تَكَادُ",
+    "مَقْعَدُ",
+    "فِي أَثْنَاءِ"
+   ],
+   "bn": "ঘণ্টাটা প্রায় বেজে উঠছে।",
+   "en": "The bell is about to ring."
+  },
+  {
+   "w": "inqalaba",
+   "a": "",
+   "b": "السَّيَّارَةُ فِي الطَّرِيقِ.",
+   "o": [
+    "انْقَلَبَتِ",
+    "انْقَلَبَ",
+    "بَكَتِ",
+    "كَذَبَتِ"
+   ],
+   "bn": "গাড়িটি রাস্তায় উল্টে গেল।",
+   "en": "The car overturned on the road."
+  },
+  {
+   "w": "innama",
+   "a": "مَا آكُلُ الْآنَ.",
+   "b": "أَشْرَبُ الشَّايَ.",
+   "o": [
+    "إِنَّمَا",
+    "فِي أَثْنَاءِ",
+    "مَقْعَدٌ",
+    "الطَّرِيقُ"
+   ],
+   "bn": "আমি এখন খাচ্ছি না। শুধু চা পান করছি।",
+   "en": "I am not eating now. I am only drinking tea."
+  },
+  {
+   "w": "fi_athnai",
+   "a": "لَا تَضْحَكْ",
+   "b": "الدَّرْسِ.",
+   "o": [
+    "فِي أَثْنَاءِ",
+    "إِنَّمَا",
+    "يَكَادُ",
+    "انْقَلَبَ"
+   ],
+   "bn": "পাঠ চলাকালে হেসো না।",
+   "en": "Don't laugh during the lesson."
+  },
+  {
+   "w": "tariq",
+   "a": "لَا تَجْلِسْ فِي",
+   "b": ".",
+   "o": [
+    "الطَّرِيقِ",
+    "الطَّرِيقُ",
+    "الطَّرِيقَ",
+    "إِنَّمَا"
+   ],
+   "bn": "রাস্তায় বসো না।",
+   "en": "Don't sit in the road."
+  },
+  {
+   "w": "ya_abati",
+   "a": "",
+   "b": "، أَيْنَ تَذْهَبُ؟",
+   "o": [
+    "يَا أَبَتِ",
+    "إِنَّمَا",
+    "فِي أَثْنَاءِ",
+    "يَكَادُ"
+   ],
+   "bn": "বাবা, তুমি কোথায় যাচ্ছ?",
+   "en": "Father, where are you going?"
+  },
+  {
+   "w": "akulu",
+   "a": "أَنَا",
+   "b": "الْخُبْزَ.",
+   "o": [
+    "آكُلُ",
+    "أَأْكُلُ",
+    "يَأْكُلُ",
+    "تَأْكُلُ"
+   ],
+   "bn": "আমি রুটি খাই।",
+   "en": "I eat bread."
+  }
+ ]
+}

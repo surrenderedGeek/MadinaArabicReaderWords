@@ -1,0 +1,1232 @@
+{
+ "book": 3,
+ "lesson": 3,
+ "title": {
+  "en": "Taller, best: the elative",
+  "bn": "ইসমুত তাফদীল: তুলনা ও শ্রেষ্ঠত্ব"
+ },
+ "focus": {
+  "en": "The pattern أَفْعَلُ (a diptote) means 'more' or 'most': with مِنْ it compares, حَامِدٌ أَطْوَلُ مِنْ بِلَالٍ; before an indefinite genitive noun it means 'the most', أَحْسَنُ طَالِبٍ. لَكِنَّ 'but' and كَأَنَّ 'as if' are sisters of إِنَّ, so the noun after them is mansub. You also learn 11 to 20 with a masculine noun (أَحَدَ عَشَرَ طَالِبًا), the ordinals أَوَّلُ to عَاشِرٌ, أَلَيْسَ كَذَلِكَ؟ with the answer بَلَى, and أَيُّهُمَا 'which of the two'.",
+  "bn": "أَفْعَلُ ওজনের শব্দ (গাইরে মুনসারিফ) 'বেশি' বা 'সবচেয়ে' বোঝায়: مِنْ-এর সাথে তুলনা করে, حَامِدٌ أَطْوَلُ مِنْ بِلَالٍ; আর অনির্দিষ্ট মাজরূর বিশেষ্যের আগে 'সবচেয়ে', أَحْسَنُ طَالِبٍ। لَكِنَّ 'কিন্তু' ও كَأَنَّ 'যেন' হলো إِنَّ-এর বোন, তাই এদের পরের ইসম মানসূব হয়। এ ছাড়া শেখা হয় পুংলিঙ্গ বিশেষ্যের সাথে ১১ থেকে ২০ (أَحَدَ عَشَرَ طَالِبًا), أَوَّلُ থেকে عَاشِرٌ পর্যন্ত ক্রমবাচক সংখ্যা, أَلَيْسَ كَذَلِكَ؟ ও তার উত্তর بَلَى, এবং أَيُّهُمَا 'দুটোর মধ্যে কোনটি'।"
+ },
+ "words": {
+  "mahja": {
+   "ar": "مَهْجَعٌ",
+   "bn": "ছাত্রাবাস, হোস্টেল",
+   "en": "hostel",
+   "t": "n",
+   "g": "m",
+   "pl": "مَهَاجِعُ"
+  },
+  "kawkab": {
+   "ar": "كَوْكَبٌ",
+   "bn": "তারা, নক্ষত্র",
+   "en": "star",
+   "t": "n",
+   "g": "m",
+   "pl": "كَوَاكِبُ"
+  },
+  "fariq": {
+   "ar": "فَرِيقٌ",
+   "bn": "দল, টিম",
+   "en": "team",
+   "t": "n",
+   "g": "m",
+   "pl": "فُرَقَاءُ"
+  },
+  "shaqiq": {
+   "ar": "شَقِيقٌ",
+   "bn": "আপন ভাই (একই বাবা-মায়ের)",
+   "en": "full brother",
+   "t": "n",
+   "g": "m",
+   "pl": "أَشِقَّاءُ"
+  },
+  "fil_manam": {
+   "ar": "فِي الْمَنَامِ",
+   "bn": "স্বপ্নে",
+   "en": "in a dream",
+   "t": "x"
+  },
+  "nawafidh": {
+   "ar": "نَوَافِذُ",
+   "bn": "জানালাগুলো",
+   "en": "windows",
+   "t": "n",
+   "g": "f",
+   "sg": "نَافِذَةٌ",
+   "note_en": "A diptote plural (مُنْتَهَى الْجُمُوعِ): no tanwin.",
+   "note_bn": "গাইরে মুনসারিফ বহুবচন (মুনতাহাল জুমূ'): তানবীন হয় না।"
+  },
+  "sinn": {
+   "ar": "سِنٌّ",
+   "bn": "বয়স; দাঁত",
+   "en": "age; tooth",
+   "t": "n",
+   "g": "f",
+   "note_en": "هُوَ أَكْبَرُ مِنِّي سِنًّا: he is older than me (in age).",
+   "note_bn": "هُوَ أَكْبَرُ مِنِّي سِنًّا: সে বয়সে আমার চেয়ে বড়।"
+  },
+  "shuhur": {
+   "ar": "شُهُورٌ",
+   "bn": "মাসগুলো",
+   "en": "months",
+   "t": "n",
+   "g": "m",
+   "sg": "شَهْرٌ"
+  },
+  "laib": {
+   "ar": "لَاعِبٌ",
+   "bn": "খেলোয়াড়",
+   "en": "player",
+   "t": "n",
+   "g": "m",
+   "pl": "لَاعِبُونَ"
+  },
+  "kasla": {
+   "ar": "كَسْلَى",
+   "bn": "অলস (স্ত্রীলিঙ্গ)",
+   "en": "lazy (feminine)",
+   "t": "a",
+   "note_en": "Feminine of كَسْلَانُ; no tanwin.",
+   "note_bn": "كَسْلَانُ-এর স্ত্রীলিঙ্গ; তানবীন হয় না।"
+  },
+  "alam": {
+   "ar": "عَالَمٌ",
+   "bn": "জগৎ, দুনিয়া",
+   "en": "world",
+   "t": "n",
+   "g": "m"
+  },
+  "azhar": {
+   "ar": "الْأَزْهَرُ",
+   "bn": "আল-আযহার (কায়রোর বিশ্ববিদ্যালয়)",
+   "en": "Al-Azhar (university in Cairo)",
+   "t": "c"
+  },
+  "an": {
+   "ar": "عَنْ",
+   "bn": "থেকে (দূরে)",
+   "en": "from, away from",
+   "t": "p",
+   "note_en": "بَعِيدٌ عَنْ: far from. Before ال it becomes عَنِ.",
+   "note_bn": "بَعِيدٌ عَنْ: থেকে দূরে। ال-এর আগে হয় عَنِ।"
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "t": "p"
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "t": "v",
+   "pres": "يَجِيءُ",
+   "mas": "مَجِيءٌ"
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "t": "v",
+   "verb": "أَرَادَ",
+   "note_en": "Like أُحِبُّ, a ready-made form; its object is accusative: أُرِيدُ غُرْفَةً.",
+   "note_bn": "أُحِبُّ-এর মতো একটি তৈরি রূপ; কর্ম মানসূব হয়: أُرِيدُ غُرْفَةً।"
+  },
+  "khatt": {
+   "ar": "خَطٌّ",
+   "bn": "হাতের লেখা",
+   "en": "handwriting",
+   "t": "n",
+   "g": "m"
+  },
+  "hasan": {
+   "ar": "حَسَنٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "t": "a"
+  },
+  "masha_allah": {
+   "ar": "مَا شَاءَ اللَّهُ",
+   "bn": "মাশাআল্লাহ (আল্লাহ যা চেয়েছেন)",
+   "en": "what Allah has willed (said in admiration)",
+   "t": "x"
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but (a sister of إِنَّ)",
+   "t": "p",
+   "note_en": "Like إِنَّ, the noun after it is mansub: وَلَكِنَّ حَامِدًا كَسْلَانُ; with pronouns: لَكِنَّهُ، لَكِنِّي.",
+   "note_bn": "إِنَّ-এর মতো পরের ইসম মানসূব হয়: وَلَكِنَّ حَامِدًا كَسْلَانُ; সর্বনামসহ: لَكِنَّهُ، لَكِنِّي।"
+  },
+  "kaanna": {
+   "ar": "كَأَنَّ",
+   "bn": "যেন, মনে হয়",
+   "en": "as if, it seems",
+   "t": "p",
+   "note_en": "A sister of إِنَّ: كَأَنَّ الْإِمَامَ مَرِيضٌ, كَأَنَّهَا أُخْتُكَ.",
+   "note_bn": "إِنَّ-এর বোন: كَأَنَّ الْإِمَامَ مَرِيضٌ, كَأَنَّهَا أُخْتُكَ।"
+  },
+  "ayyuhuma": {
+   "ar": "أَيُّهُمَا",
+   "bn": "দুটোর (দুজনের) মধ্যে কোনটি",
+   "en": "which of the two",
+   "t": "p"
+  },
+  "bala": {
+   "ar": "بَلَى",
+   "bn": "হ্যাঁ, অবশ্যই (না-বাচক প্রশ্নের উত্তরে)",
+   "en": "yes (answering a negative question)",
+   "t": "p"
+  },
+  "kadhalika": {
+   "ar": "كَذَلِكَ",
+   "bn": "এরকম, তেমনি",
+   "en": "so, like that",
+   "t": "p"
+  },
+  "alaysa_kadhalika": {
+   "ar": "أَلَيْسَ كَذَلِكَ",
+   "bn": "তাই না?",
+   "en": "isn't it so?",
+   "t": "x",
+   "note_en": "The answer is بَلَى.",
+   "note_bn": "উত্তর হয় بَلَى।"
+  },
+  "ism_tafdil": {
+   "ar": "اسْمُ التَّفْضِيلِ",
+   "bn": "ইসমুত তাফদীল (তুলনাবাচক বিশেষণ)",
+   "en": "the elative (comparative and superlative)",
+   "t": "n",
+   "g": "m",
+   "note_en": "The pattern أَفْعَلُ: أَجْمَلُ، أَحْسَنُ. A diptote; the same for masculine, feminine and plural.",
+   "note_bn": "أَفْعَلُ ওজন: أَجْمَلُ، أَحْسَنُ। গাইরে মুনসারিফ; পুং, স্ত্রী ও বহুবচনে একই থাকে।"
+  },
+  "muntaha_jumu": {
+   "ar": "مُنْتَهَى الْجُمُوعِ",
+   "bn": "মুনতাহাল জুমূ' (مَفَاعِلُ / مَفَاعِيلُ ওজনের বহুবচন)",
+   "en": "plurals on مَفَاعِلُ / مَفَاعِيلُ (diptotes)",
+   "t": "x",
+   "note_en": "فَنَادِقُ، فَنَاجِينُ: no tanwin.",
+   "note_bn": "فَنَادِقُ، فَنَاجِينُ: তানবীন হয় না।"
+  },
+  "akthar": {
+   "ar": "أَكْثَرُ",
+   "bn": "বেশি, সবচেয়ে বেশি",
+   "en": "more, most",
+   "t": "a"
+  },
+  "atwal": {
+   "ar": "أَطْوَلُ",
+   "bn": "বেশি লম্বা, সবচেয়ে লম্বা",
+   "en": "taller, tallest; longer",
+   "t": "a",
+   "note_en": "Followed by مِنْ for 'than': حَامِدٌ أَطْوَلُ مِنْ بِلَالٍ.",
+   "note_bn": "'চেয়ে' বোঝাতে مِنْ আসে: حَامِدٌ أَطْوَلُ مِنْ بِلَالٍ।"
+  },
+  "aqsar": {
+   "ar": "أَقْصَرُ",
+   "bn": "বেশি খাটো, সবচেয়ে খাটো",
+   "en": "shorter, shortest",
+   "t": "a"
+  },
+  "ajmal": {
+   "ar": "أَجْمَلُ",
+   "bn": "বেশি সুন্দর, সবচেয়ে সুন্দর",
+   "en": "more beautiful, most beautiful",
+   "t": "a"
+  },
+  "asghar": {
+   "ar": "أَصْغَرُ",
+   "bn": "বেশি ছোট, সবচেয়ে ছোট",
+   "en": "smaller, younger; smallest",
+   "t": "a"
+  },
+  "akbar_cmp": {
+   "ar": "أَكْبَرُ",
+   "bn": "বেশি বড়, সবচেয়ে বড়",
+   "en": "bigger, older; biggest",
+   "t": "a"
+  },
+  "abad": {
+   "ar": "أَبْعَدُ",
+   "bn": "বেশি দূরে, সবচেয়ে দূরে",
+   "en": "farther, farthest",
+   "t": "a"
+  },
+  "ahsan_cmp": {
+   "ar": "أَحْسَنُ",
+   "bn": "বেশি ভালো, সবচেয়ে ভালো",
+   "en": "better, best",
+   "t": "a"
+  },
+  "awsa": {
+   "ar": "أَوْسَعُ",
+   "bn": "বেশি প্রশস্ত, সবচেয়ে প্রশস্ত",
+   "en": "more spacious, most spacious",
+   "t": "a"
+  },
+  "anzaf": {
+   "ar": "أَنْظَفُ",
+   "bn": "বেশি পরিষ্কার, সবচেয়ে পরিষ্কার",
+   "en": "cleaner, cleanest",
+   "t": "a"
+  },
+  "ashal": {
+   "ar": "أَسْهَلُ",
+   "bn": "বেশি সহজ, সবচেয়ে সহজ",
+   "en": "easier, easiest",
+   "t": "a"
+  },
+  "asab": {
+   "ar": "أَصْعَبُ",
+   "bn": "বেশি কঠিন, সবচেয়ে কঠিন",
+   "en": "more difficult, most difficult",
+   "t": "a"
+  },
+  "arkhas": {
+   "ar": "أَرْخَصُ",
+   "bn": "বেশি সস্তা, সবচেয়ে সস্তা",
+   "en": "cheaper, cheapest",
+   "t": "a"
+  },
+  "aqdam": {
+   "ar": "أَقْدَمُ",
+   "bn": "বেশি পুরনো, সবচেয়ে পুরনো",
+   "en": "older, oldest (of things)",
+   "t": "a"
+  },
+  "afqar": {
+   "ar": "أَفْقَرُ",
+   "bn": "বেশি গরিব, সবচেয়ে গরিব",
+   "en": "poorer, poorest",
+   "t": "a"
+  },
+  "ashhar": {
+   "ar": "أَشْهَرُ",
+   "bn": "বেশি বিখ্যাত, সবচেয়ে বিখ্যাত",
+   "en": "more famous, most famous",
+   "t": "a"
+  },
+  "ahada_ashar": {
+   "ar": "أَحَدَ عَشَرَ",
+   "bn": "এগারো (পুং)",
+   "en": "eleven (masculine)",
+   "t": "u",
+   "note_en": "أَحَدَ عَشَرَ طَالِبًا: the counted noun is singular and mansub.",
+   "note_bn": "أَحَدَ عَشَرَ طَالِبًا: গণিত বিশেষ্য একবচন ও মানসূব।"
+  },
+  "ihda_ashra": {
+   "ar": "إِحْدَى عَشْرَةَ",
+   "bn": "এগারো (স্ত্রী)",
+   "en": "eleven (feminine)",
+   "t": "u"
+  },
+  "ithna_ashar": {
+   "ar": "اثْنَا عَشَرَ",
+   "bn": "বারো (পুং)",
+   "en": "twelve (masculine)",
+   "t": "u"
+  },
+  "ithnata_ashra": {
+   "ar": "اثْنَتَا عَشْرَةَ",
+   "bn": "বারো (স্ত্রী)",
+   "en": "twelve (feminine)",
+   "t": "u"
+  },
+  "thalathata_ashar": {
+   "ar": "ثَلَاثَةَ عَشَرَ",
+   "bn": "তেরো",
+   "en": "thirteen",
+   "t": "u",
+   "note_en": "13 to 19: the first part takes the opposite gender to the counted noun: ثَلَاثَةَ عَشَرَ طَالِبًا. Indeclinable.",
+   "note_bn": "১৩ থেকে ১৯: প্রথম অংশ গণিত বিশেষ্যের বিপরীত লিঙ্গের হয়: ثَلَاثَةَ عَشَرَ طَالِبًا। এরা মাবনী।"
+  },
+  "arbaata_ashar": {
+   "ar": "أَرْبَعَةَ عَشَرَ",
+   "bn": "চৌদ্দ",
+   "en": "fourteen",
+   "t": "u"
+  },
+  "khamsata_ashar": {
+   "ar": "خَمْسَةَ عَشَرَ",
+   "bn": "পনেরো",
+   "en": "fifteen",
+   "t": "u"
+  },
+  "sittata_ashar": {
+   "ar": "سِتَّةَ عَشَرَ",
+   "bn": "ষোলো",
+   "en": "sixteen",
+   "t": "u"
+  },
+  "sabata_ashar": {
+   "ar": "سَبْعَةَ عَشَرَ",
+   "bn": "সতেরো",
+   "en": "seventeen",
+   "t": "u"
+  },
+  "thamaniyata_ashar": {
+   "ar": "ثَمَانِيَةَ عَشَرَ",
+   "bn": "আঠারো",
+   "en": "eighteen",
+   "t": "u"
+  },
+  "tisata_ashar": {
+   "ar": "تِسْعَةَ عَشَرَ",
+   "bn": "উনিশ",
+   "en": "nineteen",
+   "t": "u"
+  },
+  "ishrun": {
+   "ar": "عِشْرُونَ",
+   "bn": "বিশ",
+   "en": "twenty",
+   "t": "u",
+   "note_en": "The same for masculine and feminine: عِشْرُونَ طَالِبًا، عِشْرُونَ طَالِبَةً.",
+   "note_bn": "পুং ও স্ত্রী উভয়ের জন্য একই: عِشْرُونَ طَالِبًا، عِشْرُونَ طَالِبَةً।"
+  },
+  "ula": {
+   "ar": "أُولَى",
+   "bn": "প্রথম (স্ত্রী)",
+   "en": "first (feminine)",
+   "t": "u"
+  },
+  "thanin": {
+   "ar": "ثَانٍ",
+   "bn": "দ্বিতীয়",
+   "en": "second",
+   "t": "u",
+   "note_en": "Like غَالٍ; with ال: الثَّانِي.",
+   "note_bn": "غَالٍ-এর মতো; ال সহ: الثَّانِي।"
+  },
+  "thalith": {
+   "ar": "ثَالِثٌ",
+   "bn": "তৃতীয়",
+   "en": "third",
+   "t": "u"
+  },
+  "rabi": {
+   "ar": "رَابِعٌ",
+   "bn": "চতুর্থ",
+   "en": "fourth",
+   "t": "u"
+  },
+  "khamis": {
+   "ar": "خَامِسٌ",
+   "bn": "পঞ্চম",
+   "en": "fifth",
+   "t": "u"
+  },
+  "sadis": {
+   "ar": "سَادِسٌ",
+   "bn": "ষষ্ঠ",
+   "en": "sixth",
+   "t": "u"
+  },
+  "sabi": {
+   "ar": "سَابِعٌ",
+   "bn": "সপ্তম",
+   "en": "seventh",
+   "t": "u"
+  },
+  "thamin": {
+   "ar": "ثَامِنٌ",
+   "bn": "অষ্টম",
+   "en": "eighth",
+   "t": "u"
+  },
+  "tasi": {
+   "ar": "تَاسِعٌ",
+   "bn": "নবম",
+   "en": "ninth",
+   "t": "u"
+  },
+  "ashir": {
+   "ar": "عَاشِرٌ",
+   "bn": "দশম",
+   "en": "tenth",
+   "t": "u"
+  },
+  "marahid": {
+   "ar": "مَرَاحِيضُ",
+   "bn": "টয়লেটগুলো",
+   "en": "toilets, bathrooms",
+   "t": "n",
+   "g": "m",
+   "sg": "مِرْحَاضٌ"
+  },
+  "mawz": {
+   "ar": "الْمَوْزُ",
+   "bn": "কলা",
+   "en": "bananas",
+   "t": "n",
+   "g": "m"
+  },
+  "inab": {
+   "ar": "الْعِنَبُ",
+   "bn": "আঙুর",
+   "en": "grapes",
+   "t": "n",
+   "g": "m"
+  },
+  "juz": {
+   "ar": "جُزْءٌ",
+   "bn": "অংশ, খণ্ড",
+   "en": "part",
+   "t": "n",
+   "g": "m"
+  },
+  "faransiyya": {
+   "ar": "الْفَرَنْسِيَّةُ",
+   "bn": "ফরাসি (ভাষা)",
+   "en": "French (the language)",
+   "t": "n",
+   "g": "f"
+  }
+ },
+ "known": {
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "yasir": {
+   "ar": "يَاسِرٌ",
+   "bn": "ইয়াসির",
+   "en": "Yasir",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটা",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রী)",
+   "en": "new (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম, শ্রেণি",
+   "en": "class, classroom",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ); এর",
+   "en": "his, its",
+   "b": 1,
+   "l": 10
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী); এর",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my, me",
+   "b": 1,
+   "l": 10
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, -এর জন্য",
+   "en": "to, for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে, দিয়ে",
+   "en": "at, in, with",
+   "b": 1,
+   "l": 10
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "b": 1,
+   "l": 5
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ayyu": {
+   "ar": "أَيُّ",
+   "bn": "কোন",
+   "en": "which",
+   "b": 2,
+   "l": 4
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "laalla": {
+   "ar": "لَعَلَّ",
+   "bn": "হয়তো, আশা করি",
+   "en": "perhaps, I hope",
+   "b": 3,
+   "l": 1
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "dhakiyy": {
+   "ar": "ذَكِيٌّ",
+   "bn": "বুদ্ধিমান",
+   "en": "intelligent",
+   "b": 3,
+   "l": 1
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয়",
+   "en": "is not",
+   "b": 3,
+   "l": 2
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "ghuraf": {
+   "ar": "غُرَفٌ",
+   "bn": "ঘরগুলো, কামরাগুলো",
+   "en": "rooms",
+   "b": 2,
+   "l": 10,
+   "sg": "غُرْفَةٌ"
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "baid": {
+   "ar": "بَعِيدٌ",
+   "bn": "দূরে",
+   "en": "far",
+   "b": 1,
+   "l": 3
+  },
+  "surur": {
+   "ar": "سُرُرٌ",
+   "bn": "খাটগুলো",
+   "en": "beds",
+   "b": 2,
+   "l": 6,
+   "sg": "سَرِيرٌ"
+  },
+  "hamza": {
+   "ar": "حَمْزَةُ",
+   "bn": "হামযা",
+   "en": "Hamzah",
+   "b": 1,
+   "l": 10
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "thaman": {
+   "ar": "ثَمَنٌ",
+   "bn": "দাম",
+   "en": "price",
+   "b": 2,
+   "l": 9
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "nazif": {
+   "ar": "نَظِيفٌ",
+   "bn": "পরিষ্কার",
+   "en": "clean",
+   "b": 1,
+   "l": 3
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে; চেয়ে",
+   "en": "from; than",
+   "b": 1,
+   "l": 4
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "sana": {
+   "ar": "سَنَةٌ",
+   "bn": "বছর",
+   "en": "year",
+   "b": 2,
+   "l": 8
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "am": {
+   "ar": "أَمْ",
+   "bn": "নাকি (প্রশ্নে)",
+   "en": "or (in a question)",
+   "b": 2,
+   "l": 11
+  },
+  "matam": {
+   "ar": "مَطْعَمٌ",
+   "bn": "খাবার ঘর, রেস্তোরাঁ",
+   "en": "dining hall, restaurant",
+   "b": 2,
+   "l": 3
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "wasi": {
+   "ar": "وَاسِعٌ",
+   "bn": "প্রশস্ত, বড়সড়",
+   "en": "spacious, wide",
+   "b": 2,
+   "l": 11
+  },
+  "riyal": {
+   "ar": "رِيَالٌ",
+   "bn": "রিয়াল",
+   "en": "riyal",
+   "b": 2,
+   "l": 8
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "b": 2,
+   "l": 4
+  },
+  "nafidha": {
+   "ar": "نَافِذَةٌ",
+   "bn": "জানালা",
+   "en": "window",
+   "b": 1,
+   "l": 6
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "awwal": {
+   "ar": "الْأَوَّلُ",
+   "bn": "প্রথম",
+   "en": "first",
+   "b": 3,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "أَيُّ الْمَهَاجِعِ أَحْسَنُ؟",
+   "bn": "কোন হোস্টেলটা সবচেয়ে ভালো?",
+   "en": "Which hostel is the best?"
+  },
+  "lines": [
+   {
+    "ar": "جَاءَ|jaa يَاسِرٌ|yasir إِلَى|ila الْجَامِعَةِ|jamia أَمْسِ،|amsi وَهُوَ|wa+huwa طَالِبٌ|talib جَدِيدٌ|jadid فِي|fi الْفَصْلِ|fasl الْأَوَّلِ.|awwal",
+    "bn": "ইয়াসির গতকাল বিশ্ববিদ্যালয়ে এসেছে; সে প্রথম শ্রেণির নতুন ছাত্র।",
+    "en": "Yasir came to the university yesterday; he is a new student in the first class."
+   },
+   {
+    "ar": "فِي|fi فَصْلِهِ|fasl+hu أَرْبَعَةَ|arbaata_ashar عَشَرَ|arbaata_ashar طَالِبًا،|talib وَيَاسِرٌ|wa+yasir أَطْوَلُ|atwal طَالِبٍ|talib فِيهِ.|fihi",
+    "bn": "তার ক্লাসে চৌদ্দজন ছাত্র, আর ইয়াসির সেখানে সবচেয়ে লম্বা ছাত্র।",
+    "en": "There are fourteen students in his class, and Yasir is the tallest student in it."
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ|yasir لِبِلَالٍ:|li+bilal «يَا|ya بِلَالُ،|bilal أَيُّ|ayyu الْمَهَاجِعِ|mahja أَحْسَنُ؟|ahsan_cmp أُرِيدُ|urid غُرْفَةً.»|ghurfa",
+    "bn": "ইয়াসির বিলালকে বলল, «বিলাল, কোন হোস্টেলটা সবচেয়ে ভালো? আমি একটা রুম চাই।»",
+    "en": "Yasir said to Bilal, “Bilal, which hostel is the best? I want a room.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «أَنَا|ana فِي|fi الْمَهْجَعِ|mahja الْخَامِسِ.|khamis هُوَ|huwa بَعِيدٌ|baid عَنِ|an الْجَامِعَةِ،|jamia وَلَكِنَّ|wa+lakinna غُرَفَهُ|ghuraf+hu أَوْسَعُ.»|awsa",
+    "bn": "বিলাল বলল, «আমি পঞ্চম হোস্টেলে থাকি। সেটা বিশ্ববিদ্যালয় থেকে দূরে, কিন্তু তার রুমগুলো বেশি প্রশস্ত।»",
+    "en": "Bilal said, “I am in the fifth hostel. It is far from the university, but its rooms are more spacious.”"
+   },
+   {
+    "ar": "«وَنَوَافِذُهُ|wa+nawafidh+hu أَكْبَرُ،|akbar_cmp وَمَرَاحِيضُهُ|wa+marahid+hu أَنْظَفُ،|anzaf وَسُرُرُهُ|wa+surur+hu أَجْمَلُ.»|ajmal",
+    "bn": "«আর তার জানালাগুলো বেশি বড়, টয়লেটগুলো বেশি পরিষ্কার, খাটগুলোও বেশি সুন্দর।»",
+    "en": "“And its windows are bigger, its toilets are cleaner, and its beds are nicer.”"
+   },
+   {
+    "ar": "جَاءَ|jaa حَمْزَةُ،|hamza وَهُوَ|wa+huwa أَخُو|akh يَاسِرٍ|yasir الشَّقِيقُ،|shaqiq وَقَالَ:|wa+qala «لَا|la يَا|ya بِلَالُ!|bilal الْمَهْجَعُ|mahja الثَّامِنُ|thamin أَحْسَنُ.»|ahsan_cmp",
+    "bn": "হামযা এলো, সে ইয়াসিরের আপন ভাই। সে বলল, «না বিলাল! অষ্টম হোস্টেলটাই বেশি ভালো।»",
+    "en": "Hamzah came; he is Yasir’s full brother. He said, “No, Bilal! The eighth hostel is better.”"
+   },
+   {
+    "ar": "«هُوَ|huwa لَيْسَ|laysa بِبَعِيدٍ|bi+baid عَنِ|an الْجَامِعَةِ،|jamia وَثَمَنُ|wa+thaman غُرَفِهِ|ghuraf+hu أَرْخَصُ.»|arkhas",
+    "bn": "«সেটা বিশ্ববিদ্যালয় থেকে দূরে নয়, আর তার রুমের দামও কম।»",
+    "en": "“It is not far from the university, and the price of its rooms is cheaper.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «وَلَكِنَّ|wa+lakinna غُرَفَهُ|ghuraf+hu صَغِيرَةٌ|saghir جِدًّا،|jiddan كَأَنَّهَا|kaanna+ha مَرَاحِيضُ!»|marahid",
+    "bn": "বিলাল বলল, «কিন্তু তার রুমগুলো খুব ছোট, যেন একেকটা টয়লেট!»",
+    "en": "Bilal said, “But its rooms are very small, as if they were toilets!”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «غُرَفُنَا|ghuraf+na صَغِيرَةٌ،|saghir وَلَكِنَّهَا|wa+lakinna+ha نَظِيفَةٌ.|nazif وَفَرِيقُ|wa+fariq الْجَامِعَةِ|jamia فِي|fi مَهْجَعِنَا.»|mahja+na",
+    "bn": "হামযা বলল, «আমাদের রুমগুলো ছোট, কিন্তু পরিষ্কার। আর বিশ্ববিদ্যালয়ের দলটা আমাদের হোস্টেলেই থাকে।»",
+    "en": "Hamzah said, “Our rooms are small, but they are clean. And the university team is in our hostel.”"
+   },
+   {
+    "ar": "«فِي|fi الْفَرِيقِ|fariq أَحَدَ|ahada_ashar عَشَرَ|ahada_ashar لَاعِبًا،|laib وَأَنَا|wa+ana أَشْهَرُ|ashhar لَاعِبٍ|laib فِيهِ!»|fihi",
+    "bn": "«দলে এগারোজন খেলোয়াড়, আর আমিই তাদের মধ্যে সবচেয়ে বিখ্যাত খেলোয়াড়!»",
+    "en": "“There are eleven players in the team, and I am the most famous player in it!”"
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «أَنْتَ|anta أَشْهَرُ|ashhar لَاعِبٍ؟|laib لَعَلَّكَ|laalla+ka أَشْهَرُ|ashhar لَاعِبٍ|laib فِي|fil_manam الْمَنَامِ!»|fil_manam",
+    "bn": "ইয়াসির বলল, «তুমি সবচেয়ে বিখ্যাত খেলোয়াড়? হয়তো স্বপ্নে তুমি সবচেয়ে বিখ্যাত খেলোয়াড়!»",
+    "en": "Yasir said, “You are the most famous player? Perhaps you are the most famous player in a dream!”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «أَنَا|ana أَكْبَرُ|akbar_cmp مِنْكَ|min+ka سِنًّا|sinn يَا|ya أَخِي،|akh+i وَخَطِّي|wa+khatt+i أَحْسَنُ|ahsan_cmp مِنْ|min خَطِّكَ!»|khatt+ka",
+    "bn": "হামযা বলল, «ভাই আমার, আমি বয়সে তোমার চেয়ে বড়, আর আমার হাতের লেখা তোমার চেয়ে ভালো!»",
+    "en": "Hamzah said, “I am older than you, my brother, and my handwriting is better than yours!”"
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «نَعَمْ،|naam أَنْتَ|anta أَكْبَرُ،|akbar_cmp وَلَكِنِّي|wa+lakinna+i أَطْوَلُ|atwal مِنْكَ!»|min+ka",
+    "bn": "ইয়াসির বলল, «হ্যাঁ, তুমি বড়, কিন্তু আমি তোমার চেয়ে লম্বা!»",
+    "en": "Yasir said, “Yes, you are older, but I am taller than you!”"
+   },
+   {
+    "ar": "جَاءَ|jaa عَلِيٌّ،|ali وَهُوَ|wa+huwa طَالِبٌ|talib فِي|fi السَّنَةِ|sana الرَّابِعَةِ.|rabi قَالَ:|qala «كَأَنَّكُمْ|kaanna+kum فِي|fi السُّوقِ!»|suq",
+    "bn": "আলী এলো; সে চতুর্থ বর্ষের ছাত্র। সে বলল, «মনে হচ্ছে তোমরা বাজারে আছ!»",
+    "en": "Ali came; he is a student in the fourth year. He said, “It is as if you were in the market!”"
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «يَا|ya عَلِيُّ،|ali أَيُّهُمَا|ayyuhuma أَحْسَنُ:|ahsan_cmp الْمَهْجَعُ|mahja الْخَامِسُ|khamis أَمِ|am الثَّامِنُ؟»|thamin",
+    "bn": "ইয়াসির বলল, «আলী, এ দুটোর মধ্যে কোনটা ভালো: পঞ্চম হোস্টেল, নাকি অষ্টম?»",
+    "en": "Yasir said, “Ali, which of the two is better: the fifth hostel or the eighth?”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «أَنَا|ana فِي|fi الْمَهْجَعِ|mahja الْأَوَّلِ،|awwal وَهُوَ|wa+huwa أَقْدَمُ|aqdam مَهْجَعٍ|mahja فِي|fi الْجَامِعَةِ.»|jamia",
+    "bn": "আলী বলল, «আমি প্রথম হোস্টেলে থাকি, আর সেটা বিশ্ববিদ্যালয়ের সবচেয়ে পুরনো হোস্টেল।»",
+    "en": "Ali said, “I am in the first hostel, and it is the oldest hostel in the university.”"
+   },
+   {
+    "ar": "«غُرَفُهُ|ghuraf+hu لَيْسَتْ|laysa بِوَاسِعَةٍ،|bi+wasi وَلَكِنَّ|wa+lakinna الْمَطْعَمَ|matam أَمَامَهُ!»|amama+hu",
+    "bn": "«তার রুমগুলো প্রশস্ত নয়, কিন্তু খাবার ঘরটা ঠিক তার সামনে!»",
+    "en": "“Its rooms are not spacious, but the dining hall is right in front of it!”"
+   },
+   {
+    "ar": "«وَثَمَنُ|wa+thaman الْغُرْفَةِ|ghurfa فِيهِ|fihi عِشْرُونَ|ishrun رِيَالًا|riyal فَقَطْ|faqat فِي|fi الشَّهْرِ.»|shahr",
+    "bn": "«আর সেখানে একটা রুমের দাম মাসে মাত্র বিশ রিয়াল।»",
+    "en": "“And the price of a room there is only twenty riyals a month.”"
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «الْمَطْعَمُ|matam أَمَامَهُ؟|amama+hu هُوَ|huwa أَحْسَنُ|ahsan_cmp مَهْجَعٍ|mahja فِي|fi الْعَالَمِ!»|alam",
+    "bn": "ইয়াসির বলল, «খাবার ঘর তার সামনে? তাহলে সেটাই দুনিয়ার সবচেয়ে ভালো হোস্টেল!»",
+    "en": "Yasir said, “The dining hall is in front of it? It is the best hostel in the world!”"
+   },
+   {
+    "ar": "قَالَ|qala حَمْزَةُ:|hamza «يَا|ya عَلِيُّ،|ali إِنَّ|inna أَخِي|akh+i ذَكِيٌّ،|dhakiyy أَلَيْسَ|alaysa_kadhalika كَذَلِكَ؟»|alaysa_kadhalika قَالَ|qala عَلِيٌّ:|ali «بَلَى،|bala مَا|masha_allah شَاءَ|masha_allah اللَّهُ!»|masha_allah",
+    "bn": "হামযা বলল, «আলী, আমার ভাইটা সত্যিই বুদ্ধিমান, তাই না?» আলী বলল, «অবশ্যই, মাশাআল্লাহ!»",
+    "en": "Hamzah said, “Ali, my brother is really clever, isn’t he?” Ali said, “Yes indeed, ma sha Allah!”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba يَاسِرٌ|yasir إِلَى|ila الْمَهْجَعِ|mahja الْأَوَّلِ|awwal مَعَ|maa عَلِيٍّ.|ali",
+    "bn": "ইয়াসির আলীর সাথে প্রথম হোস্টেলে গেল।",
+    "en": "Yasir went to the first hostel with Ali."
+   },
+   {
+    "ar": "رَأَى|raa يَاسِرٌ|yasir مِنْ|min نَافِذَةِ|nafidha غُرْفَتِهِ|ghurfa+hu الْجَدِيدَةِ|jadida كَوَاكِبَ|kawkab كَثِيرَةً.|kathir",
+    "bn": "ইয়াসির তার নতুন রুমের জানালা দিয়ে অনেক তারা দেখল।",
+    "en": "From the window of his new room Yasir saw many stars."
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «غُرْفَتِي|ghurfa+i لَيْسَتْ|laysa بِأَوْسَعِ|bi+awsa غُرْفَةٍ،|ghurfa وَلَكِنَّهَا|wa+lakinna+ha أَحْسَنُ|ahsan_cmp غُرْفَةٍ|ghurfa لِي!»|li+i",
+    "bn": "ইয়াসির বলল, «আমার রুমটা সবচেয়ে প্রশস্ত রুম নয়, কিন্তু আমার জন্য এটাই সবচেয়ে ভালো রুম!»",
+    "en": "Yasir said, “My room is not the most spacious room, but it is the best room for me!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "فِي أَيِّ مَهْجَعٍ بِلَالٌ؟",
+   "bn": "বিলাল কোন হোস্টেলে থাকে?",
+   "en": "Which hostel is Bilal in?",
+   "o": [
+    "فِي الْمَهْجَعِ الْخَامِسِ",
+    "فِي الْمَهْجَعِ الثَّامِنِ",
+    "فِي الْمَهْجَعِ الْأَوَّلِ",
+    "فِي الْمَهْجَعِ الثَّالِثِ"
+   ]
+  },
+  {
+   "q": "كَمْ لَاعِبًا فِي فَرِيقِ الْجَامِعَةِ؟",
+   "bn": "বিশ্ববিদ্যালয়ের দলে কতজন খেলোয়াড়?",
+   "en": "How many players are there in the university team?",
+   "o": [
+    "أَحَدَ عَشَرَ لَاعِبًا",
+    "أَرْبَعَةَ عَشَرَ لَاعِبًا",
+    "عِشْرُونَ لَاعِبًا",
+    "ثَلَاثَةَ عَشَرَ لَاعِبًا"
+   ]
+  },
+  {
+   "q": "مَا أَمَامَ الْمَهْجَعِ الْأَوَّلِ؟",
+   "bn": "প্রথম হোস্টেলের সামনে কী আছে?",
+   "en": "What is in front of the first hostel?",
+   "o": [
+    "الْمَطْعَمُ",
+    "الْمُسْتَشْفَى",
+    "الْمَطَارُ",
+    "السُّوقُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "atwal",
+   "a": "حَامِدٌ",
+   "b": "مِنْ بِلَالٍ.",
+   "o": [
+    "أَطْوَلُ",
+    "أَمْسِ",
+    "بَلَى",
+    "كَأَنَّ"
+   ],
+   "bn": "হামিদ বিলালের চেয়ে লম্বা।",
+   "en": "Hamid is taller than Bilal."
+  },
+  {
+   "w": "lakinna",
+   "a": "الْفَصْلُ صَغِيرٌ،",
+   "b": "نَظِيفٌ.",
+   "o": [
+    "وَلَكِنَّهُ",
+    "وَلَكِنَّ",
+    "وَبَلَى",
+    "وَأَمْسِ"
+   ],
+   "bn": "ক্লাসরুমটা ছোট, কিন্তু পরিষ্কার।",
+   "en": "The classroom is small, but it is clean."
+  },
+  {
+   "w": "kaanna",
+   "a": "مَنْ هَذَا الرَّجُلُ؟",
+   "b": "طَبِيبٌ.",
+   "o": [
+    "كَأَنَّهُ",
+    "كَأَنَّهَا",
+    "أَمْسِ",
+    "بَلَى"
+   ],
+   "bn": "এই লোকটি কে? মনে হচ্ছে তিনি ডাক্তার।",
+   "en": "Who is this man? He seems to be a doctor."
+  },
+  {
+   "w": "bala",
+   "a": "أَنْتَ طَالِبٌ، أَلَيْسَ كَذَلِكَ؟",
+   "b": "أَنَا طَالِبٌ.",
+   "o": [
+    "بَلَى",
+    "كَأَنَّ",
+    "أَمْسِ",
+    "عَنْ"
+   ],
+   "bn": "তুমি ছাত্র, তাই না? হ্যাঁ, আমি ছাত্র।",
+   "en": "You are a student, aren’t you? Yes, I am a student."
+  },
+  {
+   "w": "ahada_ashar",
+   "a": "فِي فَرِيقِنَا",
+   "b": "لَاعِبًا.",
+   "o": [
+    "أَحَدَ عَشَرَ",
+    "إِحْدَى عَشْرَةَ",
+    "أَمْسِ",
+    "كَأَنَّ"
+   ],
+   "bn": "আমাদের দলে এগারোজন খেলোয়াড়।",
+   "en": "There are eleven players in our team."
+  },
+  {
+   "w": "ishrun",
+   "a": "عِنْدِي",
+   "b": "رِيَالًا.",
+   "o": [
+    "عِشْرُونَ",
+    "أَمْسِ",
+    "بَلَى",
+    "أَيُّهُمَا"
+   ],
+   "bn": "আমার কাছে বিশ রিয়াল আছে।",
+   "en": "I have twenty riyals."
+  },
+  {
+   "w": "amsi",
+   "a": "جَاءَ أَخِي مِنَ الْهِنْدِ",
+   "b": "",
+   "o": [
+    "أَمْسِ",
+    "بَلَى",
+    "كَأَنَّ",
+    "أَيُّهُمَا"
+   ],
+   "bn": "আমার ভাই গতকাল ভারত থেকে এসেছে।",
+   "en": "My brother came from India yesterday."
+  },
+  {
+   "w": "jaa",
+   "a": "",
+   "b": "الطَّالِبُ الْجَدِيدُ أَمْسِ.",
+   "o": [
+    "جَاءَ",
+    "أَمْسِ",
+    "كَأَنَّ",
+    "بَلَى"
+   ],
+   "bn": "নতুন ছাত্রটি গতকাল এসেছে।",
+   "en": "The new student came yesterday."
+  },
+  {
+   "w": "ayyuhuma",
+   "a": "هَذَانِ قَلَمَانِ.",
+   "b": "أَرْخَصُ؟",
+   "o": [
+    "أَيُّهُمَا",
+    "كَأَنَّ",
+    "بَلَى",
+    "أَمْسِ"
+   ],
+   "bn": "এ দুটো কলম। এ দুটোর মধ্যে কোনটা সস্তা?",
+   "en": "These are two pens. Which of the two is cheaper?"
+  },
+  {
+   "w": "mahja",
+   "a": "أَنَا فِي",
+   "b": "الْخَامِسِ.",
+   "o": [
+    "الْمَهْجَعِ",
+    "الْمَهْجَعُ",
+    "مَهْجَعٍ",
+    "الْغُرْفَةِ"
+   ],
+   "bn": "আমি পঞ্চম হোস্টেলে থাকি।",
+   "en": "I am in the fifth hostel."
+  },
+  {
+   "w": "urid",
+   "a": "",
+   "b": "غُرْفَةً نَظِيفَةً.",
+   "o": [
+    "أُرِيدُ",
+    "بَلَى",
+    "عَنْ",
+    "أَمْسِ"
+   ],
+   "bn": "আমি একটা পরিষ্কার রুম চাই।",
+   "en": "I want a clean room."
+  },
+  {
+   "w": "shaqiq",
+   "a": "حَامِدٌ أَخِي",
+   "b": "",
+   "o": [
+    "الشَّقِيقُ",
+    "الْمَهْجَعُ",
+    "الْعَالَمُ",
+    "الْكَوْكَبُ"
+   ],
+   "bn": "হামিদ আমার আপন ভাই।",
+   "en": "Hamid is my full brother."
+  },
+  {
+   "w": "alam",
+   "a": "أَنْتَ أَحْسَنُ أَخٍ فِي",
+   "b": "",
+   "o": [
+    "الْعَالَمِ",
+    "الْعَالَمُ",
+    "بَلَى",
+    "أَيُّهُمَا"
+   ],
+   "bn": "তুমি দুনিয়ার সবচেয়ে ভালো ভাই।",
+   "en": "You are the best brother in the world."
+  }
+ ]
+}

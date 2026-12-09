@@ -1,0 +1,977 @@
+{
+ "book": 2,
+ "lesson": 11,
+ "title": {
+  "en": "My school (review)",
+  "bn": "আমার স্কুল (পুনরালোচনা)"
+ },
+ "focus": {
+  "en": "A review lesson with no new construction: it brings together non-human plurals with feminine singular adjectives (فُصُولٌ كَثِيرَةٌ), numbers with a counted noun (عَشَرَةُ طُلَّابٍ) and attached pronouns. New are ذَاكَ (= ذَلِكَ), أَمْ “or” in questions (أَمُغْلَقٌ أَمْ مَفْتُوحٌ؟), وَلَكِنْ “but”, and نُحِبُّ “we love”: نُحِبُّهُ كَثِيرًا.",
+  "bn": "এটি একটি পুনরালোচনার পাঠ, নতুন কোনো গঠন নেই: আগের পাঠগুলোর বিষয় একসাথে আসে, যেমন মানুষ নয় এমন বহুবচনের সাথে স্ত্রীলিঙ্গ একবচন বিশেষণ (فُصُولٌ كَثِيرَةٌ), সংখ্যা ও গণনাকৃত বিশেষ্য (عَشَرَةُ طُلَّابٍ) আর যুক্ত সর্বনাম। নতুন হলো ذَاكَ (= ذَلِكَ), প্রশ্নে أَمْ “নাকি” (أَمُغْلَقٌ أَمْ مَفْتُوحٌ؟), وَلَكِنْ “কিন্তু” এবং نُحِبُّ “আমরা ভালোবাসি”: نُحِبُّهُ كَثِيرًا।"
+ },
+ "words": {
+  "dhaka": {
+   "ar": "ذَاكَ",
+   "bn": "ওই, ওটা (পুরুষবাচক)",
+   "en": "that (masculine)",
+   "t": "r",
+   "note_en": "Means the same as ذَلِكَ: ذَاكَ الْبَابُ that door.",
+   "note_bn": "ذَلِكَ-এর মতোই অর্থ: ذَاكَ الْبَابُ ওই দরজা।"
+  },
+  "wasi": {
+   "ar": "وَاسِعٌ",
+   "bn": "প্রশস্ত, বড়সড়",
+   "en": "spacious, wide",
+   "t": "a"
+  },
+  "lawn": {
+   "ar": "لَوْنٌ",
+   "bn": "রং",
+   "en": "colour",
+   "t": "n",
+   "g": "m",
+   "pl": "أَلْوَانٌ"
+  },
+  "nuhibbu": {
+   "ar": "نُحِبُّ",
+   "bn": "আমরা ভালোবাসি",
+   "en": "we love",
+   "t": "v",
+   "verb": "أَحَبَّ",
+   "note_en": "With a pronoun: نُحِبُّهُ we love him.",
+   "note_bn": "সর্বনাম যুক্ত করে: نُحِبُّهُ আমরা তাকে ভালোবাসি।"
+  },
+  "kirasi": {
+   "ar": "كَرَاسِيُّ",
+   "bn": "চেয়ারগুলো",
+   "en": "chairs",
+   "t": "n",
+   "g": "m",
+   "sg": "كُرْسِيٌّ",
+   "note_en": "No tanwin: كَرَاسِيُّ جَدِيدَةٌ new chairs.",
+   "note_bn": "তানভীন হয় না: كَرَاسِيُّ جَدِيدَةٌ নতুন চেয়ারগুলো।"
+  },
+  "fusul": {
+   "ar": "فُصُولٌ",
+   "bn": "ক্লাসরুমগুলো, শ্রেণিকক্ষগুলো",
+   "en": "classrooms",
+   "t": "n",
+   "g": "m",
+   "sg": "فَصْلٌ"
+  },
+  "qarra": {
+   "ar": "قَارَّةٌ",
+   "bn": "মহাদেশ",
+   "en": "continent",
+   "t": "n",
+   "g": "f"
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "t": "p",
+   "note_en": "Said lākin: the first a is long, though no alif is written. Often وَلَكِنْ.",
+   "note_bn": "উচ্চারণ লা-কিন: আলিফ লেখা না হলেও প্রথম আ দীর্ঘ। প্রায়ই وَلَكِنْ আসে।"
+  },
+  "am": {
+   "ar": "أَمْ",
+   "bn": "নাকি (প্রশ্নে)",
+   "en": "or (in a question)",
+   "t": "p",
+   "note_en": "Used after a أَ question: أَمُغْلَقٌ أَمْ مَفْتُوحٌ؟ closed or open?",
+   "note_bn": "أَ দিয়ে প্রশ্নের পরে আসে: أَمُغْلَقٌ أَمْ مَفْتُوحٌ؟ বন্ধ নাকি খোলা?"
+  },
+  "salih": {
+   "ar": "صَالِحٌ",
+   "bn": "নেককার, সৎ",
+   "en": "righteous, good",
+   "t": "a"
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক, খুব",
+   "en": "very much, a lot",
+   "t": "p",
+   "note_en": "كَثِيرٌ (many) in the accusative, used after a verb: نُحِبُّهُ كَثِيرًا.",
+   "note_bn": "كَثِيرٌ-এর মানসূব রূপ, ক্রিয়ার পরে বসে: نُحِبُّهُ كَثِيرًا আমরা তাকে খুব ভালোবাসি।"
+  },
+  "asiya": {
+   "ar": "آسِيَا",
+   "bn": "এশিয়া",
+   "en": "Asia",
+   "t": "c"
+  },
+  "ifriqiya": {
+   "ar": "إِفْرِيقِيَا",
+   "bn": "আফ্রিকা",
+   "en": "Africa",
+   "t": "c"
+  },
+  "rusiya": {
+   "ar": "رُوسِيَا",
+   "bn": "রাশিয়া",
+   "en": "Russia",
+   "t": "c"
+  },
+  "ghana": {
+   "ar": "غَانَا",
+   "bn": "ঘানা",
+   "en": "Ghana",
+   "t": "c"
+  },
+  "nayjiriya": {
+   "ar": "نَيْجِيرِيَا",
+   "bn": "নাইজেরিয়া",
+   "en": "Nigeria",
+   "t": "c"
+  },
+  "ahmad": {
+   "ar": "أَحْمَدُ",
+   "bn": "আহমাদ",
+   "en": "Ahmad",
+   "t": "m"
+  },
+  "bayram": {
+   "ar": "بَيْرَمُ",
+   "bn": "বাইরাম",
+   "en": "Bayram",
+   "t": "m"
+  },
+  "abubakr": {
+   "ar": "أَبُو بَكْرٍ",
+   "bn": "আবু বকর",
+   "en": "Abu Bakr",
+   "t": "m"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর মধ্যে",
+   "en": "in it",
+   "b": 2,
+   "l": 1
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, মাদরাসা",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটা",
+   "en": "he; it",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "balad": {
+   "ar": "بَلَدٌ",
+   "bn": "দেশ",
+   "en": "country",
+   "b": 2,
+   "l": 4
+  },
+  "zamil": {
+   "ar": "زَمِيلٌ",
+   "bn": "সহপাঠী",
+   "en": "classmate",
+   "b": 1,
+   "l": 10
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটা",
+   "en": "she; it",
+   "b": 1,
+   "l": 4
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম, শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নসূচক)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her; its",
+   "b": 1,
+   "l": 10
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many",
+   "b": 2,
+   "l": 7
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "nafidhatan": {
+   "ar": "نَافِذَتَانِ",
+   "bn": "দুটি জানালা",
+   "en": "two windows",
+   "b": 1,
+   "l": 6,
+   "sg": "نَافِذَةٌ"
+  },
+  "huma": {
+   "ar": "هُمَا",
+   "bn": "তারা দুজন; ওই দুটি",
+   "en": "they (two)",
+   "b": 2,
+   "l": 8
+  },
+  "maftuh": {
+   "ar": "مَفْتُوحٌ",
+   "bn": "খোলা",
+   "en": "open",
+   "b": 1,
+   "l": 3
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "makatib": {
+   "ar": "مَكَاتِبُ",
+   "bn": "ডেস্কগুলো",
+   "en": "desks",
+   "b": 2,
+   "l": 6,
+   "sg": "مَكْتَبٌ"
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "sabbura": {
+   "ar": "سَبُّورَةٌ",
+   "bn": "ব্ল্যাকবোর্ড",
+   "en": "blackboard",
+   "b": 1,
+   "l": 8
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "qibla": {
+   "ar": "قِبْلَةٌ",
+   "bn": "কিবলা",
+   "en": "direction of prayer",
+   "b": 2,
+   "l": 4
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে, ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "b": 1,
+   "l": 8
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "mughlaq": {
+   "ar": "مُغْلَقٌ",
+   "bn": "বন্ধ",
+   "en": "closed",
+   "b": 1,
+   "l": 5
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "kursi": {
+   "ar": "كُرْسِيٌّ",
+   "bn": "চেয়ার",
+   "en": "chair",
+   "b": 1,
+   "l": 1
+  },
+  "thamaniya": {
+   "ar": "ثَمَانِيَةٌ",
+   "bn": "আট",
+   "en": "eight",
+   "b": 2,
+   "l": 9
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبٌ"
+  },
+  "bilad": {
+   "ar": "بِلَادٌ",
+   "bn": "দেশসমূহ",
+   "en": "countries",
+   "b": 2,
+   "l": 4,
+   "sg": "بَلَدٌ"
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তাদের",
+   "en": "their",
+   "b": 2,
+   "l": 3
+  },
+  "mukhtalifa": {
+   "ar": "مُخْتَلِفَةٌ",
+   "bn": "ভিন্ন, আলাদা",
+   "en": "different",
+   "b": 2,
+   "l": 9
+  },
+  "maliziya": {
+   "ar": "مَالِيزِيَا",
+   "bn": "মালয়েশিয়া",
+   "en": "Malaysia",
+   "b": 2,
+   "l": 2
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "sin": {
+   "ar": "الصِّينُ",
+   "bn": "চীন",
+   "en": "China",
+   "b": 1,
+   "l": 4
+  },
+  "urubba": {
+   "ar": "أُورُبَّا",
+   "bn": "ইউরোপ",
+   "en": "Europe",
+   "b": 2,
+   "l": 9
+  },
+  "lughat": {
+   "ar": "لُغَاتٌ",
+   "bn": "ভাষাগুলো",
+   "en": "languages",
+   "b": 2,
+   "l": 7,
+   "sg": "لُغَةٌ"
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "ikhwa": {
+   "ar": "إِخْوَةٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "b": 2,
+   "l": 3,
+   "sg": "أَخٌ"
+  },
+  "wahida": {
+   "ar": "وَاحِدَةٌ",
+   "bn": "এক (স্ত্রী)",
+   "en": "one (feminine)",
+   "b": 2,
+   "l": 10
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "tawil": {
+   "ar": "طَوِيلٌ",
+   "bn": "লম্বা",
+   "en": "tall",
+   "b": 1,
+   "l": 3
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "at, with",
+   "b": 1,
+   "l": 9
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your",
+   "b": 1,
+   "l": 10
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ",
+   "en": "shaykh, old man",
+   "b": 1,
+   "l": 5
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you",
+   "b": 1,
+   "l": 4
+  },
+  "yusuf": {
+   "ar": "يُوسُفُ",
+   "bn": "ইউসুফ",
+   "en": "Yusuf",
+   "b": 2,
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الطَّالِبُ الْجَدِيدُ",
+   "bn": "নতুন ছাত্র",
+   "en": "The new student"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi مَدْرَسَتِنَا|madrasa+na طَالِبٌ|talib جَدِيدٌ.|jadid اسْمُهُ|ism+hu يُوسُفُ،|yusuf وَهُوَ|wa+huwa مِنْ|min غَانَا.|ghana",
+    "bn": "আমাদের স্কুলে একজন নতুন ছাত্র আছে। তার নাম ইউসুফ, সে ঘানার।",
+    "en": "There is a new student in our school. His name is Yusuf, and he is from Ghana."
+   },
+   {
+    "ar": "غَانَا|ghana بَلَدٌ|balad فِي|fi إِفْرِيقِيَا.|ifriqiya زَمِيلُهُ|zamil+hu أَحْمَدُ|ahmad مِنْ|min نَيْجِيرِيَا،|nayjiriya وَهِيَ|wa+hiya فِي|fi هَذِهِ|hadhihi الْقَارَّةِ|qarra أَيْضًا.|aydan",
+    "bn": "ঘানা আফ্রিকার একটি দেশ। তার সহপাঠী আহমাদ নাইজেরিয়ার, আর সেটাও এই মহাদেশেই।",
+    "en": "Ghana is a country in Africa. His classmate Ahmad is from Nigeria, and it is in this continent too."
+   },
+   {
+    "ar": "الْمَدْرَسَةُ|madrasa قَرِيبَةٌ|qarib مِنَ|min الْمَسْجِدِ.|masjid ذَهَبَ|dhahaba أَحْمَدُ|ahmad مَعَ|maa زَمِيلِهِ|zamil+hu الْجَدِيدِ|jadid إِلَى|ila الْفَصْلِ.|fasl",
+    "bn": "স্কুলটা মসজিদের কাছে। আহমাদ তার নতুন সহপাঠীকে নিয়ে ক্লাসরুমে গেল।",
+    "en": "The school is near the mosque. Ahmad went with his new classmate to the classroom."
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «يَا|ya أَحْمَدُ،|ahmad أَفُصُولُ|a+fusul هَذِهِ|hadhihi الْمَدْرَسَةِ|madrasa كَبِيرَةٌ؟»|kabir أَحْمَدُ:|ahmad «نَعَمْ،|naam فُصُولُهَا|fusul+ha كَثِيرَةٌ|kathir وَكَبِيرَةٌ.»|wa+kabir",
+    "bn": "ইউসুফ: «আহমাদ, এই স্কুলের ক্লাসরুমগুলো কি বড়?» আহমাদ: «হ্যাঁ, এর ক্লাসরুম অনেক, আর সেগুলো বড়।»",
+    "en": "Yusuf: “Ahmad, are the classrooms of this school big?” Ahmad: “Yes, its classrooms are many and big.”"
+   },
+   {
+    "ar": "الْفَصْلُ|fasl وَاسِعٌ|wasi وَجَمِيلٌ.|wa+jamil فِيهِ|fihi نَافِذَتَانِ،|nafidhatan وَهُمَا|wa+huma مَفْتُوحَتَانِ|maftuh الْآنَ.|alana",
+    "bn": "ক্লাসরুমটা প্রশস্ত আর সুন্দর। এতে দুটি জানালা আছে, আর জানালা দুটি এখন খোলা।",
+    "en": "The classroom is spacious and beautiful. It has two windows, and they are open now."
+   },
+   {
+    "ar": "فِي|fi الْفَصْلِ|fasl مَكَاتِبُ|makatib صَغِيرَةٌ|saghir وَكَرَاسِيُّ|wa+kirasi جَدِيدَةٌ،|jadid وَأَمَامَهَا|wa+amama+ha سَبُّورَةٌ|sabbura كَبِيرَةٌ.|kabir",
+    "bn": "ক্লাসরুমে আছে ছোট ছোট ডেস্ক আর নতুন চেয়ার, আর সেগুলোর সামনে একটা বড় ব্ল্যাকবোর্ড।",
+    "en": "In the classroom there are small desks and new chairs, and in front of them is a big blackboard."
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «أَيْنَ|ayna الْقِبْلَةُ|qibla يَا|ya أَحْمَدُ؟»|ahmad أَحْمَدُ:|ahmad «هِيَ|hiya هُنَاكَ،|hunaka خَلْفَ|khalfa ذَاكَ|dhaka الْبَابِ.»|bab",
+    "bn": "ইউসুফ: «আহমাদ, কিবলা কোন দিকে?» আহমাদ: «ওই দিকে, ওই দরজার পেছনে।»",
+    "en": "Yusuf: “Where is the qiblah, Ahmad?” Ahmad: “It is over there, behind that door.”"
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «أَمُغْلَقٌ|a+mughlaq ذَاكَ|dhaka الْبَابُ|bab أَمْ|am مَفْتُوحٌ؟»|maftuh أَحْمَدُ:|ahmad «هُوَ|huwa مُغْلَقٌ|mughlaq الْآنَ.»|alana",
+    "bn": "ইউসুফ: «ওই দরজাটা কি বন্ধ, নাকি খোলা?» আহমাদ: «এখন ওটা বন্ধ।»",
+    "en": "Yusuf: “Is that door closed or open?” Ahmad: “It is closed now.”"
+   },
+   {
+    "ar": "جَلَسَ|jalasa يُوسُفُ|yusuf عَلَى|ala كُرْسِيٍّ|kursi قَرِيبٍ|qarib مِنَ|min السَّبُّورَةِ،|sabbura وَجَلَسَ|wa+jalasa أَحْمَدُ|ahmad أَمَامَهُ.|amama+hu",
+    "bn": "ইউসুফ ব্ল্যাকবোর্ডের কাছের একটা চেয়ারে বসল, আর আহমাদ বসল তার সামনে।",
+    "en": "Yusuf sat on a chair near the blackboard, and Ahmad sat in front of him."
+   },
+   {
+    "ar": "فِي|fi الْفَصْلِ|fasl ثَمَانِيَةُ|thamaniya طُلَّابٍ،|tullab وَبِلَادُهُمْ|wa+bilad+hum مُخْتَلِفَةٌ.|mukhtalifa",
+    "bn": "ক্লাসে আটজন ছাত্র, আর তাদের দেশ ভিন্ন ভিন্ন।",
+    "en": "There are eight students in the class, and their countries are different."
+   },
+   {
+    "ar": "بَيْرَمُ|bayram مِنْ|min رُوسِيَا،|rusiya وَأَبُو|wa+abubakr بَكْرٍ|abubakr مِنْ|min مَالِيزِيَا،|maliziya وَعَلِيٌّ|wa+ali مِنَ|min الصِّينِ.|sin",
+    "bn": "বাইরাম রাশিয়ার, আবু বকর মালয়েশিয়ার, আর আলী চীনের।",
+    "en": "Bayram is from Russia, Abu Bakr is from Malaysia, and Ali is from China."
+   },
+   {
+    "ar": "مَالِيزِيَا|maliziya وَالصِّينُ|wa+sin فِي|fi آسِيَا،|asiya وَرُوسِيَا|wa+rusiya فِي|fi أُورُبَّا|urubba وَآسِيَا.|wa+asiya",
+    "bn": "মালয়েশিয়া আর চীন এশিয়ায়, আর রাশিয়া ইউরোপ ও এশিয়া দুই মহাদেশেই।",
+    "en": "Malaysia and China are in Asia, and Russia is in Europe and Asia."
+   },
+   {
+    "ar": "أَحْمَدُ:|ahmad «فِي|fi فَصْلِنَا|fasl+na أَلْوَانٌ|lawn كَثِيرَةٌ|kathir وَلُغَاتٌ|wa+lughat كَثِيرَةٌ،|kathir وَلَكِنْ|wa+lakin نَحْنُ|nahnu إِخْوَةٌ،|ikhwa وَقِبْلَتُنَا|wa+qibla+na وَاحِدَةٌ.»|wahida",
+    "bn": "আহমাদ: «আমাদের ক্লাসে অনেক রং আর অনেক ভাষা, কিন্তু আমরা সবাই ভাই ভাই, আর আমাদের কিবলা একটাই।»",
+    "en": "Ahmad: “In our class there are many colours and many languages, but we are brothers, and our qiblah is one.”"
+   },
+   {
+    "ar": "أَحْمَدُ:|ahmad «وَمُدَرِّسُنَا|wa+mudarris+na مِنْ|min إِفْرِيقِيَا|ifriqiya أَيْضًا.|aydan هُوَ|huwa رَجُلٌ|rajul صَالِحٌ،|salih وَنَحْنُ|wa+nahnu نُحِبُّهُ|nuhibbu+hu كَثِيرًا.»|kathiran",
+    "bn": "আহমাদ: «আমাদের শিক্ষকও আফ্রিকার। তিনি একজন নেককার মানুষ, আর আমরা তাঁকে খুব ভালোবাসি।»",
+    "en": "Ahmad: “And our teacher is from Africa too. He is a righteous man, and we love him very much.”"
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «أَهُوَ|a+huwa مِنْ|min نَيْجِيرِيَا|nayjiriya أَمْ|am مِنْ|min غَانَا؟»|ghana أَحْمَدُ:|ahmad «هُوَ|huwa مِنْ|min غَانَا.»|ghana",
+    "bn": "ইউসুফ: «তিনি কি নাইজেরিয়ার, নাকি ঘানার?» আহমাদ: «তিনি ঘানার।»",
+    "en": "Yusuf: “Is he from Nigeria or from Ghana?” Ahmad: “He is from Ghana.”"
+   },
+   {
+    "ar": "الْآنَ|alana عِنْدَ|inda بَابِ|bab الْفَصْلِ|fasl رَجُلٌ|rajul طَوِيلٌ.|tawil",
+    "bn": "এখন ক্লাসরুমের দরজায় একজন লম্বা লোক।",
+    "en": "Now there is a tall man at the classroom door."
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «يَا|ya أَحْمَدُ،|ahmad ذَاكَ|dhaka الرَّجُلُ|rajul أَبِي!»|ab+i",
+    "bn": "ইউসুফ: «আহমাদ, ওই লোকটা তো আমার বাবা!»",
+    "en": "Yusuf: “Ahmad, that man is my father!”"
+   },
+   {
+    "ar": "أَحْمَدُ:|ahmad «أَبُوكَ|ab+ka مُدَرِّسُنَا!|mudarris+na نَحْنُ|nahnu نُحِبُّهُ،|nuhibbu+hu وَنُحِبُّكَ|wa+nuhibbu+ka أَيْضًا|aydan يَا|ya يُوسُفُ.»|yusuf",
+    "bn": "আহমাদ: «তোমার বাবাই আমাদের শিক্ষক! আমরা তাঁকে ভালোবাসি, আর ইউসুফ, তোমাকেও ভালোবাসি।»",
+    "en": "Ahmad: “Your father is our teacher! We love him, and we love you too, Yusuf.”"
+   },
+   {
+    "ar": "جَلَسَ|jalasa الشَّيْخُ|shaykh حَامِدٌ|hamid عَلَى|ala كُرْسِيِّهِ.|kursi+hu",
+    "bn": "শায়খ হামিদ তাঁর চেয়ারে বসলেন।",
+    "en": "Shaykh Hamid sat on his chair."
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «يَا|ya يُوسُفُ،|yusuf أَنَا|ana هُنَا|huna مُدَرِّسُكَ،|mudarris+ka وَأَنْتَ|wa+anta طَالِبٌ!»|talib",
+    "bn": "শায়খ: «ইউসুফ, এখানে আমি তোমার শিক্ষক, আর তুমি একজন ছাত্র!»",
+    "en": "The shaykh: “Yusuf, here I am your teacher, and you are a student!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ يُوسُفُ؟",
+   "bn": "ইউসুফ কোথাকার?",
+   "en": "Where is Yusuf from?",
+   "o": [
+    "مِنْ غَانَا",
+    "مِنْ نَيْجِيرِيَا",
+    "مِنْ رُوسِيَا",
+    "مِنَ الصِّينِ"
+   ]
+  },
+  {
+   "q": "كَمْ طَالِبًا فِي الْفَصْلِ؟",
+   "bn": "ক্লাসে কতজন ছাত্র?",
+   "en": "How many students are in the class?",
+   "o": [
+    "ثَمَانِيَةُ طُلَّابٍ",
+    "عَشَرَةُ طُلَّابٍ",
+    "ثَلَاثَةُ طُلَّابٍ",
+    "خَمْسَةُ طُلَّابٍ"
+   ]
+  },
+  {
+   "q": "مَا اسْمُ الْمُدَرِّسِ؟",
+   "bn": "শিক্ষকের নাম কী?",
+   "en": "What is the teacher's name?",
+   "o": [
+    "الشَّيْخُ حَامِدٌ",
+    "الشَّيْخُ بِلَالٌ",
+    "الشَّيْخُ عَمَّارٌ",
+    "الشَّيْخُ خَالِدٌ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "wasi",
+   "a": "هَذَا الْفَصْلُ",
+   "b": "وَجَمِيلٌ.",
+   "o": [
+    "وَاسِعٌ",
+    "لَكِنْ",
+    "فُصُولٌ",
+    "نُحِبُّ"
+   ],
+   "bn": "এই ক্লাসরুমটা প্রশস্ত আর সুন্দর।",
+   "en": "This classroom is spacious and beautiful."
+  },
+  {
+   "w": "salih",
+   "a": "أَبِي رَجُلٌ",
+   "b": "جِدًّا.",
+   "o": [
+    "صَالِحٌ",
+    "فُصُولٌ",
+    "كَثِيرًا",
+    "أَمْ"
+   ],
+   "bn": "আমার বাবা খুবই নেককার মানুষ।",
+   "en": "My father is a very righteous man."
+  },
+  {
+   "w": "nuhibbu",
+   "a": "نَحْنُ",
+   "b": "مُدَرِّسَنَا كَثِيرًا.",
+   "o": [
+    "نُحِبُّ",
+    "أُحِبُّ",
+    "تُحِبُّ",
+    "ذَهَبْنَا"
+   ],
+   "bn": "আমরা আমাদের শিক্ষককে খুব ভালোবাসি।",
+   "en": "We love our teacher very much."
+  },
+  {
+   "w": "kathiran",
+   "a": "أُحِبُّ أُمِّي",
+   "b": "",
+   "o": [
+    "كَثِيرًا",
+    "وَاسِعٌ",
+    "صَالِحٌ",
+    "أَمْ"
+   ],
+   "bn": "আমি আমার মাকে খুব ভালোবাসি।",
+   "en": "I love my mother very much."
+  },
+  {
+   "w": "am",
+   "a": "أَهَذَا الْبَابُ مُغْلَقٌ",
+   "b": "مَفْتُوحٌ؟",
+   "o": [
+    "أَمْ",
+    "عَلَى",
+    "إِلَى",
+    "فِي"
+   ],
+   "bn": "এই দরজাটা কি বন্ধ, নাকি খোলা?",
+   "en": "Is this door closed or open?"
+  },
+  {
+   "w": "am",
+   "a": "أَأَنْتَ مِنْ آسِيَا",
+   "b": "مِنْ إِفْرِيقِيَا؟",
+   "o": [
+    "أَمْ",
+    "عَلَى",
+    "تَحْتَ",
+    "هُنَا"
+   ],
+   "bn": "তুমি কি এশিয়ার, নাকি আফ্রিকার?",
+   "en": "Are you from Asia or from Africa?"
+  },
+  {
+   "w": "lakin",
+   "a": "لُغَاتُنَا مُخْتَلِفَةٌ،",
+   "b": "دِينُنَا وَاحِدٌ.",
+   "o": [
+    "وَلَكِنْ",
+    "وَأَمْ",
+    "وَعَلَى",
+    "وَتَحْتَ"
+   ],
+   "bn": "আমাদের ভাষা ভিন্ন, কিন্তু আমাদের দ্বীন এক।",
+   "en": "Our languages are different, but our religion is one."
+  },
+  {
+   "w": "dhaka",
+   "a": "",
+   "b": "الْبَابُ مُغْلَقٌ.",
+   "o": [
+    "ذَاكَ",
+    "أَمْ",
+    "كَثِيرًا",
+    "هَؤُلَاءِ"
+   ],
+   "bn": "ওই দরজাটা বন্ধ।",
+   "en": "That door is closed."
+  },
+  {
+   "w": "dhaka",
+   "a": "مَنْ",
+   "b": "الرَّجُلُ؟",
+   "o": [
+    "ذَاكَ",
+    "كَثِيرًا",
+    "وَاسِعٌ",
+    "أَمْ"
+   ],
+   "bn": "ওই লোকটা কে?",
+   "en": "Who is that man?"
+  },
+  {
+   "w": "kirasi",
+   "a": "فِي الْفَصْلِ مَكَاتِبُ",
+   "b": "جَدِيدَةٌ.",
+   "o": [
+    "وَكَرَاسِيُّ",
+    "وَكَثِيرًا",
+    "وَأَمْ",
+    "وَنُحِبُّ"
+   ],
+   "bn": "ক্লাসরুমে নতুন ডেস্ক আর চেয়ার আছে।",
+   "en": "In the classroom there are new desks and chairs."
+  },
+  {
+   "w": "fusul",
+   "a": "فِي مَدْرَسَتِنَا",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "فُصُولٌ",
+    "فَصْلٌ",
+    "لَكِنْ",
+    "صَالِحٌ"
+   ],
+   "bn": "আমাদের স্কুলে অনেক ক্লাসরুম আছে।",
+   "en": "There are many classrooms in our school."
+  },
+  {
+   "w": "lawn",
+   "a": "مَا",
+   "b": "سَيَّارَتِكَ؟",
+   "o": [
+    "لَوْنُ",
+    "فُصُولُ",
+    "أَمْ",
+    "كَثِيرًا"
+   ],
+   "bn": "তোমার গাড়ির রং কী?",
+   "en": "What is the colour of your car?"
+  },
+  {
+   "w": "qarra",
+   "a": "الصِّينُ فِي",
+   "b": "آسِيَا.",
+   "o": [
+    "قَارَّةِ",
+    "لَكِنْ",
+    "أَمْ",
+    "نُحِبُّ"
+   ],
+   "bn": "চীন এশিয়া মহাদেশে।",
+   "en": "China is in the continent of Asia."
+  }
+ ]
+}

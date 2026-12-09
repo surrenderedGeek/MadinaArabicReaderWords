@@ -1,0 +1,959 @@
+{
+ "book": 3,
+ "lesson": 4,
+ "title": {
+  "en": "The past tense, مَا and لِأَنَّ",
+  "bn": "অতীত কাল (মাযী), مَا ও لِأَنَّ"
+ },
+ "focus": {
+  "en": "The past tense (الْمَاضِي) adds an ending for each person: ذَهَبُوا they (m.) went, ذَهَبْنَ they (f.) went, ذَهَبْتُ I went. In ذَهَبَ and ذَهَبَتْ the subject is a hidden pronoun (ضَمِيرٌ مُسْتَتِرٌ), and a noun subject after the verb leaves it singular: ذَهَبَ بِلَالٌ. مَا before a past verb negates it (مَا ذَهَبْتُ); a negative question with أَمَا is answered “yes” with بَلَى. لِأَنَّ “because” makes the next noun mansub: لِأَنَّ الْجَوَّ بَارِدٌ.",
+  "bn": "অতীত কালে (الْمَاضِي) প্রতিটি পুরুষের জন্য আলাদা শেষাংশ যোগ হয়: ذَهَبُوا তারা (পুরুষ) গেল, ذَهَبْنَ তারা (নারী) গেল, ذَهَبْتُ আমি গেলাম। ذَهَبَ ও ذَهَبَتْ-এ কর্তা একটি লুকানো সর্বনাম (ضَمِيرٌ مُسْتَتِرٌ), আর ক্রিয়ার পরে ইসম কর্তা এলে ক্রিয়া একবচন থাকে: ذَهَبَ بِلَالٌ। অতীত ক্রিয়ার আগে مَا বসলে না-বোধক হয় (مَا ذَهَبْتُ); أَمَا দিয়ে না-বোধক প্রশ্নের «হ্যাঁ» উত্তর بَلَى। لِأَنَّ «কারণ»-এর পরের ইসম মানসূব হয়: لِأَنَّ الْجَوَّ بَارِدٌ।"
+ },
+ "words": {
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "t": "v",
+   "pres": "يَدْخُلُ",
+   "mas": "دُخُولٌ",
+   "en": "to enter",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "note_en": "The place entered is a direct object (accusative): دَخَلَ الْبَيْتَ.",
+   "note_bn": "যেখানে ঢোকে তা সরাসরি কর্ম (মানসূব): دَخَلَ الْبَيْتَ।"
+  },
+  "la_bas": {
+   "ar": "لَا بَأْسَ",
+   "t": "x",
+   "en": "no harm; never mind (said to one who is sick)",
+   "bn": "কোনো অসুবিধা নেই (অসুস্থকে সান্ত্বনা দিতে বলা হয়)"
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "t": "p",
+   "en": "because",
+   "bn": "কারণ, যেহেতু",
+   "note_en": "لِ + أَنَّ, a sister of إِنَّ: the noun after it is mansub (لِأَنَّ الْجَوَّ بَارِدٌ). With pronouns: لِأَنَّهُ، لِأَنَّهَا، لِأَنَّكَ، لِأَنَّنِي.",
+   "note_bn": "لِ + أَنَّ, এটি إِنَّ-এর বোন: পরের ইসম মানসূব হয় (لِأَنَّ الْجَوَّ بَارِدٌ)। সর্বনামসহ: لِأَنَّهُ، لِأَنَّهَا، لِأَنَّكَ، لِأَنَّنِي।"
+  },
+  "ama": {
+   "ar": "أَمَا",
+   "t": "p",
+   "en": "didn't…? (negative question)",
+   "bn": "…নি কি? (না-বোধক প্রশ্ন)",
+   "note_en": "أَ + مَا: أَمَا ذَهَبْتَ؟ 'Didn't you go?' Answer 'yes' with بَلَى; نَعَمْ here means 'no'.",
+   "note_bn": "أَ + مَا: أَمَا ذَهَبْتَ؟ «তুমি কি যাওনি?» «হ্যাঁ, গিয়েছি» বলতে بَلَى; এখানে نَعَمْ মানে «না, যাইনি»।"
+  },
+  "hissa": {
+   "ar": "حِصَّةٌ",
+   "t": "n",
+   "g": "f",
+   "en": "class period",
+   "bn": "ক্লাসের ঘণ্টা, পিরিয়ড"
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "t": "p",
+   "en": "then, after that",
+   "bn": "তারপর"
+  },
+  "fil": {
+   "ar": "فِعْلٌ",
+   "t": "n",
+   "g": "m",
+   "en": "verb",
+   "bn": "ক্রিয়া (ফে'ল)"
+  },
+  "madi": {
+   "ar": "الْمَاضِي",
+   "t": "n",
+   "g": "m",
+   "en": "the past tense",
+   "bn": "অতীত কাল (মাযী)",
+   "note_en": "Without ال it is مَاضٍ, like غَالٍ: ذَهَبَ فِعْلٌ مَاضٍ.",
+   "note_bn": "ال ছাড়া এটি مَاضٍ, যেমন غَالٍ: ذَهَبَ فِعْلٌ مَاضٍ।"
+  },
+  "damir": {
+   "ar": "ضَمِيرٌ",
+   "t": "n",
+   "g": "m",
+   "en": "pronoun",
+   "bn": "সর্বনাম (যমীর)"
+  },
+  "mustatir": {
+   "ar": "مُسْتَتِرٌ",
+   "t": "a",
+   "en": "hidden",
+   "bn": "লুকানো, গোপন",
+   "note_en": "ضَمِيرٌ مُسْتَتِرٌ 'hidden pronoun': the subject of ذَهَبَ (he) and ذَهَبَتْ (she) is not written.",
+   "note_bn": "ضَمِيرٌ مُسْتَتِرٌ «লুকানো সর্বনাম»: ذَهَبَ (সে গেল) ও ذَهَبَتْ (সে গেল, স্ত্রী)-এর কর্তা লেখা থাকে না।"
+  }
+ },
+ "known": {
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "b": 1,
+   "l": 5
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "ula": {
+   "ar": "أُولَى",
+   "bn": "প্রথম (স্ত্রী)",
+   "en": "first (feminine)",
+   "b": 3,
+   "l": 3
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ); এর",
+   "en": "his, its; him",
+   "b": 1,
+   "l": 10
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "assalam": {
+   "ar": "السَّلَامُ عَلَيْكُمْ",
+   "bn": "আসসালামু আলাইকুম (আপনার ওপর শান্তি বর্ষিত হোক)",
+   "en": "peace be upon you (the greeting)",
+   "b": 3,
+   "l": 1
+  },
+  "wa_alaykum": {
+   "ar": "وَعَلَيْكُمُ السَّلَامُ",
+   "bn": "ওয়া আলাইকুমুস সালাম (আপনার ওপরও শান্তি বর্ষিত হোক)",
+   "en": "and upon you be peace (the reply to the greeting)",
+   "b": 3,
+   "l": 1
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "antum": {
+   "ar": "أَنْتُمْ",
+   "bn": "তোমরা",
+   "en": "you (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "maryam": {
+   "ar": "مَرْيَمُ",
+   "bn": "মারইয়াম",
+   "en": "Maryam",
+   "b": 1,
+   "l": 4
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসে আছে",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "ঘর, কক্ষ",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3,
+   "sg": "كِتَابٌ"
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "khal": {
+   "ar": "خَالٌ",
+   "bn": "মামা",
+   "en": "maternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "khala": {
+   "ar": "خَالَةٌ",
+   "bn": "খালা",
+   "en": "maternal aunt",
+   "b": 2,
+   "l": 2
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "makka": {
+   "ar": "مَكَّةُ",
+   "bn": "মক্কা",
+   "en": "Makkah",
+   "b": 2,
+   "l": 12
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "ikhwa": {
+   "ar": "إِخْوَةٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "b": 2,
+   "l": 3,
+   "sg": "أَخٌ"
+  },
+  "malab": {
+   "ar": "مَلْعَبٌ",
+   "bn": "খেলার মাঠ",
+   "en": "playground",
+   "b": 2,
+   "l": 3
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3,
+   "sg": "أُخْتٌ"
+  },
+  "maktaba": {
+   "ar": "مَكْتَبَةٌ",
+   "bn": "লাইব্রেরি",
+   "en": "library",
+   "b": 1,
+   "l": 9
+  },
+  "zamilat": {
+   "ar": "زَمِيلَاتٌ",
+   "bn": "সহপাঠিনীরা",
+   "en": "classmates (f.)",
+   "b": 2,
+   "l": 3,
+   "sg": "زَمِيلَةٌ"
+  },
+  "hunna": {
+   "ar": "هُنَّ",
+   "bn": "তারা (স্ত্রী); তাদের",
+   "en": "they (f.); their (f.)",
+   "b": 2,
+   "l": 3
+  },
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (স্ত্রী)",
+   "en": "you (feminine)",
+   "b": 2,
+   "l": 2
+  },
+  "bala": {
+   "ar": "بَلَى",
+   "bn": "হ্যাঁ (না-বোধক প্রশ্নের উত্তরে)",
+   "en": "yes (reply to a negative question)",
+   "b": 3,
+   "l": 3
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা, এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "kitab": {
+   "ar": "كِتَابٌ",
+   "bn": "বই",
+   "en": "book",
+   "b": 1,
+   "l": 1
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটা",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "sab": {
+   "ar": "صَعْبٌ",
+   "bn": "কঠিন",
+   "en": "difficult",
+   "b": 1,
+   "l": 9
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর মধ্যে",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "laalla": {
+   "ar": "لَعَلَّ",
+   "bn": "হয়তো, আশা করি",
+   "en": "perhaps, I hope",
+   "b": 3,
+   "l": 1
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "daqiqa": {
+   "ar": "دَقِيقَةٌ",
+   "bn": "মিনিট",
+   "en": "minute",
+   "b": 2,
+   "l": 12
+  },
+  "shay": {
+   "ar": "شَايٌ",
+   "bn": "চা",
+   "en": "tea",
+   "b": 1,
+   "l": 6
+  },
+  "harr": {
+   "ar": "حَارٌّ",
+   "bn": "গরম",
+   "en": "hot",
+   "b": 1,
+   "l": 3
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "jaww": {
+   "ar": "الْجَوُّ",
+   "bn": "আবহাওয়া",
+   "en": "the weather",
+   "b": 3,
+   "l": 1
+  },
+  "barid": {
+   "ar": "بَارِدٌ",
+   "bn": "ঠান্ডা",
+   "en": "cold",
+   "b": 1,
+   "l": 3
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, স্যার",
+   "en": "teacher",
+   "b": 1,
+   "l": 5
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (স্ত্রী)",
+   "en": "your (feminine)",
+   "b": 2,
+   "l": 2
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "rahmatullah": {
+   "ar": "وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+   "bn": "এবং আল্লাহর রহমত ও তাঁর বরকত",
+   "en": "and Allah's mercy and His blessings",
+   "b": 3,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الضَّمِيرُ الْمُسْتَتِرُ",
+   "bn": "লুকানো সর্বনাম",
+   "en": "The hidden pronoun"
+  },
+  "lines": [
+   {
+    "ar": "رَجَعَ|rajaa بِلَالٌ|bilal مِنَ|min الْمَدْرَسَةِ|madrasa بَعْدَ|bada الْحِصَّةِ|hissa الْأُولَى،|ula لِأَنَّهُ|li_anna+hu مَرِيضٌ.|marid",
+    "bn": "প্রথম পিরিয়ডের পরেই বিলাল স্কুল থেকে ফিরে এল, কারণ সে অসুস্থ।",
+    "en": "Bilal came back from school after the first period, because he is ill."
+   },
+   {
+    "ar": "دَخَلَ|dakhala الْبَيْتَ|bayt وَقَالَ:|wa+qala «السَّلَامُ|assalam عَلَيْكُمْ|assalam وَرَحْمَةُ|rahmatullah اللَّهِ|rahmatullah وَبَرَكَاتُهُ!|rahmatullah أَيْنَ|ayna أَنْتُمْ؟»|antum",
+    "bn": "সে বাড়িতে ঢুকে বলল, «আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহু! তোমরা কোথায়?»",
+    "en": "He entered the house and said, “Peace be upon you, and Allah's mercy and blessings! Where are you all?”"
+   },
+   {
+    "ar": "أُخْتُهُ|ukht+hu الصَّغِيرَةُ|saghir مَرْيَمُ|maryam جَالِسَةٌ|jalis فِي|fi الْغُرْفَةِ|ghurfa مَعَ|maa كُتُبِهَا.|kutub+ha",
+    "bn": "তার ছোট বোন মারইয়াম নিজের বইপত্র নিয়ে ঘরে বসে আছে।",
+    "en": "His little sister Maryam is sitting in the room with her books."
+   },
+   {
+    "ar": "قَالَتْ|qala مَرْيَمُ:|maryam «وَعَلَيْكُمُ|wa_alaykum السَّلَامُ|wa_alaykum وَرَحْمَةُ|rahmatullah اللَّهِ|rahmatullah وَبَرَكَاتُهُ|rahmatullah يَا|ya بِلَالُ!»|bilal قَالَ:|qala «أَيْنَ|ayna أَبِي؟»|ab+i قَالَتْ:|qala «ذَهَبَ|dhahaba إِلَى|ila السُّوقِ.»|suq",
+    "bn": "মারইয়াম বলল, «ওয়া আলাইকুমুস সালাম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহু, বিলাল!» সে বলল, «বাবা কোথায়?» মারইয়াম বলল, «বাজারে গেছেন।»",
+    "en": "Maryam said, “And upon you be peace, and Allah's mercy and blessings, Bilal!” He said, “Where is my father?” She said, “He went to the market.”"
+   },
+   {
+    "ar": "قَالَ:|qala «وَأُمِّي؟»|wa+umm+i قَالَتْ:|qala «ذَهَبَتْ|dhahaba مَعَ|maa خَالِي|khal+i إِلَى|ila الْمَطَارِ،|matar لِأَنَّ|li_anna خَالَتِي|khala+i زَيْنَبَ|zaynab رَجَعَتْ|rajaa مِنْ|min مَكَّةَ|makka الْيَوْمَ.»|alyawma",
+    "bn": "সে বলল, «আর মা?» মারইয়াম বলল, «মামার সাথে বিমানবন্দরে গেছেন, কারণ যায়নাব খালা আজ মক্কা থেকে ফিরেছেন।»",
+    "en": "He said, “And my mother?” She said, “She went with my uncle to the airport, because my aunt Zaynab came back from Makkah today.”"
+   },
+   {
+    "ar": "قَالَ:|qala «وَإِخْوَتِي؟»|wa+ikhwa+i قَالَتْ:|qala «ذَهَبُوا|dhahaba إِلَى|ila الْمَلْعَبِ.»|malab",
+    "bn": "সে বলল, «আর আমার ভাইয়েরা?» মারইয়াম বলল, «তারা খেলার মাঠে গেছে।»",
+    "en": "He said, “And my brothers?” She said, “They went to the playground.”"
+   },
+   {
+    "ar": "قَالَ:|qala «وَأَخَوَاتِي؟»|wa+akhawat+i قَالَتْ:|qala «ذَهَبْنَ|dhahaba إِلَى|ila الْمَكْتَبَةِ|maktaba مَعَ|maa زَمِيلَاتِهِنَّ.»|zamilat+hunna",
+    "bn": "সে বলল, «আর আমার বোনেরা?» মারইয়াম বলল, «তারা তাদের সহপাঠিনীদের সাথে লাইব্রেরিতে গেছে।»",
+    "en": "He said, “And my sisters?” She said, “They went to the library with their classmates.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «وَأَنْتِ|wa+anti يَا|ya مَرْيَمُ؟|maryam أَمَا|ama ذَهَبْتِ|dhahaba إِلَى|ila الْمَدْرَسَةِ|madrasa الْيَوْمَ؟»|alyawma",
+    "bn": "বিলাল বলল, «আর তুমি, মারইয়াম? তুমি আজ স্কুলে যাওনি?»",
+    "en": "Bilal said, “And you, Maryam? Didn’t you go to school today?”"
+   },
+   {
+    "ar": "قَالَتْ:|qala «بَلَى،|bala ذَهَبْتُ،|dhahaba ثُمَّ|thumma رَجَعْتُ|rajaa لِأَنَّ|li_anna الْمُدَرِّسَ|mudarris مَرِيضٌ.»|marid",
+    "bn": "সে বলল, «হ্যাঁ, গিয়েছিলাম, তারপর ফিরে এসেছি, কারণ শিক্ষক অসুস্থ।»",
+    "en": "She said, “Yes, I went, then I came back, because the teacher is ill.”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «وَمَا|wa+ma هَذَا|hadha الْكِتَابُ؟»|kitab قَالَتْ:|qala «هَذَا|hadha دَرْسُ|dars الْفِعْلِ|fil الْمَاضِي،|madi وَهُوَ|wa+huwa صَعْبٌ|sab جِدًّا!»|jiddan",
+    "bn": "বিলাল বলল, «আর এটা কী বই?» সে বলল, «এটা অতীত কালের ক্রিয়ার পাঠ, আর এটা খুব কঠিন!»",
+    "en": "Bilal said, “And what is this book?” She said, “This is the lesson on the past-tense verb, and it is very hard!”"
+   },
+   {
+    "ar": "قَالَتْ|qala مَرْيَمُ:|maryam «يَا|ya بِلَالُ،|bilal أَيْنَ|ayna الضَّمِيرُ|damir فِي|fi ذَهَبَ؟»|dhahaba",
+    "bn": "মারইয়াম বলল, «বিলাল, ذَهَبَ-এর মধ্যে সর্বনামটা কোথায়?»",
+    "en": "Maryam said, “Bilal, where is the pronoun in dhahaba?”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «ذَهَبَ|dhahaba فِعْلٌ|fil مَاضٍ،|madi وَالضَّمِيرُ|wa+damir فِيهِ|fihi مُسْتَتِرٌ:|mustatir هُوَ.»|huwa",
+    "bn": "বিলাল বলল, «ذَهَبَ অতীত কালের ক্রিয়া, আর এর সর্বনামটা লুকানো: هُوَ (সে)।»",
+    "en": "Bilal said, “Dhahaba is a past verb, and the pronoun in it is hidden: huwa (he).”"
+   },
+   {
+    "ar": "قَالَتْ:|qala «مُسْتَتِرٌ؟|mustatir لِمَاذَا|limadha هُوَ|huwa مُسْتَتِرٌ؟»|mustatir",
+    "bn": "সে বলল, «লুকানো? সে লুকিয়ে আছে কেন?»",
+    "en": "She said, “Hidden? Why is it hidden?”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «لَعَلَّهُ|laalla+hu مَرِيضٌ،|marid وَمَا|wa+ma_neg خَرَجَ|kharaja مِنَ|min الْبَيْتِ!»|bayt",
+    "bn": "বিলাল বলল, «হয়তো সে অসুস্থ, তাই ঘর থেকে বের হয়নি!»",
+    "en": "Bilal said, “Perhaps it is ill, and it did not go out of the house!”"
+   },
+   {
+    "ar": "بَعْدَ|bada دَقَائِقَ|daqiqa دَخَلَ|dakhala الْأَبُ|ab الْغُرْفَةَ،|ghurfa وَمَعَهُ|wa+maa+hu شَايٌ|shay حَارٌّ.|harr",
+    "bn": "কয়েক মিনিট পরে বাবা ঘরে ঢুকলেন, তাঁর হাতে গরম চা।",
+    "en": "A few minutes later, the father came into the room with hot tea."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «لِمَاذَا|limadha أَنْتَ|anta هُنَا|huna يَا|ya بِلَالُ؟|bilal أَمَا|ama ذَهَبْتَ|dhahaba إِلَى|ila الْمَدْرَسَةِ؟»|madrasa",
+    "bn": "বাবা বললেন, «বিলাল, তুমি এখানে কেন? স্কুলে যাওনি?»",
+    "en": "The father said, “Why are you here, Bilal? Didn’t you go to school?”"
+   },
+   {
+    "ar": "قَالَ|qala بِلَالٌ:|bilal «بَلَى|bala يَا|ya أَبِي،|ab+i وَلَكِنْ|wa+lakin رَجَعْتُ|rajaa لِأَنَّنِي|li_anna+i مَرِيضٌ.»|marid",
+    "bn": "বিলাল বলল, «হ্যাঁ বাবা, গিয়েছিলাম, কিন্তু ফিরে এসেছি, কারণ আমি অসুস্থ।»",
+    "en": "Bilal said, “Yes, father, but I came back because I am ill.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «لَا|la_bas بَأْسَ|la_bas يَا|ya ابْنِي!|ibn+i الْجَوُّ|jaww بَارِدٌ|barid الْيَوْمَ،|alyawma وَهَذَا|wa+hadha شَايٌ|shay حَارٌّ|harr لَكَ.»|li+ka",
+    "bn": "বাবা বললেন, «চিন্তা কোরো না, বাছা! আজ আবহাওয়া ঠান্ডা, আর এই নাও তোমার জন্য গরম চা।»",
+    "en": "The father said, “Never mind, my son! The weather is cold today, and here is some hot tea for you.”"
+   },
+   {
+    "ar": "جَلَسَ|jalasa الْأَبُ|ab مَعَ|maa بِلَالٍ|bilal وَمَرْيَمَ،|wa+maryam ثُمَّ|thumma قَالَ:|qala «مَا|ma دَرْسُكِ|dars+ki يَا|ya مَرْيَمُ؟»|maryam",
+    "bn": "বাবা বিলাল আর মারইয়ামের সাথে বসলেন, তারপর বললেন, «মারইয়াম, তোমার পড়া কী?»",
+    "en": "The father sat with Bilal and Maryam, then said, “What is your lesson, Maryam?”"
+   },
+   {
+    "ar": "قَالَتْ:|qala «دَرْسُ|dars الْمَاضِي|madi يَا|ya أَبِي.|ab+i فِي|fi ذَهَبَ|dhahaba ضَمِيرٌ|damir مُسْتَتِرٌ.»|mustatir",
+    "bn": "সে বলল, «অতীত কালের পাঠ, বাবা। ذَهَبَ-এর মধ্যে একটা লুকানো সর্বনাম আছে।»",
+    "en": "She said, “The lesson on the past tense, father. In dhahaba there is a hidden pronoun.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «وَلِمَاذَا|wa+limadha هُوَ|huwa مُسْتَتِرٌ؟»|mustatir",
+    "bn": "বাবা বললেন, «আর সেটা লুকানো কেন?»",
+    "en": "The father said, “And why is it hidden?”"
+   },
+   {
+    "ar": "قَالَتْ:|qala «لِأَنَّهُ|li_anna+hu مَرِيضٌ|marid يَا|ya أَبِي،|ab+i وَمَا|wa+ma_neg خَرَجَ|kharaja مِنَ|min الْبَيْتِ!»|bayt",
+    "bn": "সে বলল, «কারণ সে অসুস্থ, বাবা, তাই ঘর থেকে বের হয়নি!»",
+    "en": "She said, “Because it is ill, father, and it did not go out of the house!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «مَنْ|man قَالَ|qala هَذَا؟»|hadha قَالَتْ:|qala «الْأُسْتَاذُ|ustadh بِلَالٌ!»|bilal",
+    "bn": "বাবা বললেন, «এ কথা কে বলেছে?» সে বলল, «উস্তায বিলাল!»",
+    "en": "The father said, “Who said that?” She said, “Teacher Bilal!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "لِمَاذَا رَجَعَ بِلَالٌ مِنَ الْمَدْرَسَةِ؟",
+   "bn": "বিলাল স্কুল থেকে ফিরে এল কেন?",
+   "en": "Why did Bilal come back from school?",
+   "o": [
+    "لِأَنَّهُ مَرِيضٌ",
+    "لِأَنَّ الْجَوَّ بَارِدٌ",
+    "لِأَنَّ الْمُدَرِّسَ مَرِيضٌ",
+    "لِأَنَّهُ جَوْعَانُ"
+   ]
+  },
+  {
+   "q": "أَيْنَ ذَهَبَتْ أُمُّ بِلَالٍ؟",
+   "bn": "বিলালের মা কোথায় গেছেন?",
+   "en": "Where did Bilal’s mother go?",
+   "o": [
+    "إِلَى الْمَطَارِ",
+    "إِلَى السُّوقِ",
+    "إِلَى الْمَلْعَبِ",
+    "إِلَى الْمَكْتَبَةِ"
+   ]
+  },
+  {
+   "q": "أَمَا ذَهَبَتْ مَرْيَمُ إِلَى الْمَدْرَسَةِ الْيَوْمَ؟",
+   "bn": "মারইয়াম কি আজ স্কুলে যায়নি?",
+   "en": "Didn’t Maryam go to school today?",
+   "o": [
+    "بَلَى، ذَهَبَتْ ثُمَّ رَجَعَتْ",
+    "نَعَمْ، مَا ذَهَبَتْ",
+    "بَلَى، ذَهَبَتْ إِلَى الْمَطَارِ",
+    "بَلَى، ذَهَبَتْ إِلَى الْمَلْعَبِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "dakhala",
+   "a": "",
+   "b": "بِلَالٌ الْمَسْجِدَ.",
+   "o": [
+    "دَخَلَ",
+    "دَخَلُوا",
+    "دَخَلْنَ",
+    "دَخَلْتُ"
+   ],
+   "bn": "বিলাল মসজিদে ঢুকল।",
+   "en": "Bilal entered the mosque."
+  },
+  {
+   "w": "dakhala",
+   "a": "أَنَا",
+   "b": "الْفَصْلَ بَعْدَ الْمُدَرِّسِ.",
+   "o": [
+    "دَخَلْتُ",
+    "دَخَلَتْ",
+    "دَخَلُوا",
+    "دَخَلْنَ"
+   ],
+   "bn": "আমি শিক্ষকের পরে ক্লাসে ঢুকলাম।",
+   "en": "I entered the classroom after the teacher."
+  },
+  {
+   "w": "dakhala",
+   "a": "الطَّالِبَاتُ",
+   "b": "الْمَكْتَبَةَ.",
+   "o": [
+    "دَخَلْنَ",
+    "دَخَلُوا",
+    "دَخَلْتُ",
+    "دَخَلْتَ"
+   ],
+   "bn": "ছাত্রীরা লাইব্রেরিতে ঢুকল।",
+   "en": "The female students entered the library."
+  },
+  {
+   "w": "li_anna",
+   "a": "رَجَعَ حَامِدٌ إِلَى الْبَيْتِ",
+   "b": "مَرِيضٌ.",
+   "o": [
+    "لِأَنَّهُ",
+    "لِأَنَّهَا",
+    "لِمَاذَا",
+    "أَمَا"
+   ],
+   "bn": "হামিদ বাড়ি ফিরে গেল, কারণ সে অসুস্থ।",
+   "en": "Hamid went back home because he is ill."
+  },
+  {
+   "w": "li_anna",
+   "a": "مَا ذَهَبْنَا إِلَى الْمَلْعَبِ",
+   "b": "الْجَوَّ بَارِدٌ.",
+   "o": [
+    "لِأَنَّ",
+    "لِأَنَّهُ",
+    "ثُمَّ",
+    "أَمَا"
+   ],
+   "bn": "আমরা খেলার মাঠে যাইনি, কারণ আবহাওয়া ঠান্ডা।",
+   "en": "We did not go to the playground because the weather is cold."
+  },
+  {
+   "w": "li_anna",
+   "a": "رَجَعَتْ آمِنَةُ",
+   "b": "مَرِيضَةٌ.",
+   "o": [
+    "لِأَنَّهَا",
+    "لِأَنَّهُ",
+    "لِأَنَّ",
+    "ثُمَّ"
+   ],
+   "bn": "আমিনা ফিরে এল, কারণ সে অসুস্থ।",
+   "en": "Aminah came back because she is ill."
+  },
+  {
+   "w": "ama",
+   "a": "",
+   "b": "ذَهَبْتَ إِلَى الطَّبِيبِ؟ بَلَى، ذَهَبْتُ.",
+   "o": [
+    "أَمَا",
+    "لِأَنَّ",
+    "بَلَى",
+    "لَا بَأْسَ"
+   ],
+   "bn": "তুমি কি ডাক্তারের কাছে যাওনি? হ্যাঁ, গিয়েছি।",
+   "en": "Didn’t you go to the doctor? Yes, I did."
+  },
+  {
+   "w": "ama",
+   "a": "",
+   "b": "دَخَلْتِ الْفَصْلَ يَا زَيْنَبُ؟ بَلَى.",
+   "o": [
+    "أَمَا",
+    "لِأَنَّ",
+    "ثُمَّ",
+    "لَا بَأْسَ"
+   ],
+   "bn": "যায়নাব, তুমি কি ক্লাসে ঢোকোনি? হ্যাঁ, ঢুকেছি।",
+   "en": "Didn’t you enter the classroom, Zaynab? Yes, I did."
+  },
+  {
+   "w": "la_bas",
+   "a": "أَنَا مَرِيضٌ الْيَوْمَ.",
+   "b": "يَا أَخِي.",
+   "o": [
+    "لَا بَأْسَ",
+    "لِأَنَّ",
+    "أَمَا",
+    "ثُمَّ"
+   ],
+   "bn": "আমি আজ অসুস্থ। চিন্তা কোরো না, ভাই।",
+   "en": "I am ill today. Never mind, my brother."
+  },
+  {
+   "w": "hissa",
+   "a": "رَجَعْتُ بَعْدَ",
+   "b": "الْأُولَى.",
+   "o": [
+    "الْحِصَّةِ",
+    "الْحِصَّةُ",
+    "الْحِصَّةَ",
+    "حِصَّةٍ"
+   ],
+   "bn": "আমি প্রথম পিরিয়ডের পরে ফিরে এলাম।",
+   "en": "I came back after the first period."
+  },
+  {
+   "w": "thumma",
+   "a": "ذَهَبْنَا إِلَى السُّوقِ،",
+   "b": "رَجَعْنَا إِلَى الْبَيْتِ.",
+   "o": [
+    "ثُمَّ",
+    "لِأَنَّ",
+    "أَمَا",
+    "لَا بَأْسَ"
+   ],
+   "bn": "আমরা বাজারে গেলাম, তারপর বাড়ি ফিরলাম।",
+   "en": "We went to the market, then we returned home."
+  },
+  {
+   "w": "damir",
+   "a": "فِي ذَهَبَ",
+   "b": "مُسْتَتِرٌ.",
+   "o": [
+    "ضَمِيرٌ",
+    "حِصَّةٌ",
+    "لِأَنَّ",
+    "ثُمَّ"
+   ],
+   "bn": "ذَهَبَ-এর মধ্যে একটি লুকানো সর্বনাম আছে।",
+   "en": "In dhahaba there is a hidden pronoun."
+  },
+  {
+   "w": "mustatir",
+   "a": "فِي ذَهَبَتْ ضَمِيرٌ",
+   "b": ".",
+   "o": [
+    "مُسْتَتِرٌ",
+    "الْمَاضِي",
+    "ثُمَّ",
+    "لِأَنَّ"
+   ],
+   "bn": "ذَهَبَتْ-এর মধ্যে একটি লুকানো সর্বনাম আছে।",
+   "en": "In dhahabat there is a hidden pronoun."
+  },
+  {
+   "w": "madi",
+   "a": "هَذَا دَرْسُ الْفِعْلِ",
+   "b": ".",
+   "o": [
+    "الْمَاضِي",
+    "لِأَنَّ",
+    "ثُمَّ",
+    "أَمَا"
+   ],
+   "bn": "এটা অতীত কালের ক্রিয়ার পাঠ।",
+   "en": "This is the lesson on the past-tense verb."
+  }
+ ]
+}

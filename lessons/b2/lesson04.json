@@ -1,0 +1,1237 @@
+{
+ "book": 2,
+ "lesson": 4,
+ "title": {
+  "en": "We and you (plural)",
+  "bn": "আমরা ও তোমরা"
+ },
+ "focus": {
+  "en": "This lesson teaches the plural of “you” and “I”: أَنْتُمْ (you, plural) and نَحْنُ (we), with the endings ـكُمْ (your) and ـنَا (our): بَيْتُكُمْ, بَيْتُنَا. The verb takes the same persons: ذَهَبْتُمْ (you went), ذَهَبْنَا (we went). أَيُّ (which) is followed by an indefinite genitive noun, as in مِنْ أَيِّ بَلَدٍ أَنْتَ؟, and most non-Arabic names, like إِبْرَاهِيمُ and لَنْدَنُ, take no tanwin.",
+  "bn": "এ পাঠে “তুমি” ও “আমি”-র বহুবচন শেখানো হয়েছে: أَنْتُمْ (তোমরা) ও نَحْنُ (আমরা), সাথে যুক্ত রূপ ـكُمْ (তোমাদের) ও ـنَا (আমাদের): بَيْتُكُمْ, بَيْتُنَا। ক্রিয়াতেও একই রূপ: ذَهَبْتُمْ (তোমরা গেলে), ذَهَبْنَا (আমরা গেলাম)। أَيُّ (কোন)-এর পরে অনির্দিষ্ট মাজরূর বিশেষ্য আসে, যেমন مِنْ أَيِّ بَلَدٍ أَنْتَ؟, আর إِبْرَاهِيمُ ও لَنْدَنُ-এর মতো বেশির ভাগ অনারবি নামে তানউইন হয় না।"
+ },
+ "words": {
+  "antum": {
+   "ar": "أَنْتُمْ",
+   "bn": "তোমরা",
+   "en": "you (plural, men)",
+   "t": "r",
+   "note_en": "For a group of men, or men and women together: مَنْ أَنْتُمْ؟",
+   "note_bn": "পুরুষদের দল বা নারী-পুরুষ মিলিত দলের জন্য: مَنْ أَنْتُمْ؟"
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "t": "r",
+   "note_en": "Attached to a noun: بَيْتُكُمْ your house, أَبُوكُمْ your father.",
+   "note_bn": "বিশেষ্যের সাথে যুক্ত হয়: بَيْتُكُمْ তোমাদের বাড়ি, أَبُوكُمْ তোমাদের বাবা।"
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "t": "r",
+   "note_en": "The same for men and women: نَحْنُ مُسْلِمُونَ, نَحْنُ مُسْلِمَاتٌ.",
+   "note_bn": "পুরুষ ও নারী দুজনের জন্যই একই: نَحْنُ مُسْلِمُونَ, نَحْنُ مُسْلِمَاتٌ।"
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "t": "r",
+   "note_en": "Attached to a noun: بَيْتُنَا our house, أَبُونَا our father.",
+   "note_bn": "বিশেষ্যের সাথে যুক্ত হয়: بَيْتُنَا আমাদের বাড়ি, أَبُونَا আমাদের বাবা।"
+  },
+  "dhahabtum": {
+   "ar": "ذَهَبْتُمْ",
+   "bn": "তোমরা গেলে",
+   "en": "you (plural) went",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "dhahabna": {
+   "ar": "ذَهَبْنَا",
+   "bn": "আমরা গেলাম",
+   "en": "we went",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "Long ā at the end; ذَهَبْنَ with a short a means “they (women) went”.",
+   "note_bn": "শেষে দীর্ঘ আ; ছোট আ দিয়ে ذَهَبْنَ মানে “তারা (নারীরা) গেল”।"
+  },
+  "kharajtum": {
+   "ar": "خَرَجْتُمْ",
+   "bn": "তোমরা বের হলে",
+   "en": "you (plural) went out",
+   "t": "v",
+   "verb": "خَرَجَ"
+  },
+  "jalastum": {
+   "ar": "جَلَسْتُمْ",
+   "bn": "তোমরা বসলে",
+   "en": "you (plural) sat",
+   "t": "v",
+   "verb": "جَلَسَ"
+  },
+  "ayyu": {
+   "ar": "أَيُّ",
+   "bn": "কোন",
+   "en": "which",
+   "t": "p",
+   "note_en": "The noun after it is indefinite and genitive: أَيُّ يَوْمٍ هَذَا؟ After a preposition أَيُّ itself becomes أَيِّ: مِنْ أَيِّ بَلَدٍ؟",
+   "note_bn": "এর পরের বিশেষ্য অনির্দিষ্ট ও মাজরূর হয়: أَيُّ يَوْمٍ هَذَا؟ অব্যয়ের পরে أَيُّ নিজেও أَيِّ হয়: مِنْ أَيِّ بَلَدٍ؟"
+  },
+  "ahlan": {
+   "ar": "أَهْلًا وَسَهْلًا وَمَرْحَبًا",
+   "bn": "স্বাগতম, আহলান ওয়া সাহলান",
+   "en": "welcome",
+   "t": "x"
+  },
+  "tifla": {
+   "ar": "طِفْلَةٌ",
+   "bn": "শিশু (মেয়ে), ছোট মেয়ে",
+   "en": "child (girl)",
+   "t": "n",
+   "g": "f"
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "t": "n",
+   "g": "m"
+  },
+  "kulliyya": {
+   "ar": "كُلِّيَّةٌ",
+   "bn": "অনুষদ, কলেজ",
+   "en": "faculty, college",
+   "t": "n",
+   "g": "f"
+  },
+  "kulliyyat_tibb": {
+   "ar": "كُلِّيَّةُ الطِّبِّ",
+   "bn": "চিকিৎসা অনুষদ, মেডিকেল কলেজ",
+   "en": "faculty of medicine",
+   "t": "n",
+   "g": "f"
+  },
+  "kulliyyat_handasa": {
+   "ar": "كُلِّيَّةُ الْهَنْدَسَةِ",
+   "bn": "প্রকৌশল অনুষদ",
+   "en": "faculty of engineering",
+   "t": "n",
+   "g": "f"
+  },
+  "kulliyyat_tijara": {
+   "ar": "كُلِّيَّةُ التِّجَارَةِ",
+   "bn": "বাণিজ্য অনুষদ",
+   "en": "faculty of commerce",
+   "t": "n",
+   "g": "f"
+  },
+  "kulliyyat_sharia": {
+   "ar": "كُلِّيَّةُ الشَّرِيعَةِ",
+   "bn": "শরীয়াহ অনুষদ",
+   "en": "faculty of Islamic law",
+   "t": "n",
+   "g": "f"
+  },
+  "nasrani": {
+   "ar": "نَصْرَانِيٌّ",
+   "bn": "খ্রিস্টান",
+   "en": "Christian",
+   "t": "n",
+   "g": "m",
+   "pl": "نَصَارَى"
+  },
+  "din": {
+   "ar": "دِينٌ",
+   "bn": "দ্বীন, ধর্ম",
+   "en": "religion",
+   "t": "n",
+   "g": "m"
+  },
+  "ikhwan": {
+   "ar": "إِخْوَانٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "t": "n",
+   "g": "m",
+   "sg": "أَخٌ",
+   "note_en": "A second plural of أَخٌ besides إِخْوَةٌ; also used to address friends: يَا إِخْوَانِي.",
+   "note_bn": "إِخْوَةٌ ছাড়াও أَخٌ-এর আরেকটি বহুবচন; বন্ধুদের ডাকতেও বলা হয়: يَا إِخْوَانِي।"
+  },
+  "dustur": {
+   "ar": "دُسْتُورٌ",
+   "bn": "সংবিধান",
+   "en": "constitution",
+   "t": "n",
+   "g": "m"
+  },
+  "qibla": {
+   "ar": "قِبْلَةٌ",
+   "bn": "কিবলা",
+   "en": "qiblah (direction of prayer)",
+   "t": "n",
+   "g": "f"
+  },
+  "mahkama": {
+   "ar": "مَحْكَمَةٌ",
+   "bn": "আদালত",
+   "en": "law court",
+   "t": "n",
+   "g": "f"
+  },
+  "hafid": {
+   "ar": "حَفِيدٌ",
+   "bn": "নাতি",
+   "en": "grandson",
+   "t": "n",
+   "g": "m",
+   "pl": "حَفَدَةٌ",
+   "note_en": "A son's son or a daughter's son.",
+   "note_bn": "ছেলের ছেলে বা মেয়ের ছেলে।"
+  },
+  "rabb": {
+   "ar": "رَبٌّ",
+   "bn": "রব, প্রতিপালক",
+   "en": "lord",
+   "t": "n",
+   "g": "m"
+  },
+  "yawm_sabt": {
+   "ar": "يَوْمُ السَّبْتِ",
+   "bn": "শনিবার",
+   "en": "Saturday",
+   "t": "n",
+   "g": "m"
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "t": "n",
+   "g": "m"
+  },
+  "rajab": {
+   "ar": "رَجَبٌ",
+   "bn": "রজব (মাস)",
+   "en": "Rajab (the month)",
+   "t": "n",
+   "g": "m"
+  },
+  "islam": {
+   "ar": "الْإِسْلَامُ",
+   "bn": "ইসলাম",
+   "en": "Islam",
+   "t": "n",
+   "g": "m"
+  },
+  "ziyara": {
+   "ar": "زِيَارَةٌ",
+   "bn": "দেখা করতে যাওয়া, জিয়ারত",
+   "en": "visit, visiting",
+   "t": "n",
+   "g": "f",
+   "note_en": "لِزِيَارَةِ عَمِّي: to visit my uncle.",
+   "note_bn": "لِزِيَارَةِ عَمِّي: আমার চাচাকে দেখতে।"
+  },
+  "balad": {
+   "ar": "بَلَدٌ",
+   "bn": "দেশ",
+   "en": "country",
+   "t": "n",
+   "g": "m",
+   "pl": "بِلَادٌ"
+  },
+  "shafahu": {
+   "ar": "شَفَاهُ اللَّهُ",
+   "bn": "আল্লাহ তাকে সুস্থ করুন",
+   "en": "may Allah cure him",
+   "t": "x"
+  },
+  "yunan": {
+   "ar": "الْيُونَانُ",
+   "bn": "গ্রিস",
+   "en": "Greece",
+   "t": "c"
+  },
+  "landan": {
+   "ar": "لَنْدَنُ",
+   "bn": "লন্ডন",
+   "en": "London",
+   "t": "c"
+  },
+  "baris": {
+   "ar": "بَارِيسُ",
+   "bn": "প্যারিস",
+   "en": "Paris",
+   "t": "c"
+  },
+  "bakistan": {
+   "ar": "بَاكِسْتَانُ",
+   "bn": "পাকিস্তান",
+   "en": "Pakistan",
+   "t": "c",
+   "note_en": "A non-Arabic name: no tanwin.",
+   "note_bn": "অনারবি নাম: তানউইন হয় না।"
+  },
+  "istanbul": {
+   "ar": "إِصْطَنْبُولُ",
+   "bn": "ইস্তাম্বুল",
+   "en": "Istanbul",
+   "t": "c"
+  },
+  "yusuf": {
+   "ar": "يُوسُفُ",
+   "bn": "ইউসুফ",
+   "en": "Yusuf",
+   "t": "m"
+  },
+  "ibrahim": {
+   "ar": "إِبْرَاهِيمُ",
+   "bn": "ইবরাহীম",
+   "en": "Ibrahim",
+   "t": "m"
+  },
+  "ismail": {
+   "ar": "إِسْمَاعِيلُ",
+   "bn": "ইসমাঈল",
+   "en": "Isma'il",
+   "t": "m"
+  },
+  "ishaq": {
+   "ar": "إِسْحَاقُ",
+   "bn": "ইসহাক",
+   "en": "Ishaq",
+   "t": "m"
+  },
+  "yaqub": {
+   "ar": "يَعْقُوبُ",
+   "bn": "ইয়াকুব",
+   "en": "Ya'qub",
+   "t": "m"
+  },
+  "ayyub": {
+   "ar": "أَيُّوبُ",
+   "bn": "আইয়ুব",
+   "en": "Ayyub",
+   "t": "m"
+  },
+  "sulayman": {
+   "ar": "سُلَيْمَانُ",
+   "bn": "সুলাইমান",
+   "en": "Sulayman",
+   "t": "m"
+  },
+  "dawud": {
+   "ar": "دَاوُدُ",
+   "bn": "দাউদ",
+   "en": "Dawud",
+   "t": "m"
+  },
+  "yunus": {
+   "ar": "يُونُسُ",
+   "bn": "ইউনুস",
+   "en": "Yunus",
+   "t": "m"
+  },
+  "idris": {
+   "ar": "إِدْرِيسُ",
+   "bn": "ইদরীস",
+   "en": "Idris",
+   "t": "m"
+  },
+  "jibrail": {
+   "ar": "جِبْرَئِيلُ",
+   "bn": "জিবরাঈল",
+   "en": "Jibra'il (Gabriel)",
+   "t": "m"
+  },
+  "mikail": {
+   "ar": "مِيكَائِيلُ",
+   "bn": "মীকাঈল",
+   "en": "Mika'il (Michael)",
+   "t": "m"
+  },
+  "firawn": {
+   "ar": "فِرْعَوْنُ",
+   "bn": "ফিরআউন",
+   "en": "Pharaoh",
+   "t": "m"
+  },
+  "adam": {
+   "ar": "آدَمُ",
+   "bn": "আদম",
+   "en": "Adam",
+   "t": "m"
+  },
+  "nuh": {
+   "ar": "نُوحٌ",
+   "bn": "নূহ",
+   "en": "Nuh",
+   "t": "m",
+   "note_en": "A non-Arabic name of three letters: it takes tanwin, like لُوطٌ and جُرْجٌ.",
+   "note_bn": "তিন অক্ষরের অনারবি নাম: তানউইন হয়, যেমন لُوطٌ ও جُرْجٌ।"
+  },
+  "lut": {
+   "ar": "لُوطٌ",
+   "bn": "লূত",
+   "en": "Lut",
+   "t": "m"
+  },
+  "jurj": {
+   "ar": "جُرْجٌ",
+   "bn": "জর্জ",
+   "en": "George",
+   "t": "m"
+  },
+  "khan": {
+   "ar": "خَانٌ",
+   "bn": "খান",
+   "en": "Khan",
+   "t": "m"
+  },
+  "william": {
+   "ar": "وِلْيَمُ",
+   "bn": "উইলিয়াম",
+   "en": "William",
+   "t": "m"
+  },
+  "idward": {
+   "ar": "إِدْوَرْدُ",
+   "bn": "এডওয়ার্ড",
+   "en": "Edward",
+   "t": "m"
+  },
+  "hamiltun": {
+   "ar": "هَامِلْتُنُ",
+   "bn": "হ্যামিলটন",
+   "en": "Hamilton",
+   "t": "m"
+  }
+ },
+ "known": {
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি",
+   "en": "this",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ, বয়স্ক মানুষ",
+   "en": "old man, shaykh",
+   "b": 1,
+   "l": 5
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "-এ, ভেতরে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসে আছে",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "abdullah": {
+   "ar": "عَبْدُ اللَّهِ",
+   "bn": "আব্দুল্লাহ",
+   "en": "Abdullah",
+   "b": 1,
+   "l": 8
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "turkiya": {
+   "ar": "تُرْكِيَا",
+   "bn": "তুরস্ক",
+   "en": "Turkey",
+   "b": 2,
+   "l": 3
+  },
+  "fitya": {
+   "ar": "فِتْيَةٌ",
+   "bn": "যুবকেরা",
+   "en": "young men",
+   "b": 2,
+   "l": 3,
+   "sg": "فَتًى"
+  },
+  "tiwal": {
+   "ar": "طِوَالٌ",
+   "bn": "লম্বা (বহুবচন)",
+   "en": "tall (plural)",
+   "b": 2,
+   "l": 3,
+   "sg": "طَوِيلٌ"
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তাদের",
+   "en": "their, them (men)",
+   "b": 2,
+   "l": 3
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "লোক, পুরুষ",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "qasir": {
+   "ar": "قَصِيرٌ",
+   "bn": "খাটো",
+   "en": "short",
+   "b": 1,
+   "l": 3
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبٌ"
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "salla": {
+   "ar": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "bn": "সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম",
+   "en": "peace and blessings be upon him",
+   "b": 1,
+   "l": 5
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য",
+   "en": "for",
+   "b": 1,
+   "l": 6
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটি, ওই",
+   "en": "that",
+   "b": 1,
+   "l": 2
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she",
+   "b": 1,
+   "l": 4
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "b": 1,
+   "l": 8
+  },
+  "matam": {
+   "ar": "مَطْعَمٌ",
+   "bn": "রেস্টুরেন্ট, খাবারের দোকান",
+   "en": "restaurant",
+   "b": 2,
+   "l": 3
+  },
+  "dhahabu": {
+   "ar": "ذَهَبُوا",
+   "bn": "তারা গেল",
+   "en": "they went",
+   "b": 2,
+   "l": 3,
+   "verb": "ذَهَبَ"
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "নামাজ",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (নারী)",
+   "en": "your (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "muhammad": {
+   "ar": "مُحَمَّدٌ",
+   "bn": "মুহাম্মাদ",
+   "en": "Muhammad",
+   "b": 1,
+   "l": 4
+  },
+  "quran": {
+   "ar": "الْقُرْآنُ",
+   "bn": "কুরআন",
+   "en": "the Qur'an",
+   "b": 1,
+   "l": 3
+  },
+  "kaba": {
+   "ar": "الْكَعْبَةُ",
+   "bn": "কাবা",
+   "en": "the Ka'bah",
+   "b": 1,
+   "l": 5
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (নারী)",
+   "en": "you (feminine)",
+   "b": 2,
+   "l": 2
+  },
+  "kharaju": {
+   "ar": "خَرَجُوا",
+   "bn": "তারা বের হলো",
+   "en": "they went out",
+   "b": 2,
+   "l": 3,
+   "verb": "خَرَجَ"
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "duyuf": {
+   "ar": "ضُيُوفٌ",
+   "bn": "মেহমানেরা",
+   "en": "guests",
+   "b": 2,
+   "l": 3,
+   "sg": "ضَيْفٌ"
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "nabiyy": {
+   "ar": "نَبِيٌّ",
+   "bn": "নবী",
+   "en": "prophet",
+   "b": 2,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "فِي الْمَطَارِ",
+   "bn": "বিমানবন্দরে",
+   "en": "At the airport"
+  },
+  "lines": [
+   {
+    "ar": "هَذَا|hadha يَوْمُ|yawm_sabt السَّبْتِ|yawm_sabt مِنْ|min شَهْرِ|shahr رَجَبٍ.|rajab الشَّيْخُ|shaykh دَاوُدُ|dawud جَالِسٌ|jalis فِي|fi الْمَطَارِ.|matar",
+    "bn": "আজ রজব মাসের শনিবার। শায়খ দাউদ বিমানবন্দরে বসে আছেন।",
+    "en": "It is Saturday, in the month of Rajab. Shaykh Dawud is sitting at the airport."
+   },
+   {
+    "ar": "بَلَدُهُ|balad+hu بَاكِسْتَانُ،|bakistan وَبَيْتُهُ|wa+bayt+hu فِي|fi الْمَدِينَةِ|madina الْمُنَوَّرَةِ.|madina ابْنُهُ|ibn+hu عَبْدُ|abdullah اللَّهِ|abdullah أُسْتَاذٌ|ustadh فِي|fi تُرْكِيَا.|turkiya",
+    "bn": "তাঁর দেশ পাকিস্তান, আর তাঁর বাড়ি মদীনা মুনাওয়ারায়। তাঁর ছেলে আব্দুল্লাহ তুরস্কে একজন অধ্যাপক।",
+    "en": "His country is Pakistan, and his house is in al-Madinah al-Munawwarah. His son Abdullah is a professor in Turkey."
+   },
+   {
+    "ar": "فِي|fi الْمَطَارِ|matar فِتْيَةٌ|fitya طِوَالٌ،|tiwal وَمَعَهُمْ|wa+maa+hum طِفْلَةٌ|tifla صَغِيرَةٌ|saghir وَرَجُلٌ|wa+rajul قَصِيرٌ.|qasir",
+    "bn": "বিমানবন্দরে কয়েকজন লম্বা যুবক, আর তাদের সাথে একটি ছোট মেয়ে ও একজন খাটো লোক।",
+    "en": "In the airport there are some tall young men, and with them are a little girl and a short man."
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «أَهْلًا|ahlan وَسَهْلًا|ahlan وَمَرْحَبًا|ahlan يَا|ya إِخْوَانِي!|ikhwan+i مِنْ|min أَيِّ|ayyu بَلَدٍ|balad أَنْتُمْ؟»|antum",
+    "bn": "শায়খ: «স্বাগতম, ভাইয়েরা! তোমরা কোন দেশের?»",
+    "en": "The shaykh: “Welcome, my brothers! Which country are you from?”"
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «نَحْنُ|nahnu مِنْ|min تُرْكِيَا|turkiya يَا|ya عَمِّي،|amm+i وَنَحْنُ|wa+nahnu طُلَّابٌ|tullab بِالْجَامِعَةِ.»|bi+jamia الشَّيْخُ:|shaykh «فِي|fi أَيِّ|ayyu كُلِّيَّةٍ|kulliyya أَنْتُمْ؟»|antum",
+    "bn": "ইউসুফ: «চাচা, আমরা তুরস্কের, আর আমরা বিশ্ববিদ্যালয়ের ছাত্র।» শায়খ: «তোমরা কোন অনুষদে পড়ো?»",
+    "en": "Yusuf: “We are from Turkey, uncle, and we are students at the university.” The shaykh: “Which faculty are you in?”"
+   },
+   {
+    "ar": "يُوسُفُ:|yusuf «أَنَا|ana فِي|fi كُلِّيَّةِ|kulliyyat_tibb الطِّبِّ،|kulliyyat_tibb وَإِبْرَاهِيمُ|wa+ibrahim فِي|fi كُلِّيَّةِ|kulliyyat_handasa الْهَنْدَسَةِ،|kulliyyat_handasa وَإِسْحَاقُ|wa+ishaq فِي|fi كُلِّيَّةِ|kulliyyat_tijara التِّجَارَةِ.»|kulliyyat_tijara",
+    "bn": "ইউসুফ: «আমি চিকিৎসা অনুষদে, ইবরাহীম প্রকৌশল অনুষদে, আর ইসহাক বাণিজ্য অনুষদে।»",
+    "en": "Yusuf: “I am in the faculty of medicine, Ibrahim is in the faculty of engineering, and Ishaq is in the faculty of commerce.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «أَذَهَبْتُمْ|a+dhahabtum إِلَى|ila مَسْجِدِ|masjid النَّبِيِّ|nabiyy صَلَّى|salla اللَّهُ|salla عَلَيْهِ|salla وَسَلَّمَ؟»|salla يُوسُفُ:|yusuf «لَا|la يَا|ya عَمِّي،|amm+i نَحْنُ|nahnu الْآنَ|alana فِي|fi الْمَطَارِ!»|matar",
+    "bn": "শায়খ: «তোমরা কি নবী সাল্লাল্লাহু আলাইহি ওয়া সাল্লামের মসজিদে গিয়েছ?» ইউসুফ: «না চাচা, আমরা তো এখন বিমানবন্দরে!»",
+    "en": "The shaykh: “Did you go to the Mosque of the Prophet, peace and blessings be upon him?” Yusuf: “No, uncle, we are at the airport now!”"
+   },
+   {
+    "ar": "إِبْرَاهِيمُ:|ibrahim «نَحْنُ|nahnu هُنَا|huna لِزِيَارَةِ|li+ziyara الْمَدِينَةِ|madina الْمُنَوَّرَةِ.»|madina",
+    "bn": "ইবরাহীম: «আমরা এখানে মদীনা মুনাওয়ারা জিয়ারত করতে এসেছি।»",
+    "en": "Ibrahim: “We are here to visit al-Madinah al-Munawwarah.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «وَمَنْ|wa+man ذَلِكَ|dhalika الرَّجُلُ|rajul الْقَصِيرُ؟|qasir أَهُوَ|a+huwa أَبُوكُمْ؟»|ab+kum",
+    "bn": "শায়খ: «আর ওই খাটো লোকটি কে? উনি কি তোমাদের বাবা?»",
+    "en": "The shaykh: “And who is that short man? Is he your father?”"
+   },
+   {
+    "ar": "إِبْرَاهِيمُ:|ibrahim «لَا،|la هُوَ|huwa جُرْجٌ،|jurj أُسْتَاذُنَا|ustadh+na فِي|fi الْكُلِّيَّةِ.|kulliyya هُوَ|huwa مِنَ|min الْيُونَانِ،|yunan وَهُوَ|wa+huwa نَصْرَانِيٌّ.»|nasrani",
+    "bn": "ইবরাহীম: «না, উনি জর্জ, কলেজে আমাদের শিক্ষক। উনি গ্রিসের মানুষ, আর উনি খ্রিস্টান।»",
+    "en": "Ibrahim: “No, he is George, our teacher at the faculty. He is from Greece, and he is a Christian.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «وَهَذِهِ|wa+hadhihi الطِّفْلَةُ؟|tifla أَهِيَ|a+hiya أُخْتُكُمْ؟»|ukht+kum إِسْحَاقُ:|ishaq «نَعَمْ،|naam هِيَ|hiya أُخْتُنَا|ukht+na زَيْنَبُ.»|zaynab",
+    "bn": "শায়খ: «আর এই ছোট মেয়েটি? সে কি তোমাদের বোন?» ইসহাক: «জি, সে আমাদের বোন যায়নাব।»",
+    "en": "The shaykh: “And this little girl? Is she your sister?” Ishaq: “Yes, she is our sister Zaynab.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «وَأَيْنَ|wa+ayna أَبُوكُمْ؟»|ab+kum إِسْحَاقُ:|ishaq «أَبُونَا|ab+na مَرِيضٌ،|marid وَهُوَ|wa+huwa فِي|fi الْبَيْتِ|bayt مَعَ|maa أُمِّنَا.»|umm+na الشَّيْخُ:|shaykh «شَفَاهُ|shafahu اللَّهُ!»|shafahu",
+    "bn": "শায়খ: «আর তোমাদের বাবা কোথায়?» ইসহাক: «আমাদের বাবা অসুস্থ, উনি আমাদের মায়ের সাথে বাসায় আছেন।» শায়খ: «আল্লাহ তাকে সুস্থ করুন!»",
+    "en": "The shaykh: “And where is your father?” Ishaq: “Our father is sick; he is at home with our mother.” The shaykh: “May Allah cure him!”"
+   },
+   {
+    "ar": "إِسْحَاقُ:|ishaq «أَيْنَ|ayna الْقِبْلَةُ|qibla يَا|ya عَمِّي؟»|amm+i الشَّيْخُ:|shaykh «الْقِبْلَةُ|qibla هُنَاكَ،|hunaka وَالْمَسْجِدُ|wa+masjid خَلْفَ|khalfa الْمَطْعَمِ.»|matam",
+    "bn": "ইসহাক: «চাচা, কিবলা কোন দিকে?» শায়খ: «কিবলা ওই দিকে, আর মসজিদটা রেস্টুরেন্টের পেছনে।»",
+    "en": "Ishaq: “Where is the qiblah, uncle?” The shaykh: “The qiblah is that way, and the mosque is behind the restaurant.”"
+   },
+   {
+    "ar": "الْفِتْيَةُ|fitya ذَهَبُوا|dhahabu إِلَى|ila الْمَسْجِدِ|masjid لِصَلَاةِ|li+salah الْعَصْرِ،|asr وَزَيْنَبُ|wa+zaynab وَجُرْجٌ|wa+jurj مَعَ|maa الشَّيْخِ.|shaykh",
+    "bn": "যুবকেরা আসরের নামাজের জন্য মসজিদে গেল, আর যায়নাব ও জর্জ শায়খের সাথে রইল।",
+    "en": "The young men went to the mosque for the Asr prayer, while Zaynab and George stayed with the shaykh."
+   },
+   {
+    "ar": "جُرْجٌ:|jurj «مَا|ma دِينُكِ|din+ki يَا|ya زَيْنَبُ؟»|zaynab زَيْنَبُ:|zaynab «الْإِسْلَامُ|islam دِينِي،|din+i وَاللَّهُ|wa+allah رَبِّي،|rabb+i وَمُحَمَّدٌ|wa+muhammad صَلَّى|salla اللَّهُ|salla عَلَيْهِ|salla وَسَلَّمَ|salla نَبِيِّي.»|nabiyy+i",
+    "bn": "জর্জ: «যায়নাব, তোমার ধর্ম কী?» যায়নাব: «ইসলাম আমার দ্বীন, আল্লাহ আমার রব, আর মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়া সাল্লাম আমার নবী।»",
+    "en": "George: “What is your religion, Zaynab?” Zaynab: “Islam is my religion, Allah is my Lord, and Muhammad, peace and blessings be upon him, is my Prophet.”"
+   },
+   {
+    "ar": "زَيْنَبُ:|zaynab «وَالْقُرْآنُ|wa+quran دُسْتُورُنَا،|dustur+na وَالْكَعْبَةُ|wa+kaba قِبْلَتُنَا.»|qibla+na",
+    "bn": "যায়নাব: «আর কুরআন আমাদের সংবিধান, কাবা আমাদের কিবলা।»",
+    "en": "Zaynab: “And the Qur'an is our constitution, and the Ka'bah is our qiblah.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «وَمَنْ|wa+man أَبُوكِ|ab+ki يَا|ya زَيْنَبُ؟»|zaynab زَيْنَبُ:|zaynab «أَبِي|ab+i عَبْدُ|abdullah اللَّهِ،|abdullah وَهُوَ|wa+huwa أُسْتَاذٌ|ustadh فِي|fi كُلِّيَّةِ|kulliyyat_sharia الشَّرِيعَةِ.»|kulliyyat_sharia",
+    "bn": "শায়খ: «যায়নাব, তোমার বাবা কে?» যায়নাব: «আমার বাবা আব্দুল্লাহ, উনি শরীয়াহ অনুষদের অধ্যাপক।»",
+    "en": "The shaykh: “And who is your father, Zaynab?” Zaynab: “My father is Abdullah, and he is a professor in the faculty of Islamic law.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «عَبْدُ|abdullah اللَّهِ|abdullah ابْنِي!|ibn+i وَأَنْتِ|wa+anti بِنْتُ|bint ابْنِي!»|ibn+i",
+    "bn": "শায়খ: «আব্দুল্লাহ তো আমার ছেলে! আর তুমি আমার ছেলের মেয়ে!»",
+    "en": "The shaykh: “Abdullah is my son! And you are my son's daughter!”"
+   },
+   {
+    "ar": "الْفِتْيَةُ|fitya خَرَجُوا|kharaju مِنَ|min الْمَسْجِدِ.|masjid يُوسُفُ:|yusuf «ذَهَبْنَا|dhahabna إِلَى|ila الْمَسْجِدِ،|masjid وَهُوَ|wa+huwa مَسْجِدٌ|masjid جَمِيلٌ.»|jamil",
+    "bn": "যুবকেরা মসজিদ থেকে বের হলো। ইউসুফ: «আমরা মসজিদে গিয়েছিলাম, মসজিদটা খুব সুন্দর।»",
+    "en": "The young men came out of the mosque. Yusuf: “We went to the mosque, and it is a beautiful mosque.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «أَهْلًا|ahlan وَسَهْلًا|ahlan يَا|ya حَفَدَتِي!»|hafid+i يُوسُفُ:|yusuf «حَفَدَتُكَ؟!|hafid+ka مَنْ|man أَنْتَ|anta يَا|ya عَمِّي؟»|amm+i",
+    "bn": "শায়খ: «স্বাগতম, আমার নাতিরা!» ইউসুফ: «আপনার নাতি?! চাচা, আপনি কে?»",
+    "en": "The shaykh: “Welcome, my grandsons!” Yusuf: “Your grandsons?! Who are you, uncle?”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «أَنَا|ana دَاوُدُ،|dawud أَبُو|ab عَبْدِ|abdullah اللَّهِ.|abdullah بَيْتِي|bayt+i قَرِيبٌ|qarib مِنَ|min الْمَطَارِ،|matar وَأَنْتُمْ|wa+antum ضُيُوفِي|duyuf+i الْيَوْمَ!»|alyawma",
+    "bn": "শায়খ: «আমি দাউদ, আব্দুল্লাহর বাবা। আমার বাড়ি বিমানবন্দরের কাছেই, আর আজ তোমরা আমার মেহমান!»",
+    "en": "The shaykh: “I am Dawud, Abdullah's father. My house is near the airport, and today you are my guests!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيِّ بَلَدٍ الْفِتْيَةُ؟",
+   "bn": "যুবকেরা কোন দেশের?",
+   "en": "Which country are the young men from?",
+   "o": [
+    "مِنْ تُرْكِيَا",
+    "مِنَ الْيُونَانِ",
+    "مِنَ الْهِنْدِ",
+    "مِنَ الْعِرَاقِ"
+   ]
+  },
+  {
+   "q": "فِي أَيِّ كُلِّيَّةٍ يُوسُفُ؟",
+   "bn": "ইউসুফ কোন অনুষদে পড়ে?",
+   "en": "Which faculty is Yusuf in?",
+   "o": [
+    "فِي كُلِّيَّةِ الطِّبِّ",
+    "فِي كُلِّيَّةِ الْهَنْدَسَةِ",
+    "فِي كُلِّيَّةِ التِّجَارَةِ",
+    "فِي كُلِّيَّةِ الشَّرِيعَةِ"
+   ]
+  },
+  {
+   "q": "مَنْ عَبْدُ اللَّهِ؟",
+   "bn": "আব্দুল্লাহ কে?",
+   "en": "Who is Abdullah?",
+   "o": [
+    "ابْنُ الشَّيْخِ",
+    "أُسْتَاذٌ مِنَ الْيُونَانِ",
+    "أَخُو جُرْجٍ",
+    "مُدِيرُ الْمَطَارِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "antum",
+   "a": "مِنْ أَيْنَ",
+   "b": "؟ نَحْنُ مِنَ الْهِنْدِ.",
+   "o": [
+    "أَنْتُمْ",
+    "أَنَا",
+    "هِيَ",
+    "هُوَ"
+   ],
+   "bn": "তোমরা কোথাকার? আমরা ভারতের।",
+   "en": "Where are you from? We are from India."
+  },
+  {
+   "w": "nahnu",
+   "a": "أَأَنْتُمْ طُلَّابٌ؟ نَعَمْ،",
+   "b": "طُلَّابٌ.",
+   "o": [
+    "نَحْنُ",
+    "أَنَا",
+    "هُوَ",
+    "أَنْتَ"
+   ],
+   "bn": "তোমরা কি ছাত্র? হ্যাঁ, আমরা ছাত্র।",
+   "en": "Are you students? Yes, we are students."
+  },
+  {
+   "w": "kum",
+   "a": "أَيْنَ",
+   "b": "يَا إِخْوَانِي؟ بَيْتُنَا هُنَاكَ.",
+   "o": [
+    "بَيْتُكُمْ",
+    "بَيْتِي",
+    "بَيْتُهَا",
+    "بَيْتُهُ"
+   ],
+   "bn": "ভাইয়েরা, তোমাদের বাড়ি কোথায়? আমাদের বাড়ি ওখানে।",
+   "en": "Where is your house, brothers? Our house is over there."
+  },
+  {
+   "w": "na",
+   "a": "مَا دِينُكُمْ؟ الْإِسْلَامُ",
+   "b": ".",
+   "o": [
+    "دِينُنَا",
+    "دِينُكُمْ",
+    "دِينُكَ",
+    "دِينُكِ"
+   ],
+   "bn": "তোমাদের দ্বীন কী? ইসলাম আমাদের দ্বীন।",
+   "en": "What is your religion? Islam is our religion."
+  },
+  {
+   "w": "dhahabtum",
+   "a": "أَيْنَ",
+   "b": "يَا إِخْوَانِي؟ ذَهَبْنَا إِلَى الْمَسْجِدِ.",
+   "o": [
+    "ذَهَبْتُمْ",
+    "ذَهَبْنَ",
+    "ذَهَبَتْ",
+    "ذَهَبْتُ"
+   ],
+   "bn": "ভাইয়েরা, তোমরা কোথায় গিয়েছিলে? আমরা মসজিদে গিয়েছিলাম।",
+   "en": "Where did you go, brothers? We went to the mosque."
+  },
+  {
+   "w": "dhahabna",
+   "a": "أَيْنَ ذَهَبْتُمْ؟",
+   "b": "إِلَى الْمَكْتَبَةِ.",
+   "o": [
+    "ذَهَبْنَا",
+    "ذَهَبْتُمْ",
+    "ذَهَبْتَ",
+    "ذَهَبْتِ"
+   ],
+   "bn": "তোমরা কোথায় গিয়েছিলে? আমরা লাইব্রেরিতে গিয়েছিলাম।",
+   "en": "Where did you go? We went to the library."
+  },
+  {
+   "w": "ayyu",
+   "a": "مِنْ",
+   "b": "بَلَدٍ أَنْتَ؟",
+   "o": [
+    "أَيِّ",
+    "أَيْنَ",
+    "مَنْ",
+    "مَا"
+   ],
+   "bn": "তুমি কোন দেশের?",
+   "en": "Which country are you from?"
+  },
+  {
+   "w": "kulliyya",
+   "a": "أَخِي طَالِبٌ فِي",
+   "b": "الطِّبِّ.",
+   "o": [
+    "كُلِّيَّةِ",
+    "قِبْلَةِ",
+    "مَطَارِ",
+    "حَفِيدِ"
+   ],
+   "bn": "আমার ভাই চিকিৎসা অনুষদের ছাত্র।",
+   "en": "My brother is a student in the faculty of medicine."
+  },
+  {
+   "w": "kulliyyat_handasa",
+   "a": "أَنَا طَالِبٌ فِي كُلِّيَّةِ",
+   "b": ".",
+   "o": [
+    "الْهَنْدَسَةِ",
+    "الْمَطَارِ",
+    "الْقِبْلَةِ",
+    "الْيُونَانِ"
+   ],
+   "bn": "আমি প্রকৌশল অনুষদের ছাত্র।",
+   "en": "I am a student in the faculty of engineering."
+  },
+  {
+   "w": "matar",
+   "a": "بَيْتُنَا قَرِيبٌ مِنَ",
+   "b": ".",
+   "o": [
+    "الْمَطَارِ",
+    "أَيِّ",
+    "نَحْنُ",
+    "شَفَاهُ"
+   ],
+   "bn": "আমাদের বাড়ি বিমানবন্দরের কাছে।",
+   "en": "Our house is near the airport."
+  },
+  {
+   "w": "qibla",
+   "a": "الْكَعْبَةُ",
+   "b": ".",
+   "o": [
+    "قِبْلَتُنَا",
+    "مَطَارُنَا",
+    "حَفِيدُنَا",
+    "دِينُنَا"
+   ],
+   "bn": "কাবা আমাদের কিবলা।",
+   "en": "The Ka'bah is our qiblah."
+  },
+  {
+   "w": "shafahu",
+   "a": "أَبِي مَرِيضٌ.",
+   "b": "اللَّهُ.",
+   "o": [
+    "شَفَاهُ",
+    "أَهْلًا",
+    "مَطَارُ",
+    "أَيُّ"
+   ],
+   "bn": "আমার বাবা অসুস্থ। আল্লাহ তাকে সুস্থ করুন।",
+   "en": "My father is sick. May Allah cure him."
+  },
+  {
+   "w": "hafid",
+   "a": "مَحْمُودٌ ابْنُ ابْنِي. هُوَ",
+   "b": ".",
+   "o": [
+    "حَفِيدِي",
+    "عَمِّي",
+    "أَبِي",
+    "خَالِي"
+   ],
+   "bn": "মাহমুদ আমার ছেলের ছেলে। সে আমার নাতি।",
+   "en": "Mahmud is my son's son. He is my grandson."
+  },
+  {
+   "w": "tifla",
+   "a": "هَذِهِ",
+   "b": "صَغِيرَةٌ.",
+   "o": [
+    "طِفْلَةٌ",
+    "نَحْنُ",
+    "رَجُلٌ",
+    "مَطَارٌ"
+   ],
+   "bn": "এ হলো একটি ছোট্ট মেয়ে।",
+   "en": "This is a little girl."
+  }
+ ]
+}

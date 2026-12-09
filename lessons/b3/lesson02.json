@@ -1,0 +1,1090 @@
+{
+ "book": 3,
+ "lesson": 2,
+ "title": {
+  "en": "Is not: laysa",
+  "bn": "لَيْسَ: «নয়» বোঝানো"
+ },
+ "focus": {
+  "en": "لَيْسَ means “is not” and negates a nominal sentence; its khabar usually takes بِ and becomes genitive: لَيْسَ الْبَيْتُ بِجَدِيدٍ. It changes with its subject: لَيْسَتْ (she), لَسْتُ (I), لَسْتَ (you), لَيْسُوا (they), لَسْنَا (we). A prepositional khabar takes no بِ: لَسْتُ مِنَ الْهِنْدِ, and لِي إِخْوَةٌ becomes لَيْسَ لِي إِخْوَةٌ or, with إِنَّ, إِنَّ لِي إِخْوَةً.",
+  "bn": "لَيْسَ মানে «নয়»; এটা নামবাচক বাক্যকে না-বোধক করে। এর খবরের আগে সাধারণত بِ বসে এবং খবর মাজরূর হয়: لَيْسَ الْبَيْتُ بِجَدِيدٍ। কর্তা অনুযায়ী এর রূপ বদলায়: لَيْسَتْ (সে স্ত্রী), لَسْتُ (আমি), لَسْتَ (তুমি), لَيْسُوا (তারা), لَسْنَا (আমরা)। খবর যদি হরফে জারসহ শব্দ হয় তবে بِ বসে না: لَسْتُ مِنَ الْهِنْدِ; আর لِي إِخْوَةٌ থেকে হয় لَيْسَ لِي إِخْوَةٌ, কিংবা إِنَّ যোগে إِنَّ لِي إِخْوَةً।"
+ },
+ "words": {
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "t": "v",
+   "note_en": "Negates a nominal sentence; its khabar usually takes بِ and is genitive: لَيْسَ الْبَيْتُ بِجَدِيدٍ. It has no present tense.",
+   "note_bn": "নামবাচক বাক্যকে না-বোধক করে; খবরের আগে সাধারণত بِ বসে এবং খবর মাজরূর হয়: لَيْسَ الْبَيْتُ بِجَدِيدٍ। এর কোনো বর্তমান কাল নেই।"
+  },
+  "laysat": {
+   "ar": "لَيْسَتْ",
+   "bn": "সে (স্ত্রী) নয়",
+   "en": "she/it (f.) is not",
+   "t": "v",
+   "verb": "لَيْسَ",
+   "note_en": "Before ال the sukun becomes kasrah: لَيْسَتِ السَّيَّارَةُ بِقَدِيمَةٍ.",
+   "note_bn": "ال-এর আগে সাকিন যের হয়ে যায়: لَيْسَتِ السَّيَّارَةُ بِقَدِيمَةٍ।"
+  },
+  "lastu": {
+   "ar": "لَسْتُ",
+   "bn": "আমি নই",
+   "en": "I am not",
+   "t": "v",
+   "verb": "لَيْسَ"
+  },
+  "lasta": {
+   "ar": "لَسْتَ",
+   "bn": "তুমি (পুরুষ) নও",
+   "en": "you (m.) are not",
+   "t": "v",
+   "verb": "لَيْسَ"
+  },
+  "laysu": {
+   "ar": "لَيْسُوا",
+   "bn": "তারা (পুরুষ) নয়",
+   "en": "they (m.) are not",
+   "t": "v",
+   "verb": "لَيْسَ"
+  },
+  "lasna": {
+   "ar": "لَسْنَا",
+   "bn": "আমরা নই",
+   "en": "we are not",
+   "t": "v",
+   "verb": "لَيْسَ"
+  },
+  "liqa": {
+   "ar": "لِقَاءٌ",
+   "bn": "সাক্ষাৎ, দেখা",
+   "en": "meeting",
+   "t": "n",
+   "g": "m"
+  },
+  "masrur": {
+   "ar": "مَسْرُورٌ",
+   "bn": "আনন্দিত, খুশি",
+   "en": "happy, pleased",
+   "t": "a"
+  },
+  "masrur_liqa": {
+   "ar": "أَنَا مَسْرُورٌ بِلِقَائِكَ",
+   "bn": "আপনার সাথে দেখা হয়ে আমি খুশি",
+   "en": "I am happy to meet you",
+   "t": "x"
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "t": "a"
+  },
+  "barqiyya": {
+   "ar": "بَرْقِيَّةٌ",
+   "bn": "টেলিগ্রাম",
+   "en": "telegram",
+   "t": "n",
+   "g": "f",
+   "pl": "بَرْقِيَّاتٌ"
+  },
+  "masrif": {
+   "ar": "مَصْرِفٌ",
+   "bn": "ব্যাংক",
+   "en": "bank",
+   "t": "n",
+   "g": "m",
+   "pl": "مَصَارِفُ"
+  },
+  "maktab_barid": {
+   "ar": "مَكْتَبُ الْبَرِيدِ",
+   "bn": "ডাকঘর",
+   "en": "post office",
+   "t": "n",
+   "g": "m"
+  },
+  "naim": {
+   "ar": "نَائِمٌ",
+   "bn": "ঘুমন্ত",
+   "en": "asleep, sleeping",
+   "t": "a"
+  },
+  "asl": {
+   "ar": "أَصْلٌ",
+   "bn": "মূল, আদি নিবাস",
+   "en": "origin",
+   "t": "n",
+   "g": "m"
+  },
+  "man_akh": {
+   "ar": "مَنِ الْأَخُ",
+   "bn": "ভাই, আপনি কে? (ভদ্রভাবে পরিচয় জানতে চাওয়া)",
+   "en": "who are you, brother? (polite)",
+   "t": "x",
+   "note_en": "Literally 'who is the brother?': a polite way to ask a stranger who he is.",
+   "note_bn": "শাব্দিক অর্থ 'ভাইটি কে?': অপরিচিত কাউকে ভদ্রভাবে পরিচয় জিজ্ঞেস করার উপায়।"
+  },
+  "wilayat": {
+   "ar": "الْوِلَايَاتُ الْمُتَّحِدَةُ",
+   "bn": "যুক্তরাষ্ট্র (আমেরিকা)",
+   "en": "the United States",
+   "t": "c"
+  },
+  "new_york": {
+   "ar": "نِيُويُورْكُ",
+   "bn": "নিউ ইয়র্ক",
+   "en": "New York",
+   "t": "c",
+   "note_en": "A diptote: مِنْ نِيُويُورْكَ.",
+   "note_bn": "গাইরে মুনসারিফ: مِنْ نِيُويُورْكَ।"
+  },
+  "hisham": {
+   "ar": "هِشَامٌ",
+   "bn": "হিশাম",
+   "en": "Hisham",
+   "t": "m"
+  }
+ },
+ "known": {
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ); এর",
+   "en": "his, its",
+   "b": 1,
+   "l": 10
+  },
+  "mia": {
+   "ar": "مِائَةٌ",
+   "bn": "একশো",
+   "en": "hundred",
+   "b": 3,
+   "l": 1
+  },
+  "dular": {
+   "ar": "دُولَارٌ",
+   "bn": "ডলার",
+   "en": "dollar",
+   "b": 3,
+   "l": 1
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "mughlaq": {
+   "ar": "مُغْلَقٌ",
+   "bn": "বন্ধ",
+   "en": "closed",
+   "b": 1,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা, এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে; দিয়ে",
+   "en": "at, in, with",
+   "b": 1,
+   "l": 10
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটা",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "টেবিল, ডেস্ক",
+   "en": "desk",
+   "b": 1,
+   "l": 1
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "বয়স্ক মানুষ, শায়খ",
+   "en": "old man",
+   "b": 1,
+   "l": 5
+  },
+  "dhu": {
+   "ar": "ذُو",
+   "bn": "-ওয়ালা, অধিকারী",
+   "en": "possessing, having",
+   "b": 3,
+   "l": 1
+  },
+  "lihya": {
+   "ar": "لِحْيَةٌ",
+   "bn": "দাড়ি",
+   "en": "beard",
+   "b": 3,
+   "l": 1
+  },
+  "tawila": {
+   "ar": "طَوِيلَةٌ",
+   "bn": "লম্বা (স্ত্রী)",
+   "en": "long (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "assalam": {
+   "ar": "السَّلَامُ عَلَيْكُمْ",
+   "bn": "আসসালামু আলাইকুম (আপনার ওপর শান্তি বর্ষিত হোক)",
+   "en": "peace be upon you (the greeting)",
+   "b": 3,
+   "l": 1
+  },
+  "wa_alaykum": {
+   "ar": "وَعَلَيْكُمُ السَّلَامُ",
+   "bn": "ওয়া আলাইকুমুস সালাম (আপনার ওপরও শান্তি বর্ষিত হোক)",
+   "en": "and upon you be peace (the reply to the greeting)",
+   "b": 3,
+   "l": 1
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "b": 1,
+   "l": 4
+  },
+  "ahlan": {
+   "ar": "أَهْلًا وَسَهْلًا وَمَرْحَبًا",
+   "bn": "স্বাগতম",
+   "en": "welcome",
+   "b": 2,
+   "l": 4
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big, old",
+   "b": 1,
+   "l": 3
+  },
+  "iraq": {
+   "ar": "الْعِرَاقُ",
+   "bn": "ইরাক",
+   "en": "Iraq",
+   "b": 1,
+   "l": 5
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she",
+   "b": 1,
+   "l": 4
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "mutazawwij": {
+   "ar": "مُتَزَوِّجٌ",
+   "bn": "বিবাহিত",
+   "en": "married",
+   "b": 3,
+   "l": 1
+  },
+  "azab": {
+   "ar": "عَزَبٌ",
+   "bn": "অবিবাহিত",
+   "en": "unmarried",
+   "b": 3,
+   "l": 1
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, -এর জন্য",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "arba": {
+   "ar": "أَرْبَعُ",
+   "bn": "চার (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "four (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3,
+   "sg": "أُخْتٌ"
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small, young",
+   "b": 1,
+   "l": 3
+  },
+  "thalatha": {
+   "ar": "ثَلَاثَةٌ",
+   "bn": "তিন",
+   "en": "three",
+   "b": 2,
+   "l": 9
+  },
+  "abna": {
+   "ar": "أَبْنَاءٌ",
+   "bn": "ছেলেরা, পুত্রগণ",
+   "en": "sons",
+   "b": 2,
+   "l": 3,
+   "sg": "ابْنٌ"
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ)",
+   "en": "they (m.)",
+   "b": 2,
+   "l": 3
+  },
+  "atibba": {
+   "ar": "أَطِبَّاءُ",
+   "bn": "ডাক্তাররা",
+   "en": "doctors",
+   "b": 2,
+   "l": 3,
+   "sg": "طَبِيبٌ"
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "tujjar": {
+   "ar": "تُجَّارٌ",
+   "bn": "ব্যবসায়ীরা",
+   "en": "merchants",
+   "b": 2,
+   "l": 3,
+   "sg": "تَاجِرٌ"
+  },
+  "hind": {
+   "ar": "الْهِنْدُ",
+   "bn": "ভারত",
+   "en": "India",
+   "b": 1,
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটা, এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রী)",
+   "en": "new (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "khams": {
+   "ar": "خَمْسُ",
+   "bn": "পাঁচ (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "five (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "ashara": {
+   "ar": "عَشَرَةٌ",
+   "bn": "দশ",
+   "en": "ten",
+   "b": 2,
+   "l": 9
+  },
+  "riyal": {
+   "ar": "رِيَالٌ",
+   "bn": "রিয়াল",
+   "en": "riyal",
+   "b": 2,
+   "l": 8
+  },
+  "hati": {
+   "ar": "هَاتِ",
+   "bn": "দাও",
+   "en": "give (me)",
+   "b": 2,
+   "l": 13
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "পরিচালক",
+   "en": "director",
+   "b": 1,
+   "l": 4
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "miftah": {
+   "ar": "مِفْتَاحٌ",
+   "bn": "চাবি",
+   "en": "key",
+   "b": 1,
+   "l": 1
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks",
+   "b": 2,
+   "l": 9
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "rahmatullah": {
+   "ar": "وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+   "bn": "এবং আল্লাহর রহমত ও তাঁর বরকত",
+   "en": "and Allah's mercy and His blessings",
+   "b": 3,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْمَصْرِفُ الْمُغْلَقُ",
+   "bn": "বন্ধ ব্যাংক",
+   "en": "The closed bank"
+  },
+  "lines": [
+   {
+    "ar": "هِشَامٌ|hisham مُدَرِّسٌ|mudarris جَدِيدٌ|jadid فِي|fi الْجَامِعَةِ،|jamia وَفِي|wa+fi جَيْبِهِ|jayb+hu مِائَةُ|mia دُولَارٍ|dular فَقَطْ.|faqat",
+    "bn": "হিশাম বিশ্ববিদ্যালয়ের একজন নতুন শিক্ষক, আর তার পকেটে মাত্র একশো ডলার।",
+    "en": "Hisham is a new teacher at the university, and in his pocket there are only a hundred dollars."
+   },
+   {
+    "ar": "خَرَجَ|kharaja هِشَامٌ|hisham مِنَ|min الْجَامِعَةِ|jamia إِلَى|ila الْمَصْرِفِ،|masrif وَلَكِنْ|wa+lakin بَابُ|bab الْمَصْرِفِ|masrif مُغْلَقٌ.|mughlaq",
+    "bn": "হিশাম বিশ্ববিদ্যালয় থেকে বের হয়ে ব্যাংকে গেল, কিন্তু ব্যাংকের দরজা বন্ধ।",
+    "en": "Hisham went out of the university to the bank, but the bank’s door is closed."
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «لَيْسَ|laysa هَذَا|hadha بِيَوْمٍ|bi+yawm جَيِّدٍ!»|jayyid",
+    "bn": "হিশাম বলল, «আজকের দিনটা ভালো নয়!»",
+    "en": "Hisham said, “This is not a good day!”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba هِشَامٌ|hisham إِلَى|ila مَكْتَبِ|maktab_barid الْبَرِيدِ،|maktab_barid وَهُوَ|wa+huwa قَرِيبٌ|qarib مِنَ|min الْمَصْرِفِ.|masrif",
+    "bn": "হিশাম ডাকঘরে গেল; ডাকঘরটা ব্যাংকের কাছেই।",
+    "en": "Hisham went to the post office, and it is near the bank."
+   },
+   {
+    "ar": "فِي|fi مَكْتَبِ|maktab_barid الْبَرِيدِ|maktab_barid رَجُلٌ|rajul نَائِمٌ|naim عَلَى|ala مَكْتَبِهِ،|maktab+hu وَشَيْخٌ|wa+shaykh ذُو|dhu لِحْيَةٍ|lihya طَوِيلَةٍ.|tawila",
+    "bn": "ডাকঘরে একজন লোক তার টেবিলের ওপর ঘুমিয়ে আছে, আর আছেন লম্বা দাড়িওয়ালা এক বৃদ্ধ।",
+    "en": "In the post office there is a man asleep on his desk, and an old man with a long beard."
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «السَّلَامُ|assalam عَلَيْكُمْ|assalam وَرَحْمَةُ|rahmatullah اللَّهِ|rahmatullah وَبَرَكَاتُهُ.|rahmatullah مَنِ|man_akh الْأَخُ؟»|man_akh",
+    "bn": "বৃদ্ধ বললেন, «আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ। ভাই, আপনি কে?»",
+    "en": "The old man said, “Peace be upon you, and Allah’s mercy and blessings. Who are you, brother?”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «وَعَلَيْكُمُ|wa_alaykum السَّلَامُ|wa_alaykum وَرَحْمَةُ|rahmatullah اللَّهِ|rahmatullah وَبَرَكَاتُهُ.|rahmatullah اسْمِي|ism+i هِشَامُ|hisham بْنُ|ibn خَالِدٍ.»|khalid",
+    "bn": "হিশাম বলল, «ওয়া আলাইকুমুস সালাম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ। আমার নাম হিশাম ইবনু খালিদ।»",
+    "en": "Hisham said, “And upon you be peace, and Allah’s mercy and blessings. My name is Hisham, son of Khalid.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «أَهْلًا|ahlan وَسَهْلًا|ahlan وَمَرْحَبًا|ahlan بِكَ.|bi+ka أَنَا|masrur_liqa مَسْرُورٌ|masrur_liqa بِلِقَائِكَ.»|masrur_liqa",
+    "bn": "বৃদ্ধ বললেন, «আহলান ওয়া সাহলান, আপনাকে স্বাগতম। আপনার সাথে দেখা হয়ে আমি খুশি।»",
+    "en": "The old man said, “Welcome, welcome to you. I am happy to meet you.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «أَطَالِبٌ|a+talib أَنْتَ؟»|anta قَالَ|qala هِشَامٌ:|hisham «لَا،|la لَسْتُ|lastu بِطَالِبٍ.|bi+talib أَنَا|ana مُدَرِّسٌ|mudarris فِي|fi الْجَامِعَةِ.»|jamia",
+    "bn": "বৃদ্ধ বললেন, «আপনি কি ছাত্র?» হিশাম বলল, «না, আমি ছাত্র নই। আমি বিশ্ববিদ্যালয়ের শিক্ষক।»",
+    "en": "The old man said, “Are you a student?” Hisham said, “No, I am not a student. I am a teacher at the university.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «أَنْتَ|anta لَسْتَ|lasta بِكَبِيرٍ!|bi+kabir أَمِنَ|a+min الْعِرَاقِ|iraq أَنْتَ؟»|anta",
+    "bn": "বৃদ্ধ বললেন, «আপনার বয়স তো বেশি নয়! আপনি কি ইরাকের লোক?»",
+    "en": "The old man said, “You are not old! Are you from Iraq?”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «لَا،|la لَسْتُ|lastu مِنَ|min الْعِرَاقِ.|iraq أَنَا|ana مِنْ|min نِيُويُورْكَ|new_york فِي|fi الْوِلَايَاتِ|wilayat الْمُتَّحِدَةِ،|wilayat وَلَكِنْ|wa+lakin أَصْلُ|asl أَبِي|ab+i مِنَ|min الْعِرَاقِ.»|iraq",
+    "bn": "হিশাম বলল, «না, আমি ইরাকের নই। আমি যুক্তরাষ্ট্রের নিউ ইয়র্কের, তবে আমার বাবার আদি নিবাস ইরাকে।»",
+    "en": "Hisham said, “No, I am not from Iraq. I am from New York in the United States, but my father’s origin is from Iraq.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «وَأَيْنَ|wa+ayna أُمُّكَ؟»|umm+ka قَالَ|qala هِشَامٌ:|hisham «لَيْسَتْ|laysat فِي|fi الْمَدِينَةِ،|madina هِيَ|hiya فِي|fi نِيُويُورْكَ|new_york مَعَ|maa أَبِي.»|ab+i",
+    "bn": "বৃদ্ধ বললেন, «আর আপনার মা কোথায়?» হিশাম বলল, «তিনি এই শহরে নেই, তিনি বাবার সাথে নিউ ইয়র্কে।»",
+    "en": "The old man said, “And where is your mother?” Hisham said, “She is not in the city; she is in New York with my father.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «أَمُتَزَوِّجٌ|a+mutazawwij أَنْتَ؟»|anta قَالَ|qala هِشَامٌ:|hisham «لَا،|la أَنَا|ana عَزَبٌ.|azab وَلِي|wa+li+i أَرْبَعُ|arba أَخَوَاتٍ|akhawat صَغِيرَاتٍ.»|saghir",
+    "bn": "বৃদ্ধ বললেন, «আপনি কি বিবাহিত?» হিশাম বলল, «না, আমি অবিবাহিত। আর আমার চারটি ছোট বোন আছে।»",
+    "en": "The old man said, “Are you married?” Hisham said, “No, I am unmarried. And I have four little sisters.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «لِي|li+i ثَلَاثَةُ|thalatha أَبْنَاءٍ،|abna وَهُمْ|wa+hum لَيْسُوا|laysu بِأَطِبَّاءَ.|bi+atibba إِنَّهُمْ|inna+hum تُجَّارٌ|tujjar فِي|fi الْهِنْدِ.»|hind",
+    "bn": "বৃদ্ধ বললেন, «আমার তিন ছেলে, তারা ডাক্তার নয়। তারা ভারতে ব্যবসায়ী।»",
+    "en": "The old man said, “I have three sons, and they are not doctors. They are merchants in India.”"
+   },
+   {
+    "ar": "قَالَ|qala الرَّجُلُ:|rajul «يَا|ya هِشَامُ،|hisham هَذِهِ|hadhihi بَرْقِيَّةٌ|barqiyya لَكَ|li+ka مِنْ|min نِيُويُورْكَ!»|new_york",
+    "bn": "লোকটি বলল, «হিশাম, এই যে নিউ ইয়র্ক থেকে আপনার একটা টেলিগ্রাম!»",
+    "en": "The man said, “Hisham, here is a telegram for you from New York!”"
+   },
+   {
+    "ar": "فِي|fi الْبَرْقِيَّةِ:|barqiyya «إِنَّ|inna لَكَ|li+ka أُخْتًا|ukht جَدِيدَةً،|jadida اسْمُهَا|ism+ha زَيْنَبُ.»|zaynab",
+    "bn": "টেলিগ্রামে লেখা: «তোমার একটি নতুন বোন হয়েছে, তার নাম যায়নাব।»",
+    "en": "In the telegram: “You have a new sister; her name is Zaynab.”"
+   },
+   {
+    "ar": "هِشَامٌ|hisham مَسْرُورٌ|masrur جِدًّا.|jiddan قَالَ:|qala «الْحَمْدُ|hamd لِلَّهِ!|li+allah لِي|li+i الْآنَ|alana خَمْسُ|khams أَخَوَاتٍ!»|akhawat",
+    "bn": "হিশাম খুব খুশি। সে বলল, «আলহামদুলিল্লাহ! এখন আমার পাঁচ বোন!»",
+    "en": "Hisham is very happy. He said, “Praise be to Allah! Now I have five sisters!”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ|hisham لِلرَّجُلِ:|li+rajul «هَذِهِ|hadhihi بَرْقِيَّةٌ|barqiyya مِنِّي|min+i إِلَى|ila أُمِّي.»|umm+i قَالَ|qala الرَّجُلُ:|rajul «إِنَّهَا|inna+ha بِعَشَرَةِ|bi+ashara رِيَالَاتٍ.»|riyal",
+    "bn": "হিশাম লোকটিকে বলল, «এটা আমার পক্ষ থেকে মায়ের কাছে একটা টেলিগ্রাম।» লোকটি বলল, «এর দাম দশ রিয়াল।»",
+    "en": "Hisham said to the man, “This is a telegram from me to my mother.” The man said, “It costs ten riyals.”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «لَيْسَ|laysa فِي|fi جَيْبِي|jayb+i رِيَالٌ!|riyal فِيهِ|fi+hu دُولَارَاتٌ|dular فَقَطْ،|faqat وَالْمَصْرِفُ|wa+masrif مُغْلَقٌ.»|mughlaq",
+    "bn": "হিশাম বলল, «আমার পকেটে একটাও রিয়াল নেই! এতে শুধু ডলার, আর ব্যাংক বন্ধ।»",
+    "en": "Hisham said, “There is no riyal in my pocket! There are only dollars in it, and the bank is closed.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «هَاتِ|hati دُولَارَاتِكَ|dular+ka يَا|ya هِشَامُ!|hisham أَنَا|ana مُدِيرُ|mudir الْمَصْرِفِ.»|masrif",
+    "bn": "বৃদ্ধ বললেন, «হিশাম, তোমার ডলারগুলো দাও! আমিই ব্যাংকের পরিচালক।»",
+    "en": "The old man said, “Give me your dollars, Hisham! I am the director of the bank.”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «وَلَكِنْ|wa+lakin نَحْنُ|nahnu لَسْنَا|lasna فِي|fi الْمَصْرِفِ!»|masrif",
+    "bn": "হিশাম বলল, «কিন্তু আমরা তো ব্যাংকে নেই!»",
+    "en": "Hisham said, “But we are not in the bank!”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «الْمَصْرِفُ|masrif قَرِيبٌ،|qarib وَمِفْتَاحُهُ|wa+miftah+hu فِي|fi جَيْبِي!»|jayb+i",
+    "bn": "বৃদ্ধ বললেন, «ব্যাংক তো কাছেই, আর তার চাবি আমার পকেটে!»",
+    "en": "The old man said, “The bank is near, and its key is in my pocket!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja هِشَامٌ|hisham مَعَ|maa الشَّيْخِ|shaykh إِلَى|ila الْمَصْرِفِ،|masrif وَقَالَ|wa+qala لَهُ:|li+hu «شُكْرًا|shukran يَا|ya أَخِي!»|akh+i",
+    "bn": "হিশাম বৃদ্ধের সাথে ব্যাংকের দিকে বের হলো এবং তাঁকে বলল, «ধন্যবাদ, ভাই!»",
+    "en": "Hisham went out with the old man to the bank and said to him, “Thank you, brother!”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «إِنَّ|inna هَذَا|hadha يَوْمٌ|yawm جَيِّدٌ،|jayyid وَهَذَا|wa+hadha لِقَاءٌ|liqa جَيِّدٌ!»|jayyid",
+    "bn": "হিশাম বলল, «সত্যিই আজকের দিনটা ভালো, আর এই সাক্ষাৎটাও ভালো!»",
+    "en": "Hisham said, “This is indeed a good day, and this is a good meeting!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ هِشَامٌ؟",
+   "bn": "হিশাম কোথাকার লোক?",
+   "en": "Where is Hisham from?",
+   "o": [
+    "مِنْ نِيُويُورْكَ",
+    "مِنَ الْعِرَاقِ",
+    "مِنَ الْهِنْدِ",
+    "مِنَ الْمَدِينَةِ"
+   ]
+  },
+  {
+   "q": "كَمْ أُخْتًا لِهِشَامٍ الْآنَ؟",
+   "bn": "এখন হিশামের কয়টি বোন?",
+   "en": "How many sisters does Hisham have now?",
+   "o": [
+    "خَمْسُ أَخَوَاتٍ",
+    "أَرْبَعُ أَخَوَاتٍ",
+    "ثَلَاثُ أَخَوَاتٍ",
+    "عَشْرُ أَخَوَاتٍ"
+   ]
+  },
+  {
+   "q": "مَنْ مُدِيرُ الْمَصْرِفِ؟",
+   "bn": "ব্যাংকের পরিচালক কে?",
+   "en": "Who is the director of the bank?",
+   "o": [
+    "الشَّيْخُ",
+    "هِشَامٌ",
+    "الرَّجُلُ النَّائِمُ",
+    "أَبُو هِشَامٍ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "laysa",
+   "a": "",
+   "b": "الْمَسْجِدُ بِقَرِيبٍ.",
+   "o": [
+    "لَيْسَ",
+    "لَيْسَتْ",
+    "لَسْتُ",
+    "لَسْنَا"
+   ],
+   "bn": "মসজিদটা কাছে নয়।",
+   "en": "The mosque is not near."
+  },
+  {
+   "w": "laysat",
+   "a": "أُمِّي",
+   "b": "بِمَرِيضَةٍ.",
+   "o": [
+    "لَيْسَتْ",
+    "لَيْسُوا",
+    "لَسْتُ",
+    "لَسْنَا"
+   ],
+   "bn": "আমার মা অসুস্থ নন।",
+   "en": "My mother is not sick."
+  },
+  {
+   "w": "lastu",
+   "a": "أَنَا",
+   "b": "بِطَالِبٍ.",
+   "o": [
+    "لَسْتُ",
+    "لَسْتَ",
+    "لَيْسَتْ",
+    "لَسْنَا"
+   ],
+   "bn": "আমি ছাত্র নই।",
+   "en": "I am not a student."
+  },
+  {
+   "w": "lasta",
+   "a": "يَا خَالِدُ، أَنْتَ",
+   "b": "بِكَسْلَانَ.",
+   "o": [
+    "لَسْتَ",
+    "لَسْتُ",
+    "لَسْنَا",
+    "لَيْسَتْ"
+   ],
+   "bn": "খালিদ, তুমি অলস নও।",
+   "en": "Khalid, you are not lazy."
+  },
+  {
+   "w": "laysu",
+   "a": "هُمْ",
+   "b": "فِي الْفَصْلِ.",
+   "o": [
+    "لَيْسُوا",
+    "لَسْتُ",
+    "لَسْنَا",
+    "لَيْسَتْ"
+   ],
+   "bn": "তারা ক্লাসরুমে নেই।",
+   "en": "They are not in the classroom."
+  },
+  {
+   "w": "lasna",
+   "a": "نَحْنُ",
+   "b": "بِأَغْنِيَاءَ.",
+   "o": [
+    "لَسْنَا",
+    "لَسْتُ",
+    "لَيْسُوا",
+    "لَيْسَتْ"
+   ],
+   "bn": "আমরা ধনী নই।",
+   "en": "We are not rich."
+  },
+  {
+   "w": "masrur",
+   "a": "أَنَا",
+   "b": "بِلِقَائِكَ.",
+   "o": [
+    "مَسْرُورٌ",
+    "مَصْرِفٌ",
+    "بَرْقِيَّةٌ",
+    "جَيْبٌ"
+   ],
+   "bn": "আপনার সাথে দেখা হয়ে আমি খুশি।",
+   "en": "I am happy to meet you."
+  },
+  {
+   "w": "liqa",
+   "a": "هَذَا",
+   "b": "جَيِّدٌ.",
+   "o": [
+    "لِقَاءٌ",
+    "لِقَاءً",
+    "لِقَاءٍ",
+    "لِقَاءَ"
+   ],
+   "bn": "এটা একটা ভালো সাক্ষাৎ।",
+   "en": "This is a good meeting."
+  },
+  {
+   "w": "jayyid",
+   "a": "هَذَا مُدَرِّسٌ",
+   "b": ".",
+   "o": [
+    "جَيِّدٌ",
+    "جَيِّدَةٌ",
+    "جَيِّدًا",
+    "جَيِّدٍ"
+   ],
+   "bn": "ইনি একজন ভালো শিক্ষক।",
+   "en": "This is a good teacher."
+  },
+  {
+   "w": "barqiyya",
+   "a": "لَكَ",
+   "b": "مِنْ أُمِّكَ.",
+   "o": [
+    "بَرْقِيَّةٌ",
+    "نَائِمٌ",
+    "جَيِّدٌ",
+    "لَيْسَ"
+   ],
+   "bn": "তোমার মায়ের কাছ থেকে তোমার একটা টেলিগ্রাম এসেছে।",
+   "en": "There is a telegram for you from your mother."
+  },
+  {
+   "w": "masrif",
+   "a": "ذَهَبَ أَبِي إِلَى",
+   "b": ".",
+   "o": [
+    "الْمَصْرِفِ",
+    "الْمَصْرِفُ",
+    "مَصْرِفٌ",
+    "الْمَصْرِفَ"
+   ],
+   "bn": "আমার বাবা ব্যাংকে গেলেন।",
+   "en": "My father went to the bank."
+  },
+  {
+   "w": "maktab_barid",
+   "a": "",
+   "b": "قَرِيبٌ مِنَ الْمَصْرِفِ.",
+   "o": [
+    "مَكْتَبُ الْبَرِيدِ",
+    "مَكْتَبَ الْبَرِيدِ",
+    "مَكْتَبِ الْبَرِيدِ",
+    "مَكْتَبٌ الْبَرِيدُ"
+   ],
+   "bn": "ডাকঘরটা ব্যাংকের কাছে।",
+   "en": "The post office is near the bank."
+  },
+  {
+   "w": "naim",
+   "a": "الطِّفْلُ",
+   "b": "عَلَى السَّرِيرِ.",
+   "o": [
+    "نَائِمٌ",
+    "مَصْرِفٌ",
+    "بَرْقِيَّةٌ",
+    "لِقَاءٌ"
+   ],
+   "bn": "শিশুটি খাটের ওপর ঘুমিয়ে আছে।",
+   "en": "The child is asleep on the bed."
+  },
+  {
+   "w": "asl",
+   "a": "",
+   "b": "أَبِي مِنَ الْعِرَاقِ.",
+   "o": [
+    "أَصْلُ",
+    "أَصْلٌ",
+    "أَصْلَ",
+    "أَصْلِ"
+   ],
+   "bn": "আমার বাবার আদি নিবাস ইরাক।",
+   "en": "My father’s origin is from Iraq."
+  }
+ ]
+}

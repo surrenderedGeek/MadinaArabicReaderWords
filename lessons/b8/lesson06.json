@@ -1,0 +1,1363 @@
+{
+ "book": 8,
+ "lesson": 6,
+ "title": {
+  "en": "Verbs of the pattern أَفْعَلَ",
+  "bn": "أَفْعَلَ ওজনের ক্রিয়া"
+ },
+ "focus": {
+  "en": "Bab أَفْعَلَ puts a hamzah before the first radical: نَزَلَ becomes أَنْزَلَ, and the present is يُنْزِلُ with dammah on the prefix. Its masdar is إِفْعَالٌ (إِرْسَالٌ), and the command is أَرْسِلْ. أَعْطَى takes two objects, أَصْبَحَ and أَوْشَكَ are sisters of كَانَ, and وَلَوْ means “even if”.",
+  "bn": "أَفْعَلَ বাবে প্রথম মূলবর্ণের আগে হামযা যোগ হয়: نَزَلَ থেকে أَنْزَلَ, আর মুযারি يُنْزِلُ (প্রিফিক্সে পেশ)। এর মাসদার إِفْعَالٌ (إِرْسَالٌ), আমর أَرْسِلْ। أَعْطَى দুটি মাফঊল নেয়, أَصْبَحَ ও أَوْشَكَ কানার বোন, আর وَلَوْ মানে «যদিও»।"
+ },
+ "words": {
+  "asbaha": {
+   "ar": "أَصْبَحَ",
+   "bn": "সকালে উপনীত হওয়া; হয়ে যাওয়া",
+   "en": "to become (in the morning)",
+   "t": "v",
+   "pres": "يُصْبِحُ",
+   "mas": "إِصْبَاحٌ",
+   "note_en": "A sister of كَانَ: its ism is raf‘ and its khabar is mansub: أَصْبَحَ حَامِدٌ مَرِيضًا.",
+   "note_bn": "কানার বোন: ইসম মারফূ, খবর মানসূব: أَصْبَحَ حَامِدٌ مَرِيضًا।"
+  },
+  "atfaa": {
+   "ar": "أَطْفَأَ",
+   "bn": "নিভিয়ে দেওয়া",
+   "en": "to put out, to switch off",
+   "t": "v",
+   "pres": "يُطْفِئُ",
+   "mas": "إِطْفَاءٌ"
+  },
+  "athna": {
+   "ar": "أَثْنَى",
+   "bn": "প্রশংসা করা (أَثْنَى عَلَى)",
+   "en": "to praise (أَثْنَى عَلَى)",
+   "t": "v",
+   "pres": "يُثْنِي",
+   "mas": "ثَنَاءٌ"
+  },
+  "aajaba": {
+   "ar": "أَعْجَبَ",
+   "bn": "মুগ্ধ করা, ভালো লাগা",
+   "en": "to please, to impress",
+   "t": "v",
+   "pres": "يُعْجِبُ",
+   "mas": "إِعْجَابٌ"
+  },
+  "aba": {
+   "ar": "أَبَى",
+   "bn": "অস্বীকার করা, রাজি না হওয়া",
+   "en": "to refuse",
+   "t": "v",
+   "pres": "يَأْبَى",
+   "mas": "إِبَاءٌ"
+  },
+  "atamma": {
+   "ar": "أَتَمَّ",
+   "bn": "পূর্ণ করা, শেষ করা",
+   "en": "to complete",
+   "t": "v",
+   "pres": "يُتِمُّ",
+   "mas": "إِتْمَامٌ"
+  },
+  "arsala": {
+   "ar": "أَرْسَلَ",
+   "bn": "পাঠানো",
+   "en": "to send",
+   "t": "v",
+   "pres": "يُرْسِلُ",
+   "mas": "إِرْسَالٌ"
+  },
+  "alqa": {
+   "ar": "أَلْقَى",
+   "bn": "ছুড়ে ফেলা",
+   "en": "to throw down",
+   "t": "v",
+   "pres": "يُلْقِي",
+   "mas": "إِلْقَاءٌ"
+  },
+  "akhbara": {
+   "ar": "أَخْبَرَ",
+   "bn": "জানানো, খবর দেওয়া",
+   "en": "to inform, to tell",
+   "t": "v",
+   "pres": "يُخْبِرُ",
+   "mas": "إِخْبَارٌ"
+  },
+  "awshaka": {
+   "ar": "أَوْشَكَ",
+   "bn": "উপক্রম হওয়া, এখনই হতে যাওয়া",
+   "en": "to be about to",
+   "t": "v",
+   "pres": "يُوشِكُ",
+   "mas": "إِيشَاكٌ",
+   "note_en": "A sister of كَانَ; its khabar must be أَنْ + a present verb: أَوْشَكَ الدَّرْسُ أَنْ يَنْتَهِيَ.",
+   "note_bn": "কানার বোন; এর খবর অবশ্যই أَنْ + মুযারি: أَوْشَكَ الدَّرْسُ أَنْ يَنْتَهِيَ।"
+  },
+  "aghlaqa": {
+   "ar": "أَغْلَقَ",
+   "bn": "বন্ধ করা",
+   "en": "to close, to shut",
+   "t": "v",
+   "pres": "يُغْلِقُ",
+   "mas": "إِغْلَاقٌ"
+  },
+  "anzala": {
+   "ar": "أَنْزَلَ",
+   "bn": "নামিয়ে আনা, অবতীর্ণ করা",
+   "en": "to bring down, to send down",
+   "t": "v",
+   "pres": "يُنْزِلُ",
+   "mas": "إِنْزَالٌ"
+  },
+  "akhraja": {
+   "ar": "أَخْرَجَ",
+   "bn": "বের করা",
+   "en": "to bring out, to take out",
+   "t": "v",
+   "pres": "يُخْرِجُ",
+   "mas": "إِخْرَاجٌ"
+  },
+  "aadda": {
+   "ar": "أَعَدَّ",
+   "bn": "প্রস্তুত করা",
+   "en": "to prepare",
+   "t": "v",
+   "pres": "يُعِدُّ",
+   "mas": "إِعْدَادٌ"
+  },
+  "adara": {
+   "ar": "أَدَارَ",
+   "bn": "পরিচালনা করা, ঘোরানো",
+   "en": "to manage, to turn",
+   "t": "v",
+   "pres": "يُدِيرُ",
+   "mas": "إِدَارَةٌ"
+  },
+  "asaba": {
+   "ar": "أَصَابَ",
+   "bn": "আক্রান্ত করা, আঘাত করা",
+   "en": "to befall, to strike",
+   "t": "v",
+   "pres": "يُصِيبُ",
+   "mas": "إِصَابَةٌ"
+  },
+  "akraha": {
+   "ar": "أَكْرَهَ",
+   "bn": "বাধ্য করা",
+   "en": "to force, to compel",
+   "t": "v",
+   "pres": "يُكْرِهُ",
+   "mas": "إِكْرَاهٌ"
+  },
+  "aaraba": {
+   "ar": "أَعْرَبَ",
+   "bn": "ই‘রাব করা",
+   "en": "to parse, to give the case ending",
+   "t": "v",
+   "pres": "يُعْرِبُ",
+   "mas": "إِعْرَابٌ"
+  },
+  "ahrama": {
+   "ar": "أَحْرَمَ",
+   "bn": "ইহরাম বাঁধা",
+   "en": "to enter the state of ihram",
+   "t": "v",
+   "pres": "يُحْرِمُ",
+   "mas": "إِحْرَامٌ"
+  },
+  "jaza": {
+   "ar": "جَازَ",
+   "bn": "বৈধ হওয়া, জায়েজ হওয়া",
+   "en": "to be permitted",
+   "t": "v",
+   "pres": "يَجُوزُ",
+   "mas": "جَوَازٌ"
+  },
+  "yunzilu": {
+   "ar": "يُنْزِلُ",
+   "bn": "সে নামিয়ে আনে",
+   "en": "he brings down",
+   "t": "v",
+   "verb": "أَنْزَلَ",
+   "note_en": "The present of أَفْعَلَ: the prefix has dammah, because the verb originally had four letters (يُأَنْزِلُ).",
+   "note_bn": "أَفْعَلَ-এর মুযারি: ক্রিয়ামূল চার অক্ষরের ছিল বলে প্রিফিক্সে পেশ (يُأَنْزِلُ)।"
+  },
+  "yuslimu": {
+   "ar": "يُسْلِمُ",
+   "bn": "সে মুসলিম হয়",
+   "en": "he becomes Muslim",
+   "t": "v",
+   "verb": "أَسْلَمَ"
+  },
+  "yursilu": {
+   "ar": "يُرْسِلُ",
+   "bn": "সে পাঠায়",
+   "en": "he sends",
+   "t": "v",
+   "verb": "أَرْسَلَ"
+  },
+  "arsil": {
+   "ar": "أَرْسِلْ",
+   "bn": "পাঠাও!",
+   "en": "send! (to a man)",
+   "t": "v",
+   "verb": "أَرْسَلَ",
+   "note_en": "The command is made from the original present تُأَرْسِلُ: drop the prefix and the ending, and the hamzah returns.",
+   "note_bn": "আমর মূল মুযারি تُأَرْسِلُ থেকে তৈরি: প্রিফিক্স ও শেষ হরকত বাদ দিলে হামযা ফিরে আসে।"
+  },
+  "nur": {
+   "ar": "نُورٌ",
+   "bn": "আলো, নূর",
+   "en": "light",
+   "t": "n",
+   "g": "m",
+   "pl": "أَنْوَارٌ"
+  },
+  "haja": {
+   "ar": "حَاجَةٌ",
+   "bn": "প্রয়োজন",
+   "en": "need",
+   "t": "n",
+   "g": "f"
+  },
+  "nashat": {
+   "ar": "نَشَاطٌ",
+   "bn": "কার্যক্রম, তৎপরতা",
+   "en": "activity",
+   "t": "n",
+   "g": "m"
+  },
+  "thaqafi": {
+   "ar": "ثَقَافِيٌّ",
+   "bn": "সাংস্কৃতিক",
+   "en": "cultural",
+   "t": "a"
+  },
+  "abawan": {
+   "ar": "أَبَوَانِ",
+   "bn": "বাবা-মা (দুজন)",
+   "en": "parents (father and mother)",
+   "t": "n",
+   "g": "m",
+   "sg": "أَبٌ",
+   "note_en": "The dual of أَبٌ is أَبَوَانِ (nominative) and أَبَوَيْنِ (accusative and genitive).",
+   "note_bn": "أَبٌ-এর দ্বিবচন: أَبَوَانِ (মারফূ), أَبَوَيْنِ (মানসূব ও মাজরূর)।"
+  },
+  "hadith_ahd": {
+   "ar": "حَدِيثُ عَهْدٍ بِالْإِسْلَامِ",
+   "bn": "নতুন মুসলিম",
+   "en": "new to Islam, a recent convert",
+   "t": "x"
+  },
+  "khitab": {
+   "ar": "خِطَابٌ",
+   "bn": "চিঠি",
+   "en": "letter",
+   "t": "n",
+   "g": "m"
+  },
+  "farida": {
+   "ar": "فَرِيدَةٌ",
+   "bn": "অনন্য, অতুলনীয়",
+   "en": "unique",
+   "t": "a",
+   "note_en": "Masculine: فَرِيدٌ.",
+   "note_bn": "পুংলিঙ্গ: فَرِيدٌ।"
+  },
+  "mashariq": {
+   "ar": "مَشَارِقُ",
+   "bn": "পূর্ব দিকগুলো",
+   "en": "easts, the eastern parts",
+   "t": "n",
+   "g": "m",
+   "sg": "مَشْرِقٌ",
+   "note_en": "A diptote: kasrah in the genitive when it is the first word of an idafah: مِنْ مَشَارِقِ الْأَرْضِ.",
+   "note_bn": "গাইরে মুনসারিফ; মুদাফ হলে যের: مِنْ مَشَارِقِ الْأَرْضِ।"
+  },
+  "magharib": {
+   "ar": "مَغَارِبُ",
+   "bn": "পশ্চিম দিকগুলো",
+   "en": "wests, the western parts",
+   "t": "n",
+   "g": "m",
+   "sg": "مَغْرِبٌ"
+  },
+  "mustahil": {
+   "ar": "مُسْتَحِيلٌ",
+   "bn": "অসম্ভব",
+   "en": "impossible",
+   "t": "a"
+  },
+  "barid": {
+   "ar": "بَرِيدٌ",
+   "bn": "ডাক, ডাকব্যবস্থা",
+   "en": "mail, post",
+   "t": "n",
+   "g": "m"
+  },
+  "wusul": {
+   "ar": "وُصُولٌ",
+   "bn": "পৌঁছানো, আগমন",
+   "en": "arrival",
+   "t": "n",
+   "g": "m"
+  },
+  "izar": {
+   "ar": "إِزَارٌ",
+   "bn": "ইযার (নিচের ইহরামের কাপড়)",
+   "en": "lower wrapper (of the ihram)",
+   "t": "n",
+   "g": "m"
+  },
+  "rida": {
+   "ar": "رِدَاءٌ",
+   "bn": "রিদা (উপরের ইহরামের কাপড়)",
+   "en": "upper wrapper (of the ihram)",
+   "t": "n",
+   "g": "m"
+  },
+  "mursil": {
+   "ar": "مُرْسِلٌ",
+   "bn": "প্রেরক",
+   "en": "sender",
+   "t": "n",
+   "g": "m"
+  },
+  "mursal": {
+   "ar": "مُرْسَلٌ",
+   "bn": "প্রেরিত; (مُرْسَلٌ إِلَيْهِ) প্রাপক",
+   "en": "sent; (مُرْسَلٌ إِلَيْهِ) the addressee",
+   "t": "n",
+   "g": "m",
+   "note_en": "مُرْسَلٌ إِلَيْهِ is the one to whom something is sent.",
+   "note_bn": "مُرْسَلٌ إِلَيْهِ হলো যার কাছে কিছু পাঠানো হয়, অর্থাৎ প্রাপক।"
+  },
+  "musab": {
+   "ar": "مُصَابٌ",
+   "bn": "আক্রান্ত",
+   "en": "afflicted (with)",
+   "t": "a",
+   "note_en": "Used with بِ: مُصَابٌ بِإِسْهَالٍ.",
+   "note_bn": "بِ-এর সাথে: مُصَابٌ بِإِسْهَالٍ।"
+  },
+  "muajab": {
+   "ar": "مُعْجَبٌ",
+   "bn": "মুগ্ধ",
+   "en": "impressed (by)",
+   "t": "a",
+   "note_en": "Used with بِ: مُعْجَبٌ بِهِ.",
+   "note_bn": "بِ-এর সাথে: مُعْجَبٌ بِهِ।"
+  },
+  "fina": {
+   "ar": "فِنَاءٌ",
+   "bn": "আঙিনা, চত্বর",
+   "en": "courtyard",
+   "t": "n",
+   "g": "m"
+  },
+  "imsak": {
+   "ar": "إِمْسَاكٌ",
+   "bn": "কোষ্ঠকাঠিন্য",
+   "en": "constipation",
+   "t": "n",
+   "g": "m"
+  },
+  "ayman": {
+   "ar": "أَيْمَنُ",
+   "bn": "ডান",
+   "en": "right (side)",
+   "t": "a",
+   "note_en": "A diptote; with ال it takes kasrah: فِي الْجَانِبِ الْأَيْمَنِ.",
+   "note_bn": "গাইরে মুনসারিফ; ال থাকলে যের: فِي الْجَانِبِ الْأَيْمَنِ।"
+  },
+  "aysar": {
+   "ar": "أَيْسَرُ",
+   "bn": "বাম",
+   "en": "left (side)",
+   "t": "a"
+  },
+  "janib": {
+   "ar": "جَانِبٌ",
+   "bn": "পাশ, দিক",
+   "en": "side",
+   "t": "n",
+   "g": "m"
+  },
+  "shakl": {
+   "ar": "شَكْلٌ",
+   "bn": "আকৃতি, ধরন",
+   "en": "shape, form",
+   "t": "n",
+   "g": "m"
+  },
+  "haqq": {
+   "ar": "حَقٌّ",
+   "bn": "সত্য; অধিকার",
+   "en": "truth; right",
+   "t": "n",
+   "g": "m"
+  },
+  "huda": {
+   "ar": "هُدًى",
+   "bn": "হেদায়াত, পথনির্দেশ",
+   "en": "guidance",
+   "t": "n",
+   "g": "m"
+  },
+  "maadhira": {
+   "ar": "مَعْذِرَةٌ",
+   "bn": "দুঃখিত; ক্ষমা চাওয়া",
+   "en": "apology, excuse me",
+   "t": "n",
+   "g": "f"
+  },
+  "rad": {
+   "ar": "رَدٌّ",
+   "bn": "উত্তর, জবাব",
+   "en": "reply",
+   "t": "n",
+   "g": "m"
+  },
+  "ma_mubham": {
+   "ar": "مَا",
+   "bn": "কোনো (অনির্দিষ্ট)",
+   "en": "some, a certain (vague)",
+   "t": "p",
+   "note_en": "A completely indefinite مَا after a noun: لِأَمْرٍ مَا, كِتَابًا مَا.",
+   "note_bn": "বিশেষ্যের পরে সম্পূর্ণ অনির্দিষ্ট مَا: لِأَمْرٍ مَا، كِتَابًا مَا।"
+  },
+  "walaw": {
+   "ar": "وَلَوْ",
+   "bn": "যদিও, এমনকি যদি",
+   "en": "even if",
+   "t": "p",
+   "note_en": "The verb after it is past: اشْتَرِ الْمُعْجَمَ وَلَوْ كَانَ غَالِيًا.",
+   "note_bn": "এর পরে মাযী ক্রিয়া আসে: اشْتَرِ الْمُعْجَمَ وَلَوْ كَانَ غَالِيًا।"
+  },
+  "lam_ibtida": {
+   "ar": "لَامُ الِابْتِدَاءِ",
+   "bn": "লামুল ইবতিদা (জোর দেওয়ার লাম)",
+   "en": "lām of emphasis on the subject",
+   "t": "x",
+   "note_en": "A lām with fathah on the mubtada': لَذِكْرُ اللهِ أَكْبَرُ. It does not change the case ending.",
+   "note_bn": "মুবতাদার আগে যবরওয়ালা লাম: لَذِكْرُ اللهِ أَكْبَرُ। এটি শেষ হরকত বদলায় না।"
+  },
+  "kanada": {
+   "ar": "كَنَدَا",
+   "bn": "কানাডা",
+   "en": "Canada",
+   "t": "c"
+  },
+  "shuayb": {
+   "ar": "شُعَيْبٌ",
+   "bn": "শুআইব",
+   "en": "Shu‘ayb",
+   "t": "m"
+  }
+ },
+ "known": {
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "abwab": {
+   "ar": "أَبْوَابٌ",
+   "bn": "দরজাগুলো",
+   "en": "doors",
+   "b": 2,
+   "l": 6
+  },
+  "ahabba": {
+   "ar": "أَحَبَّ",
+   "bn": "ভালোবাসা",
+   "en": "to love",
+   "b": 6,
+   "l": 1
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "b": 3,
+   "l": 6
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "ard": {
+   "ar": "الْأَرْضُ",
+   "bn": "পৃথিবী, মাটি",
+   "en": "the earth",
+   "b": 3,
+   "l": 9
+  },
+  "ata": {
+   "ar": "أَعْطَى",
+   "bn": "দেওয়া",
+   "en": "to give",
+   "b": 7,
+   "l": 3
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "ayyam": {
+   "ar": "أَيَّامٌ",
+   "bn": "দিন (বহুবচন), দিনগুলো",
+   "en": "days",
+   "b": 2,
+   "l": 9
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "bikhayr": {
+   "ar": "بِخَيْرٍ",
+   "bn": "ভালো আছি, ভালো",
+   "en": "well, fine",
+   "b": 7,
+   "l": 6
+  },
+  "bisura": {
+   "ar": "بِسُرْعَةٍ",
+   "bn": "তাড়াতাড়ি, দ্রুত",
+   "en": "quickly",
+   "b": 5,
+   "l": 6
+  },
+  "daa": {
+   "ar": "دَعَا",
+   "bn": "ডাকা, দাওয়াত দেওয়া; দোয়া করা",
+   "en": "to invite, to call; to pray",
+   "b": 5,
+   "l": 8
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "farih": {
+   "ar": "فَرِحٌ",
+   "bn": "আনন্দিত",
+   "en": "happy, rejoicing",
+   "b": 6,
+   "l": 2
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hakadha": {
+   "ar": "هَكَذَا",
+   "bn": "এভাবে, এরকম",
+   "en": "like this, so",
+   "b": 3,
+   "l": 9
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hunayha": {
+   "ar": "هُنَيْهَةٌ",
+   "bn": "অল্প কিছুক্ষণ",
+   "en": "a short while",
+   "b": 5,
+   "l": 9
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "idris": {
+   "ar": "إِدْرِيسُ",
+   "bn": "ইদরীস",
+   "en": "Idris",
+   "b": 2,
+   "l": 4
+  },
+  "ikhwa": {
+   "ar": "إِخْوَةٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "b": 2,
+   "l": 3
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ (আল্লাহ চাইলে)",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "ishal": {
+   "ar": "إِسْهَالٌ",
+   "bn": "ডায়রিয়া, পাতলা পায়খানা",
+   "en": "diarrhea",
+   "b": 7,
+   "l": 4
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "jazaka": {
+   "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+   "bn": "আল্লাহ তোমাকে উত্তম প্রতিদান দিন",
+   "en": "may Allah reward you with good",
+   "b": 4,
+   "l": 9
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক, খুব",
+   "en": "very much, a lot",
+   "b": 2,
+   "l": 11
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "la_bas": {
+   "ar": "لَا بَأْسَ",
+   "bn": "কোনো অসুবিধা নেই (অসুস্থকে সান্ত্বনা দিতে বলা হয়)",
+   "en": "no harm; never mind (said to one who is sick)",
+   "b": 3,
+   "l": 4
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক; মুদারিকে মাজযূম করে)",
+   "en": "did not (with the jussive present)",
+   "b": 5,
+   "l": 1
+  },
+  "lam_jawab": {
+   "ar": "لَ",
+   "bn": "জওয়াবের লাম (লَوْ-এর উত্তরে)",
+   "en": "lām of the answer clause (after لَوْ)",
+   "b": 1,
+   "l": 6
+  },
+  "law": {
+   "ar": "لَوْ",
+   "bn": "যদি (অতীতে যা ঘটেনি তার শর্ত)",
+   "en": "if (unfulfilled condition)",
+   "b": 8,
+   "l": 1
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ, যেহেতু",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "লেখার টেবিল, ডেস্ক",
+   "en": "desk, writing table",
+   "b": 1,
+   "l": 1
+  },
+  "maktab_office": {
+   "ar": "مَكْتَبٌ",
+   "bn": "অফিস, দপ্তর",
+   "en": "office",
+   "b": 3,
+   "l": 10
+  },
+  "marratan_ukhra": {
+   "ar": "مَرَّةً أُخْرَى",
+   "bn": "আরেকবার, আবার",
+   "en": "once again, another time",
+   "b": 3,
+   "l": 10
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "b": 1,
+   "l": 9
+  },
+  "naama": {
+   "ar": "نَامَ",
+   "bn": "ঘুমানো",
+   "en": "to sleep",
+   "b": 5,
+   "l": 7
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4
+  },
+  "ni": {
+   "ar": "نِي",
+   "bn": "আমি/আমাকে (সংযুক্ত সর্বনাম)",
+   "en": "me (attached pronoun, as in إِنَّنِي)",
+   "b": 3,
+   "l": 1
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "qad": {
+   "ar": "قَدْ",
+   "bn": "ইতিমধ্যে (অতীতের আগে)",
+   "en": "already (before a past verb)",
+   "b": 7,
+   "l": 6
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "sana": {
+   "ar": "سَنَةٌ",
+   "bn": "বছর",
+   "en": "year",
+   "b": 2,
+   "l": 8
+  },
+  "shakara": {
+   "ar": "شَكَرَ",
+   "bn": "ধন্যবাদ দেওয়া, কৃতজ্ঞতা জানানো",
+   "en": "to thank",
+   "b": 4,
+   "l": 1
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "unwan": {
+   "ar": "عُنْوَانٌ",
+   "bn": "ঠিকানা",
+   "en": "address",
+   "b": 4,
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "wasala": {
+   "ar": "وَصَلَ",
+   "bn": "পৌঁছানো",
+   "en": "to arrive",
+   "b": 5,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "yunus": {
+   "ar": "يُونُسُ",
+   "bn": "ইউনুস",
+   "en": "Yunus",
+   "b": 2,
+   "l": 4
+  },
+  "zamil": {
+   "ar": "زَمِيلٌ",
+   "bn": "সহপাঠী, সহকর্মী",
+   "en": "classmate, colleague",
+   "b": 1,
+   "l": 10
+  },
+  "zarf": {
+   "ar": "ظَرْفٌ",
+   "bn": "খাম",
+   "en": "envelope",
+   "b": 4,
+   "l": 7
+  },
+  "aslama": {
+   "ar": "أَسْلَمَ",
+   "bn": "ইসলাম গ্রহণ করা",
+   "en": "to become Muslim",
+   "b": 8,
+   "l": 5
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "خِطَابُ يُونُسَ",
+   "bn": "ইউনুসের চিঠি",
+   "en": "Yunus's letter"
+  },
+  "lines": [
+   {
+    "ar": "أَصْبَحَ|asbaha يُونُسُ|yunus طَالِبًا|talib جَدِيدًا|jadid فِي|fi الْجَامِعَةِ.|jamia هُوَ|huwa مِنْ|min كَنَدَا.|kanada",
+    "bn": "ইউনুস বিশ্ববিদ্যালয়ে নতুন ছাত্র হলো। সে কানাডার।",
+    "en": "Yunus became a new student at the university. He is from Canada."
+   },
+   {
+    "ar": "هُوَ|huwa حَدِيثُ|hadith_ahd عَهْدٍ|hadith_ahd بِالْإِسْلَامِ،|hadith_ahd لِأَنَّهُ|li_anna+hu أَسْلَمَ|aslama قَبْلَ|qabla سَنَةٍ.|sana",
+    "bn": "সে নতুন মুসলিম, কারণ সে এক বছর আগে ইসলাম গ্রহণ করেছে।",
+    "en": "He is new to Islam, because he became Muslim a year ago."
+   },
+   {
+    "ar": "أَبَوَاهُ|abawan+hu فِي|fi كَنَدَا،|kanada وَهُوَ|wa+huwa يُحِبُّ|ahabba أَبَوَيْهِ|abawan+hu كَثِيرًا.|kathiran",
+    "bn": "তার বাবা-মা কানাডায় থাকেন, আর সে তার বাবা-মাকে অনেক ভালোবাসে।",
+    "en": "His parents are in Canada, and he loves his parents very much."
+   },
+   {
+    "ar": "وَيَدْعُو|wa+daa اللَّهَ|allah أَنْ|an_sub يُسْلِمَ|aslama أَبَوَاهُ.|abawan+hu",
+    "bn": "সে আল্লাহর কাছে দোয়া করে, যেন তার বাবা-মা মুসলিম হন।",
+    "en": "He prays to Allah that his parents may become Muslim."
+   },
+   {
+    "ar": "يُرِيدُ|arada أَنْ|an_sub يُرْسِلَ|arsala خِطَابًا|khitab إِلَى|ila أَبَوَيْهِ.|abawan+hu",
+    "bn": "সে তার বাবা-মাকে একটি চিঠি পাঠাতে চায়।",
+    "en": "He wants to send a letter to his parents."
+   },
+   {
+    "ar": "أَبَى|aba يُونُسُ|yunus أَنْ|an_sub يَنَامَ|naama قَبْلَ|qabla إِرْسَالِهِ.|arsala+hu",
+    "bn": "চিঠিটা পাঠানোর আগে ইউনুস ঘুমাতে রাজি হলো না।",
+    "en": "Yunus refused to sleep before sending it."
+   },
+   {
+    "ar": "أَثْنَى|athna عَلَيْهِ|ala+hu الْمُدَرِّسُ،|mudarris فَهُوَ|fa+huwa طَالِبٌ|talib مُجْتَهِدٌ.|mujtahid",
+    "bn": "শিক্ষক তার প্রশংসা করলেন, কারণ সে একজন পরিশ্রমী ছাত্র।",
+    "en": "The teacher praised him, for he is a hard-working student."
+   },
+   {
+    "ar": "وَأَعْجَبَهُ|wa+aajaba+hu النَّشَاطُ|nashat الثَّقَافِيُّ|thaqafi فِي|fi الْجَامِعَةِ.|jamia",
+    "bn": "বিশ্ববিদ্যালয়ের সাংস্কৃতিক কার্যক্রম তার খুব ভালো লাগল।",
+    "en": "He liked the cultural activity at the university."
+   },
+   {
+    "ar": "كَتَبَ|kataba يُونُسُ|yunus فِي|fi الْخِطَابِ:|khitab «يَا|ya أَبِي|ab+i وَيَا|wa+ya أُمِّي،|umm+i أَنَا|ana بِخَيْرٍ.|bikhayr إِخْوَتِي|ikhwa+i فِي|fi الْجَامِعَةِ|jamia مِنْ|min مَشَارِقِ|mashariq الْأَرْضِ|ard وَمَغَارِبِهَا.»|wa+magharib+ha",
+    "bn": "ইউনুস চিঠিতে লিখল: «আব্বু, আম্মু, আমি ভালো আছি। বিশ্ববিদ্যালয়ে আমার ভাইয়েরা পৃথিবীর পূর্ব-পশ্চিম সব প্রান্ত থেকে এসেছে।»",
+    "en": "Yunus wrote in the letter: “Father and Mother, I am well. My brothers at the university come from the east and west of the earth.”"
+   },
+   {
+    "ar": "وَكَتَبَ|wa+kataba أَيْضًا:|aydan «أَنَا|ana مُعْجَبٌ|muajab بِالْجَامِعَةِ،|bi+jamia فَهِيَ|fa+hiya فَرِيدَةٌ.»|farida",
+    "bn": "সে আরও লিখল: «আমি বিশ্ববিদ্যালয়ে মুগ্ধ, কারণ এটি অনন্য।»",
+    "en": "He also wrote: “I am impressed by the university, for it is unique.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma كَتَبَ|kataba عُنْوَانَ|unwan أَبِيهِ|ab+hu فِي|fi الْجَانِبِ|janib الْأَيْسَرِ|aysar مِنَ|min الظَّرْفِ،|zarf وَاسْمَهُ|wa+ism+hu فِي|fi الْجَانِبِ|janib الْأَيْمَنِ.|ayman",
+    "bn": "তারপর সে খামের বাম পাশে তার বাবার ঠিকানা লিখল, আর ডান পাশে নিজের নাম।",
+    "en": "Then he wrote his father’s address on the left side of the envelope, and his own name on the right side."
+   },
+   {
+    "ar": "أَخْبَرَ|akhbara يُونُسُ|yunus زَمِيلَهُ|zamil+hu إِدْرِيسَ|idris أَنَّهُ|anna+hu كَتَبَ|kataba الْخِطَابَ.|khitab",
+    "bn": "ইউনুস তার সহপাঠী ইদরীসকে জানাল যে সে চিঠিটা লিখেছে।",
+    "en": "Yunus told his classmate Idris that he had written the letter."
+   },
+   {
+    "ar": "كَانَ|kana إِدْرِيسُ|idris مُصَابًا|musab بِإِسْهَالٍ،|bi+ishal فَلَمْ|fa+lam يَخْرُجْ|kharaja مِنَ|min الْغُرْفَةِ.|ghurfa",
+    "bn": "ইদরীস ডায়রিয়ায় আক্রান্ত ছিল, তাই সে ঘর থেকে বের হয়নি।",
+    "en": "Idris was suffering from diarrhoea, so he did not leave the room."
+   },
+   {
+    "ar": "نَظَرَ|nazara إِدْرِيسُ|idris إِلَى|ila الظَّرْفِ|zarf وَقَالَ:|wa+qala «مَاذَا|madha كَتَبْتَ|kataba يَا|ya يُونُسُ؟|yunus لَوْ|law أَرْسَلْتَ|arsala الْخِطَابَ|khitab هَكَذَا|hakadha لَرَجَعَ|lam_jawab+rajaa إِلَيْكَ!»|ila+ka",
+    "bn": "ইদরীস খামের দিকে তাকিয়ে বলল: «তুমি কী লিখেছ, ইউনুস? তুমি যদি চিঠিটা এভাবে পাঠাতে, তাহলে তা তোমার কাছেই ফিরে আসত!»",
+    "en": "Idris looked at the envelope and said: “What did you write, Yunus? If you had sent the letter like this, it would have come back to you!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika يُونُسُ|yunus وَقَالَ:|wa+qala «مُسْتَحِيلٌ!|mustahil أَنَا|ana الْمُرْسِلُ،|mursil وَأَبِي|wa+ab+i هُوَ|huwa الْمُرْسَلُ|mursal إِلَيْهِ!»|ila+hu",
+    "bn": "ইউনুস হেসে বলল: «অসম্ভব! আমি প্রেরক, আর আমার বাবা প্রাপক!»",
+    "en": "Yunus laughed and said: “Impossible! I am the sender, and my father is the addressee!”"
+   },
+   {
+    "ar": "أَلْقَى|alqa الظَّرْفَ|zarf عَلَى|ala الْمَكْتَبِ|maktab وَأَخْرَجَ|wa+akhraja ظَرْفًا|zarf جَدِيدًا.|jadid",
+    "bn": "সে খামটা ডেস্কের ওপর ছুড়ে ফেলল আর একটি নতুন খাম বের করল।",
+    "en": "He threw the envelope onto the desk and took out a new one."
+   },
+   {
+    "ar": "كَتَبَ|kataba الْعُنْوَانَ|unwan مَرَّةً|marratan_ukhra أُخْرَى،|marratan_ukhra وَأَتَمَّ|wa+atamma الْخِطَابَ|khitab وَأَغْلَقَ|wa+aghlaqa الظَّرْفَ.|zarf",
+    "bn": "সে আবার ঠিকানা লিখল, চিঠিটা সম্পূর্ণ করল এবং খামটা বন্ধ করল।",
+    "en": "He wrote the address again, finished the letter and sealed the envelope."
+   },
+   {
+    "ar": "قَالَ|qala إِدْرِيسُ:|idris «أَرْسِلِ|arsil الْخِطَابَ|khitab الْآنَ،|alana فَقَدْ|fa+qad أَوْشَكَ|awshaka مَكْتَبُ|maktab_office الْبَرِيدِ|barid أَنْ|an_sub يُغْلِقَ|aghlaqa أَبْوَابَهُ!»|abwab+hu",
+    "bn": "ইদরীস বলল: «এখনই চিঠিটা পাঠাও, কারণ ডাকঘর বন্ধ হতে যাচ্ছে!»",
+    "en": "Idris said: “Send the letter now, for the post office is about to close its doors!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja يُونُسُ|yunus مِنَ|min الْغُرْفَةِ|ghurfa وَوَصَلَ|wa+wasala قَبْلَ|qabla إِغْلَاقِ|aghlaqa الْمَكْتَبِ|maktab_office بِهُنَيْهَةٍ.|bi+hunayha",
+    "bn": "ইউনুস ঘর থেকে বের হলো এবং অফিস বন্ধ হওয়ার একটু আগেই পৌঁছে গেল।",
+    "en": "Yunus left the room and arrived a moment before the office closed."
+   },
+   {
+    "ar": "أَعْطَى|ata يُونُسُ|yunus الرَّجُلَ|rajul الظَّرْفَ|zarf وَقَالَ:|wa+qala «أُرِيدُ|arada وُصُولَهُ|wusul+hu إِلَى|ila كَنَدَا|kanada بِسُرْعَةٍ.»|bisura",
+    "bn": "ইউনুস লোকটিকে খামটা দিয়ে বলল: «আমি চাই এটা তাড়াতাড়ি কানাডায় পৌঁছাক।»",
+    "en": "Yunus gave the man the envelope and said: “I want it to reach Canada quickly.”"
+   },
+   {
+    "ar": "قَالَ|qala الرَّجُلُ:|rajul «لَا|la_bas بَأْسَ،|la_bas إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ|insha_allah يَصِلُ|wasala الْخِطَابُ|khitab بَعْدَ|bada أَيَّامٍ.»|ayyam",
+    "bn": "লোকটি বলল: «কোনো সমস্যা নেই, ইনশাআল্লাহ কয়েক দিন পরে চিঠি পৌঁছে যাবে।»",
+    "en": "The man said: “No problem, God willing the letter will arrive in a few days.”"
+   },
+   {
+    "ar": "أَصْبَحَ|asbaha يُونُسُ|yunus فَرِحًا،|farih وَرَجَعَ|wa+rajaa إِلَى|ila الْغُرْفَةِ.|ghurfa",
+    "bn": "ইউনুস খুশি হলো এবং ঘরে ফিরে এল।",
+    "en": "Yunus became happy and went back to the room."
+   },
+   {
+    "ar": "قَالَ|qala يُونُسُ:|yunus «جَزَاكَ|jazaka اللَّهُ|jazaka خَيْرًا|jazaka يَا|ya إِدْرِيسُ!»|idris فَقَالَ|fa+qala إِدْرِيسُ:|idris «أَنْتَ|anta أَخِي،|akh+i فَلَا|fa+la تَشْكُرْنِي.»|shakara+ni",
+    "bn": "ইউনুস বলল: «আল্লাহ তোমাকে উত্তম প্রতিদান দিন, ইদরীস!» ইদরীস বলল: «তুমি আমার ভাই, আমাকে ধন্যবাদ দিয়ো না।»",
+    "en": "Yunus said: “May Allah reward you with good, Idris!” Idris said: “You are my brother, so do not thank me.”"
+   },
+   {
+    "ar": "أَطْفَأَ|atfaa يُونُسُ|yunus النُّورَ|nur وَنَامَ.|wa+naama",
+    "bn": "ইউনুস আলো নিভিয়ে ঘুমিয়ে পড়ল।",
+    "en": "Yunus switched off the light and went to sleep."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ يُونُسُ؟",
+   "bn": "ইউনুস কোথাকার?",
+   "en": "Where is Yunus from?",
+   "o": [
+    "مِنْ كَنَدَا",
+    "مِنَ الْيَابَانِ",
+    "مِنْ أَلْمَانِيَا",
+    "مِنَ الرِّيَاضِ"
+   ]
+  },
+  {
+   "q": "مَاذَا أَرْسَلَ يُونُسُ إِلَى أَبَوَيْهِ؟",
+   "bn": "ইউনুস তার বাবা-মাকে কী পাঠাল?",
+   "en": "What did Yunus send to his parents?",
+   "o": [
+    "خِطَابًا",
+    "سَاعَةً",
+    "سَيَّارَةً",
+    "قَلَمًا"
+   ]
+  },
+  {
+   "q": "لِمَ لَمْ يَخْرُجْ إِدْرِيسُ مِنَ الْغُرْفَةِ؟",
+   "bn": "ইদরীস কেন ঘর থেকে বের হয়নি?",
+   "en": "Why did Idris not leave the room?",
+   "o": [
+    "كَانَ مُصَابًا بِإِسْهَالٍ",
+    "كَانَ فِي كَنَدَا",
+    "ذَهَبَ إِلَى الْجَامِعَةِ",
+    "كَانَ فِي مَكْتَبِ الْبَرِيدِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "asbaha",
+   "a": "كَيْفَ",
+   "b": "يَا أَحْمَدُ؟",
+   "o": [
+    "أَصْبَحْتَ",
+    "كِتَابٌ",
+    "فِي",
+    "جَدِيدٌ"
+   ],
+   "bn": "তুমি কেমন আছ, আহমাদ?",
+   "en": "How are you this morning, Ahmad?"
+  },
+  {
+   "w": "aghlaqa",
+   "a": "",
+   "b": "الرَّجُلُ الْبَابَ.",
+   "o": [
+    "أَغْلَقَ",
+    "جَلَسَ",
+    "نَامَ",
+    "كَتَبَ"
+   ],
+   "bn": "লোকটি দরজা বন্ধ করল।",
+   "en": "The man closed the door."
+  },
+  {
+   "w": "nur",
+   "a": "أَطْفَأَ يُونُسُ",
+   "b": "وَنَامَ.",
+   "o": [
+    "النُّورَ",
+    "الْقَلَمَ",
+    "الْبَابَ",
+    "الدَّفْتَرَ"
+   ],
+   "bn": "ইউনুস আলো নিভিয়ে ঘুমাল।",
+   "en": "Yunus switched off the light and slept."
+  },
+  {
+   "w": "arsala",
+   "a": "أَرَادَ بِلَالٌ أَنْ",
+   "b": "خِطَابًا.",
+   "o": [
+    "يُرْسِلَ",
+    "كِتَابٌ",
+    "جَمِيلٌ",
+    "الْبَابَ"
+   ],
+   "bn": "বিলাল একটি চিঠি পাঠাতে চাইল।",
+   "en": "Bilal wanted to send a letter."
+  },
+  {
+   "w": "khitab",
+   "a": "كَتَبَ يُونُسُ",
+   "b": "إِلَى أَبِيهِ.",
+   "o": [
+    "خِطَابًا",
+    "الْجَامِعَةَ",
+    "نَافِذَةً",
+    "سَيَّارَةً"
+   ],
+   "bn": "ইউনুস তার বাবাকে একটি চিঠি লিখল।",
+   "en": "Yunus wrote a letter to his father."
+  },
+  {
+   "w": "musab",
+   "a": "أَنَا",
+   "b": "بِإِسْهَالٍ.",
+   "o": [
+    "مُصَابٌ",
+    "جَدِيدٌ",
+    "كَبِيرٌ",
+    "بَارِدٌ"
+   ],
+   "bn": "আমি ডায়রিয়ায় আক্রান্ত।",
+   "en": "I am suffering from diarrhoea."
+  },
+  {
+   "w": "muajab",
+   "a": "أَنَا",
+   "b": "بِهَذَا الطَّالِبِ.",
+   "o": [
+    "مُعْجَبٌ",
+    "جَالِسٌ",
+    "بَارِدٌ",
+    "نَظِيفٌ"
+   ],
+   "bn": "আমি এই ছাত্রটির প্রতি মুগ্ধ।",
+   "en": "I am impressed by this student."
+  },
+  {
+   "w": "mustahil",
+   "a": "هَذَا الْعَمَلُ",
+   "b": "يَا أُسْتَاذُ.",
+   "o": [
+    "مُسْتَحِيلٌ",
+    "جَالِسٌ",
+    "وَاقِفٌ",
+    "نَائِمٌ"
+   ],
+   "bn": "এই কাজ অসম্ভব, ওস্তাদ।",
+   "en": "This work is impossible, teacher."
+  },
+  {
+   "w": "farida",
+   "a": "هَذِهِ جَامِعَةٌ",
+   "b": ".",
+   "o": [
+    "فَرِيدَةٌ",
+    "مَرِيضَةٌ",
+    "نَائِمَةٌ",
+    "وَاقِفَةٌ"
+   ],
+   "bn": "এটি একটি অনন্য বিশ্ববিদ্যালয়।",
+   "en": "This is a unique university."
+  },
+  {
+   "w": "abawan",
+   "a": "يُحِبُّ الْوَلَدُ",
+   "b": "كَثِيرًا.",
+   "o": [
+    "أَبَوَيْهِ",
+    "مِنْ",
+    "فِي",
+    "عَلَى"
+   ],
+   "bn": "ছেলেটি তার বাবা-মাকে অনেক ভালোবাসে।",
+   "en": "The boy loves his parents very much."
+  },
+  {
+   "w": "kanada",
+   "a": "هُوَ مِنْ",
+   "b": "، وَاسْمُهُ يُونُسُ.",
+   "o": [
+    "كَنَدَا",
+    "كِتَابٌ",
+    "ذَهَبَ",
+    "جَمِيلٌ"
+   ],
+   "bn": "সে কানাডার, আর তার নাম ইউনুস।",
+   "en": "He is from Canada, and his name is Yunus."
+  },
+  {
+   "w": "thaqafi",
+   "a": "أُحِبُّ النَّشَاطَ",
+   "b": "فِي الْجَامِعَةِ.",
+   "o": [
+    "الثَّقَافِيَّ",
+    "الْجَالِسَ",
+    "الْغَائِبَ",
+    "الْوَاقِفَ"
+   ],
+   "bn": "আমি বিশ্ববিদ্যালয়ের সাংস্কৃতিক কার্যক্রম ভালোবাসি।",
+   "en": "I like the cultural activity at the university."
+  },
+  {
+   "w": "awshaka",
+   "a": "",
+   "b": "الْمُدَرِّسُ أَنْ يَدْخُلَ.",
+   "o": [
+    "أَوْشَكَ",
+    "ذَهَبَ",
+    "جَلَسَ",
+    "نَامَ"
+   ],
+   "bn": "শিক্ষক প্রবেশ করতে যাচ্ছেন।",
+   "en": "The teacher is about to come in."
+  }
+ ]
+}

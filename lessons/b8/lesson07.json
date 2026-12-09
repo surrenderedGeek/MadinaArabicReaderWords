@@ -1,0 +1,1694 @@
+{
+ "book": 8,
+ "lesson": 7,
+ "title": {
+  "en": "Making verbs transitive",
+  "bn": "ক্রিয়াকে সকর্মক করা"
+ },
+ "focus": {
+  "en": "An intransitive verb (لَازِمٌ) needs only a doer; a transitive verb (مُتَعَدٍّ) also needs an object. An intransitive verb becomes transitive by doubling its middle letter (نَزَلَ ← نَزَّلَ) or by adding a hamzah in front (جَلَسَ ← أَجْلَسَ). The lesson also teaches the warning إِيَّاكَ وَالْكَسَلَ, with a noun after the waw in the accusative.",
+  "bn": "অকর্মক ক্রিয়ার (لَازِمٌ) শুধু কর্তা লাগে; সকর্মক ক্রিয়ার (مُتَعَدٍّ) কর্মও লাগে। মাঝের বর্ণে তাশদীদ দিয়ে (نَزَلَ ← نَزَّلَ) বা শুরুতে হামযা যোগ করে (جَلَسَ ← أَجْلَسَ) অকর্মক ক্রিয়াকে সকর্মক করা যায়। এই পাঠে সতর্কতার রূপ إِيَّاكَ وَالْكَسَلَ-ও আছে, যেখানে ওয়াও-এর পরের শব্দ মানসূব।"
+ },
+ "words": {
+  "amsa": {
+   "ar": "أَمْسَى",
+   "bn": "সন্ধ্যা হওয়া; সন্ধ্যায় (কিছু) হয়ে যাওয়া",
+   "en": "to become (in the evening)",
+   "t": "v",
+   "pres": "يُمْسِي",
+   "mas": "إِمْسَاءٌ",
+   "note_en": "A sister of كَانَ: أَمْسَى الْجَوُّ مُعْتَدِلًا.",
+   "note_bn": "কানা-র বোন: ইসম মারফূ‘, খবর মানসূব।"
+  },
+  "nazzafa": {
+   "ar": "نَظَّفَ",
+   "bn": "পরিষ্কার করা",
+   "en": "to clean",
+   "t": "v",
+   "pres": "يُنَظِّفُ",
+   "mas": "تَنْظِيفٌ"
+  },
+  "balagha": {
+   "ar": "بَلَغَ",
+   "bn": "পৌঁছানো",
+   "en": "to reach",
+   "t": "v",
+   "pres": "يَبْلُغُ",
+   "mas": "بُلُوغٌ"
+  },
+  "jawwala": {
+   "ar": "جَوَّلَ",
+   "bn": "অনেক ঘুরে বেড়ানো",
+   "en": "to travel around, roam about",
+   "t": "v",
+   "pres": "يُجَوِّلُ",
+   "mas": "تَجْوِيلٌ"
+  },
+  "ahdara": {
+   "ar": "أَحْضَرَ",
+   "bn": "নিয়ে আসা, হাজির করা",
+   "en": "to bring",
+   "t": "v",
+   "pres": "يُحْضِرُ",
+   "mas": "إِحْضَارٌ"
+  },
+  "ara": {
+   "ar": "أَرَى",
+   "bn": "দেখানো",
+   "en": "to show",
+   "t": "v",
+   "pres": "يُرِي",
+   "mas": "إِرَاءَةٌ",
+   "note_en": "From رَأَى; imperative أَرِ، أَرِنِي.",
+   "note_bn": "رَأَى থেকে; আমর: أَرِ، أَرِنِي।"
+  },
+  "asmaa": {
+   "ar": "أَسْمَعَ",
+   "bn": "শোনানো",
+   "en": "to let (someone) hear",
+   "t": "v",
+   "pres": "يُسْمِعُ",
+   "mas": "إِسْمَاعٌ"
+  },
+  "sarra": {
+   "ar": "سَرَّ",
+   "bn": "খুশি করা, আনন্দ দেওয়া",
+   "en": "to please",
+   "t": "v",
+   "pres": "يَسُرُّ",
+   "mas": "مَسَرَّةٌ"
+  },
+  "ghadiba": {
+   "ar": "غَضِبَ",
+   "bn": "রাগ করা (عَلَى দিয়ে)",
+   "en": "to be angry (with: عَلَى)",
+   "t": "v",
+   "pres": "يَغْضَبُ",
+   "mas": "غَضَبٌ"
+  },
+  "ragiba": {
+   "ar": "رَغِبَ",
+   "bn": "চাওয়া, পছন্দ করা (فِي); অপছন্দ করা (عَنْ)",
+   "en": "to like (with فِي); to dislike (with عَنْ)",
+   "t": "v",
+   "pres": "يَرْغَبُ",
+   "mas": "رَغْبَةٌ"
+  },
+  "nazzala": {
+   "ar": "نَزَّلَ",
+   "bn": "নামিয়ে আনা",
+   "en": "to bring down",
+   "t": "v",
+   "pres": "يُنَزِّلُ",
+   "mas": "تَنْزِيلٌ",
+   "note_en": "Transitive form of نَزَلَ by doubling.",
+   "note_bn": "نَزَلَ-এর সকর্মক রূপ (তাদ‘ঈফ)।"
+  },
+  "ajlasa": {
+   "ar": "أَجْلَسَ",
+   "bn": "বসানো",
+   "en": "to seat (someone)",
+   "t": "v",
+   "pres": "يُجْلِسُ",
+   "mas": "إِجْلَاسٌ",
+   "note_en": "جَلَسَ ← أَجْلَسَ (hamzat at-ta'diyah).",
+   "note_bn": "جَلَسَ ← أَجْلَسَ (হামযাতুত তা‘দিয়া)।"
+  },
+  "adhaka": {
+   "ar": "أَضْحَكَ",
+   "bn": "হাসানো",
+   "en": "to make (someone) laugh",
+   "t": "v",
+   "pres": "يُضْحِكُ",
+   "mas": "إِضْحَاكٌ"
+  },
+  "abka": {
+   "ar": "أَبْكَى",
+   "bn": "কাঁদানো",
+   "en": "to make (someone) cry",
+   "t": "v",
+   "pres": "يُبْكِي",
+   "mas": "إِبْكَاءٌ"
+  },
+  "nawwama": {
+   "ar": "نَوَّمَ",
+   "bn": "ঘুম পাড়ানো",
+   "en": "to put to sleep",
+   "t": "v",
+   "pres": "يُنَوِّمُ",
+   "mas": "تَنْوِيمٌ"
+  },
+  "najja": {
+   "ar": "نَجَّى",
+   "bn": "বাঁচানো, রক্ষা করা",
+   "en": "to save (from danger)",
+   "t": "v",
+   "pres": "يُنَجِّي",
+   "mas": "تَنْجِيَةٌ"
+  },
+  "adra": {
+   "ar": "أَدْرَى",
+   "bn": "জানানো",
+   "en": "to let know, inform",
+   "t": "v",
+   "pres": "يُدْرِي",
+   "mas": "إِدْرَاءٌ",
+   "note_en": "From دَرَى (to know).",
+   "note_bn": "دَرَى (জানা) থেকে।"
+  },
+  "jaffa": {
+   "ar": "جَفَّ",
+   "bn": "শুকিয়ে যাওয়া",
+   "en": "to become dry",
+   "t": "v",
+   "pres": "يَجِفُّ",
+   "mas": "جَفَافٌ"
+  },
+  "tawwafa": {
+   "ar": "طَوَّفَ",
+   "bn": "চারদিকে অনেক ঘোরা",
+   "en": "to go round a lot",
+   "t": "v",
+   "pres": "يُطَوِّفُ",
+   "mas": "تَطْوِيفٌ",
+   "note_en": "Bab فَعَّلَ for extent (التَّكْثِيرُ).",
+   "note_bn": "ফাআ‘আলা বাবে আধিক্য (তাকসীর)।"
+  },
+  "qattala": {
+   "ar": "قَتَّلَ",
+   "bn": "গণহত্যা করা",
+   "en": "to massacre, slaughter",
+   "t": "v",
+   "pres": "يُقَتِّلُ",
+   "mas": "تَقْتِيلٌ",
+   "note_en": "Bab فَعَّلَ for extent: many victims.",
+   "note_bn": "অনেককে হত্যা করা (তাকসীর)।"
+  },
+  "kassara": {
+   "ar": "كَسَّرَ",
+   "bn": "ভেঙে চুরমার করা",
+   "en": "to smash",
+   "t": "v",
+   "pres": "يُكَسِّرُ",
+   "mas": "تَكْسِيرٌ",
+   "note_en": "Bab فَعَّلَ for intensity (الْمُبَالَغَةُ).",
+   "note_bn": "ফাআ‘আলা বাবে প্রবলতা (মুবালাগা)।"
+  },
+  "qattaa": {
+   "ar": "قَطَّعَ",
+   "bn": "টুকরো টুকরো করা",
+   "en": "to cut to pieces",
+   "t": "v",
+   "pres": "يُقَطِّعُ",
+   "mas": "تَقْطِيعٌ",
+   "note_en": "Bab فَعَّلَ for intensity.",
+   "note_bn": "ফাআ‘আলা বাবে প্রবলতা।"
+  },
+  "addada": {
+   "ar": "عَدَّدَ",
+   "bn": "বারবার গোনা",
+   "en": "to count over and over",
+   "t": "v",
+   "pres": "يُعَدِّدُ",
+   "mas": "تَعْدِيدٌ"
+  },
+  "taiba": {
+   "ar": "تَعِبَ",
+   "bn": "ক্লান্ত হওয়া",
+   "en": "to get tired",
+   "t": "v",
+   "pres": "يَتْعَبُ",
+   "mas": "تَعَبٌ"
+  },
+  "farraha": {
+   "ar": "فَرَّحَ",
+   "bn": "খুশি করা",
+   "en": "to make happy",
+   "t": "v",
+   "pres": "يُفَرِّحُ",
+   "mas": "تَفْرِيحٌ",
+   "note_en": "فَرِحَ ← فَرَّحَ.",
+   "note_bn": "فَرِحَ ← فَرَّحَ।"
+  },
+  "tanzif": {
+   "ar": "تَنْظِيفٌ",
+   "bn": "পরিষ্কার করা",
+   "en": "cleaning",
+   "t": "n",
+   "g": "m"
+  },
+  "bahir": {
+   "ar": "بَاهِرٌ",
+   "bn": "চমৎকার, ঝলমলে",
+   "en": "brilliant, dazzling",
+   "t": "a"
+  },
+  "nisfi": {
+   "ar": "نِصْفِيٌّ",
+   "bn": "অর্ধেক-সংক্রান্ত; মধ্যবর্তী",
+   "en": "half; mid-",
+   "t": "a",
+   "note_en": "الِامْتِحَانُ النِّصْفِيُّ = the mid-term exam.",
+   "note_bn": "الِامْتِحَانُ النِّصْفِيُّ = মধ্যবর্তী পরীক্ষা।"
+  },
+  "thaa": {
+   "ar": "الثَّاءُ",
+   "bn": "ث অক্ষরের নাম",
+   "en": "the letter ث",
+   "t": "n",
+   "g": "m"
+  },
+  "dhal": {
+   "ar": "الذَّالُ",
+   "bn": "ذ অক্ষরের নাম",
+   "en": "the letter ذ",
+   "t": "n",
+   "g": "m"
+  },
+  "zaa": {
+   "ar": "الظَّاءُ",
+   "bn": "ظ অক্ষরের নাম",
+   "en": "the letter ظ",
+   "t": "n",
+   "g": "m"
+  },
+  "ayb": {
+   "ar": "عَيْبٌ",
+   "bn": "দোষ, ত্রুটি",
+   "en": "fault, defect",
+   "t": "n",
+   "g": "m"
+  },
+  "fakhr": {
+   "ar": "فَخْرٌ",
+   "bn": "গর্ব",
+   "en": "pride",
+   "t": "n",
+   "g": "m"
+  },
+  "hilal": {
+   "ar": "هِلَالٌ",
+   "bn": "নতুন চাঁদ, বাঁকা চাঁদ",
+   "en": "crescent moon",
+   "t": "n",
+   "g": "m"
+  },
+  "haqiqa": {
+   "ar": "حَقِيقَةٌ",
+   "bn": "সত্য, আসল কথা",
+   "en": "truth, reality",
+   "t": "n",
+   "g": "f"
+  },
+  "kadhdhab": {
+   "ar": "كَذَّابٌ",
+   "bn": "মহা মিথ্যাবাদী",
+   "en": "liar",
+   "t": "n",
+   "g": "m"
+  },
+  "ithm": {
+   "ar": "إِثْمٌ",
+   "bn": "পাপ",
+   "en": "sin",
+   "t": "n",
+   "g": "m"
+  },
+  "akdhab": {
+   "ar": "أَكْذَبُ",
+   "bn": "সবচেয়ে মিথ্যা",
+   "en": "most false",
+   "t": "a",
+   "note_en": "Elative of كَاذِبٌ (diptote).",
+   "note_bn": "ইসমুত তাফদীল (গাইরে মুনসারিফ)।"
+  },
+  "hashara": {
+   "ar": "حَشَرَةٌ",
+   "bn": "পোকা",
+   "en": "insect",
+   "t": "n",
+   "g": "f"
+  },
+  "samma": {
+   "ar": "سَامَّةٌ",
+   "bn": "বিষাক্ত (স্ত্রীলিঙ্গ)",
+   "en": "poisonous (feminine)",
+   "t": "a"
+  },
+  "sayyarat_isaf": {
+   "ar": "سَيَّارَةُ الْإِسْعَافِ",
+   "bn": "অ্যাম্বুলেন্স",
+   "en": "ambulance",
+   "t": "x"
+  },
+  "rukkab": {
+   "ar": "رُكَّابٌ",
+   "bn": "যাত্রীরা",
+   "en": "passengers",
+   "t": "n",
+   "g": "m",
+   "sg": "رَاكِبٌ"
+  },
+  "amma": {
+   "ar": "عَامَّةٌ",
+   "bn": "সার্বজনীন, সাধারণ",
+   "en": "public, general",
+   "t": "a",
+   "note_en": "الْمَكْتَبَةُ الْعَامَّةُ = the public library.",
+   "note_bn": "الْمَكْتَبَةُ الْعَامَّةُ = পাবলিক লাইব্রেরি।"
+  },
+  "kasal": {
+   "ar": "كَسَلٌ",
+   "bn": "অলসতা",
+   "en": "laziness",
+   "t": "n",
+   "g": "m"
+  },
+  "tadkhin": {
+   "ar": "تَدْخِينٌ",
+   "bn": "ধূমপান",
+   "en": "smoking",
+   "t": "n",
+   "g": "m"
+  },
+  "muhlik": {
+   "ar": "مُهْلِكٌ",
+   "bn": "ধ্বংসাত্মক, প্রাণঘাতী",
+   "en": "deadly",
+   "t": "a",
+   "note_en": "Feminine: مُهْلِكَةٌ.",
+   "note_bn": "স্ত্রীলিঙ্গ: مُهْلِكَةٌ।"
+  },
+  "hasad": {
+   "ar": "حَسَدٌ",
+   "bn": "হিংসা",
+   "en": "envy",
+   "t": "n",
+   "g": "m"
+  },
+  "hasana": {
+   "ar": "حَسَنَةٌ",
+   "bn": "নেক কাজ, সওয়াব",
+   "en": "good deed",
+   "t": "n",
+   "g": "f",
+   "pl": "حَسَنَاتٌ"
+  },
+  "hatab": {
+   "ar": "حَطَبٌ",
+   "bn": "জ্বালানি কাঠ",
+   "en": "firewood",
+   "t": "n",
+   "g": "m"
+  },
+  "turuqat": {
+   "ar": "طُرُقَاتٌ",
+   "bn": "পথঘাট, রাস্তাগুলো",
+   "en": "streets, roads",
+   "t": "n",
+   "g": "f",
+   "sg": "طَرِيقٌ",
+   "note_en": "Plural of the plural طُرُقٌ (جَمْعُ الْجَمْعِ).",
+   "note_bn": "طُرُقٌ-এর বহুবচন (জামউল জাম‘)।"
+  },
+  "amkina": {
+   "ar": "أَمْكِنَةٌ",
+   "bn": "জায়গাগুলো",
+   "en": "places",
+   "t": "n",
+   "g": "f",
+   "sg": "مَكَانٌ",
+   "note_en": "Its plural of plural is أَمَاكِنُ.",
+   "note_bn": "এর জামউল জাম‘ أَمَاكِنُ।"
+  },
+  "asawir": {
+   "ar": "أَسَاوِرُ",
+   "bn": "চুড়িগুলো",
+   "en": "bracelets",
+   "t": "n",
+   "g": "f",
+   "sg": "سِوَارٌ",
+   "note_en": "Plural of the plural أَسْوِرَةٌ.",
+   "note_bn": "أَسْوِرَةٌ-এর বহুবচন (জামউল জাম‘)।"
+  },
+  "ayadi": {
+   "ar": "أَيَادٍ",
+   "bn": "অনুগ্রহসমূহ (হাতের বহুবচন: أَيْدٍ)",
+   "en": "favours",
+   "t": "n",
+   "g": "f",
+   "sg": "يَدٌ",
+   "note_en": "أَيْدٍ means hands; أَيَادٍ means favours.",
+   "note_bn": "أَيْدٍ = হাতগুলো; أَيَادٍ = অনুগ্রহসমূহ।"
+  },
+  "dalala": {
+   "ar": "ضَلَالَةٌ",
+   "bn": "পথভ্রষ্টতা",
+   "en": "misguidance",
+   "t": "n",
+   "g": "f"
+  },
+  "sufur": {
+   "ar": "سُفُورٌ",
+   "bn": "(নারীর) পর্দা খুলে বের হওয়া",
+   "en": "unveiling",
+   "t": "n",
+   "g": "m"
+  },
+  "namima": {
+   "ar": "نَمِيمَةٌ",
+   "bn": "চুগলখোরি",
+   "en": "tale-bearing",
+   "t": "n",
+   "g": "f"
+  },
+  "tabarruj": {
+   "ar": "تَبَرُّجٌ",
+   "bn": "সাজসজ্জা দেখিয়ে বেড়ানো",
+   "en": "showing off one's finery",
+   "t": "n",
+   "g": "m"
+  },
+  "bidaa": {
+   "ar": "بِدْعَةٌ",
+   "bn": "বিদ‘আত, নতুন উদ্ভাবন",
+   "en": "innovation",
+   "t": "n",
+   "g": "f"
+  },
+  "mutadil": {
+   "ar": "مُعْتَدِلٌ",
+   "bn": "মৃদু, নাতিশীতোষ্ণ",
+   "en": "moderate, mild",
+   "t": "a"
+  },
+  "zukam": {
+   "ar": "زُكَامٌ",
+   "bn": "সর্দি",
+   "en": "a cold",
+   "t": "n",
+   "g": "m"
+  },
+  "sual": {
+   "ar": "سُعَالٌ",
+   "bn": "কাশি",
+   "en": "cough",
+   "t": "n",
+   "g": "m"
+  },
+  "duwar": {
+   "ar": "دُوَارٌ",
+   "bn": "মাথা ঘোরা",
+   "en": "dizziness",
+   "t": "n",
+   "g": "m"
+  },
+  "juu": {
+   "ar": "جُوعٌ",
+   "bn": "খিদে, ক্ষুধা",
+   "en": "hunger",
+   "t": "n",
+   "g": "m"
+  },
+  "mudhaq": {
+   "ar": "مَذَاقٌ",
+   "bn": "স্বাদ",
+   "en": "taste",
+   "t": "n",
+   "g": "m"
+  },
+  "maruf": {
+   "ar": "مَعْرُوفٌ",
+   "bn": "ভালো কাজ, উপকার",
+   "en": "a good deed",
+   "t": "n",
+   "g": "m"
+  },
+  "laylat_qadr": {
+   "ar": "لَيْلَةُ الْقَدْرِ",
+   "bn": "লাইলাতুল কদর",
+   "en": "the Night of Decree",
+   "t": "x"
+  },
+  "iyyaka": {
+   "ar": "إِيَّاكَ",
+   "bn": "সাবধান! (তোমার জন্য)",
+   "en": "beware! (to one man)",
+   "t": "p",
+   "note_en": "Warning (تَحْذِيرٌ): إِيَّاكَ وَالْكَسَلَ; the noun after وَ is mansub. Also إِيَّاكِ، إِيَّاكُمْ، إِيَّاكُنَّ.",
+   "note_bn": "সতর্কতা (তাহযীর): إِيَّاكَ وَالْكَسَلَ; ওয়াও-এর পরের শব্দ মানসূব। আরও: إِيَّاكِ، إِيَّاكُمْ، إِيَّاكُنَّ।"
+  },
+  "mutaaddi": {
+   "ar": "الْمُتَعَدِّي",
+   "bn": "সকর্মক (ক্রিয়া)",
+   "en": "transitive",
+   "t": "a",
+   "note_en": "A transitive verb needs a subject and an object.",
+   "note_bn": "কর্তা ও কর্ম দুটোই লাগে।"
+  },
+  "lazim": {
+   "ar": "اللَّازِمُ",
+   "bn": "অকর্মক (ক্রিয়া)",
+   "en": "intransitive",
+   "t": "a",
+   "note_en": "An intransitive verb needs only a subject.",
+   "note_bn": "শুধু কর্তা লাগে।"
+  },
+  "sarih": {
+   "ar": "صَرِيحٌ",
+   "bn": "স্পষ্ট, সরাসরি",
+   "en": "explicit, direct",
+   "t": "a",
+   "note_en": "الْمَفْعُولُ بِهِ غَيْرُ الصَّرِيحِ = the indirect object (after a preposition).",
+   "note_bn": "غَيْرُ الصَّرِيحِ = পরোক্ষ কর্ম (হরফে জারের পরে)।"
+  },
+  "tadif": {
+   "ar": "التَّضْعِيفُ",
+   "bn": "মাঝের বর্ণ দ্বিত্ব করা",
+   "en": "doubling (of the middle letter)",
+   "t": "n",
+   "g": "m"
+  },
+  "hamzat_taadiya": {
+   "ar": "هَمْزَةُ التَّعْدِيَةِ",
+   "bn": "সকর্মক বানানোর হামযা",
+   "en": "the transitive hamzah",
+   "t": "x"
+  },
+  "takthir": {
+   "ar": "التَّكْثِيرُ",
+   "bn": "আধিক্য (অনেক বার/অনেক কিছুতে)",
+   "en": "extensiveness",
+   "t": "n",
+   "g": "m"
+  },
+  "mubalagha": {
+   "ar": "الْمُبَالَغَةُ",
+   "bn": "প্রবলতা",
+   "en": "intensiveness",
+   "t": "n",
+   "g": "f"
+  },
+  "tahdhir": {
+   "ar": "التَّحْذِيرُ",
+   "bn": "সতর্ক করা",
+   "en": "warning",
+   "t": "n",
+   "g": "m"
+  },
+  "kaffa": {
+   "ar": "الْكَافَّةُ",
+   "bn": "বাধাদানকারী",
+   "en": "restraining, preventive",
+   "t": "a",
+   "note_en": "مَا الْكَافَّةُ stops إِنَّ from working: إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ.",
+   "note_bn": "مَا الْكَافَّةُ إِنَّ-এর কাজ বন্ধ করে দেয়।"
+  },
+  "ukkasha": {
+   "ar": "عُكَّاشَةُ",
+   "bn": "উকাশা",
+   "en": "Ukkashah",
+   "t": "m"
+  },
+  "izza": {
+   "ar": "عَزَّةُ",
+   "bn": "ইয্যাহ",
+   "en": "Izzah",
+   "t": "m"
+  },
+  "mutanabbi": {
+   "ar": "الْمُتَنَبِّي",
+   "bn": "আল-মুতানাব্বী",
+   "en": "al-Mutanabbi",
+   "t": "m"
+  }
+ },
+ "known": {
+  "ajib": {
+   "ar": "عَجِيبٌ",
+   "bn": "অদ্ভুত, বিস্ময়কর",
+   "en": "strange, wonderful",
+   "b": 7,
+   "l": 6
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "b": 3,
+   "l": 6
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "balad": {
+   "ar": "بَلَدٌ",
+   "bn": "দেশ",
+   "en": "country",
+   "b": 2,
+   "l": 4
+  },
+  "baqiya": {
+   "ar": "بَقِيَ",
+   "bn": "থাকা, বাকি থাকা",
+   "en": "to remain, to stay",
+   "b": 4,
+   "l": 7,
+   "verb": "بَقِيَ"
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "bisura": {
+   "ar": "بِسُرْعَةٍ",
+   "bn": "তাড়াতাড়ি, দ্রুত",
+   "en": "quickly",
+   "b": 5,
+   "l": 6
+  },
+  "dafatir": {
+   "ar": "دَفَاتِرُ",
+   "bn": "খাতাগুলো",
+   "en": "notebooks",
+   "b": 2,
+   "l": 6,
+   "sg": "دَفْتَرٌ"
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2,
+   "verb": "ضَحِكَ"
+  },
+  "dawa": {
+   "ar": "دَوَاءٌ",
+   "bn": "ওষুধ",
+   "en": "medicine",
+   "b": 4,
+   "l": 2
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "fawqa": {
+   "ar": "فَوْقَ",
+   "bn": "উপরে",
+   "en": "above",
+   "b": 7,
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hafila": {
+   "ar": "حَافِلَةٌ",
+   "bn": "বাস",
+   "en": "bus",
+   "b": 2,
+   "l": 9
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "innama": {
+   "ar": "إِنَّمَا",
+   "bn": "শুধু, কেবল",
+   "en": "only",
+   "b": 4,
+   "l": 5
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "jabal": {
+   "ar": "جَبَلٌ",
+   "bn": "পাহাড়",
+   "en": "mountain",
+   "b": 2,
+   "l": 3
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "jara": {
+   "ar": "جَرَى",
+   "bn": "দৌড়ানো",
+   "en": "to run",
+   "b": 5,
+   "l": 8,
+   "verb": "جَرَى"
+  },
+  "jaww": {
+   "ar": "الْجَوُّ",
+   "bn": "আবহাওয়া",
+   "en": "the weather",
+   "b": 3,
+   "l": 1
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kadhaba": {
+   "ar": "كَذَبَ",
+   "bn": "মিথ্যা বলা",
+   "en": "to tell a lie",
+   "b": 4,
+   "l": 5,
+   "verb": "كَذَبَ"
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7,
+   "verb": "كَانَ"
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "khuruj": {
+   "ar": "خُرُوجٌ",
+   "bn": "বের হওয়া, প্রস্থান",
+   "en": "going out, exit",
+   "b": 4,
+   "l": 1
+  },
+  "kis": {
+   "ar": "كِيسٌ",
+   "bn": "থলে, ব্যাগ",
+   "en": "bag",
+   "b": 7,
+   "l": 3
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (মুযারি-কে না-বোধক করে)",
+   "en": "not (with the present tense)",
+   "b": 4,
+   "l": 1
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধের لَا (করো না)",
+   "en": "lā of prohibition (don't …!)",
+   "b": 4,
+   "l": 5
+  },
+  "laqad": {
+   "ar": "لَقَدْ",
+   "bn": "নিশ্চয়ই (অতীতকালে জোর দিতে)",
+   "en": "indeed (stresses a past verb)",
+   "b": 5,
+   "l": 7
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "mia": {
+   "ar": "مِائَةٌ",
+   "bn": "একশো",
+   "en": "hundred",
+   "b": 3,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "mudarrisun": {
+   "ar": "مُدَرِّسُونَ",
+   "bn": "শিক্ষকেরা",
+   "en": "teachers",
+   "b": 2,
+   "l": 3,
+   "sg": "مُدَرِّسٌ"
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "nahw": {
+   "ar": "نَحْوٌ",
+   "bn": "নাহু, বাক্যের গঠনবিদ্যা",
+   "en": "syntax",
+   "b": 7,
+   "l": 4
+  },
+  "najah": {
+   "ar": "نَجَاحٌ",
+   "bn": "সাফল্য, কৃতকার্যতা",
+   "en": "success",
+   "b": 5,
+   "l": 6
+  },
+  "nataqa": {
+   "ar": "نَطَقَ",
+   "bn": "উচ্চারণ করা, কথা বলা",
+   "en": "to speak, pronounce",
+   "b": 6,
+   "l": 2,
+   "verb": "نَطَقَ"
+  },
+  "natija": {
+   "ar": "نَتِيجَةٌ",
+   "bn": "ফলাফল",
+   "en": "result",
+   "b": 6,
+   "l": 4
+  },
+  "nawafidh": {
+   "ar": "نَوَافِذُ",
+   "bn": "জানালাগুলো",
+   "en": "windows",
+   "b": 3,
+   "l": 3,
+   "sg": "نَافِذَةٌ"
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "qadim": {
+   "ar": "قَدِيمٌ",
+   "bn": "পুরোনো",
+   "en": "old",
+   "b": 1,
+   "l": 3
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "qissa": {
+   "ar": "قِصَّةٌ",
+   "bn": "গল্প, কাহিনি",
+   "en": "story",
+   "b": 5,
+   "l": 3
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1,
+   "verb": "رَأَى"
+  },
+  "rakiba": {
+   "ar": "رَكِبَ",
+   "bn": "চড়া, আরোহণ করা",
+   "en": "to ride, to get on (a vehicle)",
+   "b": 3,
+   "l": 10,
+   "verb": "رَكِبَ"
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝানোর অব্যয় (করবে)",
+   "en": "will (particle of the future)",
+   "b": 4,
+   "l": 1
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "sabbura": {
+   "ar": "سَبُّورَةٌ",
+   "bn": "বোর্ড, ব্ল্যাকবোর্ড",
+   "en": "blackboard",
+   "b": 1,
+   "l": 8
+  },
+  "safar": {
+   "ar": "سَفَرٌ",
+   "bn": "সফর, যাত্রা",
+   "en": "travel, journey",
+   "b": 7,
+   "l": 1
+  },
+  "saiq": {
+   "ar": "سَائِقٌ",
+   "bn": "চালক, ড্রাইভার",
+   "en": "driver",
+   "b": 3,
+   "l": 9
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "shafa": {
+   "ar": "شَفَى",
+   "bn": "আরোগ্য দান করা",
+   "en": "to cure, to heal",
+   "b": 5,
+   "l": 8,
+   "verb": "شَفَى"
+  },
+  "shajara": {
+   "ar": "شَجَرَةٌ",
+   "bn": "গাছ",
+   "en": "tree",
+   "b": 2,
+   "l": 2
+  },
+  "sura": {
+   "ar": "صُورَةٌ",
+   "bn": "ছবি",
+   "en": "picture",
+   "b": 3,
+   "l": 7
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under, beneath",
+   "b": 1,
+   "l": 5
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبٌ"
+  },
+  "usama": {
+   "ar": "أُسَامَةُ",
+   "bn": "উসামা",
+   "en": "Usamah",
+   "b": 1,
+   "l": 10
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "wallahi": {
+   "ar": "وَاللَّهِ",
+   "bn": "আল্লাহর কসম",
+   "en": "by Allah",
+   "b": 5,
+   "l": 7
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "akhraja": {
+   "ar": "أَخْرَجَ",
+   "bn": "বের করা",
+   "en": "to take out, bring out",
+   "b": 8,
+   "l": 6
+  },
+  "adkhala": {
+   "ar": "أَدْخَلَ",
+   "bn": "ঢুকানো, ভেতরে নেওয়া",
+   "en": "to put in, bring in",
+   "b": 8,
+   "l": 3
+  },
+  "hanna": {
+   "ar": "هَنَّأَ",
+   "bn": "অভিনন্দন জানানো",
+   "en": "to congratulate",
+   "b": 8,
+   "l": 5
+  },
+  "dhakara": {
+   "ar": "ذَكَرَ",
+   "bn": "উল্লেখ করা",
+   "en": "to mention",
+   "b": 8,
+   "l": 4
+  },
+  "anzala": {
+   "ar": "أَنْزَلَ",
+   "bn": "নামিয়ে দেওয়া",
+   "en": "to bring down, let down",
+   "b": 8,
+   "l": 6
+  },
+  "darrasa": {
+   "ar": "دَرَّسَ",
+   "bn": "পড়ানো",
+   "en": "to teach",
+   "b": 8,
+   "l": 5
+  },
+  "aghlaqa": {
+   "ar": "أَغْلَقَ",
+   "bn": "বন্ধ করা",
+   "en": "to close, lock",
+   "b": 8,
+   "l": 6
+  },
+  "rahhaba": {
+   "ar": "رَحَّبَ",
+   "bn": "স্বাগত জানানো (بِ দিয়ে)",
+   "en": "to welcome (with بِ)",
+   "b": 8,
+   "l": 1
+  },
+  "nisba": {
+   "ar": "نِسْبَةٌ",
+   "bn": "হার, অনুপাত, শতকরা",
+   "en": "percentage, ratio",
+   "b": 8,
+   "l": 3
+  },
+  "jawaz": {
+   "ar": "جَوَازٌ",
+   "bn": "অনুমতিপত্র, পাসপোর্ট",
+   "en": "permit, passport",
+   "b": 8,
+   "l": 2
+  },
+  "khubz": {
+   "ar": "خُبْزٌ",
+   "bn": "রুটি",
+   "en": "bread",
+   "b": 1,
+   "l": 3
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الرِّحْلَةُ وَالسُّعَالُ",
+   "bn": "সফর আর কাশি",
+   "en": "The trip and the cough"
+  },
+  "lines": [
+   {
+    "ar": "أَمْسَى|amsa الْجَوُّ|jaww مُعْتَدِلًا|mutadil بَعْدَ|bada صَلَاةِ|salah الْعَصْرِ،|asr وَرَحَّبَ|wa+rahhaba الْمُدَرِّسُ|mudarris بِنَا|bi+na فِي|fi الْفَصْلِ.|fasl",
+    "bn": "আসরের নামাযের পর সন্ধ্যায় আবহাওয়া মৃদু হয়ে এল, আর শিক্ষক ক্লাসে আমাদের স্বাগত জানালেন।",
+    "en": "The weather turned mild toward evening after the Asr prayer, and the teacher welcomed us in the classroom."
+   },
+   {
+    "ar": "هَنَّأَ|hanna الْمُدَرِّسُ|mudarris الطُّلَّابَ|tullab بِنَجَاحِهِمْ،|bi+najah+hum وَقَالَ:|wa+qala «بَلَغَتْ|balagha نِسْبَةُ|nisba النَّجَاحِ|najah مِائَةً|mia فِي|fi الْمِائَةِ.»|mia",
+    "bn": "শিক্ষক ছাত্রদের সাফল্যের জন্য অভিনন্দন জানালেন এবং বললেন, «পাসের হার একশো শতাংশে পৌঁছেছে।»",
+    "en": "The teacher congratulated the students on their success and said, “The pass rate has reached one hundred percent.”"
+   },
+   {
+    "ar": "فَرَّحَتْنَا|farraha+na هَذِهِ|hadhihi النَّتِيجَةُ|natija الْبَاهِرَةُ،|bahir وَضَحِكْنَا|wa+dahika كَثِيرًا.|kathir",
+    "bn": "এই চমৎকার ফলাফল আমাদের খুশি করল, আর আমরা খুব হাসলাম।",
+    "en": "This brilliant result made us happy, and we laughed a lot."
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «يَا|ya أُسَامَةُ،|usama نَظِّفِ|nazzafa السَّبُّورَةَ،|sabbura وَأَدْخِلْ|wa+adkhala دَفَاتِرَنَا|dafatir+na إِلَى|ila الْغُرْفَةِ.»|ghurfa",
+    "bn": "তারপর তিনি বললেন, «উসামা, বোর্ডটা পরিষ্কার করো আর আমাদের খাতাগুলো ঘরের ভেতরে নিয়ে যাও।»",
+    "en": "Then he said, “Usama, clean the board and take our notebooks into the room.”"
+   },
+   {
+    "ar": "قَالَ|qala أُسَامَةُ:|usama «نَعَمْ|naam يَا|ya أُسْتَاذُ،|ustadh سَأُنَظِّفُهَا|sa+nazzafa+ha بِسُرْعَةٍ.»|bisura وَبَعْدَ|wa+bada التَّنْظِيفِ|tanzif جَفَّتِ|jaffa السَّبُّورَةُ.|sabbura",
+    "bn": "উসামা বলল, «জি, উস্তাদ, আমি তাড়াতাড়ি পরিষ্কার করে দেব।» পরিষ্কার করার পর বোর্ডটা শুকিয়ে গেল।",
+    "en": "Usama said, “Yes, teacher, I will clean it quickly.” After the cleaning, the board dried."
+   },
+   {
+    "ar": "وَأَخْرَجَ|wa+akhraja الْمُدَرِّسُ|mudarris جَوَازَ|jawaz سَفَرِهِ|safar+hu الْقَدِيمَ،|qadim وَأَرَانَا|wa+ara+na صُوَرَ|sura بِلَادٍ|balad كَثِيرَةٍ.|kathir",
+    "bn": "শিক্ষক তাঁর পুরোনো পাসপোর্ট বের করলেন এবং আমাদের অনেক দেশের ছবি দেখালেন।",
+    "en": "The teacher took out his old passport and showed us pictures of many countries."
+   },
+   {
+    "ar": "وَجَوَّلَ|wa+jawwala فِي|fi هَذِهِ|hadhihi الْبِلَادِ|balad قَبْلَ|qabla أَنْ|an_sub يُدَرِّسَنَا|darrasa+na النَّحْوَ.|nahw",
+    "bn": "আমাদের নাহু পড়ানোর আগে তিনি এসব দেশে অনেক ঘুরেছিলেন।",
+    "en": "He had travelled around these lands before he taught us grammar."
+   },
+   {
+    "ar": "وَذَكَرَ|wa+dhakara لَنَا|li+na اسْمَ|ism جَبَلٍ|jabal عَجِيبٍ،|ajib وَقَالَ:|wa+qala «غَدًا|ghadan نَذْهَبُ|dhahaba إِلَيْهِ،|ila+hu وَسَيَسُرُّكُمْ.|wa+sa+sarra+kum نَظِّفُوا|nazzafa الْفَصْلَ|fasl قَبْلَ|qabla الْخُرُوجِ.»|khuruj",
+    "bn": "তিনি আমাদের একটি অদ্ভুত পাহাড়ের নাম বললেন এবং বললেন, «কাল আমরা সেখানে যাব, তা তোমাদের আনন্দ দেবে। বের হওয়ার আগে ক্লাস পরিষ্কার করো।»",
+    "en": "He mentioned to us the name of a wonderful mountain and said, “Tomorrow we go there, and it will please you. Clean the classroom before leaving.”"
+   },
+   {
+    "ar": "فَقَالَ|fa+qala عُكَّاشَةُ:|ukkasha «يَا|ya أُسْتَاذُ،|ustadh إِنَّ|inna بِي|bi+i سُعَالًا|sual وَدُوَارًا|wa+duwar وَزُكَامًا،|wa+zukam وَلَا|wa+la أَرْغَبُ|ragiba فِي|fi التَّنْظِيفِ.»|tanzif",
+    "bn": "উকাশা বলল, «উস্তাদ, আমার কাশি, মাথা ঘোরা আর সর্দি হয়েছে, তাই আমি পরিষ্কার করতে চাই না।»",
+    "en": "Ukkashah said, “Teacher, I have a cough, dizziness and a cold, and I do not want to clean.”"
+   },
+   {
+    "ar": "غَضِبَ|ghadiba الْمُدَرِّسُ|mudarris عَلَى|ala عُكَّاشَةَ،|ukkasha وَقَالَ:|wa+qala «إِيَّاكَ|iyyaka وَالْكَسَلَ|wa+kasal يَا|ya عُكَّاشَةُ،|ukkasha وَلَا|wa+la_nahiya تَكُنْ|kana كَذَّابًا.»|kadhdhab",
+    "bn": "শিক্ষক উকাশার ওপর রাগ করলেন এবং বললেন, «উকাশা, অলসতা থেকে সাবধান! আর মিথ্যাবাদী হয়ো না।»",
+    "en": "The teacher got angry with Ukkashah and said, “Beware of laziness, Ukkashah! And do not be a liar.”"
+   },
+   {
+    "ar": "أَنْ|an_sub يَكْذِبَ|kadhaba الطَّالِبُ|talib عَيْبٌ|ayb وَإِثْمٌ.|wa+ithm ثُمَّ|thumma قَالَ:|qala «الْمَرِيضُ|marid يَبْقَى|baqiya هُنَا،|huna وَيُنَوِّمُهُ|wa+nawwama+hu الدَّوَاءُ.»|dawa",
+    "bn": "ছাত্রের মিথ্যা বলা দোষ ও পাপ। তারপর তিনি বললেন, «রোগী এখানেই থাকবে, আর ওষুধ তাকে ঘুম পাড়িয়ে দেবে।»",
+    "en": "For a student to lie is a fault and a sin. Then he said, “The sick one stays here, and the medicine will put him to sleep.”"
+   },
+   {
+    "ar": "فَقَالَ|fa+qala عُكَّاشَةُ:|ukkasha «وَاللَّهِ|wallahi لَقَدْ|laqad ذَهَبَ|dhahaba السُّعَالُ|sual وَالدُّوَارُ!»|wa+duwar",
+    "bn": "উকাশা বলল, «আল্লাহর কসম, কাশি আর মাথা ঘোরা চলে গেছে!»",
+    "en": "Ukkashah said, “By Allah, the cough and the dizziness have gone!”"
+   },
+   {
+    "ar": "فَأَضْحَكَ|fa+adhaka عُكَّاشَةُ|ukkasha الْمُدَرِّسَ|mudarris وَالطُّلَّابَ،|wa+tullab وَقَالَ|wa+qala الْمُدَرِّسُ:|mudarris «انْطِقِ|nataqa الثَّاءَ|thaa وَالذَّالَ|wa+dhal وَالظَّاءَ|wa+zaa يَا|ya عُكَّاشَةُ.»|ukkasha",
+    "bn": "উকাশা শিক্ষক ও ছাত্রদের হাসাল। শিক্ষক বললেন, «উকাশা, ث، ذ আর ظ উচ্চারণ করো।»",
+    "en": "Ukkashah made the teacher and the students laugh. The teacher said, “Pronounce ث, ذ and ظ, Ukkashah.”"
+   },
+   {
+    "ar": "نَطَقَهَا|nataqa+ha عُكَّاشَةُ|ukkasha جَيِّدًا،|jayyid فَقَالَ|fa+qala الْمُدَرِّسُ:|mudarris «الْحَمْدُ|hamd لِلَّهِ!|li+allah شَفَاكَ|shafa+ka اللَّهُ|allah بِسُرْعَةٍ.|bisura قُلِ|qala الْحَقِيقَةَ|haqiqa الْآنَ.»|alana",
+    "bn": "উকাশা সেগুলো ভালোভাবে উচ্চারণ করল। শিক্ষক বললেন, «আলহামদুলিল্লাহ! আল্লাহ তোমাকে কত তাড়াতাড়ি সুস্থ করলেন। এবার সত্যিটা বলো।»",
+    "en": "Ukkashah pronounced them well, and the teacher said, “Praise be to Allah! Allah cured you quickly. Now tell the truth.”"
+   },
+   {
+    "ar": "قَالَ|qala عُكَّاشَةُ:|ukkasha «الْحَقِيقَةُ|haqiqa يَا|ya أُسْتَاذُ|ustadh أَنِّي|anna+i تَعِبْتُ|taiba مِنَ|min التَّنْظِيفِ|tanzif أَمْسِ.»|amsi",
+    "bn": "উকাশা বলল, «আসল কথা, উস্তাদ, গতকালের পরিষ্কার করায় আমি ক্লান্ত হয়ে গেছি।»",
+    "en": "Ukkashah said, “The truth, teacher, is that I got tired from the cleaning yesterday.”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْمُدَرِّسُ|mudarris وَقَالَ:|wa+qala «سَتُنَظِّفُ|sa+nazzafa الْفَصْلَ|fasl مَعَ|maa أُسَامَةَ،|usama ثُمَّ|thumma تَرْكَبُ|rakiba الْحَافِلَةَ|hafila مَعَنَا.»|maa+na",
+    "bn": "শিক্ষক হেসে বললেন, «তুমি উসামার সঙ্গে ক্লাস পরিষ্কার করবে, তারপর আমাদের সঙ্গে বাসে উঠবে।»",
+    "en": "The teacher laughed and said, “You will clean the classroom with Usama, then ride the bus with us.”"
+   },
+   {
+    "ar": "فَنَظَّفَ|fa+nazzafa عُكَّاشَةُ|ukkasha وَأُسَامَةُ|wa+usama الْفَصْلَ،|fasl وَأَغْلَقَ|wa+aghlaqa عَلِيٌّ|ali النَّوَافِذَ|nawafidh وَالْبَابَ.|wa+bab",
+    "bn": "উকাশা আর উসামা ক্লাস পরিষ্কার করল, আর আলী জানালা ও দরজা বন্ধ করল।",
+    "en": "Ukkashah and Usama cleaned the classroom, and Ali closed the windows and the door."
+   },
+   {
+    "ar": "فِي|fi الصَّبَاحِ|sabah رَكِبْنَا|rakiba الْحَافِلَةَ،|hafila وَكَانَ|wa+kana الرُّكَّابُ|rukkab طُلَّابًا|tullab وَمُدَرِّسِينَ.|wa+mudarrisun",
+    "bn": "সকালে আমরা বাসে উঠলাম; যাত্রীরা ছিল ছাত্র ও শিক্ষক।",
+    "en": "In the morning we got on the bus; the passengers were students and teachers."
+   },
+   {
+    "ar": "أَجْلَسَ|ajlasa الْمُدَرِّسُ|mudarris عُكَّاشَةَ|ukkasha أَمَامَهُ|amama+hu وَقَالَ:|wa+qala «أَيْنَ|ayna دَوَاؤُكَ؟»|dawa+ka",
+    "bn": "শিক্ষক উকাশাকে নিজের সামনে বসালেন এবং বললেন, «তোমার ওষুধ কোথায়?»",
+    "en": "The teacher seated Ukkashah in front of him and said, “Where is your medicine?”"
+   },
+   {
+    "ar": "قَالَ|qala عُكَّاشَةُ:|ukkasha «لَا|la_nafy أَرْغَبُ|ragiba فِي|fi الدَّوَاءِ،|dawa إِنَّمَا|innama بِي|bi+i جُوعٌ.»|juu",
+    "bn": "উকাশা বলল, «ওষুধ আমার ভালো লাগে না, আমার শুধু খিদে পেয়েছে।»",
+    "en": "Ukkashah said, “I do not like medicine; I am only hungry.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma أَنْزَلَ|anzala السَّائِقُ|saiq الطُّلَّابَ|tullab عِنْدَ|inda الْجَبَلِ،|jabal وَنَزَّلَ|wa+nazzala أُسَامَةُ|usama الْأَكْيَاسَ|kis مِنَ|min الْحَافِلَةِ.|hafila",
+    "bn": "তারপর ড্রাইভার ছাত্রদের পাহাড়ের কাছে নামিয়ে দিল, আর উসামা বাস থেকে ব্যাগগুলো নামাল।",
+    "en": "Then the driver let the students off at the mountain, and Usama brought the bags down from the bus."
+   },
+   {
+    "ar": "وَتَحْتَ|wa+tahta شَجَرَةٍ|shajara رَأَى|raa عَلِيٌّ|ali حَشَرَةً|hashara سَامَّةً،|samma فَقَالَ:|fa+qala «إِيَّاكُمْ|iyyaka وَهَذِهِ|wa+hadhihi الْحَشَرَةَ!»|hashara",
+    "bn": "একটি গাছের নিচে আলী একটি বিষাক্ত পোকা দেখল, তাই বলল, «এই পোকা থেকে সাবধান!»",
+    "en": "Under a tree Ali saw a poisonous insect, and he said, “Beware of this insect!”"
+   },
+   {
+    "ar": "فَجَرَى|fa+jara عُكَّاشَةُ|ukkasha بِسُرْعَةٍ،|bisura فَقَالَ|fa+qala لَهُ|li+hu الْمُدَرِّسُ:|mudarris «أَيْنَ|ayna الدُّوَارُ|duwar يَا|ya عُكَّاشَةُ؟»|ukkasha",
+    "bn": "উকাশা খুব দ্রুত দৌড় দিল। শিক্ষক তাকে বললেন, «মাথা ঘোরা কোথায়, উকাশা?»",
+    "en": "Ukkashah ran off very fast, and the teacher said to him, “Where is the dizziness, Ukkashah?”"
+   },
+   {
+    "ar": "وَفِي|wa+fi الْمَسَاءِ|masa رَأَيْنَا|raa الْهِلَالَ|hilal فَوْقَ|fawqa الْجَبَلِ،|jabal وَأَسْمَعَنَا|wa+asmaa+na عَلِيٌّ|ali قِصَّةً|qissa جَمِيلَةً،|jamil وَأَحْضَرَ|wa+ahdara الْمُدَرِّسُ|mudarris خُبْزًا|khubz فَقَطَّعَهُ|fa+qattaa+hu لَنَا.|li+na",
+    "bn": "সন্ধ্যায় আমরা পাহাড়ের ওপর নতুন চাঁদ দেখলাম, আর আলী আমাদের একটি সুন্দর গল্প শোনাল। আর শিক্ষক রুটি এনে আমাদের জন্য টুকরো টুকরো করে কাটলেন।",
+    "en": "In the evening we saw the crescent above the mountain, and Ali told us a beautiful story, and the teacher brought bread and cut it up for us."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ هَنَّأَ الطُّلَّابَ بِالنَّجَاحِ؟",
+   "bn": "কে ছাত্রদের সাফল্যের জন্য অভিনন্দন জানাল?",
+   "en": "Who congratulated the students on their success?",
+   "o": [
+    "الْمُدَرِّسُ",
+    "السَّائِقُ",
+    "أُسَامَةُ",
+    "الْمُدِيرُ"
+   ]
+  },
+  {
+   "q": "مَاذَا قَالَ عُكَّاشَةُ فِي الْحَافِلَةِ؟",
+   "bn": "উকাশা বাসে কী বলল?",
+   "en": "What did Ukkashah say on the bus?",
+   "o": [
+    "إِنَّمَا بِي جُوعٌ",
+    "بِي صُدَاعٌ شَدِيدٌ",
+    "أَنَا مَرِيضٌ",
+    "أَيْنَ الْجَبَلُ؟"
+   ]
+  },
+  {
+   "q": "أَيْنَ رَأَى عَلِيٌّ حَشَرَةً سَامَّةً؟",
+   "bn": "আলী বিষাক্ত পোকাটি কোথায় দেখল?",
+   "en": "Where did Ali see a poisonous insect?",
+   "o": [
+    "تَحْتَ شَجَرَةٍ",
+    "فِي الْحَافِلَةِ",
+    "فِي الْفَصْلِ",
+    "عَلَى السَّبُّورَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "nazzafa",
+   "a": "",
+   "b": "السَّبُّورَةَ يَا أُسَامَةُ.",
+   "o": [
+    "نَظِّفِ",
+    "الْجَبَلِ",
+    "كَبِيرٌ",
+    "فِي"
+   ],
+   "bn": "উসামা, বোর্ডটা পরিষ্কার করো।",
+   "en": "Usama, clean the board."
+  },
+  {
+   "w": "bahir",
+   "a": "كَانَتِ النَّتِيجَةُ",
+   "b": "",
+   "o": [
+    "بَاهِرَةً",
+    "الْبَيْتُ",
+    "يَذْهَبُ",
+    "مِنْ"
+   ],
+   "bn": "ফলাফল ছিল চমৎকার।",
+   "en": "The result was brilliant."
+  },
+  {
+   "w": "juu",
+   "a": "إِنَّمَا بِي",
+   "b": "",
+   "o": [
+    "جُوعٌ",
+    "فِي",
+    "هُنَاكَ",
+    "خَرَجَ"
+   ],
+   "bn": "আমার শুধু খিদে পেয়েছে।",
+   "en": "I am only hungry."
+  },
+  {
+   "w": "sual",
+   "a": "إِنَّ بِي",
+   "b": "شَدِيدًا.",
+   "o": [
+    "سُعَالًا",
+    "جَلَسَ",
+    "أَيْنَ",
+    "عَلَى"
+   ],
+   "bn": "আমার প্রচণ্ড কাশি হয়েছে।",
+   "en": "I have a severe cough."
+  },
+  {
+   "w": "iyyaka",
+   "a": "",
+   "b": "وَالْكَسَلَ يَا عُكَّاشَةُ.",
+   "o": [
+    "إِيَّاكَ",
+    "أَنْتَ",
+    "هُوَ",
+    "أَنَا"
+   ],
+   "bn": "উকাশা, অলসতা থেকে সাবধান!",
+   "en": "Beware of laziness, Ukkashah!"
+  },
+  {
+   "w": "ajlasa",
+   "a": "",
+   "b": "الْمُدَرِّسُ الطَّالِبَ أَمَامَهُ.",
+   "o": [
+    "أَجْلَسَ",
+    "جَلَسَ",
+    "ذَهَبَ",
+    "رَجَعَ"
+   ],
+   "bn": "শিক্ষক ছাত্রটিকে নিজের সামনে বসালেন।",
+   "en": "The teacher seated the student in front of him."
+  },
+  {
+   "w": "nazzala",
+   "a": "نَزَلَ السَّائِقُ ثُمَّ",
+   "b": "الْأَكْيَاسَ.",
+   "o": [
+    "نَزَّلَ",
+    "نَزَلَ",
+    "جَلَسَ",
+    "نَامَ"
+   ],
+   "bn": "ড্রাইভার নামল, তারপর ব্যাগগুলো নামাল।",
+   "en": "The driver got down, then brought the bags down."
+  },
+  {
+   "w": "nawwama",
+   "a": "",
+   "b": "الدَّوَاءُ الطِّفْلَ.",
+   "o": [
+    "سَيُنَوِّمُ",
+    "سَيَنَامُ",
+    "سَيَذْهَبُ",
+    "سَيَجْلِسُ"
+   ],
+   "bn": "ওষুধ শিশুটিকে ঘুম পাড়িয়ে দেবে।",
+   "en": "The medicine will put the child to sleep."
+  },
+  {
+   "w": "hashara",
+   "a": "رَأَيْتُ",
+   "b": "سَامَّةً.",
+   "o": [
+    "حَشَرَةً",
+    "جَبَلًا",
+    "قَلَمًا",
+    "كِتَابًا"
+   ],
+   "bn": "আমি একটি বিষাক্ত পোকা দেখলাম।",
+   "en": "I saw a poisonous insect."
+  },
+  {
+   "w": "rukkab",
+   "a": "نَزَلَ",
+   "b": "مِنَ الْحَافِلَةِ.",
+   "o": [
+    "الرُّكَّابُ",
+    "الْجَبَلُ",
+    "الْقَلَمُ",
+    "السَّبُّورَةُ"
+   ],
+   "bn": "যাত্রীরা বাস থেকে নামল।",
+   "en": "The passengers got off the bus."
+  },
+  {
+   "w": "jaffa",
+   "a": "بَعْدَ التَّنْظِيفِ",
+   "b": "السَّبُّورَةُ.",
+   "o": [
+    "جَفَّتِ",
+    "جَلَسَتِ",
+    "ذَهَبْتُ",
+    "أَكَلْنَا"
+   ],
+   "bn": "পরিষ্কার করার পর বোর্ডটা শুকিয়ে গেল।",
+   "en": "After the cleaning, the board dried."
+  }
+ ]
+}

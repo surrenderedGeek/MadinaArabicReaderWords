@@ -1,0 +1,1207 @@
+{
+ "book": 8,
+ "lesson": 2,
+ "title": {
+  "en": "Commands to him, her and us",
+  "bn": "নাম পুরুষ ও আমাদের প্রতি আদেশ"
+ },
+ "focus": {
+  "en": "To command or request something of the third person or of “us”, put لِ before the jussive present: لِيَكْتُبْ “let him write”, لِنَذْهَبْ “let us go”. The lam takes sukun after وَ، فَ، ثُمَّ: وَلْيَكْتُبْ. لَا of prohibition now also works with the third person: لَا يَخْرُجْ أَحَدٌ “let no one go out”. A present verb after a command or prohibition is jussive too: اُنْظُرْ تَجِدْهُ “look and you will find it”.",
+  "bn": "নাম পুরুষ বা “আমরা”-কে আদেশ বা অনুরোধ করতে মাজযূম মুদারির আগে لِ বসে: لِيَكْتُبْ “সে লিখুক”, لِنَذْهَبْ “চলো যাই”। وَ، فَ، ثُمَّ-এর পরে লামের হরকত সাকিন হয়: وَلْيَكْتُبْ। নিষেধের لَا এখন নাম পুরুষের সাথেও আসে: لَا يَخْرُجْ أَحَدٌ “কেউ যেন বের না হয়”। আদেশ বা নিষেধের পরে আসা মুদারিও মাজযূম হয়: اُنْظُرْ تَجِدْهُ “দেখো, পেয়ে যাবে”।"
+ },
+ "words": {
+  "mumarrid": {
+   "ar": "مُمَرِّضٌ",
+   "bn": "নার্স (পুরুষ)",
+   "en": "male nurse",
+   "t": "n",
+   "g": "m",
+   "note_en": "The feminine مُمَرِّضَةٌ is already known.",
+   "note_bn": "স্ত্রীলিঙ্গ مُمَرِّضَةٌ আগেই শেখা হয়েছে।"
+  },
+  "tatim": {
+   "ar": "تَطْعِيمٌ",
+   "bn": "টিকা দেওয়া, টিকা",
+   "en": "vaccination",
+   "t": "n",
+   "g": "m"
+  },
+  "wafd": {
+   "ar": "وَفْدٌ",
+   "bn": "প্রতিনিধিদল",
+   "en": "delegation",
+   "t": "n",
+   "g": "m",
+   "pl": "وُفُودٌ"
+  },
+  "jawaz": {
+   "ar": "جَوَازٌ",
+   "bn": "পাস; পাসপোর্ট",
+   "en": "pass; passport (جَوَازُ سَفَرٍ)",
+   "t": "n",
+   "g": "m",
+   "note_en": "Passport is جَوَازُ سَفَرٍ, literally “pass of travel”.",
+   "note_bn": "পাসপোর্ট হলো جَوَازُ سَفَرٍ, আক্ষরিক অর্থ “সফরের অনুমতিপত্র”।"
+  },
+  "jidar": {
+   "ar": "جِدَارٌ",
+   "bn": "দেয়াল",
+   "en": "wall",
+   "t": "n",
+   "g": "m"
+  },
+  "khashaba": {
+   "ar": "خَشَبَةٌ",
+   "bn": "কাঠের টুকরো",
+   "en": "piece of wood",
+   "t": "n",
+   "g": "f"
+  },
+  "gharaza": {
+   "ar": "غَرَزَ",
+   "bn": "গেঁথে দেওয়া, ঢুকিয়ে দেওয়া",
+   "en": "to stick in, to drive in",
+   "t": "v",
+   "pres": "يَغْرِزُ",
+   "mas": "غَرْزٌ"
+  },
+  "sakhira": {
+   "ar": "سَخِرَ",
+   "bn": "উপহাস করা, ঠাট্টা করা",
+   "en": "to mock (with مِنْ)",
+   "t": "v",
+   "pres": "يَسْخَرُ",
+   "mas": "سُخْرِيَةٌ",
+   "note_en": "Used with مِنْ: سَخِرَ مِنْهُ “he mocked him”.",
+   "note_bn": "مِنْ-এর সাথে ব্যবহৃত হয়: سَخِرَ مِنْهُ “সে তাকে নিয়ে ঠাট্টা করল”।"
+  },
+  "shafa": {
+   "ar": "شَفَةٌ",
+   "bn": "ঠোঁট",
+   "en": "lip",
+   "t": "n",
+   "g": "f"
+  },
+  "kasila": {
+   "ar": "كَسِلَ",
+   "bn": "অলস হওয়া",
+   "en": "to be lazy",
+   "t": "v",
+   "pres": "يَكْسَلُ",
+   "mas": "كَسَلٌ"
+  },
+  "shimal": {
+   "ar": "شِمَالٌ",
+   "bn": "বাম হাত",
+   "en": "left hand",
+   "t": "n",
+   "g": "m",
+   "note_en": "بِالشِّمَالِ means “with the left hand”.",
+   "note_bn": "بِالشِّمَالِ মানে “বাম হাত দিয়ে”।"
+  },
+  "masala": {
+   "ar": "مَسْأَلَةٌ",
+   "bn": "সমস্যা, প্রশ্ন, মাসআলা",
+   "en": "problem, question, issue",
+   "t": "n",
+   "g": "f"
+  },
+  "ijaba": {
+   "ar": "إِجَابَةٌ",
+   "bn": "উত্তর দেওয়া",
+   "en": "answering",
+   "t": "n",
+   "g": "f",
+   "note_en": "دَفْتَرُ الْإِجَابَةِ is the answer book.",
+   "note_bn": "دَفْتَرُ الْإِجَابَةِ মানে উত্তরপত্রের খাতা।"
+  },
+  "ajwiba": {
+   "ar": "أَجْوِبَةٌ",
+   "bn": "উত্তরগুলো",
+   "en": "answers",
+   "t": "n",
+   "g": "m",
+   "sg": "جَوَابٌ"
+  },
+  "muqabala": {
+   "ar": "مُقَابَلَةٌ",
+   "bn": "সাক্ষাৎ, সাক্ষাৎকার",
+   "en": "meeting, interview",
+   "t": "n",
+   "g": "f"
+  },
+  "batn": {
+   "ar": "بَطْنٌ",
+   "bn": "পেট",
+   "en": "belly, stomach",
+   "t": "n",
+   "g": "m"
+  },
+  "zahr": {
+   "ar": "ظَهْرٌ",
+   "bn": "পিঠ",
+   "en": "back",
+   "t": "n",
+   "g": "m"
+  },
+  "nahy": {
+   "ar": "نَهْيٌ",
+   "bn": "নিষেধ, নিষেধাজ্ঞা",
+   "en": "prohibition (the negative command)",
+   "t": "n",
+   "g": "m",
+   "note_en": "The negative of the command: لَا تَجْلِسْ.",
+   "note_bn": "আদেশের নেতিবাচক রূপ: لَا تَجْلِسْ।"
+  },
+  "talab": {
+   "ar": "طَلَبٌ",
+   "bn": "তলব (আদেশ ও নিষেধ)",
+   "en": "demand (command and prohibition)",
+   "t": "n",
+   "g": "m",
+   "note_en": "الطَّلَبُ covers both الْأَمْرُ and النَّهْيُ.",
+   "note_bn": "الطَّلَبُ শব্দে الْأَمْرُ ও النَّهْيُ দুটোই পড়ে।"
+  },
+  "lam_amr": {
+   "ar": "لَامُ الْأَمْرِ",
+   "bn": "আদেশের লাম",
+   "en": "the lam of command",
+   "t": "x",
+   "note_en": "لِ before a jussive present: لِيَكْتُبْ “let him write”. Its vowel is sukun after وَ, فَ, ثُمَّ: وَلْيَكْتُبْ.",
+   "note_bn": "মাজযূম মুদারির আগে لِ: لِيَكْتُبْ “সে লিখুক”। وَ, فَ, ثُمَّ-এর পরে এর হরকত সাকিন হয়: وَلْيَكْتُبْ।"
+  },
+  "jawab_talab": {
+   "ar": "جَوَابُ الطَّلَبِ",
+   "bn": "তলবের জওয়াব",
+   "en": "the answer to a demand",
+   "t": "x",
+   "note_en": "A jussive present after a command or prohibition: اُنْظُرْ تَجِدْ.",
+   "note_bn": "আদেশ বা নিষেধের পরে আসা মাজযূম মুদারি: اُنْظُرْ تَجِدْ।"
+  },
+  "jazm_talab": {
+   "ar": "الْجَزْمُ بِالطَّلَبِ",
+   "bn": "তলবের কারণে জযম",
+   "en": "jussive because of a demand",
+   "t": "x"
+  },
+  "jazim": {
+   "ar": "جَازِمٌ",
+   "bn": "জযমকারী (অব্যয়)",
+   "en": "a particle that makes the present jussive",
+   "t": "n",
+   "g": "m",
+   "pl": "جَوَازِمُ",
+   "note_en": "The four are لَمْ، لَمَّا، لَا النَّاهِيَةُ، لَامُ الْأَمْرِ.",
+   "note_bn": "চারটি জাযিম: لَمْ، لَمَّا، لَا النَّاهِيَةُ، لَامُ الْأَمْرِ।"
+  },
+  "nudba": {
+   "ar": "نُدْبَةٌ",
+   "bn": "আর্তনাদ, শোকের ডাক",
+   "en": "cry of pain or mourning",
+   "t": "n",
+   "g": "f",
+   "note_en": "رَأْسِي becomes وَا رَأْسَاهْ.",
+   "note_bn": "رَأْسِي হয়ে যায় وَا رَأْسَاهْ।"
+  },
+  "wa_nudba": {
+   "ar": "وَا",
+   "bn": "হায়! (আর্তনাদে)",
+   "en": "alas! oh! (in a cry of pain)",
+   "t": "p"
+  },
+  "idhn": {
+   "ar": "إِذْنٌ",
+   "bn": "অনুমতি",
+   "en": "permission",
+   "t": "n",
+   "g": "m",
+   "note_en": "بِغَيْرِ إِذْنٍ “without permission”.",
+   "note_bn": "بِغَيْرِ إِذْنٍ “অনুমতি ছাড়া”।"
+  },
+  "ashraka": {
+   "ar": "أَشْرَكَ",
+   "bn": "শরীক করা, শিরক করা",
+   "en": "to associate partners (with Allah)",
+   "t": "v",
+   "pres": "يُشْرِكُ",
+   "mas": "إِشْرَاكٌ"
+  },
+  "istiadha": {
+   "ar": "الِاسْتِعَاذَةُ",
+   "bn": "আউযুবিল্লাহ বলা",
+   "en": "saying “I seek refuge in Allah”",
+   "t": "n",
+   "g": "f"
+  },
+  "basmala": {
+   "ar": "الْبَسْمَلَةُ",
+   "bn": "বিসমিল্লাহ বলা",
+   "en": "saying “In the name of Allah”",
+   "t": "n",
+   "g": "f"
+  },
+  "libs": {
+   "ar": "لِبْسٌ",
+   "bn": "পোশাক",
+   "en": "dress, clothing",
+   "t": "n",
+   "g": "m",
+   "note_en": "Printed لِبْسَ بَلَدِهِ in the lesson; the verb is لَبِسَ “to wear”.",
+   "note_bn": "পাঠে لِبْسَ بَلَدِهِ ছাপা আছে; ক্রিয়া لَبِسَ “পরা”।"
+  },
+  "faragh": {
+   "ar": "فَرَاغٌ",
+   "bn": "শেষ করা; অবসর; ফাঁকা জায়গা",
+   "en": "finishing; free time; blank",
+   "t": "n",
+   "g": "m",
+   "note_en": "بَعْدَ فَرَاغِهِ مِنْ … “after he finishes …”.",
+   "note_bn": "بَعْدَ فَرَاغِهِ مِنْ … “সে … শেষ করার পর”।"
+  },
+  "li_yaktub": {
+   "ar": "لِيَكْتُبْ",
+   "bn": "সে লিখুক",
+   "en": "let him write",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "li_taktub": {
+   "ar": "لِتَكْتُبْ",
+   "bn": "সে (নারী) লিখুক",
+   "en": "let her write",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "li_yaktubu": {
+   "ar": "لِيَكْتُبُوا",
+   "bn": "তারা লিখুক",
+   "en": "let them write",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "li_naktub": {
+   "ar": "لِنَكْتُبْ",
+   "bn": "এসো আমরা লিখি",
+   "en": "let us write",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "la_yaktub": {
+   "ar": "لَا يَكْتُبْ",
+   "bn": "সে যেন না লেখে",
+   "en": "let him not write",
+   "t": "v",
+   "verb": "كَتَبَ"
+  }
+ },
+ "known": {
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (মুযারি-কে না-বোধক করে)",
+   "en": "not (with the present tense)",
+   "b": 4,
+   "l": 1
+  },
+  "akhir": {
+   "ar": "أَخِيرٌ",
+   "bn": "শেষ, সর্বশেষ",
+   "en": "last",
+   "b": 4,
+   "l": 3
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "zara": {
+   "ar": "زَارَ",
+   "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া",
+   "en": "to visit",
+   "b": 4,
+   "l": 7
+  },
+  "hissa": {
+   "ar": "حِصَّةٌ",
+   "bn": "ক্লাসের ঘণ্টা, পিরিয়ড",
+   "en": "class period",
+   "b": 3,
+   "l": 4
+  },
+  "zubayr": {
+   "ar": "الزُّبَيْرُ",
+   "bn": "আয-যুবাইর",
+   "en": "az-Zubayr",
+   "b": 6,
+   "l": 2
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "baada_qalil": {
+   "ar": "بَعْدَ قَلِيلٍ",
+   "bn": "একটু পরে",
+   "en": "after a little while",
+   "b": 3,
+   "l": 9
+  },
+  "adnan": {
+   "ar": "عَدْنَانُ",
+   "bn": "আদনান",
+   "en": "Adnan",
+   "b": 5,
+   "l": 3
+  },
+  "sabbura": {
+   "ar": "سَبُّورَةٌ",
+   "bn": "বোর্ড, ব্ল্যাকবোর্ড",
+   "en": "blackboard",
+   "b": 1,
+   "l": 8
+  },
+  "nayjiriya": {
+   "ar": "نَيْجِيرِيَا",
+   "bn": "নাইজেরিয়া",
+   "en": "Nigeria",
+   "b": 2,
+   "l": 11
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8
+  },
+  "haa_huwa_dha": {
+   "ar": "هَا هُوَ ذَا",
+   "bn": "এই যে সে / এই যে এটা! (পুং)",
+   "en": "here he is! here it is! (masculine)",
+   "b": 5,
+   "l": 6
+  },
+  "makan": {
+   "ar": "مَكَانٌ",
+   "bn": "জায়গা, স্থান",
+   "en": "place",
+   "b": 5,
+   "l": 9
+  },
+  "mahad": {
+   "ar": "مَعْهَدٌ",
+   "bn": "ইনস্টিটিউট, শিক্ষাপ্রতিষ্ঠান",
+   "en": "institute",
+   "b": 5,
+   "l": 10
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "am": {
+   "ar": "أَمْ",
+   "bn": "নাকি (প্রশ্নে)",
+   "en": "or (in a question)",
+   "b": 2,
+   "l": 11
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক; মুদারিকে মাজযূম করে)",
+   "en": "did not (with the jussive present)",
+   "b": 5,
+   "l": 1
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "hasan": {
+   "ar": "الْحَسَنُ",
+   "bn": "হাসান",
+   "en": "al-Hasan",
+   "b": 3,
+   "l": 9
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "amr": {
+   "ar": "الْأَمْرُ",
+   "bn": "আদেশসূচক ক্রিয়া (আমর)",
+   "en": "the imperative (command form)",
+   "b": 4,
+   "l": 4
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag, case",
+   "b": 1,
+   "l": 5
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধের لَا (করো না)",
+   "en": "lā of prohibition (don't …!)",
+   "b": 4,
+   "l": 5
+  },
+  "qalam": {
+   "ar": "قَلَمٌ",
+   "bn": "কলম",
+   "en": "pen",
+   "b": 1,
+   "l": 1
+  },
+  "mustashfa": {
+   "ar": "مُسْتَشْفًى",
+   "bn": "হাসপাতাল",
+   "en": "hospital",
+   "b": 1,
+   "l": 8
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "ghayr": {
+   "ar": "غَيْرُ",
+   "bn": "-নয়, অ-, ছাড়া",
+   "en": "not, non-, other than",
+   "b": 4,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under, beneath",
+   "b": 1,
+   "l": 5
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "ras": {
+   "ar": "رَأْسٌ",
+   "bn": "মাথা",
+   "en": "head",
+   "b": 1,
+   "l": 3
+  },
+  "balad": {
+   "ar": "بَلَدٌ",
+   "bn": "দেশ",
+   "en": "country",
+   "b": 2,
+   "l": 4
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "প্রধান শিক্ষক, পরিচালক",
+   "en": "headmaster, director",
+   "b": 1,
+   "l": 4
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone, someone",
+   "b": 2,
+   "l": 1
+  },
+  "labisa": {
+   "ar": "لَبِسَ",
+   "bn": "পরা (কাপড়)",
+   "en": "to wear, to put on",
+   "b": 4,
+   "l": 9
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "sudaa": {
+   "ar": "صُدَاعٌ",
+   "bn": "মাথাব্যথা",
+   "en": "headache",
+   "b": 5,
+   "l": 7
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "anwar": {
+   "ar": "أَنْوَرُ",
+   "bn": "আনওয়ার",
+   "en": "Anwar",
+   "b": 2,
+   "l": 12
+  },
+  "khatt": {
+   "ar": "خَطٌّ",
+   "bn": "হাতের লেখা",
+   "en": "handwriting",
+   "b": 3,
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "judud": {
+   "ar": "جُدُدٌ",
+   "bn": "নতুন (বহুবচন)",
+   "en": "new (pl.)",
+   "b": 2,
+   "l": 3
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "asfar": {
+   "ar": "أَصْفَرُ",
+   "bn": "হলুদ",
+   "en": "yellow",
+   "b": 2,
+   "l": 12
+  },
+  "ah": {
+   "ar": "آهِ",
+   "bn": "আহ! (ব্যথা পাচ্ছি)",
+   "en": "ah! (I feel pain)",
+   "b": 4,
+   "l": 8
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "safar": {
+   "ar": "سَفَرٌ",
+   "bn": "সফর, যাত্রা",
+   "en": "travel, journey",
+   "b": 7,
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "muhammad": {
+   "ar": "مُحَمَّدٌ",
+   "bn": "মুহাম্মাদ",
+   "en": "Muhammad",
+   "b": 1,
+   "l": 4
+  },
+  "saada": {
+   "ar": "سَاعَدَ",
+   "bn": "সাহায্য করা",
+   "en": "to help",
+   "b": 8,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "وَفْدٌ فِي الْمَعْهَدِ",
+   "bn": "ইনস্টিটিউটে প্রতিনিধিদল",
+   "en": "A delegation at the institute"
+  },
+  "lines": [
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «يَزُورُ|zara وَفْدٌ|wafd مِنْ|min نَيْجِيرِيَا|nayjiriya الْمَعْهَدَ|mahad غَدًا.|ghadan لِيَجْلِسْ|jalasa كُلُّ|kull طَالِبٍ|talib فِي|fi مَكَانِهِ،|makan+hu وَلْيَلْبَسْ|wa+labisa لِبْسًا|libs جَمِيلًا.»|jamil",
+    "bn": "শিক্ষক বললেন, «আগামীকাল নাইজেরিয়া থেকে একটি প্রতিনিধিদল ইনস্টিটিউট দেখতে আসবে। প্রত্যেক ছাত্র নিজের জায়গায় বসুক, আর সুন্দর পোশাক পরুক।»",
+    "en": "The teacher said: “A delegation from Nigeria is visiting the institute tomorrow. Let every student sit in his place and let him wear fine clothes.”"
+   },
+   {
+    "ar": "قَالَ|qala عَدْنَانُ:|adnan «لِبْسُ|libs بَلَدِي|balad+i أَصْفَرُ|asfar يَا|ya أُسْتَاذُ!»|ustadh",
+    "bn": "আদনান বলল, «শিক্ষক, আমার দেশের পোশাক হলুদ!»",
+    "en": "Adnan said: “My country’s dress is yellow, teacher!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «جَمِيلٌ|jamil جِدًّا!|jiddan وَلَا|wa+la_nahiya يَسْخَرْ|sakhira أَحَدٌ|ahad مِنْ|min لِبْسِ|libs عَدْنَانَ.»|adnan",
+    "bn": "শিক্ষক বললেন, «খুব সুন্দর! আর কেউ যেন আদনানের পোশাক নিয়ে ঠাট্টা না করে।»",
+    "en": "The teacher said: “Very beautiful! And let no one mock Adnan’s dress.”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «هَذَا|hadha نَهْيٌ|nahy يَا|ya أُسْتَاذُ،|ustadh وَفِي|wa+fi «لِيَجْلِسْ»|jalasa لَامُ|lam_amr الْأَمْرِ.»|lam_amr",
+    "bn": "আলী বলল, «শিক্ষক, এটা নিষেধ। আর ‹লিয়াজলিস›-এ আছে আদেশের লাম।»",
+    "en": "Ali said: “This is a prohibition, teacher. And in ‘li-yajlis’ there is the lam of command.”"
+   },
+   {
+    "ar": "قَالَ|qala أَنْوَرُ:|anwar «أَنَا|ana أَكْتُبُ|kataba بِالشِّمَالِ|bi+shimal يَا|ya أُسْتَاذُ،|ustadh وَخَطِّي|wa+khatt+i غَيْرُ|ghayr جَمِيلٍ.»|jamil",
+    "bn": "আনওয়ার বলল, «শিক্ষক, আমি বাম হাতে লিখি, আর আমার হাতের লেখা সুন্দর নয়।»",
+    "en": "Anwar said: “I write with my left hand, teacher, and my handwriting is not beautiful.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لِيَكْتُبْ|li_yaktub أَنْوَرُ|anwar الْأَجْوِبَةَ|ajwiba فِي|fi دَفْتَرِ|daftar الْإِجَابَةِ|ijaba بَعْدَ|bada فَرَاغِهِ|faragh+hu مِنْ|min هَذِهِ|hadhihi الْمَسْأَلَةِ،|masala وَلْيُسَاعِدْهُ|wa+saada+hu عَلِيٌّ.»|ali",
+    "bn": "শিক্ষক বললেন, «আনওয়ার এই সমস্যাটা শেষ করার পর উত্তরের খাতায় উত্তরগুলো লিখুক, আর আলী তাকে সাহায্য করুক।»",
+    "en": "The teacher said: “Let Anwar write the answers in the answer book after he finishes this problem, and let Ali help him.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «مُقَابَلَةُ|muqabala الْوَفْدِ|wafd فِي|fi الْحِصَّةِ|hissa الْأَخِيرَةِ،|akhir فَلَا|fa+la_nahiya يَكْسَلْ|kasila أَحَدٌ.»|ahad",
+    "bn": "শিক্ষক বললেন, «প্রতিনিধিদলের সাথে সাক্ষাৎ শেষ ক্লাসে, তাই কেউ যেন অলসতা না করে।»",
+    "en": "The teacher said: “The meeting with the delegation is in the last period, so let no one be lazy.”"
+   },
+   {
+    "ar": "قَالَ|qala مُحَمَّدٌ:|muhammad «أَقْرَأُ|qaraa لِلْوَفْدِ|li+wafd غَدًا|ghadan بَعْدَ|bada الِاسْتِعَاذَةِ|istiadha وَالْبَسْمَلَةِ.»|wa+basmala",
+    "bn": "মুহাম্মাদ বলল, «আমি আগামীকাল প্রতিনিধিদলকে পড়ে শোনাব, আউযুবিল্লাহ ও বিসমিল্লাহ বলার পর।»",
+    "en": "Muhammad said: “I will read to the delegation tomorrow, after the ta‘awwudh and the basmalah.”"
+   },
+   {
+    "ar": "وَجَدَ|wajada عَدْنَانُ|adnan خَشَبَةً|khashaba تَحْتَ|tahta السَّبُّورَةِ،|sabbura فَغَرَزَ|fa+gharaza قَلَمَهُ|qalam+hu فِيهَا.|fi+ha",
+    "bn": "আদনান বোর্ডের নিচে একটি কাঠের টুকরো পেল, তাই তাতে নিজের কলম গেঁথে দিল।",
+    "en": "Adnan found a piece of wood under the board, so he stuck his pen into it."
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لَا|la_nahiya تَغْرِزْ|gharaza قَلَمَكَ|qalam+ka فِي|fi الْخَشَبَةِ|khashaba يَا|ya عَدْنَانُ.|adnan وَلَا|wa+la_nahiya يَكْتُبْ|kataba أَحَدٌ|ahad عَلَى|ala الْجِدَارِ|jidar بِغَيْرِ|bi+ghayr إِذْنِ|idhn الْمُدِيرِ.»|mudir",
+    "bn": "শিক্ষক বললেন, «আদনান, কাঠের টুকরোয় তোমার কলম গেঁথো না। আর প্রধান শিক্ষকের অনুমতি ছাড়া কেউ যেন দেয়ালে না লেখে।»",
+    "en": "The teacher said: “Do not stick your pen into the wood, Adnan. And let no one write on the wall without the headmaster’s permission.”"
+   },
+   {
+    "ar": "بَعْدَ|baada_qalil قَلِيلٍ|baada_qalil دَخَلَ|dakhala مُمَرِّضٌ|mumarrid الْفَصْلَ.|fasl",
+    "bn": "একটু পরে একজন নার্স ক্লাসে ঢুকলেন।",
+    "en": "After a little while a nurse came into the classroom."
+   },
+   {
+    "ar": "قَالَ|qala الْمُمَرِّضُ:|mumarrid «أَنَا|ana مِنْ|min مُسْتَشْفَى|mustashfa الْجَامِعَةِ.|jamia عِنْدِي|inda+i تَطْعِيمٌ|tatim لِلطُّلَّابِ|li+tullab الْجُدُدِ.»|judud",
+    "bn": "নার্স বললেন, «আমি বিশ্ববিদ্যালয়ের হাসপাতাল থেকে এসেছি। নতুন ছাত্রদের জন্য আমার কাছে টিকা আছে।»",
+    "en": "The nurse said: “I am from the university hospital. I have the vaccination for the new students.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُمَرِّضُ:|mumarrid «وَلْيَأْخُذْ|wa+akhadha كُلُّ|kull طَالِبٍ|talib جَوَازَ|jawaz سَفَرِهِ.»|safar+hu",
+    "bn": "নার্স বললেন, «প্রত্যেক ছাত্র যেন নিজের পাসপোর্ট নেয়।»",
+    "en": "The nurse said: “And let every student take his passport.”"
+   },
+   {
+    "ar": "قَالَ|qala مُحَمَّدٌ:|muhammad «لَمْ|lam أَجِدْ|wajada جَوَازَ|jawaz سَفَرِي!»|safar+i",
+    "bn": "মুহাম্মাদ বলল, «আমি আমার পাসপোর্ট খুঁজে পাইনি!»",
+    "en": "Muhammad said: “I could not find my passport!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «اُنْظُرْ|nazara فِي|fi حَقِيبَتِكَ|haqiba+ka تَجِدْهُ.»|wajada+hu",
+    "bn": "শিক্ষক বললেন, «ব্যাগে দেখো, পেয়ে যাবে।»",
+    "en": "The teacher said: “Look in your bag and you will find it.”"
+   },
+   {
+    "ar": "قَالَ|qala مُحَمَّدٌ:|muhammad «هَاهُوَذَا|haa_huwa_dha فِي|fi حَقِيبَتِي|haqiba+i يَا|ya أُسْتَاذُ!»|ustadh",
+    "bn": "মুহাম্মাদ বলল, «এই তো আমার ব্যাগে, শিক্ষক!»",
+    "en": "Muhammad said: “Here it is, in my bag, teacher!”"
+   },
+   {
+    "ar": "قَالَ|qala الْحَسَنُ:|hasan «الْأَمْرُ|amr وَالنَّهْيُ|wa+nahy طَلَبٌ،|talab وَتَجِدْهُ|wa+wajada+hu جَوَابُ|jawab_talab الطَّلَبِ.»|jawab_talab",
+    "bn": "হাসান বলল, «আদেশ ও নিষেধ হলো তলব, আর ‹তাজিদুহু› হলো তলবের জওয়াব।»",
+    "en": "Al-Hasan said: “Command and prohibition are a demand, and ‘you will find it’ is the answer to the demand.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «نَعَمْ،|naam وَلْيَذْهَبِ|wa+dhahaba الطُّلَّابُ|tullab الْجُدُدُ|judud مَعَ|maa الْمُمَرِّضِ.»|mumarrid",
+    "bn": "শিক্ষক বললেন, «হ্যাঁ, ঠিক। নতুন ছাত্ররা নার্সের সাথে যাক।»",
+    "en": "The teacher said: “Yes. And let the new students go with the nurse.”"
+   },
+   {
+    "ar": "قَالَ|qala الزُّبَيْرُ:|zubayr «وَا|wa_nudba رَأْسَاهْ!|ras وَا|wa_nudba بَطْنَاهْ!|batn وَا|wa_nudba ظَهْرَاهْ!|zahr آهِ،|ah آهِ!»|ah",
+    "bn": "যুবাইর বলল, «হায় আমার মাথা! হায় আমার পেট! হায় আমার পিঠ! আহ, আহ!»",
+    "en": "Az-Zubayr said: “Oh, my head! Oh, my stomach! Oh, my back! Ah, ah!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «أَهَذَا|a+hadha صُدَاعٌ|sudaa أَمْ|am نُدْبَةٌ|nudba يَا|ya زُبَيْرُ؟»|zubayr",
+    "bn": "শিক্ষক বললেন, «যুবাইর, এটা কি মাথাব্যথা, নাকি শোকের ডাক?»",
+    "en": "The teacher said: “Is this a headache or a cry of pain, Zubayr?”"
+   },
+   {
+    "ar": "قَالَ|qala الزُّبَيْرُ:|zubayr «لَا|la_nafy أُرِيدُ|arada التَّطْعِيمَ!»|tatim",
+    "bn": "যুবাইর বলল, «আমি টিকা নিতে চাই না!»",
+    "en": "Az-Zubayr said: “I do not want the vaccination!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «لِنَذْهَبْ|dhahaba مَعَ|maa الْمُمَرِّضِ|mumarrid يَا|ya زُبَيْرُ،|zubayr وَلَا|wa+la_nahiya يَسْخَرْ|sakhira مِنْكَ|min+ka أَحَدٌ.»|ahad",
+    "bn": "শিক্ষক বললেন, «চলো, যুবাইর, আমরা নার্সের সাথে যাই। আর কেউ যেন তোমাকে নিয়ে ঠাট্টা না করে।»",
+    "en": "The teacher said: “Let us go with the nurse, Zubayr, and let no one mock you.”"
+   },
+   {
+    "ar": "قَالَ|qala الزُّبَيْرُ:|zubayr «ذَهَبَ|dhahaba الصُّدَاعُ|sudaa يَا|ya أُسْتَاذُ!|ustadh لِنَذْهَبْ!»|dhahaba",
+    "bn": "যুবাইর বলল, «শিক্ষক, মাথাব্যথা চলে গেছে! চলুন যাই!»",
+    "en": "Az-Zubayr said: “The headache has gone, teacher! Let us go!”"
+   },
+   {
+    "ar": "ثُمَّ|thumma ذَهَبَ|dhahaba الطُّلَّابُ|tullab مَعَ|maa الْمُمَرِّضِ،|mumarrid وَرَجَعُوا|wa+rajaa بَعْدَ|bada التَّطْعِيمِ،|tatim وَالزُّبَيْرُ|wa+zubayr يَضْحَكُ.|dahika",
+    "bn": "তারপর ছাত্ররা নার্সের সাথে গেল, আর টিকা নেওয়ার পর ফিরে এল, আর যুবাইর হাসছিল।",
+    "en": "Then the students went with the nurse and came back after the vaccination, and Zubayr was laughing."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ يَزُورُ الْمَعْهَدَ غَدًا؟",
+   "bn": "আগামীকাল কে ইনস্টিটিউট দেখতে আসবে?",
+   "en": "Who is visiting the institute tomorrow?",
+   "o": [
+    "وَفْدٌ مِنْ نَيْجِيرِيَا",
+    "مُدِيرُ الْمُسْتَشْفَى",
+    "طُلَّابٌ مِنْ بَغْدَادَ",
+    "أُسْتَاذٌ جَدِيدٌ"
+   ]
+  },
+  {
+   "q": "لِمَاذَا جَاءَ الْمُمَرِّضُ إِلَى الْفَصْلِ؟",
+   "bn": "নার্স কেন ক্লাসে এলেন?",
+   "en": "Why did the nurse come to the classroom?",
+   "o": [
+    "لِلتَّطْعِيمِ",
+    "لِلسُّوقِ",
+    "لِلْمَسْجِدِ",
+    "لِلْمُقَابَلَةِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ وَجَدَ مُحَمَّدٌ جَوَازَ سَفَرِهِ؟",
+   "bn": "মুহাম্মাদ তার পাসপোর্ট কোথায় পেল?",
+   "en": "Where did Muhammad find his passport?",
+   "o": [
+    "فِي حَقِيبَتِهِ",
+    "عَلَى الْجِدَارِ",
+    "تَحْتَ السَّبُّورَةِ",
+    "فِي الْمُسْتَشْفَى"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "mumarrid",
+   "a": "",
+   "b": "يَعْمَلُ فِي الْمُسْتَشْفَى.",
+   "o": [
+    "الْمُمَرِّضُ",
+    "السَّبُّورَةُ",
+    "الْقَلَمُ",
+    "الْحَقِيبَةُ"
+   ],
+   "bn": "নার্স হাসপাতালে কাজ করেন।",
+   "en": "The nurse works in the hospital."
+  },
+  {
+   "w": "tatim",
+   "a": "أَخَذَ الطُّلَّابُ",
+   "b": "فِي الْمُسْتَشْفَى.",
+   "o": [
+    "التَّطْعِيمَ",
+    "الْجِدَارَ",
+    "الْمَسْجِدَ",
+    "الْمَطْعَمَ"
+   ],
+   "bn": "ছাত্ররা হাসপাতালে টিকা নিল।",
+   "en": "The students took the vaccination in the hospital."
+  },
+  {
+   "w": "wafd",
+   "a": "يَزُورُ",
+   "b": "الْمَعْهَدَ غَدًا.",
+   "o": [
+    "وَفْدٌ",
+    "جِدَارٌ",
+    "خَشَبَةٌ",
+    "تَطْعِيمٌ"
+   ],
+   "bn": "আগামীকাল একটি প্রতিনিধিদল ইনস্টিটিউট দেখতে আসবে।",
+   "en": "A delegation is visiting the institute tomorrow."
+  },
+  {
+   "w": "jawaz",
+   "a": "لَمْ أَجِدْ",
+   "b": "سَفَرِي.",
+   "o": [
+    "جَوَازَ",
+    "جِدَارَ",
+    "خَشَبَةَ",
+    "غِلَافَ"
+   ],
+   "bn": "আমি আমার পাসপোর্ট খুঁজে পাইনি।",
+   "en": "I did not find my passport."
+  },
+  {
+   "w": "jidar",
+   "a": "السَّبُّورَةُ عَلَى",
+   "b": "",
+   "o": [
+    "الْجِدَارِ",
+    "الْقَلَمِ",
+    "الْحَقِيبَةِ",
+    "الْمَسْأَلَةِ"
+   ],
+   "bn": "বোর্ডটি দেয়ালের উপরে।",
+   "en": "The board is on the wall."
+  },
+  {
+   "w": "gharaza",
+   "a": "لَا",
+   "b": "قَلَمَكَ فِي الْخَشَبَةِ.",
+   "o": [
+    "تَغْرِزْ",
+    "غَرَزَ",
+    "غَرَزْتُ",
+    "يَغْرِزْنَ"
+   ],
+   "bn": "কাঠের টুকরোয় তোমার কলম গেঁথো না।",
+   "en": "Do not stick your pen into the piece of wood."
+  },
+  {
+   "w": "sakhira",
+   "a": "لَا",
+   "b": "أَحَدٌ مِنْ لِبْسِ عَدْنَانَ.",
+   "o": [
+    "يَسْخَرْ",
+    "سَخِرَ",
+    "يَسْخَرُونَ",
+    "تَسْخَرَانِ"
+   ],
+   "bn": "কেউ যেন আদনানের পোশাক নিয়ে ঠাট্টা না করে।",
+   "en": "Let no one mock Adnan’s dress."
+  },
+  {
+   "w": "kasila",
+   "a": "فَلَا",
+   "b": "أَحَدٌ فِي الْحِصَّةِ الْأَخِيرَةِ.",
+   "o": [
+    "يَكْسَلْ",
+    "كَسِلَ",
+    "تَكْسَلْ",
+    "يَكْسَلُونَ"
+   ],
+   "bn": "তাই শেষ ক্লাসে কেউ যেন অলসতা না করে।",
+   "en": "So let no one be lazy in the last period."
+  },
+  {
+   "w": "shimal",
+   "a": "يَكْتُبُ أَنْوَرُ",
+   "b": "",
+   "o": [
+    "بِالشِّمَالِ",
+    "بِالْمُمَرِّضِ",
+    "بِالتَّطْعِيمِ",
+    "بِالْجِدَارِ"
+   ],
+   "bn": "আনওয়ার বাম হাতে লেখে।",
+   "en": "Anwar writes with his left hand."
+  },
+  {
+   "w": "masala",
+   "a": "لَا أَفْهَمُ هَذِهِ",
+   "b": "",
+   "o": [
+    "الْمَسْأَلَةَ",
+    "الْجِدَارَ",
+    "الْوَفْدَ",
+    "التَّطْعِيمَ"
+   ],
+   "bn": "আমি এই সমস্যাটা বুঝি না।",
+   "en": "I do not understand this problem."
+  },
+  {
+   "w": "muqabala",
+   "a": "",
+   "b": "الْوَفْدِ فِي الْحِصَّةِ الْأَخِيرَةِ.",
+   "o": [
+    "مُقَابَلَةُ",
+    "جَوَازُ",
+    "خَشَبَةُ",
+    "جِدَارُ"
+   ],
+   "bn": "প্রতিনিধিদলের সাথে সাক্ষাৎ শেষ ক্লাসে।",
+   "en": "The meeting with the delegation is in the last period."
+  },
+  {
+   "w": "libs",
+   "a": "أَلْبَسُ",
+   "b": "جَمِيلًا.",
+   "o": [
+    "لِبْسًا",
+    "تَطْعِيمًا",
+    "وَفْدًا",
+    "جِدَارًا"
+   ],
+   "bn": "আমি সুন্দর পোশাক পরি।",
+   "en": "I wear nice clothes."
+  },
+  {
+   "w": "idhn",
+   "a": "لَا يَدْخُلْ أَحَدٌ بِغَيْرِ",
+   "b": "الْمُدِيرِ.",
+   "o": [
+    "إِذْنِ",
+    "جِدَارِ",
+    "خَشَبَةِ",
+    "شِمَالِ"
+   ],
+   "bn": "প্রধান শিক্ষকের অনুমতি ছাড়া কেউ যেন না ঢোকে।",
+   "en": "Let no one enter without the headmaster’s permission."
+  },
+  {
+   "w": "talab",
+   "a": "الْأَمْرُ وَالنَّهْيُ",
+   "b": "",
+   "o": [
+    "طَلَبٌ",
+    "جِدَارٌ",
+    "خَشَبَةٌ",
+    "شِمَالٌ"
+   ],
+   "bn": "আদেশ ও নিষেধ হলো তলব।",
+   "en": "Command and prohibition are a demand."
+  }
+ ]
+}

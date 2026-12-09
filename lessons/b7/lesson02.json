@@ -1,0 +1,1260 @@
+{
+ "book": 7,
+ "lesson": 2,
+ "title": {
+  "en": "Nouns of instrument",
+  "bn": "যন্ত্রবাচক বিশেষ্য"
+ },
+ "focus": {
+  "en": "The noun of instrument (اِسْمُ الْآلَةِ) names the tool used for an action. It is built from the triliteral verb on three patterns: مِفْعَالٌ (مِفْتَاحٌ، مِنْشَارٌ), مِفْعَلٌ (مِصْعَدٌ، مِقَصٌّ) and مِفْعَلَةٌ (مِكْنَسَةٌ، مِقْلَاةٌ). All start with مِ and a kasrah, not مُ.",
+  "bn": "ইসমুল আলা (اِسْمُ الْآلَةِ) হলো যে যন্ত্র দিয়ে কাজটি করা হয় তার নাম। তিন অক্ষরের ক্রিয়া থেকে তিনটি ওজনে এটি হয়: مِفْعَالٌ (مِفْتَاحٌ، مِنْشَارٌ)، مِفْعَلٌ (مِصْعَدٌ، مِقَصٌّ) ও مِفْعَلَةٌ (مِكْنَسَةٌ، مِقْلَاةٌ)। সবগুলো مِ (যের) দিয়ে শুরু হয়, مُ দিয়ে নয়।"
+ },
+ "words": {
+  "talaba": {
+   "ar": "طَلِبَةٌ",
+   "bn": "অনুরোধ, চাহিদা",
+   "en": "request, demand",
+   "t": "n",
+   "g": "f",
+   "pl": "طَلِبَاتٌ"
+  },
+  "qamh": {
+   "ar": "قَمْحٌ",
+   "bn": "গম",
+   "en": "wheat",
+   "t": "n",
+   "g": "m"
+  },
+  "adasa": {
+   "ar": "عَدَسَةٌ",
+   "bn": "লেন্স",
+   "en": "lens",
+   "t": "n",
+   "g": "f",
+   "pl": "عَدَسَاتٌ",
+   "note_en": "عَدَسٌ is lentils, عَدَسَةٌ is a lens.",
+   "note_bn": "عَدَسٌ মানে মসুর ডাল, আর عَدَسَةٌ মানে লেন্স।"
+  },
+  "mikhlab": {
+   "ar": "مِخْلَبٌ",
+   "bn": "থাবার নখর",
+   "en": "claw",
+   "t": "n",
+   "g": "m",
+   "pl": "مَخَالِبُ"
+  },
+  "tiraz": {
+   "ar": "طِرَازٌ",
+   "bn": "মডেল, ধরন",
+   "en": "model, style",
+   "t": "n",
+   "g": "m",
+   "pl": "أَطْرِزَةٌ"
+  },
+  "ajwad": {
+   "ar": "أَجْوَدُ",
+   "bn": "আরও ভালো, সেরা",
+   "en": "better, best",
+   "t": "a",
+   "note_en": "The comparative of جَيِّدٌ (good). It is a diptote.",
+   "note_bn": "جَيِّدٌ-এর তুলনামূলক রূপ। এটি গাইরে মুনসারিফ।"
+  },
+  "mutaffif": {
+   "ar": "مُطَفِّفٌ",
+   "bn": "যে মাপে কম দেয়",
+   "en": "one who gives short weight or measure",
+   "t": "n",
+   "g": "m",
+   "pl": "مُطَفِّفُونَ"
+  },
+  "burr": {
+   "ar": "بُرٌّ",
+   "bn": "গম",
+   "en": "wheat",
+   "t": "n",
+   "g": "m"
+  },
+  "ala": {
+   "ar": "آلَةٌ",
+   "bn": "যন্ত্র, সরঞ্জাম",
+   "en": "tool, instrument",
+   "t": "n",
+   "g": "f",
+   "pl": "آلَاتٌ"
+  },
+  "dhib": {
+   "ar": "ذِئْبٌ",
+   "bn": "নেকড়ে",
+   "en": "wolf",
+   "t": "n",
+   "g": "m",
+   "pl": "ذِئَابٌ"
+  },
+  "namir": {
+   "ar": "نَمِرٌ",
+   "bn": "চিতাবাঘ",
+   "en": "leopard, tiger",
+   "t": "n",
+   "g": "m",
+   "pl": "نُمُورٌ"
+  },
+  "wayl": {
+   "ar": "وَيْلٌ",
+   "bn": "দুর্ভোগ, ধ্বংস",
+   "en": "woe, affliction",
+   "t": "n",
+   "g": "m"
+  },
+  "waddaa": {
+   "ar": "وَدَّعَ",
+   "bn": "বিদায় জানানো",
+   "en": "to bid farewell",
+   "t": "v",
+   "pres": "يُوَدِّعُ",
+   "mas": "تَوْدِيعٌ"
+  },
+  "bara": {
+   "ar": "بَرَى",
+   "bn": "পেনসিল কাটা, ছেঁটে ধার দেওয়া",
+   "en": "to trim, sharpen a pencil",
+   "t": "v",
+   "pres": "يَبْرِي",
+   "mas": "بَرْيٌ"
+  },
+  "mibrat": {
+   "ar": "مِبْرَاةٌ",
+   "bn": "পেনসিল-কাটার",
+   "en": "pencil-sharpener",
+   "t": "n",
+   "g": "f"
+  },
+  "qalaa": {
+   "ar": "قَلَى",
+   "bn": "ভাজা",
+   "en": "to fry",
+   "t": "v",
+   "pres": "يَقْلِي",
+   "mas": "قَلْيٌ"
+  },
+  "miqlat": {
+   "ar": "مِقْلَاةٌ",
+   "bn": "ভাজার কড়াই",
+   "en": "frying-pan",
+   "t": "n",
+   "g": "f"
+  },
+  "mimhat": {
+   "ar": "مِمْحَاةٌ",
+   "bn": "রাবার",
+   "en": "eraser",
+   "t": "n",
+   "g": "f"
+  },
+  "safa": {
+   "ar": "صَفَا",
+   "bn": "স্বচ্ছ ও পরিষ্কার হওয়া",
+   "en": "to be pure and clear",
+   "t": "v",
+   "pres": "يَصْفُو",
+   "mas": "صَفْوٌ"
+  },
+  "misfat": {
+   "ar": "مِصْفَاةٌ",
+   "bn": "ছাঁকনি",
+   "en": "strainer, filter",
+   "t": "n",
+   "g": "f"
+  },
+  "raqiya": {
+   "ar": "رَقِيَ",
+   "bn": "ওপরে ওঠা",
+   "en": "to climb, ascend",
+   "t": "v",
+   "pres": "يَرْقَى",
+   "mas": "رُقِيٌّ"
+  },
+  "mirqat": {
+   "ar": "مِرْقَاةٌ",
+   "bn": "সিঁড়ির ধাপ",
+   "en": "step (of a staircase)",
+   "t": "n",
+   "g": "f"
+  },
+  "nashara": {
+   "ar": "نَشَرَ",
+   "bn": "করাত দিয়ে কাটা",
+   "en": "to saw",
+   "t": "v",
+   "pres": "يَنْشُرُ",
+   "mas": "نَشْرٌ"
+  },
+  "minshar": {
+   "ar": "مِنْشَارٌ",
+   "bn": "করাত",
+   "en": "saw",
+   "t": "n",
+   "g": "m"
+  },
+  "harasa": {
+   "ar": "حَرَثَ",
+   "bn": "চাষ করা",
+   "en": "to plough",
+   "t": "v",
+   "pres": "يَحْرُثُ",
+   "mas": "حَرْثٌ"
+  },
+  "mihrath": {
+   "ar": "مِحْرَاثٌ",
+   "bn": "লাঙ্গল",
+   "en": "plough",
+   "t": "n",
+   "g": "m"
+  },
+  "zalaja": {
+   "ar": "زَلَجَ",
+   "bn": "পিছলে চলা",
+   "en": "to slide along",
+   "t": "v",
+   "pres": "يَزْلِجُ",
+   "mas": "زَلْجٌ"
+  },
+  "mizlaj": {
+   "ar": "مِزْلَاجٌ",
+   "bn": "ছিটকিনি",
+   "en": "sliding bolt",
+   "t": "n",
+   "g": "m"
+  },
+  "hakka": {
+   "ar": "حَكَّ",
+   "bn": "ঘষা",
+   "en": "to rub, scratch",
+   "t": "v",
+   "pres": "يَحُكُّ",
+   "mas": "حَكٌّ"
+  },
+  "mihakk": {
+   "ar": "مِحَكٌّ",
+   "bn": "কষ্টিপাথর",
+   "en": "touchstone",
+   "t": "n",
+   "g": "m"
+  },
+  "qassa": {
+   "ar": "قَصَّ",
+   "bn": "কাটা",
+   "en": "to cut",
+   "t": "v",
+   "pres": "يَقُصُّ",
+   "mas": "قَصٌّ"
+  },
+  "miqass": {
+   "ar": "مِقَصٌّ",
+   "bn": "কাঁচি",
+   "en": "pair of scissors",
+   "t": "n",
+   "g": "m"
+  },
+  "qada": {
+   "ar": "قَادَ",
+   "bn": "লাগাম ধরে টেনে নেওয়া",
+   "en": "to lead (an animal by a halter)",
+   "t": "v",
+   "pres": "يَقُودُ",
+   "mas": "قِيَادَةٌ"
+  },
+  "miqwad": {
+   "ar": "مِقْوَدٌ",
+   "bn": "লাগাম; গাড়ির স্টিয়ারিং",
+   "en": "halter; steering",
+   "t": "n",
+   "g": "m"
+  },
+  "halaba": {
+   "ar": "حَلَبَ",
+   "bn": "দুধ দোহন করা",
+   "en": "to milk",
+   "t": "v",
+   "pres": "يَحْلُبُ",
+   "mas": "حَلْبٌ"
+  },
+  "mihlab": {
+   "ar": "مِحْلَبٌ",
+   "bn": "দুধ দোহনের পাত্র",
+   "en": "milking vessel",
+   "t": "n",
+   "g": "m"
+  },
+  "barada": {
+   "ar": "بَرَدَ",
+   "bn": "উখা দিয়ে ঘষা",
+   "en": "to file",
+   "t": "v",
+   "pres": "يَبْرُدُ",
+   "mas": "بَرْدٌ"
+  },
+  "mibrad": {
+   "ar": "مِبْرَدٌ",
+   "bn": "উখা",
+   "en": "file (tool)",
+   "t": "n",
+   "g": "m"
+  },
+  "misad": {
+   "ar": "مِصْعَدٌ",
+   "bn": "লিফট",
+   "en": "lift, elevator",
+   "t": "n",
+   "g": "m"
+  },
+  "miqbad": {
+   "ar": "مِقْبَضٌ",
+   "bn": "হাতল",
+   "en": "handle",
+   "t": "n",
+   "g": "m"
+  },
+  "satara": {
+   "ar": "سَطَرَ",
+   "bn": "দাগ টানা",
+   "en": "to draw lines",
+   "t": "v",
+   "pres": "يَسْطُرُ",
+   "mas": "سَطْرٌ"
+  },
+  "laqa": {
+   "ar": "لَعِقَ",
+   "bn": "চাটা",
+   "en": "to lick",
+   "t": "v",
+   "pres": "يَلْعَقُ",
+   "mas": "لَعْقٌ"
+  },
+  "gharafa": {
+   "ar": "غَرَفَ",
+   "bn": "হাতা বা আঁজলা দিয়ে তোলা",
+   "en": "to scoop",
+   "t": "v",
+   "pres": "يَغْرِفُ",
+   "mas": "غَرْفٌ"
+  },
+  "mighrafa": {
+   "ar": "مِغْرَفَةٌ",
+   "bn": "হাতা",
+   "en": "ladle, scoop",
+   "t": "n",
+   "g": "f",
+   "pl": "مَغَارِفُ"
+  },
+  "asara": {
+   "ar": "عَصَرَ",
+   "bn": "নিংড়ানো, চাপ দিয়ে রস বের করা",
+   "en": "to press, squeeze",
+   "t": "v",
+   "pres": "يَعْصِرُ",
+   "mas": "عَصْرٌ"
+  },
+  "misara": {
+   "ar": "مِعْصَرَةٌ",
+   "bn": "রস বা তেল বের করার যন্ত্র",
+   "en": "press (for juice or oil)",
+   "t": "n",
+   "g": "f"
+  },
+  "mitraqa": {
+   "ar": "مِطْرَقَةٌ",
+   "bn": "হাতুড়ি",
+   "en": "hammer",
+   "t": "n",
+   "g": "f"
+  },
+  "dalala": {
+   "ar": "دَلَالَةٌ",
+   "bn": "অর্থ, নির্দেশনা",
+   "en": "meaning, indication",
+   "t": "n",
+   "g": "f"
+  },
+  "qaasa": {
+   "ar": "قَاسَ",
+   "bn": "মাপা",
+   "en": "to measure",
+   "t": "v",
+   "pres": "يَقِيسُ",
+   "mas": "قِيَاسٌ"
+  },
+  "miqyas": {
+   "ar": "مِقْيَاسٌ",
+   "bn": "মাপার যন্ত্র",
+   "en": "measure, measuring instrument",
+   "t": "n",
+   "g": "m"
+  },
+  "nasaha": {
+   "ar": "نَصَحَ",
+   "bn": "উপদেশ দেওয়া",
+   "en": "to advise",
+   "t": "v",
+   "pres": "يَنْصَحُ",
+   "mas": "نُصْحٌ"
+  },
+  "wasita": {
+   "ar": "وَاسِطَةٌ",
+   "bn": "মাধ্যম",
+   "en": "means, medium",
+   "t": "n",
+   "g": "f",
+   "pl": "وَسَائِطُ",
+   "note_en": "بِوَاسِطَةِ ... means “by means of ...”.",
+   "note_bn": "بِوَاسِطَةِ ... মানে “... -এর মাধ্যমে”।"
+  },
+  "mizan": {
+   "ar": "مِيزَانٌ",
+   "bn": "দাঁড়িপাল্লা",
+   "en": "balance, scales",
+   "t": "n",
+   "g": "m"
+  },
+  "mikyal": {
+   "ar": "مِكْيَالٌ",
+   "bn": "মাপার পাত্র",
+   "en": "measure (for grain)",
+   "t": "n",
+   "g": "m"
+  },
+  "mithqab": {
+   "ar": "مِثْقَبٌ",
+   "bn": "ড্রিল",
+   "en": "drill",
+   "t": "n",
+   "g": "m"
+  },
+  "naqis": {
+   "ar": "نَاقِصٌ",
+   "bn": "কম, ঘাটতি",
+   "en": "short, deficient",
+   "t": "a"
+  },
+  "bair": {
+   "ar": "بَعِيرٌ",
+   "bn": "উট",
+   "en": "camel",
+   "t": "n",
+   "g": "m"
+  },
+  "istalama": {
+   "ar": "اسْتَلَمَ",
+   "bn": "হাত দিয়ে স্পর্শ করা",
+   "en": "to touch with the hand",
+   "t": "v",
+   "pres": "يَسْتَلِمُ",
+   "mas": "اسْتِلَامٌ"
+  },
+  "rukn": {
+   "ar": "الرُّكْنُ",
+   "bn": "কোণ; হাজারে আসওয়াদ",
+   "en": "corner; the Black Stone",
+   "t": "n",
+   "g": "m"
+  },
+  "mihjan": {
+   "ar": "مِحْجَنٌ",
+   "bn": "বাঁকা মাথার লাঠি",
+   "en": "staff with a bent end",
+   "t": "n",
+   "g": "m"
+  },
+  "nab": {
+   "ar": "نَابٌ",
+   "bn": "শ্বদন্ত (কুকুর-দাঁত)",
+   "en": "canine tooth",
+   "t": "n",
+   "g": "m",
+   "pl": "أَنْيَابٌ"
+  },
+  "sabu": {
+   "ar": "سَبُعٌ",
+   "bn": "হিংস্র প্রাণী",
+   "en": "predatory animal",
+   "t": "n",
+   "g": "m",
+   "pl": "سِبَاعٌ"
+  },
+  "tayr": {
+   "ar": "الطَّيْرُ",
+   "bn": "পাখিরা",
+   "en": "birds",
+   "t": "n",
+   "g": "m",
+   "sg": "طَائِرٌ"
+  },
+  "minbar": {
+   "ar": "مِنْبَرٌ",
+   "bn": "মিম্বর",
+   "en": "pulpit",
+   "t": "n",
+   "g": "m"
+  },
+  "ism_ala": {
+   "ar": "اِسْمُ الْآلَةِ",
+   "bn": "যন্ত্রবাচক বিশেষ্য",
+   "en": "noun of instrument",
+   "t": "x"
+  }
+ },
+ "known": {
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "ahmad": {
+   "ar": "أَحْمَدُ",
+   "bn": "আহমাদ",
+   "en": "Ahmad",
+   "b": 2,
+   "l": 11
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, its",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "b": 3,
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "mistara": {
+   "ar": "مِسْطَرَةٌ",
+   "bn": "স্কেল, রুলার",
+   "en": "ruler",
+   "b": 2,
+   "l": 8
+  },
+  "kathira": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many",
+   "b": 2,
+   "l": 7
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "tabaan": {
+   "ar": "طَبْعًا",
+   "bn": "অবশ্যই",
+   "en": "of course",
+   "b": 4,
+   "l": 1
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য",
+   "en": "for, belonging to",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "ashya": {
+   "ar": "أَشْيَاءُ",
+   "bn": "জিনিসপত্র",
+   "en": "things",
+   "b": 4,
+   "l": 6
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "baqqal": {
+   "ar": "بَقَّالٌ",
+   "bn": "মুদি দোকানদার",
+   "en": "grocer",
+   "b": 3,
+   "l": 5
+  },
+  "adas": {
+   "ar": "عَدَسٌ",
+   "bn": "মসুর ডাল",
+   "en": "lentils",
+   "b": 5,
+   "l": 7
+  },
+  "wazana": {
+   "ar": "وَزَنَ",
+   "bn": "ওজন করা",
+   "en": "to weigh",
+   "b": 5,
+   "l": 6
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে, দিয়ে",
+   "en": "at, in, with",
+   "b": 1,
+   "l": 10
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "hisham": {
+   "ar": "هِشَامٌ",
+   "bn": "হিশাম",
+   "en": "Hisham",
+   "b": 3,
+   "l": 2
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no, not",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "kaala": {
+   "ar": "كَالَ",
+   "bn": "মাপা (পাত্র দিয়ে)",
+   "en": "to measure",
+   "b": 5,
+   "l": 7
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "hati": {
+   "ar": "هَاتِ",
+   "bn": "দাও, এনে দাও",
+   "en": "give, bring (to a man)",
+   "b": 2,
+   "l": 13
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thank you",
+   "b": 2,
+   "l": 9
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "jar": {
+   "ar": "جَارٌ",
+   "bn": "প্রতিবেশী",
+   "en": "neighbour",
+   "b": 4,
+   "l": 2
+  },
+  "dhahabat": {
+   "ar": "ذَهَبَتْ",
+   "bn": "সে (স্ত্রী) গেল",
+   "en": "she went",
+   "b": 2,
+   "l": 2
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "sahih": {
+   "ar": "صَحِيحٌ",
+   "bn": "সঠিক",
+   "en": "correct",
+   "b": 3,
+   "l": 7
+  },
+  "akhar": {
+   "ar": "آخَرُ",
+   "bn": "আরেকটি, অন্য",
+   "en": "another, other",
+   "b": 4,
+   "l": 6
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "maksur": {
+   "ar": "مَكْسُورٌ",
+   "bn": "ভাঙা",
+   "en": "broken",
+   "b": 1,
+   "l": 3
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she, it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "bayd": {
+   "ar": "بَيْضٌ",
+   "bn": "ডিম",
+   "en": "eggs",
+   "b": 5,
+   "l": 7
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "qalam_rasas": {
+   "ar": "قَلَمُ الرَّصَاصِ",
+   "bn": "পেনসিল",
+   "en": "pencil",
+   "b": 4,
+   "l": 8
+  },
+  "rasama": {
+   "ar": "رَسَمَ",
+   "bn": "আঁকা",
+   "en": "to draw",
+   "b": 4,
+   "l": 7
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "maha": {
+   "ar": "مَحَا",
+   "bn": "মুছে ফেলা",
+   "en": "to erase",
+   "b": 5,
+   "l": 8
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "فِي السُّوقِ",
+   "bn": "বাজারে",
+   "en": "At the Market"
+  },
+  "lines": [
+   {
+    "ar": "ذَهَبَ|dhahaba أَحْمَدُ|ahmad مَعَ|maa أُمِّهِ|umm+hu إِلَى|ila السُّوقِ|suq فِي|fi الصَّبَاحِ.|sabah",
+    "bn": "আহমাদ সকালে তার মায়ের সাথে বাজারে গেল।",
+    "en": "In the morning Ahmad went to the market with his mother."
+   },
+   {
+    "ar": "قَالَتْ|qala أُمُّ|umm أَحْمَدَ:|ahmad «أُرِيدُ|urid مِغْرَفَةً|mighrafa وَمِقْلَاةً|wa+miqlat وَمِقَصًّا.»|wa+miqass",
+    "bn": "আহমাদের মা বললেন, «আমি একটি হাতা, একটি ভাজার কড়াই আর একটি কাঁচি চাই।»",
+    "en": "Ahmad’s mother said, “I want a ladle, a frying-pan and a pair of scissors.”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ:|ahmad «وَأَنَا|wa+ana أُرِيدُ|urid مِسْطَرَةً|mistara وَمِبْرَاةً|wa+mibrat وَمِمْحَاةً.»|wa+mimhat",
+    "bn": "আহমাদ বলল, «আর আমি চাই একটি স্কেল, একটি পেনসিল-কাটার আর একটি রাবার।»",
+    "en": "Ahmad said, “And I want a ruler, a pencil-sharpener and an eraser.”"
+   },
+   {
+    "ar": "قَالَتْ|qala أُمُّهُ:|umm+hu «طَلِبَاتُكَ|talaba+ka كَثِيرَةٌ|kathira يَا|ya أَحْمَدُ،|ahmad وَلَكِنْ|wa+lakin طَبْعًا|tabaan أَشْتَرِي|ishtara لَكَ|li+ka هَذِهِ|hadhihi الْأَشْيَاءَ.»|ashya",
+    "bn": "তার মা বললেন, «আহমাদ, তোমার চাহিদা অনেক, তবুও অবশ্যই আমি তোমার জন্য এসব জিনিস কিনব।»",
+    "en": "His mother said, “Your requests are many, Ahmad, but of course I will buy you these things.”"
+   },
+   {
+    "ar": "وَعِنْدَ|wa+inda بَابِ|bab السُّوقِ|suq بَقَّالٌ.|baqqal فَقَالَتْ|fa+qala لَهُ:|li+hu «أُرِيدُ|urid قَمْحًا|qamh وَعَدَسًا.»|wa+adas",
+    "bn": "বাজারের দরজার কাছে একজন মুদি দোকানদার ছিল। মা তাকে বললেন, «আমি গম আর মসুর ডাল চাই।»",
+    "en": "By the market gate there was a grocer. She said to him, “I want wheat and lentils.”"
+   },
+   {
+    "ar": "وَزَنَ|wazana الْبَقَّالُ|baqqal الْقَمْحَ|qamh بِمِيزَانِهِ،|bi+mizan+hu فَوَجَدَتْهُ|fa+wajada+hu أُمُّ|umm أَحْمَدَ|ahmad نَاقِصًا.|naqis",
+    "bn": "মুদি দোকানদার তার দাঁড়িপাল্লায় গম মাপল, আর আহমাদের মা দেখলেন তা কম।",
+    "en": "The grocer weighed the wheat on his scales, and Ahmad’s mother found it short."
+   },
+   {
+    "ar": "جَاءَ|jaa هِشَامٌ|hisham وَمَعَهُ|wa+maa+hu مِكْيَالٌ.|mikyal",
+    "bn": "হিশাম এলো, তার সাথে একটি মাপার পাত্র ছিল।",
+    "en": "Hisham came, and he had a measure with him."
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «لَا|la تَشْتَرِ|ishtara مِنْ|min هَذَا|hadha الْبَقَّالِ|baqqal يَا|ya أُمَّ|umm أَحْمَدَ،|ahmad فَهُوَ|fa+huwa مُطَفِّفٌ!»|mutaffif",
+    "bn": "হিশাম বলল, «উম্মে আহমাদ, এই মুদির কাছ থেকে কিছু কিনবেন না, কারণ সে মাপে কম দেয়!»",
+    "en": "Hisham said, “Do not buy from this grocer, Umm Ahmad, for he gives short measure!”"
+   },
+   {
+    "ar": "كَالَ|kaala هِشَامٌ|hisham الْقَمْحَ|qamh بِوَاسِطَةِ|bi+wasita الْمِكْيَالِ|mikyal وَقَالَ:|wa+qala «نَعَمْ،|naam هَذَا|hadha نَاقِصٌ!»|naqis",
+    "bn": "হিশাম মাপার পাত্রের মাধ্যমে গম মাপল এবং বলল, «হ্যাঁ, এটা কম!»",
+    "en": "Hisham measured the wheat by means of the measure and said, “Yes, this is short!”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ:|ahmad «هَذَا|hadha بَقَّالٌ|baqqal مُطَفِّفٌ!»|mutaffif",
+    "bn": "আহমাদ বলল, «এ তো এক মাপে-কম-দেওয়া মুদি!»",
+    "en": "Ahmad said, “This is a grocer who gives short measure!”"
+   },
+   {
+    "ar": "فَنَصَحَ|fa+nasaha هِشَامٌ|hisham لِلْبَقَّالِ:|li+baqqal «هَاتِ|hati مِيزَانًا|mizan أَجْوَدَ|ajwad يَا|ya أَخِي!»|akh+i",
+    "bn": "তখন হিশাম মুদিকে উপদেশ দিল, «ভাই, আরও ভালো একটি দাঁড়িপাল্লা আনো!»",
+    "en": "Then Hisham advised the grocer, “Bring a better balance, brother!”"
+   },
+   {
+    "ar": "قَالَتْ|qala أُمُّ|umm أَحْمَدَ:|ahmad «شُكْرًا|shukran يَا|ya هِشَامُ!|hisham وَمَاذَا|wa+madha عِنْدَكَ|inda+ka فِي|fi بَيْتِكَ؟»|bayt+ka",
+    "bn": "আহমাদের মা বললেন, «ধন্যবাদ হিশাম! আর তোমার বাড়িতে কী আছে?»",
+    "en": "Ahmad’s mother said, “Thank you, Hisham! And what do you have in your house?”"
+   },
+   {
+    "ar": "قَالَ|qala هِشَامٌ:|hisham «عِنْدِي|inda+i آلَاتٌ|ala كَثِيرَةٌ:|kathira مِنْشَارٌ|minshar وَمِطْرَقَةٌ|wa+mitraqa وَمِبْرَدٌ|wa+mibrad وَمِثْقَبٌ|wa+mithqab وَمِقْيَاسٌ.»|wa+miqyas",
+    "bn": "হিশাম বলল, «আমার অনেক যন্ত্র আছে: করাত, হাতুড়ি, উখা, ড্রিল আর মাপার যন্ত্র।»",
+    "en": "Hisham said, “I have many tools: a saw, a hammer, a file, a drill and a measuring instrument.”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ:|ahmad «وَعِنْدَ|wa+inda جَارِنَا|jar+na مِحْرَاثٌ|mihrath وَمِحْلَبٌ|wa+mihlab وَمِعْصَرَةٌ|wa+misara وَمِصْفَاةٌ.»|wa+misfat",
+    "bn": "আহমাদ বলল, «আর আমাদের প্রতিবেশীর কাছে আছে লাঙ্গল, দুধ দোহনের পাত্র, রস বের করার যন্ত্র আর ছাঁকনি।»",
+    "en": "Ahmad said, “And our neighbour has a plough, a milking vessel, a press and a strainer.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma ذَهَبَتْ|dhahabat أُمُّ|umm أَحْمَدَ|ahmad إِلَى|ila بَقَّالٍ|baqqal آخَرَ،|akhar وَكَانَ|wa+kana مِيزَانُهُ|mizan+hu صَحِيحًا.|sahih",
+    "bn": "তারপর আহমাদের মা অন্য এক মুদির কাছে গেলেন, আর তার দাঁড়িপাল্লা ছিল ঠিক।",
+    "en": "Then Ahmad’s mother went to another grocer, and his scales were correct."
+   },
+   {
+    "ar": "ثُمَّ|thumma وَدَّعَ|waddaa أَحْمَدُ|ahmad هِشَامًا.|hisham",
+    "bn": "তারপর আহমাদ হিশামকে বিদায় জানাল।",
+    "en": "Then Ahmad said goodbye to Hisham."
+   },
+   {
+    "ar": "كَانَ|kana الْمِصْعَدُ|misad فِي|fi الْبَيْتِ|bayt مَكْسُورًا،|maksur فَرَقِيَ|fa+raqiya أَحْمَدُ|ahmad مِرْقَاةً|mirqat بَعْدَ|bada مِرْقَاةٍ.|mirqat",
+    "bn": "বাড়ির লিফটটি ভাঙা ছিল, তাই আহমাদ এক ধাপের পর এক ধাপ বেয়ে উঠল।",
+    "en": "The lift in the house was broken, so Ahmad climbed up, step after step."
+   },
+   {
+    "ar": "قَالَتْ|qala أُمُّ|umm أَحْمَدَ:|ahmad «أَنَا|ana أَقْلِي|qalaa الْبَيْضَ|bayd فِي|fi الْمِقْلَاةِ|miqlat الْجَدِيدَةِ،|jadid وَهِيَ|wa+hiya مِنْ|min طِرَازٍ|tiraz جَيِّدٍ.»|jayyid",
+    "bn": "আহমাদের মা বললেন, «আমি নতুন কড়াইয়ে ডিম ভাজছি, আর সেটা ভালো মডেলের।»",
+    "en": "Ahmad’s mother said, “I am frying eggs in the new frying-pan, and it is of a good model.”"
+   },
+   {
+    "ar": "وَبَرَى|wa+bara أَحْمَدُ|ahmad قَلَمَ|qalam_rasas الرَّصَاصِ|qalam_rasas بِالْمِبْرَاةِ.|bi+mibrat",
+    "bn": "আর আহমাদ পেনসিল-কাটার দিয়ে তার পেনসিল কাটল।",
+    "en": "And Ahmad sharpened the pencil with the pencil-sharpener."
+   },
+   {
+    "ar": "ثُمَّ|thumma رَسَمَ|rasama ذِئْبًا|dhib لَهُ|li+hu مَخَالِبُ.|mikhlab",
+    "bn": "তারপর সে একটি নেকড়ে আঁকল, যার নখর আছে।",
+    "en": "Then he drew a wolf that had claws."
+   },
+   {
+    "ar": "ضَحِكَتْ|dahika أُمُّهُ|umm+hu وَقَالَتْ:|wa+qala «هَذَا|hadha نَمِرٌ|namir جَمِيلٌ!»|jamil",
+    "bn": "তার মা হেসে বললেন, «এটা তো সুন্দর একটি চিতাবাঘ!»",
+    "en": "His mother laughed and said, “This is a beautiful leopard!”"
+   },
+   {
+    "ar": "قَالَ|qala أَحْمَدُ:|ahmad «لَا،|la هَذَا|hadha ذِئْبٌ!»|dhib فَمَحَاهُ|fa+maha+hu بِالْمِمْحَاةِ|bi+mimhat وَرَسَمَ|wa+rasama نَمِرًا.|namir",
+    "bn": "আহমাদ বলল, «না, এটা নেকড়ে!» তারপর রাবার দিয়ে সেটা মুছে ফেলে একটি চিতাবাঘ আঁকল।",
+    "en": "Ahmad said, “No, this is a wolf!” Then he erased it with the eraser and drew a leopard."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنِ الْمُطَفِّفُ؟",
+   "bn": "কে মাপে কম দেয়?",
+   "en": "Who gives short measure?",
+   "o": [
+    "بَقَّالٌ عِنْدَ بَابِ السُّوقِ.",
+    "هِشَامٌ.",
+    "أَحْمَدُ.",
+    "أُمُّ أَحْمَدَ."
+   ]
+  },
+  {
+   "q": "بِمَاذَا كَالَ هِشَامٌ الْقَمْحَ؟",
+   "bn": "হিশাম কী দিয়ে গম মাপল?",
+   "en": "What did Hisham measure the wheat with?",
+   "o": [
+    "بِالْمِكْيَالِ.",
+    "بِالْمِنْشَارِ.",
+    "بِالْمِقَصِّ.",
+    "بِالْمِبْرَاةِ."
+   ]
+  },
+  {
+   "q": "مَاذَا مَحَا أَحْمَدُ بِالْمِمْحَاةِ؟",
+   "bn": "আহমাদ রাবার দিয়ে কী মুছল?",
+   "en": "What did Ahmad erase with the eraser?",
+   "o": [
+    "الذِّئْبَ.",
+    "الْقَمْحَ.",
+    "الْمِيزَانَ.",
+    "السَّيَّارَةَ."
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "miqlat",
+   "a": "أَقْلِي الْبَيْضَ فِي",
+   "b": "",
+   "o": [
+    "الْمِقْلَاةِ",
+    "الْمِصْعَدِ",
+    "الْمِنْشَارِ",
+    "الْمِيزَانِ"
+   ],
+   "bn": "আমি কড়াইয়ে ডিম ভাজি।",
+   "en": "I fry eggs in the frying-pan."
+  },
+  {
+   "w": "mimhat",
+   "a": "أَمْحُو الذِّئْبَ",
+   "b": "",
+   "o": [
+    "بِالْمِمْحَاةِ",
+    "بِالْمِنْشَارِ",
+    "بِالْمِقْلَاةِ",
+    "بِالْمِصْعَدِ"
+   ],
+   "bn": "আমি রাবার দিয়ে নেকড়েটা মুছি।",
+   "en": "I erase the wolf with the eraser."
+  },
+  {
+   "w": "mibrat",
+   "a": "أَبْرِي قَلَمَ الرَّصَاصِ",
+   "b": "",
+   "o": [
+    "بِالْمِبْرَاةِ",
+    "بِالْمِيزَانِ",
+    "بِالْمِصْعَدِ",
+    "بِالْمِكْيَالِ"
+   ],
+   "bn": "আমি পেনসিল-কাটার দিয়ে পেনসিল কাটি।",
+   "en": "I sharpen the pencil with the sharpener."
+  },
+  {
+   "w": "mizan",
+   "a": "يَزِنُ الْبَقَّالُ الْقَمْحَ",
+   "b": "",
+   "o": [
+    "بِالْمِيزَانِ",
+    "بِالْمِقْلَاةِ",
+    "بِالْمِمْحَاةِ",
+    "بِالْمِبْرَاةِ"
+   ],
+   "bn": "মুদি দাঁড়িপাল্লা দিয়ে গম মাপে।",
+   "en": "The grocer weighs the wheat on the balance."
+  },
+  {
+   "w": "mikyal",
+   "a": "كَالَ هِشَامٌ الْقَمْحَ",
+   "b": "",
+   "o": [
+    "بِالْمِكْيَالِ",
+    "بِالْمِنْشَارِ",
+    "بِالْمِقْلَاةِ",
+    "بِالْمِمْحَاةِ"
+   ],
+   "bn": "হিশাম মাপার পাত্র দিয়ে গম মাপল।",
+   "en": "Hisham measured the wheat with the measure."
+  },
+  {
+   "w": "miqass",
+   "a": "أَقُصُّ الْوَرَقَ",
+   "b": "",
+   "o": [
+    "بِالْمِقَصِّ",
+    "بِالْمِصْعَدِ",
+    "بِالْمِيزَانِ",
+    "بِالْمِقْلَاةِ"
+   ],
+   "bn": "আমি কাঁচি দিয়ে কাগজ কাটি।",
+   "en": "I cut the paper with the scissors."
+  },
+  {
+   "w": "mighrafa",
+   "a": "أَغْرِفُ الْعَدَسَ",
+   "b": "",
+   "o": [
+    "بِالْمِغْرَفَةِ",
+    "بِالْمِصْعَدِ",
+    "بِالْمِنْشَارِ",
+    "بِالْمِسْطَرَةِ"
+   ],
+   "bn": "আমি হাতা দিয়ে মসুর ডাল তুলি।",
+   "en": "I scoop the lentils with the ladle."
+  },
+  {
+   "w": "mutaffif",
+   "a": "هَذَا الْبَقَّالُ",
+   "b": "، وَالْقَمْحُ نَاقِصٌ.",
+   "o": [
+    "مُطَفِّفٌ",
+    "مِنْشَارٌ",
+    "مِصْعَدٌ",
+    "مِقَصٌّ"
+   ],
+   "bn": "এই মুদি মাপে কম দেয়, আর গম কম।",
+   "en": "This grocer gives short measure, and the wheat is short."
+  },
+  {
+   "w": "qamh",
+   "a": "الْخُبْزُ مِنَ",
+   "b": "",
+   "o": [
+    "الْقَمْحِ",
+    "الْمِنْشَارِ",
+    "الْمِقَصِّ",
+    "الْمِصْعَدِ"
+   ],
+   "bn": "রুটি গম থেকে হয়।",
+   "en": "Bread is made from wheat."
+  },
+  {
+   "w": "dhib",
+   "a": "رَسَمَ أَحْمَدُ",
+   "b": "لَهُ مَخَالِبُ.",
+   "o": [
+    "ذِئْبًا",
+    "مِقَصًّا",
+    "مِصْعَدًا",
+    "مِيزَانًا"
+   ],
+   "bn": "আহমাদ একটি নেকড়ে আঁকল, যার নখর আছে।",
+   "en": "Ahmad drew a wolf that has claws."
+  },
+  {
+   "w": "waddaa",
+   "a": "",
+   "b": "أَحْمَدُ هِشَامًا.",
+   "o": [
+    "وَدَّعَ",
+    "مِنْشَارٌ",
+    "مِيزَانٌ",
+    "مِقَصٌّ"
+   ],
+   "bn": "আহমাদ হিশামকে বিদায় জানাল।",
+   "en": "Ahmad said goodbye to Hisham."
+  },
+  {
+   "w": "ajwad",
+   "a": "هَذَا الْمِيزَانُ",
+   "b": "مِنْ ذَاكَ.",
+   "o": [
+    "أَجْوَدُ",
+    "مِقَصٌّ",
+    "مِنْشَارٌ",
+    "مِصْعَدٌ"
+   ],
+   "bn": "এই দাঁড়িপাল্লা ওটার চেয়ে ভালো।",
+   "en": "This balance is better than that one."
+  }
+ ]
+}

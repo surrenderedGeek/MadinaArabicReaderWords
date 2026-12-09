@@ -1,0 +1,1161 @@
+{
+ "book": 3,
+ "lesson": 10,
+ "title": {
+  "en": "The present tense; 21 to 30",
+  "bn": "মুদারি (বর্তমান কাল); ২১ থেকে ৩০"
+ },
+ "focus": {
+  "en": "This lesson teaches the present-future tense, الْمُضَارِعُ: put يَـ before the verb, give the first root letter a sukun and the last a dammah: كَتَبَ ← يَكْتُبُ “he writes, he will write”. The middle vowel has to be learnt with each verb: جَلَسَ يَجْلِسُ، ذَهَبَ يَذْهَبُ، فَهِمَ يَفْهَمُ. It also teaches the numbers 21 to 30 (خَمْسَةٌ وَعِشْرُونَ رَجُلًا), telling time with إِلَّا (التَّاسِعَةُ إِلَّا رُبْعًا), and بَيْنَ “between”.",
+  "bn": "এই পাঠে মুদারি (বর্তমান-ভবিষ্যৎ কাল) শেখানো হয়েছে: ক্রিয়ার আগে يَـ বসে, প্রথম মূল অক্ষরে সুকুন আর শেষ অক্ষরে পেশ হয়: كَتَبَ ← يَكْتُبُ “সে লেখে, লিখবে”। মাঝের অক্ষরের স্বরচিহ্ন প্রতিটি ক্রিয়ার সাথে মুখস্থ করতে হয়: جَلَسَ يَجْلِسُ، ذَهَبَ يَذْهَبُ، فَهِمَ يَفْهَمُ। এছাড়া আছে ২১ থেকে ৩০ সংখ্যা (خَمْسَةٌ وَعِشْرُونَ رَجُلًا), إِلَّا দিয়ে সময় বলা (التَّاسِعَةُ إِلَّا رُبْعًا), আর بَيْنَ “মাঝে”।"
+ },
+ "words": {
+  "amila": {
+   "ar": "عَمِلَ",
+   "pres": "يَعْمَلُ",
+   "mas": "عَمَلٌ",
+   "t": "v",
+   "en": "to work",
+   "bn": "কাজ করা",
+   "note_en": "i-a group: عَمِلَ يَعْمَلُ.",
+   "note_bn": "i-a শ্রেণি: عَمِلَ يَعْمَلُ।"
+  },
+  "rakaa": {
+   "ar": "رَكَعَ",
+   "pres": "يَرْكَعُ",
+   "mas": "رُكُوعٌ",
+   "t": "v",
+   "en": "to bow (in prayer)",
+   "bn": "রুকু করা",
+   "note_en": "a-a group: رَكَعَ يَرْكَعُ.",
+   "note_bn": "a-a শ্রেণি: رَكَعَ يَرْكَعُ।"
+  },
+  "sajada": {
+   "ar": "سَجَدَ",
+   "pres": "يَسْجُدُ",
+   "mas": "سُجُودٌ",
+   "t": "v",
+   "en": "to prostrate (perform sajdah)",
+   "bn": "সিজদা করা",
+   "note_en": "a-u group: سَجَدَ يَسْجُدُ.",
+   "note_bn": "a-u শ্রেণি: سَجَدَ يَسْجُدُ।"
+  },
+  "faala": {
+   "ar": "فَعَلَ",
+   "pres": "يَفْعَلُ",
+   "mas": "فِعْلٌ",
+   "t": "v",
+   "en": "to do",
+   "bn": "করা",
+   "note_en": "a-a group: فَعَلَ يَفْعَلُ. مَاذَا يَفْعَلُ؟ = What does he do?",
+   "note_bn": "a-a শ্রেণি: فَعَلَ يَفْعَلُ। مَاذَا يَفْعَلُ؟ = সে কী করে?"
+  },
+  "rakiba": {
+   "ar": "رَكِبَ",
+   "pres": "يَرْكَبُ",
+   "mas": "رُكُوبٌ",
+   "t": "v",
+   "en": "to ride, to get on (a vehicle)",
+   "bn": "চড়া, আরোহণ করা",
+   "note_en": "i-a group: رَكِبَ يَرْكَبُ. The vehicle is its object: رَكِبَ الْحَافِلَةَ.",
+   "note_bn": "i-a শ্রেণি: رَكِبَ يَرْكَبُ। যানবাহনটি মাফঊল বিহি হয়: رَكِبَ الْحَافِلَةَ।"
+  },
+  "nazala": {
+   "ar": "نَزَلَ",
+   "pres": "يَنْزِلُ",
+   "mas": "نُزُولٌ",
+   "t": "v",
+   "en": "to get off, to come down",
+   "bn": "নামা",
+   "note_en": "a-i group: نَزَلَ يَنْزِلُ. نَزَلَ مِنَ الْحَافِلَةِ = he got off the bus.",
+   "note_bn": "a-i শ্রেণি: نَزَلَ يَنْزِلُ। نَزَلَ مِنَ الْحَافِلَةِ = সে বাস থেকে নামল।"
+  },
+  "yaktubu": {
+   "ar": "يَكْتُبُ",
+   "verb": "كَتَبَ",
+   "t": "v",
+   "en": "he writes, he will write",
+   "bn": "সে লেখে, লিখবে",
+   "note_en": "a-u group: كَتَبَ يَكْتُبُ.",
+   "note_bn": "a-u শ্রেণি: كَتَبَ يَكْتُبُ।"
+  },
+  "yajlisu": {
+   "ar": "يَجْلِسُ",
+   "verb": "جَلَسَ",
+   "t": "v",
+   "en": "he sits",
+   "bn": "সে বসে",
+   "note_en": "a-i group: جَلَسَ يَجْلِسُ.",
+   "note_bn": "a-i শ্রেণি: جَلَسَ يَجْلِسُ।"
+  },
+  "yadhhabu": {
+   "ar": "يَذْهَبُ",
+   "verb": "ذَهَبَ",
+   "t": "v",
+   "en": "he goes",
+   "bn": "সে যায়",
+   "note_en": "a-a group: ذَهَبَ يَذْهَبُ.",
+   "note_bn": "a-a শ্রেণি: ذَهَبَ يَذْهَبُ।"
+  },
+  "yaqrau": {
+   "ar": "يَقْرَأُ",
+   "verb": "قَرَأَ",
+   "t": "v",
+   "en": "he reads",
+   "bn": "সে পড়ে",
+   "note_en": "a-a group: قَرَأَ يَقْرَأُ.",
+   "note_bn": "a-a শ্রেণি: قَرَأَ يَقْرَأُ।"
+  },
+  "yafhamu": {
+   "ar": "يَفْهَمُ",
+   "verb": "فَهِمَ",
+   "t": "v",
+   "en": "he understands",
+   "bn": "সে বোঝে",
+   "note_en": "i-a group: فَهِمَ يَفْهَمُ.",
+   "note_bn": "i-a শ্রেণি: فَهِمَ يَفْهَمُ।"
+  },
+  "yashrabu": {
+   "ar": "يَشْرَبُ",
+   "verb": "شَرِبَ",
+   "t": "v",
+   "en": "he drinks",
+   "bn": "সে পান করে",
+   "note_en": "i-a group: شَرِبَ يَشْرَبُ.",
+   "note_bn": "i-a শ্রেণি: شَرِبَ يَشْرَبُ।"
+  },
+  "mudari": {
+   "ar": "الْمُضَارِعُ",
+   "t": "n",
+   "g": "m",
+   "en": "the present-future tense",
+   "bn": "মুদারি (বর্তমান-ভবিষ্যৎ কাল)",
+   "note_en": "Made with one of the prefixes يـ، تـ، أ، نـ: يَكْتُبُ.",
+   "note_bn": "يـ، تـ، أ، نـ এর একটি আগে বসিয়ে তৈরি হয়: يَكْتُبُ।"
+  },
+  "daiman": {
+   "ar": "دَائِمًا",
+   "t": "p",
+   "en": "always",
+   "bn": "সবসময়"
+  },
+  "ahyanan": {
+   "ar": "أَحْيَانًا",
+   "t": "p",
+   "en": "sometimes",
+   "bn": "মাঝে মাঝে"
+  },
+  "marratan_ukhra": {
+   "ar": "مَرَّةً أُخْرَى",
+   "t": "x",
+   "en": "once again, another time",
+   "bn": "আরেকবার, আবার"
+  },
+  "ard": {
+   "ar": "عَرْضٌ",
+   "t": "n",
+   "g": "m",
+   "en": "width",
+   "bn": "প্রস্থ"
+  },
+  "tul": {
+   "ar": "طُولٌ",
+   "t": "n",
+   "g": "m",
+   "en": "length",
+   "bn": "দৈর্ঘ্য"
+  },
+  "masafa": {
+   "ar": "مَسَافَةٌ",
+   "t": "n",
+   "g": "f",
+   "en": "distance",
+   "bn": "দূরত্ব"
+  },
+  "kilumitr": {
+   "ar": "كِيلُومِتْرٌ",
+   "pl": "كِيلُومِتْرَاتٌ",
+   "t": "n",
+   "g": "m",
+   "en": "kilometre",
+   "bn": "কিলোমিটার"
+  },
+  "santimitr": {
+   "ar": "سَنْتِيمِتْرٌ",
+   "pl": "سَنْتِيمِتْرَاتٌ",
+   "t": "n",
+   "g": "m",
+   "en": "centimetre",
+   "bn": "সেন্টিমিটার"
+  },
+  "mitr": {
+   "ar": "مِتْرٌ",
+   "pl": "أَمْتَارٌ",
+   "t": "n",
+   "g": "m",
+   "en": "metre",
+   "bn": "মিটার"
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "t": "n",
+   "g": "m",
+   "en": "office",
+   "bn": "অফিস, দপ্তর",
+   "note_en": "You know مَكْتَبٌ as 'desk'; here it means 'office'.",
+   "note_bn": "مَكْتَبٌ মানে ডেস্ক জানা আছে; এখানে এর অর্থ অফিস।"
+  },
+  "amil": {
+   "ar": "عَامِلٌ",
+   "pl": "عُمَّالٌ",
+   "t": "n",
+   "g": "m",
+   "en": "worker, labourer",
+   "bn": "শ্রমিক"
+  },
+  "masna": {
+   "ar": "مَصْنَعٌ",
+   "t": "n",
+   "g": "m",
+   "en": "factory",
+   "bn": "কারখানা"
+  },
+  "baynahuma": {
+   "ar": "بَيْنَهُمَا",
+   "t": "x",
+   "en": "between them (the two)",
+   "bn": "তাদের দুটির মাঝে"
+  },
+  "illa": {
+   "ar": "إِلَّا",
+   "t": "p",
+   "en": "except; (in time) to",
+   "bn": "ছাড়া; (সময়ে) বাকি",
+   "note_en": "The noun after it is mansub: التَّاسِعَةُ إِلَّا رُبْعًا = a quarter to nine.",
+   "note_bn": "পরের বিশেষ্য মানসূব হয়: التَّاسِعَةُ إِلَّا رُبْعًا = পৌনে নয়টা।"
+  },
+  "mubakkiran": {
+   "ar": "مُبَكِّرًا",
+   "t": "p",
+   "en": "early",
+   "bn": "তাড়াতাড়ি, সকাল সকাল",
+   "note_en": "For a woman: مُبَكِّرَةً.",
+   "note_bn": "নারীর ক্ষেত্রে: مُبَكِّرَةً।"
+  },
+  "mutaakhkhiran": {
+   "ar": "مُتَأَخِّرًا",
+   "t": "p",
+   "en": "late",
+   "bn": "দেরিতে",
+   "note_en": "For a woman: مُتَأَخِّرَةً.",
+   "note_bn": "নারীর ক্ষেত্রে: مُتَأَخِّرَةً।"
+  },
+  "thalathun": {
+   "ar": "ثَلَاثُونَ",
+   "t": "u",
+   "en": "thirty",
+   "bn": "ত্রিশ",
+   "note_en": "The counted noun is singular and mansub: ثَلَاثُونَ طَالِبًا.",
+   "note_bn": "গণিত বিশেষ্য একবচন ও মানসূব: ثَلَاثُونَ طَالِبًا।"
+  }
+ },
+ "known": {
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "yusuf": {
+   "ar": "يُوسُفُ",
+   "bn": "ইউসুফ",
+   "en": "Yusuf",
+   "b": 2,
+   "l": 4
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, him",
+   "b": 1,
+   "l": 10
+  },
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "b": 1,
+   "l": 4
+  },
+  "muhandis": {
+   "ar": "مُهَنْدِسٌ",
+   "bn": "ইঞ্জিনিয়ার",
+   "en": "engineer",
+   "b": 1,
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "-এ, মধ্যে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "mia": {
+   "ar": "مِائَةٌ",
+   "bn": "একশো",
+   "en": "hundred",
+   "b": 3,
+   "l": 1
+  },
+  "saba": {
+   "ar": "سَبْعَةٌ",
+   "bn": "সাত",
+   "en": "seven",
+   "b": 2,
+   "l": 9
+  },
+  "ishrun": {
+   "ar": "عِشْرُونَ",
+   "bn": "বিশ",
+   "en": "twenty",
+   "b": 3,
+   "l": 3
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, তাতে",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "fiha": {
+   "ar": "فِيهَا",
+   "bn": "এতে, তাতে",
+   "en": "in it (feminine)",
+   "b": 2,
+   "l": 1
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "fajr": {
+   "ar": "الْفَجْرُ",
+   "bn": "ফজর",
+   "en": "dawn; Fajr",
+   "b": 1,
+   "l": 3
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, তখন",
+   "en": "so, then",
+   "b": 3,
+   "l": 6
+  },
+  "shay": {
+   "ar": "شَايٌ",
+   "bn": "চা",
+   "en": "tea",
+   "b": 1,
+   "l": 6
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "maghrib": {
+   "ar": "الْمَغْرِبُ",
+   "bn": "মাগরিব",
+   "en": "sunset; Maghrib",
+   "b": 1,
+   "l": 3
+  },
+  "yawm_sabt": {
+   "ar": "يَوْمُ السَّبْتِ",
+   "bn": "শনিবার",
+   "en": "Saturday",
+   "b": 2,
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘড়ি; ঘণ্টা",
+   "en": "watch; hour",
+   "b": 1,
+   "l": 4
+  },
+  "sabi": {
+   "ar": "السَّابِعُ",
+   "bn": "সপ্তম",
+   "en": "the seventh",
+   "b": 3,
+   "l": 3
+  },
+  "rub": {
+   "ar": "رُبْعٌ",
+   "bn": "এক-চতুর্থাংশ, সিকি",
+   "en": "a quarter",
+   "b": 3,
+   "l": 7
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 3,
+   "l": 3
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (অতীতের না-বাচক)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "সে পেল",
+   "en": "he found",
+   "b": 3,
+   "l": 7
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "zawja": {
+   "ar": "زَوْجَةٌ",
+   "bn": "স্ত্রী",
+   "en": "wife",
+   "b": 2,
+   "l": 3
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "nisf": {
+   "ar": "نِصْفٌ",
+   "bn": "অর্ধেক",
+   "en": "half",
+   "b": 2,
+   "l": 9
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "laalla": {
+   "ar": "لَعَلَّ",
+   "bn": "হয়তো, আশা করি",
+   "en": "perhaps, I hope",
+   "b": 3,
+   "l": 1
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "khamsa": {
+   "ar": "خَمْسَةٌ",
+   "bn": "পাঁচ",
+   "en": "five",
+   "b": 2,
+   "l": 9
+  },
+  "hafila": {
+   "ar": "حَافِلَةٌ",
+   "bn": "বাস",
+   "en": "bus",
+   "b": 2,
+   "l": 9
+  },
+  "ithnan": {
+   "ar": "اثْنَانِ",
+   "bn": "দুই",
+   "en": "two (masculine)",
+   "b": 2,
+   "l": 9
+  },
+  "rakib": {
+   "ar": "رَاكِبٌ",
+   "bn": "যাত্রী",
+   "en": "passenger",
+   "b": 2,
+   "l": 9
+  },
+  "thamin": {
+   "ar": "الثَّامِنُ",
+   "bn": "অষ্টম",
+   "en": "the eighth",
+   "b": 3,
+   "l": 3
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "সে প্রবেশ করল",
+   "en": "he entered",
+   "b": 3,
+   "l": 4
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "সে জিজ্ঞেস করল",
+   "en": "he asked",
+   "b": 3,
+   "l": 5
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "matam": {
+   "ar": "مَطْعَمٌ",
+   "bn": "খাবার ঘর, রেস্তোরাঁ",
+   "en": "restaurant, dining hall",
+   "b": 2,
+   "l": 3
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone, someone",
+   "b": 2,
+   "l": 1
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল",
+   "en": "he was",
+   "b": 3,
+   "l": 7
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "সে এল",
+   "en": "he came",
+   "b": 3,
+   "l": 3
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "zuhr": {
+   "ar": "الظُّهْرُ",
+   "bn": "যোহর, দুপুর",
+   "en": "midday; Dhuhr",
+   "b": 1,
+   "l": 3
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ashir": {
+   "ar": "الْعَاشِرُ",
+   "bn": "দশম",
+   "en": "the tenth",
+   "b": 3,
+   "l": 3
+  },
+  "ashr": {
+   "ar": "عَشْرُ",
+   "bn": "দশ (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "ten (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "daqiqa": {
+   "ar": "دَقِيقَةٌ",
+   "bn": "মিনিট",
+   "en": "minute",
+   "b": 2,
+   "l": 12
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "b": 3,
+   "l": 9
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our, us",
+   "b": 2,
+   "l": 4
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "সে লিখল",
+   "en": "he wrote",
+   "b": 3,
+   "l": 5
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "madi": {
+   "ar": "الْمَاضِي",
+   "bn": "মাযী (অতীত কাল)",
+   "en": "the past tense",
+   "b": 3,
+   "l": 4
+  },
+  "bayna": {
+   "ar": "بَيْنَ",
+   "bn": "মাঝে, মধ্যে",
+   "en": "between",
+   "b": 3,
+   "l": 7
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "أَيْنَ عَمِّي؟",
+   "bn": "চাচা কোথায়?",
+   "en": "Where is my uncle?"
+  },
+  "lines": [
+   {
+    "ar": "لِيُوسُفَ|li+yusuf عَمٌّ|amm اسْمُهُ|ism+hu خَالِدٌ.|khalid خَالِدٌ|khalid مُهَنْدِسٌ،|muhandis وَهُوَ|wa+huwa يَعْمَلُ|amila فِي|fi مَصْنَعٍ|masna بَيْنَ|bayna الْمَدِينَةِ|madina وَالْمَطَارِ.|wa+matar",
+    "bn": "ইউসুফের একজন চাচা আছেন, তাঁর নাম খালিদ। খালিদ ইঞ্জিনিয়ার; তিনি শহর আর বিমানবন্দরের মাঝখানে একটি কারখানায় কাজ করেন।",
+    "en": "Yusuf has an uncle named Khalid. Khalid is an engineer; he works in a factory between the city and the airport."
+   },
+   {
+    "ar": "الْمَصْنَعُ|masna كَبِيرٌ:|kabir طُولُهُ|tul+hu مِائَةُ|mia مِتْرٍ،|mitr وَعَرْضُهُ|wa+ard+hu سَبْعَةٌ|saba وَعِشْرُونَ|wa+ishrun مِتْرًا،|mitr وَفِيهِ|wa+fihi ثَلَاثُونَ|thalathun عَامِلًا.|amil",
+    "bn": "কারখানাটা বড়: এর দৈর্ঘ্য একশো মিটার, প্রস্থ সাতাশ মিটার, আর এতে ত্রিশজন শ্রমিক আছে।",
+    "en": "The factory is big: its length is a hundred metres, its width is twenty-seven metres, and thirty workers are in it."
+   },
+   {
+    "ar": "يَخْرُجُ|kharaja خَالِدٌ|khalid مِنْ|min بَيْتِهِ|bayt+hu دَائِمًا|daiman بَعْدَ|bada صَلَاةِ|salah الْفَجْرِ،|fajr وَيَرْكَبُ|wa+rakiba سَيَّارَتَهُ|sayyara+hu إِلَى|ila الْمَصْنَعِ.|masna",
+    "bn": "খালিদ সবসময় ফজরের নামাযের পরে বাড়ি থেকে বের হন এবং গাড়িতে চড়ে কারখানায় যান।",
+    "en": "Khalid always leaves his house after the Fajr prayer and drives his car to the factory."
+   },
+   {
+    "ar": "هُنَاكَ|hunaka يَجْلِسُ|yajlisu فِي|fi مَكْتَبِهِ،|maktab+hu فَيَقْرَأُ|fa+yaqrau وَيَكْتُبُ،|wa+yaktubu وَيَشْرَبُ|wa+yashrabu الشَّايَ.|shay",
+    "bn": "সেখানে তিনি তাঁর অফিসে বসেন, পড়েন, লেখেন আর চা পান করেন।",
+    "en": "There he sits in his office, reads and writes, and drinks tea."
+   },
+   {
+    "ar": "يَرْجِعُ|rajaa إِلَى|ila الْبَيْتِ|bayt بَعْدَ|bada صَلَاةِ|salah الْعَصْرِ،|asr وَأَحْيَانًا|wa+ahyanan يَرْجِعُ|rajaa مُتَأَخِّرًا،|mutaakhkhiran بَعْدَ|bada صَلَاةِ|salah الْمَغْرِبِ.|maghrib",
+    "bn": "তিনি আসরের নামাযের পরে বাড়ি ফেরেন, আর মাঝে মাঝে দেরিতে ফেরেন, মাগরিবের নামাযের পরে।",
+    "en": "He returns home after the Asr prayer, and sometimes he returns late, after the Maghrib prayer."
+   },
+   {
+    "ar": "فِي|fi يَوْمِ|yawm_sabt السَّبْتِ|yawm_sabt ذَهَبَ|dhahaba يُوسُفُ|yusuf إِلَى|ila بَيْتِ|bayt عَمِّهِ|amm+hu مُبَكِّرًا،|mubakkiran فِي|fi السَّاعَةِ|saa السَّابِعَةِ|sabi إِلَّا|illa رُبْعًا.|rub",
+    "bn": "শনিবার ইউসুফ সকাল সকাল চাচার বাড়িতে গেল, পৌনে সাতটায়।",
+    "en": "On Saturday Yusuf went to his uncle’s house early, at a quarter to seven."
+   },
+   {
+    "ar": "وَلَكِنَّهُ|wa+lakinna+hu مَا|ma_neg وَجَدَ|wajada عَمَّهُ.|amm+hu قَالَتْ|qala زَوْجَةُ|zawja عَمِّهِ:|amm+hu «خَرَجَ|kharaja قَبْلَ|qabla نِصْفِ|nisf سَاعَةٍ.»|saa",
+    "bn": "কিন্তু সে চাচাকে পেল না। চাচি বললেন, «তিনি আধা ঘণ্টা আগে বের হয়েছেন।»",
+    "en": "But he did not find his uncle. His uncle’s wife said, “He went out half an hour ago.”"
+   },
+   {
+    "ar": "قَالَ|qala يُوسُفُ:|yusuf «مَاذَا|madha يَفْعَلُ|faala الْيَوْمَ|alyawma فِي|fi الْمَصْنَعِ؟»|masna قَالَتْ:|qala «لَعَلَّهُ|laalla+hu فِي|fi مَكْتَبِهِ.»|maktab+hu",
+    "bn": "ইউসুফ বলল, «আজ তিনি কারখানায় কী করছেন?» চাচি বললেন, «হয়তো তিনি তাঁর অফিসে আছেন।»",
+    "en": "Yusuf said, “What is he doing at the factory today?” She said, “Perhaps he is in his office.”"
+   },
+   {
+    "ar": "قَالَ|qala يُوسُفُ:|yusuf «كَمْ|kam كِيلُومِتْرًا|kilumitr بَيْنَ|bayna بَيْتِكُمْ|bayt+kum وَالْمَصْنَعِ؟»|wa+masna قَالَتْ:|qala «الْمَسَافَةُ|masafa بَيْنَهُمَا|baynahuma خَمْسَةٌ|khamsa وَعِشْرُونَ|wa+ishrun كِيلُومِتْرًا.»|kilumitr",
+    "bn": "ইউসুফ বলল, «আপনাদের বাড়ি আর কারখানার মাঝে কত কিলোমিটার?» তিনি বললেন, «দুটির মাঝে দূরত্ব পঁচিশ কিলোমিটার।»",
+    "en": "Yusuf said, “How many kilometres are there between your house and the factory?” She said, “The distance between them is twenty-five kilometres.”"
+   },
+   {
+    "ar": "فَرَكِبَ|fa+rakiba يُوسُفُ|yusuf الْحَافِلَةَ،|hafila وَفِيهَا|wa+fiha اثْنَانِ|ithnan وَعِشْرُونَ|wa+ishrun رَاكِبًا.|rakib",
+    "bn": "তখন ইউসুফ বাসে চড়ল; বাসে বাইশজন যাত্রী ছিল।",
+    "en": "So Yusuf got on the bus, and there were twenty-two passengers on it."
+   },
+   {
+    "ar": "نَزَلَ|nazala يُوسُفُ|yusuf مِنَ|min الْحَافِلَةِ|hafila فِي|fi السَّاعَةِ|saa الثَّامِنَةِ|thamin وَالنِّصْفِ،|wa+nisf وَدَخَلَ|wa+dakhala الْمَصْنَعَ.|masna",
+    "bn": "সাড়ে আটটায় ইউসুফ বাস থেকে নামল এবং কারখানায় ঢুকল।",
+    "en": "Yusuf got off the bus at half past eight and went into the factory."
+   },
+   {
+    "ar": "سَأَلَ|saala يُوسُفُ|yusuf عَامِلًا:|amil «أَيْنَ|ayna مَكْتَبُ|maktab الْمُهَنْدِسِ|muhandis خَالِدٍ؟»|khalid قَالَ|qala الْعَامِلُ:|amil «هُنَاكَ،|hunaka بَيْنَ|bayna الْمَسْجِدِ|masjid وَالْمَطْعَمِ.»|wa+matam",
+    "bn": "ইউসুফ একজন শ্রমিককে জিজ্ঞেস করল, «ইঞ্জিনিয়ার খালিদের অফিস কোথায়?» শ্রমিক বলল, «ওই যে, মসজিদ আর খাবার ঘরের মাঝখানে।»",
+    "en": "Yusuf asked a worker, “Where is the office of Khalid the engineer?” The worker said, “Over there, between the mosque and the dining hall.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba يُوسُفُ|yusuf إِلَى|ila الْمَكْتَبِ،|maktab فَمَا|fa+ma_neg وَجَدَ|wajada فِيهِ|fihi أَحَدًا.|ahad",
+    "bn": "ইউসুফ অফিসে গেল, কিন্তু সেখানে কাউকে পেল না।",
+    "en": "Yusuf went to the office, but he found no one in it."
+   },
+   {
+    "ar": "وَدَخَلَ|wa+dakhala الْمَسْجِدَ،|masjid فَرَكَعَ|fa+rakaa وَسَجَدَ،|wa+sajada وَمَا|wa+ma_neg كَانَ|kana عَمُّهُ|amm+hu هُنَاكَ.|hunaka",
+    "bn": "সে মসজিদে ঢুকল, রুকু করল ও সিজদা করল; কিন্তু তার চাচা সেখানে ছিলেন না।",
+    "en": "He went into the mosque, bowed and prostrated, but his uncle was not there."
+   },
+   {
+    "ar": "قَالَ|qala الْعَامِلُ:|amil «جَاءَ|jaa الْمُهَنْدِسُ|muhandis مُبَكِّرًا،|mubakkiran وَرَكِبَ|wa+rakiba سَيَّارَتَهُ|sayyara+hu مَرَّةً|marratan_ukhra أُخْرَى|marratan_ukhra وَخَرَجَ.»|wa+kharaja",
+    "bn": "শ্রমিক বলল, «ইঞ্জিনিয়ার সাহেব সকাল সকাল এসেছিলেন, তারপর আবার গাড়িতে চড়ে বের হয়ে গেছেন।»",
+    "en": "The worker said, “The engineer came early, then got into his car again and left.”"
+   },
+   {
+    "ar": "وَقَالَ:|wa+qala «يَذْهَبُ|yadhhabu دَائِمًا|daiman إِلَى|ila بَيْتِ|bayt أَخِيهِ|akh+hu فِي|fi يَوْمِ|yawm_sabt السَّبْتِ.»|yawm_sabt",
+    "bn": "সে আরও বলল, «শনিবারে তিনি সবসময় তাঁর ভাইয়ের বাড়িতে যান।»",
+    "en": "And he said, “He always goes to his brother’s house on Saturday.”"
+   },
+   {
+    "ar": "قَالَ|qala يُوسُفُ:|yusuf «إِلَى|ila بَيْتِ|bayt أَبِي؟!»|ab+i فَرَكِبَ|fa+rakiba الْحَافِلَةَ|hafila مَرَّةً|marratan_ukhra أُخْرَى|marratan_ukhra إِلَى|ila الْبَيْتِ.|bayt",
+    "bn": "ইউসুফ বলল, «আমার বাবার বাড়িতে?!» তারপর সে আবার বাসে চড়ে বাড়ির দিকে রওনা দিল।",
+    "en": "Yusuf said, “To my father’s house?!” So he got on the bus again, back home."
+   },
+   {
+    "ar": "دَخَلَ|dakhala يُوسُفُ|yusuf الْبَيْتَ|bayt فِي|fi السَّاعَةِ|saa الْعَاشِرَةِ|ashir إِلَّا|illa عَشْرَ|ashr دَقَائِقَ.|daqiqa",
+    "bn": "দশটা বাজতে দশ মিনিট বাকি থাকতে ইউসুফ বাড়িতে ঢুকল।",
+    "en": "Yusuf came into the house at ten minutes to ten."
+   },
+   {
+    "ar": "فَوَجَدَ|fa+wajada عَمَّهُ|amm+hu هُنَاكَ!|hunaka يَجْلِسُ|yajlisu بَيْنَ|bayna أَبِيهِ|ab+hu وَجَدِّهِ،|wa+jadd+hu وَيَشْرَبُ|wa+yashrabu الشَّايَ.|shay",
+    "bn": "আর সেখানে সে চাচাকে পেল! তিনি ইউসুফের বাবা আর দাদার মাঝখানে বসে চা পান করছিলেন।",
+    "en": "And he found his uncle there! He was sitting between Yusuf’s father and grandfather, drinking tea."
+   },
+   {
+    "ar": "قَالَ|qala خَالِدٌ:|khalid «مِنْ|min أَيْنَ|ayna رَجَعْتَ|rajaa يَا|ya يُوسُفُ؟»|yusuf قَالَ|qala يُوسُفُ:|yusuf «مِنْ|min مَصْنَعِكَ|masna+ka يَا|ya عَمِّي!»|amm+i",
+    "bn": "খালিদ বললেন, «ইউসুফ, তুমি কোথা থেকে ফিরলে?» ইউসুফ বলল, «আপনার কারখানা থেকে, চাচা!»",
+    "en": "Khalid said, “Where have you come back from, Yusuf?” Yusuf said, “From your factory, uncle!”"
+   },
+   {
+    "ar": "قَالَ|qala أَبُوهُ:|ab+hu «ذَهَبْتَ|dhahaba إِلَى|ila بَيْتِ|bayt عَمِّكَ،|amm+ka وَعَمُّكَ|wa+amm+ka جَاءَ|jaa إِلَيْنَا!»|ila+na",
+    "bn": "তার বাবা বললেন, «তুমি গেলে চাচার বাড়িতে, আর তোমার চাচা এলেন আমাদের কাছে!»",
+    "en": "His father said, “You went to your uncle’s house, and your uncle came to us!”"
+   },
+   {
+    "ar": "قَالَ|qala خَالِدٌ:|khalid «بَعْدَ|bada صَلَاةِ|salah الظُّهْرِ|zuhr يَرْكَبُ|rakiba يُوسُفُ|yusuf مَعِي|maa+i إِلَى|ila الْمَصْنَعِ،|masna إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "খালিদ বললেন, «যোহরের নামাযের পরে ইউসুফ আমার সাথে গাড়িতে কারখানায় যাবে, ইনশাআল্লাহ।»",
+    "en": "Khalid said, “After the Dhuhr prayer Yusuf will ride with me to the factory, if Allah wills.”"
+   },
+   {
+    "ar": "الْآنَ|alana يَفْهَمُ|yafhamu يُوسُفُ|yusuf الدَّرْسَ،|dars فَكَتَبَ|fa+kataba فِي|fi دَفْتَرِهِ:|daftar+hu «الْمَاضِي:|madi ذَهَبْتُ|dhahaba إِلَى|ila الْمَصْنَعِ.|masna الْمُضَارِعُ:|mudari يَذْهَبُ|yadhhabu عَمِّي|amm+i إِلَى|ila بَيْتِنَا!»|bayt+na",
+    "bn": "এখন ইউসুফ পাঠটা বোঝে, তাই সে খাতায় লিখল: «মাযী: আমি কারখানায় গেলাম। মুদারি: আমার চাচা আমাদের বাড়িতে যান!»",
+    "en": "Now Yusuf understands the lesson, so he wrote in his notebook: “Past: I went to the factory. Present: my uncle goes to our house!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَتَى يَخْرُجُ خَالِدٌ مِنْ بَيْتِهِ؟",
+   "bn": "খালিদ কখন বাড়ি থেকে বের হন?",
+   "en": "When does Khalid leave his house?",
+   "o": [
+    "بَعْدَ صَلَاةِ الْفَجْرِ",
+    "بَعْدَ صَلَاةِ الظُّهْرِ",
+    "بَعْدَ صَلَاةِ الْمَغْرِبِ",
+    "بَعْدَ صَلَاةِ الْعِشَاءِ"
+   ]
+  },
+  {
+   "q": "كَمْ رَاكِبًا فِي الْحَافِلَةِ؟",
+   "bn": "বাসে কতজন যাত্রী ছিল?",
+   "en": "How many passengers are on the bus?",
+   "o": [
+    "اثْنَانِ وَعِشْرُونَ",
+    "ثَلَاثُونَ",
+    "سَبْعَةٌ وَعِشْرُونَ",
+    "خَمْسَةٌ وَعِشْرُونَ"
+   ]
+  },
+  {
+   "q": "أَيْنَ وَجَدَ يُوسُفُ عَمَّهُ؟",
+   "bn": "ইউসুফ তার চাচাকে কোথায় পেল?",
+   "en": "Where did Yusuf find his uncle?",
+   "o": [
+    "فِي بَيْتِ أَبِيهِ",
+    "فِي مَكْتَبِهِ",
+    "فِي الْمَسْجِدِ",
+    "فِي الْحَافِلَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "amila",
+   "a": "أَبِي مُهَنْدِسٌ،",
+   "b": "فِي مَصْنَعٍ كَبِيرٍ.",
+   "o": [
+    "يَعْمَلُ",
+    "مَسَافَةٌ",
+    "عَرْضٌ",
+    "طُولٌ"
+   ],
+   "bn": "আমার বাবা ইঞ্জিনিয়ার, তিনি একটি বড় কারখানায় কাজ করেন।",
+   "en": "My father is an engineer; he works in a big factory."
+  },
+  {
+   "w": "rakiba",
+   "a": "",
+   "b": "حَامِدٌ الْحَافِلَةَ إِلَى الْمَدْرَسَةِ.",
+   "o": [
+    "يَرْكَبُ",
+    "يَسْجُدُ",
+    "مِتْرٌ",
+    "بَيْنَ"
+   ],
+   "bn": "হামিদ বাসে চড়ে স্কুলে যায়।",
+   "en": "Hamid takes the bus to school."
+  },
+  {
+   "w": "sajada",
+   "a": "",
+   "b": "الرَّجُلُ فِي الْمَسْجِدِ.",
+   "o": [
+    "يَسْجُدُ",
+    "يَرْكَبُ",
+    "مَسَافَةُ",
+    "كِيلُومِتْرٌ"
+   ],
+   "bn": "লোকটি মসজিদে সিজদা করে।",
+   "en": "The man prostrates in the mosque."
+  },
+  {
+   "w": "rakaa",
+   "a": "",
+   "b": "الْإِمَامُ وَسَجَدَ.",
+   "o": [
+    "رَكَعَ",
+    "عَرْضٌ",
+    "مِتْرٌ",
+    "بَيْنَ"
+   ],
+   "bn": "ইমাম রুকু করলেন ও সিজদা করলেন।",
+   "en": "The imam bowed and prostrated."
+  },
+  {
+   "w": "faala",
+   "a": "مَاذَا",
+   "b": "أَبُوكَ فِي الْمَكْتَبِ؟",
+   "o": [
+    "يَفْعَلُ",
+    "يَرْكَعُ",
+    "مَسَافَةُ",
+    "بَيْنَ"
+   ],
+   "bn": "তোমার বাবা অফিসে কী করেন?",
+   "en": "What does your father do in the office?"
+  },
+  {
+   "w": "daiman",
+   "a": "يَذْهَبُ أَبِي",
+   "b": "إِلَى الْمَسْجِدِ.",
+   "o": [
+    "دَائِمًا",
+    "مِتْرٌ",
+    "عَامِلٌ",
+    "مَسَافَةٌ"
+   ],
+   "bn": "আমার বাবা সবসময় মসজিদে যান।",
+   "en": "My father always goes to the mosque."
+  },
+  {
+   "w": "ahyanan",
+   "a": "يَرْجِعُ أَبِي",
+   "b": "مُتَأَخِّرًا.",
+   "o": [
+    "أَحْيَانًا",
+    "طُولٌ",
+    "مِتْرًا",
+    "بَيْنَ"
+   ],
+   "bn": "আমার বাবা মাঝে মাঝে দেরিতে ফেরেন।",
+   "en": "My father sometimes comes back late."
+  },
+  {
+   "w": "tul",
+   "a": "",
+   "b": "الْمَلْعَبِ مِائَةُ مِتْرٍ.",
+   "o": [
+    "طُولُ",
+    "عَامِلُ",
+    "رَاكِبُ",
+    "يَعْمَلُ"
+   ],
+   "bn": "খেলার মাঠের দৈর্ঘ্য একশো মিটার।",
+   "en": "The length of the playground is a hundred metres."
+  },
+  {
+   "w": "mitr",
+   "a": "طُولُ الْغُرْفَةِ عَشَرَةُ",
+   "b": "",
+   "o": [
+    "أَمْتَارٍ",
+    "عُمَّالٍ",
+    "يَعْمَلُ",
+    "دَائِمًا"
+   ],
+   "bn": "ঘরটির দৈর্ঘ্য দশ মিটার।",
+   "en": "The length of the room is ten metres."
+  },
+  {
+   "w": "kilumitr",
+   "a": "الْمَسَافَةُ بَيْنَهُمَا ثَلَاثُونَ",
+   "b": "",
+   "o": [
+    "كِيلُومِتْرًا",
+    "عَامِلًا",
+    "رَاكِبًا",
+    "طَالِبًا"
+   ],
+   "bn": "দুটির মাঝে দূরত্ব ত্রিশ কিলোমিটার।",
+   "en": "The distance between them is thirty kilometres."
+  },
+  {
+   "w": "thalathun",
+   "a": "فِي الشَّهْرِ",
+   "b": "يَوْمًا.",
+   "o": [
+    "ثَلَاثُونَ",
+    "ثَلَاثَةُ",
+    "طُولُ",
+    "بَيْنَ"
+   ],
+   "bn": "মাসে ত্রিশ দিন।",
+   "en": "There are thirty days in the month."
+  },
+  {
+   "w": "illa",
+   "a": "السَّاعَةُ الْعَاشِرَةُ",
+   "b": "رُبْعًا.",
+   "o": [
+    "إِلَّا",
+    "بَيْنَ",
+    "دَائِمًا",
+    "طُولُ"
+   ],
+   "bn": "এখন পৌনে দশটা।",
+   "en": "It is a quarter to ten."
+  },
+  {
+   "w": "mutaakhkhiran",
+   "a": "رَجَعَ أَبِي الْيَوْمَ",
+   "b": "بَعْدَ صَلَاةِ الْعِشَاءِ.",
+   "o": [
+    "مُتَأَخِّرًا",
+    "مِتْرًا",
+    "عَرْضًا",
+    "مَسَافَةً"
+   ],
+   "bn": "আমার বাবা আজ দেরিতে, এশার নামাযের পরে ফিরলেন।",
+   "en": "My father came back late today, after the Isha prayer."
+  }
+ ]
+}

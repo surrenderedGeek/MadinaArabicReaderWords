@@ -1,0 +1,1135 @@
+{
+ "book": 5,
+ "lesson": 11,
+ "title": {
+  "en": "The adjective (an-na‘t)",
+  "bn": "না'ত (বিশেষণ) ও মান'ঊত"
+ },
+ "focus": {
+  "en": "This lesson teaches the adjective (النَّعْتُ) and the noun it describes (الْمَنْعُوتُ). The adjective comes after its noun and agrees with it in four things: case, gender, number (singular, dual, plural) and definiteness: قَرَأْتُ كِتَابًا جَدِيدًا، الطَّالِبَانِ الْجَدِيدَانِ، السَّيَّارَةُ الْجَدِيدَةُ.",
+  "bn": "এই পাঠে না'ত (النَّعْتُ, বিশেষণ) ও মান'ঊত (الْمَنْعُوتُ, যে বিশেষ্যের বিশেষণ) শেখানো হয়েছে। না'ত তার বিশেষ্যের পরে আসে এবং চারটি বিষয়ে তার সাথে মিল রাখে: ই'রাব, লিঙ্গ, বচন (একবচন, দ্বিবচন, বহুবচন) এবং নির্দিষ্টতা: قَرَأْتُ كِتَابًا جَدِيدًا، الطَّالِبَانِ الْجَدِيدَانِ، السَّيَّارَةُ الْجَدِيدَةُ।"
+ },
+ "words": {
+  "wasit": {
+   "ar": "وَسِيطٌ",
+   "bn": "মাঝারি",
+   "en": "medium, middle-sized",
+   "t": "a"
+  },
+  "dalla": {
+   "ar": "دَلَّ",
+   "bn": "পথ দেখানো, সন্ধান দেওয়া",
+   "en": "to show (the way), to direct",
+   "t": "v",
+   "pres": "يَدُلُّ",
+   "mas": "دَلَالَةٌ",
+   "note_en": "دَلَّهُ عَلَى: to show someone the way to something. A doubled verb: command دُلَّ, لَمْ يَدُلَّ.",
+   "note_bn": "دَلَّهُ عَلَى: কাউকে কোনো কিছুর সন্ধান দেওয়া। মুদা'আফ ক্রিয়া: আদেশ دُلَّ, لَمْ يَدُلَّ।"
+  },
+  "intaha": {
+   "ar": "انْتَهَى",
+   "bn": "শেষ হওয়া",
+   "en": "to end, to come to an end",
+   "t": "v",
+   "pres": "يَنْتَهِي",
+   "mas": "انْتِهَاءٌ",
+   "note_en": "Feminine past: انْتَهَتْ (انْتَهَتِ الْحِصَّةُ), present تَنْتَهِي.",
+   "note_bn": "স্ত্রীলিঙ্গ অতীত: انْتَهَتْ (انْتَهَتِ الْحِصَّةُ), বর্তমান تَنْتَهِي।"
+  },
+  "mujam_wasit": {
+   "ar": "الْمُعْجَمُ الْوَسِيطُ",
+   "bn": "আল-মু'জামুল ওয়াসীত (একটি আরবি অভিধান)",
+   "en": "al-Mu‘jam al-Wasīṭ (an Arabic dictionary)",
+   "t": "n",
+   "g": "m",
+   "note_en": "With ال it is the name of a book; مُعْجَمٌ وَسِيطٌ is just 'a medium-sized dictionary'.",
+   "note_bn": "ال সহ এটা একটি বইয়ের নাম; مُعْجَمٌ وَسِيطٌ মানে শুধু 'একটি মাঝারি অভিধান'।"
+  },
+  "nat": {
+   "ar": "نَعْتٌ",
+   "bn": "না'ত (বিশেষণ)",
+   "en": "adjective (na‘t)",
+   "t": "n",
+   "g": "m",
+   "note_en": "The na‘t comes after its noun and agrees with it: كِتَابٌ جَدِيدٌ، الْكِتَابُ الْجَدِيدُ.",
+   "note_bn": "না'ত তার বিশেষ্যের পরে আসে এবং তার সাথে মিল রাখে: كِتَابٌ جَدِيدٌ، الْكِتَابُ الْجَدِيدُ।"
+  },
+  "manut": {
+   "ar": "مَنْعُوتٌ",
+   "bn": "মান'ঊত (যে বিশেষ্যের বিশেষণ আসে)",
+   "en": "the noun an adjective describes (man‘ūt)",
+   "t": "n",
+   "g": "m"
+  },
+  "irab": {
+   "ar": "الْإِعْرَابُ",
+   "bn": "ই'রাব (শব্দের শেষের অবস্থা: রফ', নসব, জর)",
+   "en": "case (i‘rāb): marfu‘, mansub or majrur",
+   "t": "n",
+   "g": "m"
+  },
+  "tadhkir": {
+   "ar": "التَّذْكِيرُ",
+   "bn": "পুংলিঙ্গ হওয়া",
+   "en": "being masculine (gender)",
+   "t": "n",
+   "g": "m"
+  },
+  "ifrad": {
+   "ar": "الْإِفْرَادُ",
+   "bn": "একবচন হওয়া",
+   "en": "being singular",
+   "t": "n",
+   "g": "m"
+  },
+  "tathniya": {
+   "ar": "التَّثْنِيَةُ",
+   "bn": "দ্বিবচন হওয়া",
+   "en": "being dual",
+   "t": "n",
+   "g": "f"
+  },
+  "tarif": {
+   "ar": "التَّعْرِيفُ",
+   "bn": "নির্দিষ্ট হওয়া (মা'রিফা)",
+   "en": "being definite",
+   "t": "n",
+   "g": "m"
+  },
+  "tankir": {
+   "ar": "التَّنْكِيرُ",
+   "bn": "অনির্দিষ্ট হওয়া (নাকিরা)",
+   "en": "being indefinite",
+   "t": "n",
+   "g": "m"
+  },
+  "amr_matter": {
+   "ar": "أَمْرٌ",
+   "bn": "বিষয়, ব্যাপার",
+   "en": "matter, thing",
+   "t": "n",
+   "g": "m",
+   "pl": "أُمُورٌ"
+  },
+  "arabiyy": {
+   "ar": "عَرَبِيٌّ",
+   "bn": "আরবি; আরব",
+   "en": "Arabic; Arab",
+   "t": "a"
+  },
+  "yabaniyy": {
+   "ar": "يَابَانِيٌّ",
+   "bn": "জাপানি",
+   "en": "Japanese",
+   "t": "a",
+   "note_en": "An adjective made with ـِيٌّ from الْيَابَانُ (Japan), like بَاكِسْتَانِيٌّ.",
+   "note_bn": "الْيَابَانُ (জাপান) থেকে ـِيٌّ যোগে বিশেষণ, যেমন بَاكِسْتَانِيٌّ।"
+  }
+ },
+ "known": {
+  "badaa": {
+   "ar": "بَدَأَ",
+   "bn": "শুরু করা, শুরু হওয়া",
+   "en": "to begin",
+   "b": 4,
+   "l": 7,
+   "verb": "بَدَأَ"
+  },
+  "hissa": {
+   "ar": "حِصَّةٌ",
+   "bn": "ক্লাসের ঘণ্টা, পিরিয়ড",
+   "en": "class period",
+   "b": 3,
+   "l": 4
+  },
+  "ula": {
+   "ar": "أُولَى",
+   "bn": "প্রথম (স্ত্রী)",
+   "en": "first (feminine)",
+   "b": 3,
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4,
+   "verb": "دَخَلَ"
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "huma": {
+   "ar": "هُمَا",
+   "bn": "তারা দুজন, ওই দুটি",
+   "en": "they two (dual)",
+   "b": 2,
+   "l": 8
+  },
+  "ibrahim": {
+   "ar": "إِبْرَاهِيمُ",
+   "bn": "ইবরাহীম",
+   "en": "Ibrahim",
+   "b": 2,
+   "l": 4
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "bakistani": {
+   "ar": "بَاكِسْتَانِيٌّ",
+   "bn": "পাকিস্তানি",
+   "en": "Pakistani",
+   "b": 5,
+   "l": 3
+  },
+  "sakana": {
+   "ar": "سَكَنَ",
+   "bn": "বাস করা, থাকা",
+   "en": "to live, to stay",
+   "b": 4,
+   "l": 1,
+   "verb": "سَكَنَ"
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "mahja": {
+   "ar": "مَهْجَعٌ",
+   "bn": "ছাত্রাবাস, হোস্টেল",
+   "en": "hostel",
+   "b": 3,
+   "l": 3
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "wajaba": {
+   "ar": "وَجَبَ",
+   "bn": "আবশ্যক হওয়া",
+   "en": "to be necessary, to be obligatory",
+   "b": 5,
+   "l": 3,
+   "verb": "وَجَبَ"
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6,
+   "verb": "اشْتَرَى"
+  },
+  "mujam": {
+   "ar": "مُعْجَمٌ",
+   "bn": "অভিধান",
+   "en": "dictionary",
+   "b": 3,
+   "l": 1
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "sahl": {
+   "ar": "سَهْلٌ",
+   "bn": "সহজ",
+   "en": "easy",
+   "b": 1,
+   "l": 9
+  },
+  "mufid": {
+   "ar": "مُفِيدٌ",
+   "bn": "উপকারী",
+   "en": "useful",
+   "b": 4,
+   "l": 10
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7,
+   "verb": "وَجَدَ"
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "maktaba": {
+   "ar": "مَكْتَبَةٌ",
+   "bn": "লাইব্রেরি, পাঠাগার",
+   "en": "library",
+   "b": 1,
+   "l": 9
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "hayy": {
+   "ar": "حَيٌّ",
+   "bn": "মহল্লা, পাড়া",
+   "en": "district, neighbourhood",
+   "b": 2,
+   "l": 8
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ, পড়া",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যা (পুং. একবচন)",
+   "en": "who, which (masculine singular)",
+   "b": 1,
+   "l": 9
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to want",
+   "b": 4,
+   "l": 6,
+   "verb": "أَرَادَ"
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "baa": {
+   "ar": "بَاعَ",
+   "bn": "বিক্রি করা",
+   "en": "to sell",
+   "b": 5,
+   "l": 7,
+   "verb": "بَاعَ"
+  },
+  "ahmar": {
+   "ar": "أَحْمَرُ",
+   "bn": "লাল",
+   "en": "red",
+   "b": 2,
+   "l": 12
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7,
+   "verb": "كَانَ"
+  },
+  "thaman": {
+   "ar": "ثَمَنٌ",
+   "bn": "দাম",
+   "en": "price",
+   "b": 2,
+   "l": 9
+  },
+  "rakhis": {
+   "ar": "رَخِيصٌ",
+   "bn": "সস্তা",
+   "en": "cheap",
+   "b": 2,
+   "l": 7
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "masrur": {
+   "ar": "مَسْرُورٌ",
+   "bn": "আনন্দিত, খুশি",
+   "en": "happy, pleased",
+   "b": 3,
+   "l": 2
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "thani": {
+   "ar": "الثَّانِي",
+   "bn": "দ্বিতীয়",
+   "en": "the second",
+   "b": 3,
+   "l": 1
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5,
+   "verb": "سَأَلَ"
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "wadaa": {
+   "ar": "وَضَعَ",
+   "bn": "রাখা",
+   "en": "to put, to place",
+   "b": 3,
+   "l": 7,
+   "verb": "وَضَعَ"
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "লেখার টেবিল, ডেস্ক",
+   "en": "desk, writing table",
+   "b": 1,
+   "l": 1
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4,
+   "verb": "نَظَرَ"
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2,
+   "verb": "ضَحِكَ"
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but (a sister of إِنَّ)",
+   "b": 3,
+   "l": 3
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2,
+   "verb": "لَيْسَ"
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "farq": {
+   "ar": "فَرْقٌ",
+   "bn": "পার্থক্য",
+   "en": "difference",
+   "b": 5,
+   "l": 1
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبٌ"
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "tabia": {
+   "ar": "تَبِعَ",
+   "bn": "অনুসরণ করা",
+   "en": "to follow",
+   "b": 5,
+   "l": 8,
+   "verb": "تَبِعَ"
+  },
+  "arbaa": {
+   "ar": "أَرْبَعَةٌ",
+   "bn": "চার",
+   "en": "four",
+   "b": 2,
+   "l": 9
+  },
+  "tanith": {
+   "ar": "التَّأْنِيثُ",
+   "bn": "স্ত্রীলিঙ্গ করা",
+   "en": "making feminine, the feminine",
+   "b": 3,
+   "l": 8
+  },
+  "jam": {
+   "ar": "الْجَمْعُ",
+   "bn": "বহুবচন",
+   "en": "the plural",
+   "b": 3,
+   "l": 8
+  },
+  "fahima": {
+   "ar": "فَهِمَ",
+   "bn": "বোঝা",
+   "en": "to understand",
+   "b": 3,
+   "l": 5,
+   "verb": "فَهِمَ"
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "mithl": {
+   "ar": "مِثْلٌ",
+   "bn": "মতো, অনুরূপ",
+   "en": "like, the like of",
+   "b": 4,
+   "l": 8
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "shay": {
+   "ar": "شَيْءٌ",
+   "bn": "জিনিস, কিছু",
+   "en": "thing",
+   "b": 3,
+   "l": 9
+  },
+  "lamma_when": {
+   "ar": "لَمَّا",
+   "bn": "যখন (অতীত কালের সাথে)",
+   "en": "when (with the past)",
+   "b": 5,
+   "l": 9
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "akhawani": {
+   "ar": "أَخَوَانِ",
+   "bn": "দুই ভাই",
+   "en": "two brothers",
+   "b": 2,
+   "l": 8,
+   "sg": "أَخٌ"
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধের لَا (করো না)",
+   "en": "lā of prohibition (don't …!)",
+   "b": 4,
+   "l": 5
+  },
+  "akhar": {
+   "ar": "آخَرُ",
+   "bn": "আরেকটি, অন্য (পুং)",
+   "en": "another, other (masculine)",
+   "b": 4,
+   "l": 6
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "nuskha": {
+   "ar": "نُسْخَةٌ",
+   "bn": "কপি, অনুলিপি",
+   "en": "copy",
+   "b": 5,
+   "l": 9
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7,
+   "verb": "أَخَذَ"
+  },
+  "wahida": {
+   "ar": "وَاحِدَةٌ",
+   "bn": "এক (স্ত্রীলিঙ্গ)",
+   "en": "one (feminine)",
+   "b": 2,
+   "l": 10
+  },
+  "jazaka": {
+   "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+   "bn": "আল্লাহ তোমাকে উত্তম প্রতিদান দিন",
+   "en": "may Allah reward you with good",
+   "b": 4,
+   "l": 9
+  },
+  "munasib": {
+   "ar": "مُنَاسِبٌ",
+   "bn": "উপযুক্ত, মানানসই",
+   "en": "suitable",
+   "b": 5,
+   "l": 10
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "مُعْجَمٌ وَسِيطٌ",
+   "bn": "একটা মাঝারি অভিধান",
+   "en": "A Medium Dictionary"
+  },
+  "lines": [
+   {
+    "ar": "بَدَأَتِ|badaa الْحِصَّةُ|hissa الْأُولَى،|ula وَدَخَلَ|wa+dakhala طَالِبَانِ|talib جَدِيدَانِ|jadid الْفَصْلَ.|fasl",
+    "bn": "প্রথম পিরিয়ড শুরু হলো, আর দুজন নতুন ছাত্র ক্লাসে ঢুকল।",
+    "en": "The first period began, and two new students came into the class."
+   },
+   {
+    "ar": "هُمَا|huma إِبْرَاهِيمُ|ibrahim الْيَابَانِيُّ|yabaniyy وَحَامِدٌ|wa+hamid الْبَاكِسْتَانِيُّ،|bakistani وَيَسْكُنَانِ|wa+sakana فِي|fi الْمَهْجَعِ|mahja الْجَدِيدِ.|jadid",
+    "bn": "তারা হলো জাপানি ইবরাহীম আর পাকিস্তানি হামিদ, আর তারা দুজন নতুন হোস্টেলে থাকে।",
+    "en": "They are Ibrahim the Japanese and Hamid the Pakistani, and they live in the new hostel."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «يَجِبُ|wajaba عَلَى|ala كُلِّ|kull طَالِبٍ|talib جَدِيدٍ|jadid أَنْ|an_sub يَشْتَرِيَ|ishtara مُعْجَمًا|mujam عَرَبِيًّا|arabiyy جَيِّدًا.»|jayyid",
+    "bn": "শিক্ষক বললেন, «প্রত্যেক নতুন ছাত্রকে একটা ভালো আরবি অভিধান কিনতে হবে।»",
+    "en": "The teacher said, “Every new student must buy a good Arabic dictionary.”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «يَا|ya أُسْتَاذُ،|ustadh دُلَّنَا|dalla+na عَلَى|ala مُعْجَمٍ|mujam مُنَاسِبٍ.»|munasib",
+    "bn": "হামিদ বলল, «উস্তায, আমাদের একটা উপযুক্ত অভিধানের সন্ধান দিন।»",
+    "en": "Hamid said, “Teacher, show us a suitable dictionary.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «الْمُعْجَمُ|mujam_wasit الْوَسِيطُ|mujam_wasit مُعْجَمٌ|mujam سَهْلٌ|sahl وَمُفِيدٌ.|wa+mufid تَجِدَانِهِ|wajada+hu فِي|fi الْمَكْتَبَةِ|maktaba الْكَبِيرَةِ|kabir فِي|fi حَيِّنَا.»|hayy+na",
+    "bn": "শিক্ষক বললেন, «আল-মু'জামুল ওয়াসীত একটি সহজ ও উপকারী অভিধান। তোমরা দুজন এটা আমাদের মহল্লার বড় বইয়ের দোকানে (মাকতাবায়) পাবে।»",
+    "en": "The teacher said, “Al-Mu‘jam al-Wasīṭ is an easy and useful dictionary. You two will find it in the big bookshop in our district.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba الطَّالِبَانِ|talib إِلَى|ila الْمَكْتَبَةِ|maktaba بَعْدَ|bada الدَّرْسِ،|dars وَقَالَ|wa+qala إِبْرَاهِيمُ|ibrahim لِلرَّجُلِ|li+rajul الَّذِي|alladhi فِيهَا:|fi+ha «نُرِيدُ|arada مُعْجَمًا|mujam وَسِيطًا.»|wasit",
+    "bn": "পাঠের পরে ছাত্র দুজন বইয়ের দোকানে গেল, আর ইবরাহীম সেখানকার লোকটিকে বলল, «আমরা একটা মাঝারি অভিধান চাই।»",
+    "en": "After the lesson the two students went to the bookshop, and Ibrahim said to the man in it, “We want a medium dictionary.”"
+   },
+   {
+    "ar": "فَبَاعَ|fa+baa لَهُمَا|li+huma الرَّجُلُ|rajul مُعْجَمًا|mujam أَحْمَرَ|ahmar وَسِيطًا،|wasit وَكَانَ|wa+kana ثَمَنُهُ|thaman+hu رَخِيصًا.|rakhis",
+    "bn": "তখন লোকটি তাদের কাছে একটা লাল, মাঝারি আকারের অভিধান বিক্রি করল, আর তার দাম ছিল সস্তা।",
+    "en": "So the man sold them a red, medium-sized dictionary, and its price was cheap."
+   },
+   {
+    "ar": "رَجَعَ|rajaa الطَّالِبَانِ|talib إِلَى|ila الْمَهْجَعِ،|mahja وَكَانَا|wa+kana مَسْرُورَيْنِ|masrur بِالْمُعْجَمِ|bi+mujam الْجَدِيدِ.|jadid",
+    "bn": "ছাত্র দুজন হোস্টেলে ফিরে গেল, আর নতুন অভিধানটা নিয়ে তারা খুশি ছিল।",
+    "en": "The two students went back to the hostel, and they were happy with the new dictionary."
+   },
+   {
+    "ar": "وَفِي|wa+fi الْيَوْمِ|yawm الثَّانِي|thani سَأَلَ|saala الْمُدَرِّسُ:|mudarris «أَيْنَ|ayna الْمُعْجَمُ|mujam_wasit الْوَسِيطُ؟»|mujam_wasit",
+    "bn": "পরের দিন শিক্ষক জিজ্ঞেস করলেন, «আল-মু'জামুল ওয়াসীত কোথায়?»",
+    "en": "On the next day the teacher asked, “Where is al-Mu‘jam al-Wasīṭ?”"
+   },
+   {
+    "ar": "فَوَضَعَ|fa+wadaa حَامِدٌ|hamid الْمُعْجَمَ|mujam الْأَحْمَرَ|ahmar عَلَى|ala الْمَكْتَبِ،|maktab وَقَالَ:|wa+qala «اشْتَرَيْنَاهُ|ishtara+hu أَمْسِ|amsi يَا|ya أُسْتَاذُ.»|ustadh",
+    "bn": "তখন হামিদ লাল অভিধানটা টেবিলের ওপর রাখল আর বলল, «উস্তায, আমরা এটা গতকাল কিনেছি।»",
+    "en": "So Hamid put the red dictionary on the desk and said, “We bought it yesterday, teacher.”"
+   },
+   {
+    "ar": "نَظَرَ|nazara الْمُدَرِّسُ|mudarris إِلَى|ila الْمُعْجَمِ|mujam الْأَحْمَرِ|ahmar وَضَحِكَ،|wa+dahika ثُمَّ|thumma قَالَ:|qala «هَذَا|hadha مُعْجَمٌ|mujam وَسِيطٌ،|wasit وَلَكِنَّهُ|wa+lakinna+hu لَيْسَ|laysa الْمُعْجَمَ|mujam_wasit الْوَسِيطَ!»|mujam_wasit",
+    "bn": "শিক্ষক লাল অভিধানটার দিকে তাকিয়ে হেসে ফেললেন, তারপর বললেন, «এটা একটা মাঝারি অভিধান, কিন্তু এটা আল-মু'জামুল ওয়াসীত নয়!»",
+    "en": "The teacher looked at the red dictionary and laughed, then said, “This is a medium dictionary, but it is not al-Mu‘jam al-Wasīṭ!”"
+   },
+   {
+    "ar": "قَالَ|qala إِبْرَاهِيمُ:|ibrahim «مَا|ma الْفَرْقُ|farq يَا|ya أُسْتَاذُ؟»|ustadh",
+    "bn": "ইবরাহীম বলল, «উস্তায, পার্থক্যটা কী?»",
+    "en": "Ibrahim said, “What is the difference, teacher?”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «الْمُعْجَمُ|mujam_wasit الْوَسِيطُ|mujam_wasit اسْمُ|ism مُعْجَمٍ|mujam عَرَبِيٍّ|arabiyy جَيِّدٍ.|jayyid وَأَنْتَ|wa+anta يَا|ya إِبْرَاهِيمُ|ibrahim أَرَدْتَ|arada مُعْجَمًا|mujam وَسِيطًا،|wasit فَاشْتَرَيْتَ|fa+ishtara مُعْجَمًا|mujam وَسِيطًا!»|wasit",
+    "bn": "শিক্ষক বললেন, «আল-মু'জামুল ওয়াসীত একটি ভালো আরবি অভিধানের নাম। আর ইবরাহীম, তুমি চেয়েছিলে একটা মাঝারি অভিধান, তাই একটা মাঝারি অভিধানই কিনেছ!»",
+    "en": "The teacher said, “Al-Mu‘jam al-Wasīṭ is the name of a good Arabic dictionary. And you, Ibrahim, wanted a medium dictionary, so you bought a medium dictionary!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الطُّلَّابُ|tullab كُلُّهُمْ،|kull+hum وَضَحِكَ|wa+dahika إِبْرَاهِيمُ|ibrahim وَحَامِدٌ|wa+hamid أَيْضًا.|aydan",
+    "bn": "সব ছাত্র হেসে উঠল, আর ইবরাহীম ও হামিদও হাসল।",
+    "en": "All the students laughed, and Ibrahim and Hamid laughed too."
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala الْمُدَرِّسُ:|mudarris «هَذَا|hadha دَرْسُنَا|dars+na الْيَوْمَ:|alyawma النَّعْتُ|nat يَتْبَعُ|tabia الْمَنْعُوتَ|manut فِي|fi أَرْبَعَةِ|arbaa أُمُورٍ.»|amr_matter",
+    "bn": "তারপর শিক্ষক বললেন, «এটাই আমাদের আজকের পাঠ: না'ত (বিশেষণ) চারটি বিষয়ে মান'ঊতকে অনুসরণ করে।»",
+    "en": "Then the teacher said, “This is our lesson today: the adjective follows the noun it describes in four matters.”"
+   },
+   {
+    "ar": "«يَتْبَعُهُ|tabia+hu فِي|fi الْإِعْرَابِ،|irab وَفِي|wa+fi التَّذْكِيرِ|tadhkir وَالتَّأْنِيثِ،|wa+tanith وَفِي|wa+fi الْإِفْرَادِ|ifrad وَالتَّثْنِيَةِ|wa+tathniya وَالْجَمْعِ،|wa+jam وَفِي|wa+fi التَّعْرِيفِ|tarif وَالتَّنْكِيرِ.»|wa+tankir",
+    "bn": "«এটা তাকে অনুসরণ করে ই'রাবে; পুংলিঙ্গ ও স্ত্রীলিঙ্গে; একবচন, দ্বিবচন ও বহুবচনে; আর নির্দিষ্ট ও অনির্দিষ্ট হওয়ায়।»",
+    "en": "“It follows it in case; in masculine and feminine; in singular, dual and plural; and in being definite or indefinite.”"
+   },
+   {
+    "ar": "قَالَ|qala إِبْرَاهِيمُ:|ibrahim «فَهِمْتُ|fahima الْآنَ!|alana النَّعْتُ|nat مِثْلُ|mithl الْأَخِ|akh الصَّغِيرِ،|saghir يَتْبَعُ|tabia أَخَاهُ|akh+hu الْكَبِيرَ|kabir فِي|fi كُلِّ|kull شَيْءٍ.»|shay",
+    "bn": "ইবরাহীম বলল, «এখন বুঝেছি! না'ত হলো ছোট ভাইয়ের মতো, সে সব কিছুতে তার বড় ভাইকে অনুসরণ করে।»",
+    "en": "Ibrahim said, “Now I understand! The adjective is like the little brother: he follows his big brother in everything.”"
+   },
+   {
+    "ar": "لَمَّا|lamma_when انْتَهَتِ|intaha الْحِصَّةُ|hissa قَالَ|qala عَلِيٌّ:|ali «يَا|ya أَخَوَانِ،|akhawani لَا|la_nahiya تَشْتَرِيَا|ishtara مُعْجَمًا|mujam آخَرَ!|akhar عِنْدِي|inda+i نُسْخَتَانِ|nuskha مِنَ|min الْمُعْجَمِ|mujam_wasit الْوَسِيطِ،|mujam_wasit فَخُذَا|fa+akhadha وَاحِدَةً.»|wahida",
+    "bn": "পিরিয়ড শেষ হলে আলী বলল, «ভাইয়েরা, তোমরা আর কোনো অভিধান কিনো না! আমার কাছে আল-মু'জামুল ওয়াসীতের দুটি কপি আছে, একটা তোমরা নাও।»",
+    "en": "When the period ended, Ali said, “Brothers, don’t buy another dictionary! I have two copies of al-Mu‘jam al-Wasīṭ, so take one.”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «جَزَاكَ|jazaka اللَّهُ|jazaka خَيْرًا!|jazaka الْآنَ|alana عِنْدَنَا|inda+na مُعْجَمَانِ:|mujam الْمُعْجَمُ|mujam_wasit الْوَسِيطُ،|mujam_wasit وَمُعْجَمٌ|wa+mujam وَسِيطٌ!»|wasit",
+    "bn": "হামিদ বলল, «আল্লাহ তোমাকে উত্তম প্রতিদান দিন! এখন আমাদের দুটি অভিধান আছে: আল-মু'জামুল ওয়াসীত, আর একটা মাঝারি অভিধান!»",
+    "en": "Hamid said, “May Allah reward you with good! Now we have two dictionaries: al-Mu‘jam al-Wasīṭ, and a medium dictionary!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا قَالَ إِبْرَاهِيمُ لِلرَّجُلِ الَّذِي فِي الْمَكْتَبَةِ؟",
+   "bn": "বইয়ের দোকানের লোকটিকে ইবরাহীম কী বলেছিল?",
+   "en": "What did Ibrahim say to the man in the bookshop?",
+   "o": [
+    "نُرِيدُ مُعْجَمًا وَسِيطًا.",
+    "نُرِيدُ الْمُعْجَمَ الْوَسِيطَ.",
+    "نُرِيدُ قَلَمًا أَحْمَرَ.",
+    "نُرِيدُ كِتَابًا سَهْلًا."
+   ]
+  },
+  {
+   "q": "مَاذَا فَعَلَ الْمُدَرِّسُ لَمَّا نَظَرَ إِلَى الْمُعْجَمِ الْأَحْمَرِ؟",
+   "bn": "লাল অভিধানটার দিকে তাকিয়ে শিক্ষক কী করলেন?",
+   "en": "What did the teacher do when he looked at the red dictionary?",
+   "o": [
+    "ضَحِكَ.",
+    "بَكَى.",
+    "نَامَ.",
+    "خَرَجَ مِنَ الْفَصْلِ."
+   ]
+  },
+  {
+   "q": "كَمْ نُسْخَةً مِنَ الْمُعْجَمِ الْوَسِيطِ عِنْدَ عَلِيٍّ؟",
+   "bn": "আলীর কাছে আল-মু'জামুল ওয়াসীতের কয়টি কপি আছে?",
+   "en": "How many copies of al-Mu‘jam al-Wasīṭ does Ali have?",
+   "o": [
+    "نُسْخَتَانِ.",
+    "نُسْخَةٌ وَاحِدَةٌ.",
+    "ثَلَاثُ نُسَخٍ.",
+    "عَشْرُ نُسَخٍ."
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "intaha",
+   "a": "الْحِصَّةُ",
+   "b": "بَعْدَ قَلِيلٍ.",
+   "o": [
+    "تَنْتَهِي",
+    "يَنْتَهِي",
+    "تَنْتَهِينَ",
+    "أَنْتَهِي"
+   ],
+   "bn": "পিরিয়ড একটু পরে শেষ হবে।",
+   "en": "The period ends in a little while."
+  },
+  {
+   "w": "intaha",
+   "a": "لَمَّا",
+   "b": "الدَّرْسُ خَرَجْنَا.",
+   "o": [
+    "انْتَهَى",
+    "انْتَهَتِ",
+    "يَنْتَهِي",
+    "انْتَهَيْنَا"
+   ],
+   "bn": "পাঠ শেষ হলে আমরা বের হলাম।",
+   "en": "When the lesson ended, we went out."
+  },
+  {
+   "w": "dalla",
+   "a": "الْمُدَرِّسُونَ",
+   "b": "الطُّلَّابَ عَلَى الْكُتُبِ الْجَيِّدَةِ.",
+   "o": [
+    "يَدُلُّونَ",
+    "يَدُلُّ",
+    "تَدُلِّينَ",
+    "أَدُلُّ"
+   ],
+   "bn": "শিক্ষকেরা ছাত্রদের ভালো বইয়ের সন্ধান দেন।",
+   "en": "The teachers show the students good books."
+  },
+  {
+   "w": "dalla",
+   "a": "لَمْ",
+   "b": "الرَّجُلُ عَلَى الْمَسْجِدِ.",
+   "o": [
+    "يَدُلَّنِي",
+    "يَدُلُّنِي",
+    "دَلَّنِي",
+    "تَدُلِّينِي"
+   ],
+   "bn": "লোকটি আমাকে মসজিদের পথ দেখায়নি।",
+   "en": "The man did not show me the way to the mosque."
+  },
+  {
+   "w": "wasit",
+   "a": "الْمُعْجَمُ",
+   "b": "مُعْجَمٌ جَيِّدٌ.",
+   "o": [
+    "الْوَسِيطُ",
+    "وَسِيطًا",
+    "الْوَسِيطَ",
+    "الْوَسِيطِ"
+   ],
+   "bn": "আল-মু'জামুল ওয়াসীত একটি ভালো অভিধান।",
+   "en": "Al-Mu‘jam al-Wasīṭ is a good dictionary."
+  },
+  {
+   "w": "wasit",
+   "a": "اشْتَرَيْتُ مُعْجَمًا",
+   "b": ".",
+   "o": [
+    "وَسِيطًا",
+    "وَسِيطٌ",
+    "الْوَسِيطَ",
+    "وَسِيطٍ"
+   ],
+   "bn": "আমি একটা মাঝারি অভিধান কিনেছি।",
+   "en": "I bought a medium-sized dictionary."
+  },
+  {
+   "w": "mujam_wasit",
+   "a": "",
+   "b": "مُعْجَمٌ عَرَبِيٌّ جَيِّدٌ.",
+   "o": [
+    "الْمُعْجَمُ الْوَسِيطُ",
+    "الْمُعْجَمَ الْوَسِيطَ",
+    "الْمُعْجَمِ الْوَسِيطِ",
+    "مُعْجَمًا وَسِيطًا"
+   ],
+   "bn": "আল-মু'জামুল ওয়াসীত একটি ভালো আরবি অভিধান।",
+   "en": "Al-Mu‘jam al-Wasīṭ is a good Arabic dictionary."
+  },
+  {
+   "w": "arabiyy",
+   "a": "عِنْدِي كِتَابٌ",
+   "b": "جَدِيدٌ.",
+   "o": [
+    "عَرَبِيٌّ",
+    "عَرَبِيًّا",
+    "الْعَرَبِيُّ",
+    "عَرَبِيٍّ"
+   ],
+   "bn": "আমার কাছে একটা নতুন আরবি বই আছে।",
+   "en": "I have a new Arabic book."
+  },
+  {
+   "w": "yabaniyy",
+   "a": "إِبْرَاهِيمُ",
+   "b": "طَالِبٌ مُجْتَهِدٌ.",
+   "o": [
+    "الْيَابَانِيُّ",
+    "الْيَابَانِيَّ",
+    "الْيَابَانِيِّ",
+    "الْيَابَانُ"
+   ],
+   "bn": "জাপানি ইবরাহীম একজন পরিশ্রমী ছাত্র।",
+   "en": "Ibrahim the Japanese is a hardworking student."
+  },
+  {
+   "w": "nat",
+   "a": "",
+   "b": "يَتْبَعُ الْمَنْعُوتَ.",
+   "o": [
+    "النَّعْتُ",
+    "الْمُعْجَمُ",
+    "الْحَيُّ",
+    "الْأُسْبُوعُ"
+   ],
+   "bn": "না'ত (বিশেষণ) মান'ঊতকে অনুসরণ করে।",
+   "en": "The adjective follows the noun it describes."
+  },
+  {
+   "w": "manut",
+   "a": "النَّعْتُ يَتْبَعُ",
+   "b": "فِي الْإِعْرَابِ.",
+   "o": [
+    "الْمَنْعُوتَ",
+    "الْمَنْعُوتُ",
+    "الْمَنْعُوتِ",
+    "مَنْعُوتٌ"
+   ],
+   "bn": "না'ত ই'রাবে মান'ঊতকে অনুসরণ করে।",
+   "en": "The adjective follows the described noun in case."
+  },
+  {
+   "w": "tarif",
+   "a": "النَّعْتُ يَتْبَعُ الْمَنْعُوتَ فِي",
+   "b": ".",
+   "o": [
+    "التَّعْرِيفِ",
+    "التَّعْرِيفُ",
+    "التَّعْرِيفَ",
+    "تَعْرِيفٌ"
+   ],
+   "bn": "না'ত নির্দিষ্টতায় মান'ঊতকে অনুসরণ করে।",
+   "en": "The adjective follows the described noun in definiteness."
+  },
+  {
+   "w": "amr_matter",
+   "a": "يَتْبَعُ النَّعْتُ الْمَنْعُوتَ فِي أَرْبَعَةِ",
+   "b": ".",
+   "o": [
+    "أُمُورٍ",
+    "أَمْرٍ",
+    "أُمُورٌ",
+    "الْأُمُورِ"
+   ],
+   "bn": "না'ত চারটি বিষয়ে মান'ঊতকে অনুসরণ করে।",
+   "en": "The adjective follows the described noun in four matters."
+  }
+ ]
+}

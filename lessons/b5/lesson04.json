@@ -1,0 +1,1073 @@
+{
+ "book": 5,
+ "lesson": 4,
+ "title": {
+  "en": "All the rules of numbers",
+  "bn": "সংখ্যার সব নিয়ম"
+ },
+ "focus": {
+  "en": "This lesson brings all the rules of numbers together. وَاحِدٌ and اثْنَانِ agree with the counted noun; 3 to 10 take the opposite gender and a genitive plural (ثَلَاثَةُ رِجَالٍ، ثَلَاثُ نِسَاءٍ); 11 to 99 take a singular accusative noun (خَمْسُونَ رِيَالًا). مِائَةٌ and أَلْفٌ take a singular genitive noun (أَلْفُ رِيَالٍ), and the duals مِائَتَانِ / أَلْفَانِ drop their nun before it: مِائَتَا رِيَالٍ.",
+  "bn": "এই পাঠে সংখ্যার সব নিয়ম একসাথে দেওয়া হয়েছে। وَاحِدٌ ও اثْنَانِ মা'দূদের সাথে মিল রাখে; ৩ থেকে ১০ বিপরীত লিঙ্গের হয় এবং মা'দূদ মাজরূর বহুবচন হয় (ثَلَاثَةُ رِجَالٍ، ثَلَاثُ نِسَاءٍ); ১১ থেকে ৯৯-এর মা'দূদ মানসূব একবচন (خَمْسُونَ رِيَالًا)। مِائَةٌ ও أَلْفٌ-এর পরে মাজরূর একবচন আসে (أَلْفُ رِيَالٍ), আর দ্বিবচন مِائَتَانِ / أَلْفَانِ মা'দূদের আগে নূন হারায়: مِائَتَا رِيَالٍ।"
+ },
+ "words": {
+  "miatani": {
+   "ar": "مِائَتَانِ",
+   "sg": "مِائَةٌ",
+   "bn": "দুইশো",
+   "en": "two hundred",
+   "t": "u",
+   "note_en": "A dual: its nun drops before the counted noun: مِائَتَا رِيَالٍ، أُرِيدُ مِائَتَيْ رِيَالٍ.",
+   "note_bn": "এটি দ্বিবচন; মা'দূদের আগে নূন পড়ে যায়: مِائَتَا رِيَالٍ، أُرِيدُ مِائَتَيْ رِيَالٍ।"
+  },
+  "alfani": {
+   "ar": "أَلْفَانِ",
+   "sg": "أَلْفٌ",
+   "bn": "দুই হাজার",
+   "en": "two thousand",
+   "t": "u",
+   "note_en": "A dual like مِائَتَانِ: أَلْفَا رِيَالٍ (marfu'), أَلْفَيْ رِيَالٍ (mansub and majrur).",
+   "note_bn": "مِائَتَانِ-এর মতো দ্বিবচন: أَلْفَا رِيَالٍ (মারফূ), أَلْفَيْ رِيَالٍ (মানসূব ও মাজরূর)।"
+  },
+  "alaf": {
+   "ar": "آلَافٌ",
+   "sg": "أَلْفٌ",
+   "bn": "হাজার (বহুবচন)",
+   "en": "thousands",
+   "t": "u",
+   "note_en": "Used after 3 to 10, with the counted noun after it in the genitive: ثَلَاثَةُ آلَافِ رِيَالٍ.",
+   "note_bn": "৩ থেকে ১০-এর পরে আসে, তারপর মা'দূদ মাজরূর হয়: ثَلَاثَةُ آلَافِ رِيَالٍ।"
+  },
+  "thalathumia": {
+   "ar": "ثَلَاثُمِائَةٍ",
+   "bn": "তিনশো",
+   "en": "three hundred",
+   "t": "u",
+   "note_en": "Written as one word. مِائَةٍ is always majrur (mudaf ilayhi); ثَلَاثُ takes the case of the sentence: عِنْدِي ثَلَاثُمِائَةِ رِيَالٍ، بِثَلَاثِمِائَةِ رِيَالٍ. The alif in مِائَةٌ is not pronounced.",
+   "note_bn": "এক শব্দে লেখা হয়। مِائَةٍ সবসময় মাজরূর (মুদাফ ইলাইহি); ثَلَاثُ বাক্য অনুযায়ী ই'রাব নেয়: عِنْدِي ثَلَاثُمِائَةِ رِيَالٍ، بِثَلَاثِمِائَةِ رِيَالٍ। مِائَةٌ-এর আলিফ উচ্চারিত হয় না।"
+  },
+  "arbaumia": {
+   "ar": "أَرْبَعُمِائَةٍ",
+   "bn": "চারশো",
+   "en": "four hundred",
+   "t": "u"
+  },
+  "khamsumia": {
+   "ar": "خَمْسُمِائَةٍ",
+   "bn": "পাঁচশো",
+   "en": "five hundred",
+   "t": "u"
+  },
+  "sittumia": {
+   "ar": "سِتُّمِائَةٍ",
+   "bn": "ছয়শো",
+   "en": "six hundred",
+   "t": "u"
+  },
+  "sabumia": {
+   "ar": "سَبْعُمِائَةٍ",
+   "bn": "সাতশো",
+   "en": "seven hundred",
+   "t": "u"
+  },
+  "thamanimia": {
+   "ar": "ثَمَانِمِائَةٍ",
+   "bn": "আটশো",
+   "en": "eight hundred",
+   "t": "u",
+   "note_en": "Originally ثَمَانِيمِائَةٍ; the ya is dropped and ثَمَانِ does not change: بِثَمَانِمِائَةِ رِيَالٍ.",
+   "note_bn": "মূলত ثَمَانِيمِائَةٍ; ইয়া বাদ পড়েছে, আর ثَمَانِ অপরিবর্তিত থাকে: بِثَمَانِمِائَةِ رِيَالٍ।"
+  },
+  "tisumia": {
+   "ar": "تِسْعُمِائَةٍ",
+   "bn": "নয়শো",
+   "en": "nine hundred",
+   "t": "u"
+  },
+  "murattab": {
+   "ar": "مُرَتَّبٌ",
+   "bn": "বেতন",
+   "en": "salary",
+   "t": "n",
+   "g": "m"
+  },
+  "ujra": {
+   "ar": "أُجْرَةٌ",
+   "bn": "মজুরি, পারিশ্রমিক",
+   "en": "wage, pay",
+   "t": "n",
+   "g": "f"
+  },
+  "adad": {
+   "ar": "عَدَدٌ",
+   "pl": "أَعْدَادٌ",
+   "bn": "সংখ্যা",
+   "en": "number",
+   "t": "n",
+   "g": "m"
+  },
+  "ahwal": {
+   "ar": "أَحْوَالٌ",
+   "sg": "حَالٌ",
+   "bn": "অবস্থাসমূহ; নিয়মগুলো",
+   "en": "states, conditions; rules",
+   "t": "n",
+   "g": "m",
+   "note_en": "In this lesson: أَحْوَالُ الْعَدَدِ = the rules of the number, أَحْوَالُ الْمَعْدُودِ = the rules of the counted noun.",
+   "note_bn": "এই পাঠে: أَحْوَالُ الْعَدَدِ = সংখ্যার নিয়মগুলো, أَحْوَالُ الْمَعْدُودِ = মা'দূদের নিয়মগুলো।"
+  },
+  "ala_wafq": {
+   "ar": "عَلَى وَفْقِ",
+   "bn": "অনুযায়ী, মিল রেখে",
+   "en": "in agreement with",
+   "t": "x",
+   "note_en": "وَاحِدٌ and اثْنَانِ are عَلَى وَفْقِ الْمَعْدُودِ: same gender as the counted noun (طَالِبٌ وَاحِدٌ، طَالِبَةٌ وَاحِدَةٌ).",
+   "note_bn": "وَاحِدٌ ও اثْنَانِ হলো عَلَى وَفْقِ الْمَعْدُودِ: মা'দূদের একই লিঙ্গ (طَالِبٌ وَاحِدٌ، طَالِبَةٌ وَاحِدَةٌ)।"
+  },
+  "ala_aks": {
+   "ar": "عَلَى عَكْسِ",
+   "bn": "বিপরীত, উল্টো",
+   "en": "opposite to, contrary to",
+   "t": "x",
+   "note_en": "3 to 10 are عَلَى عَكْسِ الْمَعْدُودِ: a masculine noun takes the form with ة (ثَلَاثَةُ رِجَالٍ), a feminine noun the form without it (ثَلَاثُ نِسَاءٍ).",
+   "note_bn": "৩ থেকে ১০ হলো عَلَى عَكْسِ الْمَعْدُودِ: পুংলিঙ্গ মা'দূদের সাথে ة-যুক্ত রূপ (ثَلَاثَةُ رِجَالٍ), স্ত্রীলিঙ্গের সাথে ة-ছাড়া রূপ (ثَلَاثُ نِسَاءٍ)।"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "utlat_sayf": {
+   "ar": "عُطْلَةُ الصَّيْفِ",
+   "bn": "গ্রীষ্মের ছুটি",
+   "en": "summer holidays",
+   "b": 4,
+   "l": 8
+  },
+  "amila": {
+   "ar": "عَمِلَ",
+   "bn": "কাজ করা",
+   "en": "to work",
+   "b": 3,
+   "l": 10
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে (পুংলিঙ্গ)",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "darraja": {
+   "ar": "دَرَّاجَةٌ",
+   "bn": "সাইকেল",
+   "en": "bicycle",
+   "b": 1,
+   "l": 6
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "saat": {
+   "ar": "سَاعَاتٌ",
+   "bn": "ঘড়িগুলো",
+   "en": "watches, clocks",
+   "b": 2,
+   "l": 6,
+   "sg": "سَاعَةٌ"
+  },
+  "mushaf": {
+   "ar": "مُصْحَفٌ",
+   "bn": "মুসহাফ (কুরআনের কপি)",
+   "en": "a copy of the Qur'an",
+   "b": 4,
+   "l": 6
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "riyal": {
+   "ar": "رِيَالٌ",
+   "bn": "রিয়াল",
+   "en": "riyal (money)",
+   "b": 2,
+   "l": 8
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be pleased, to be glad",
+   "b": 3,
+   "l": 6
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক, খুব",
+   "en": "very much, a lot",
+   "b": 2,
+   "l": 11
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘড়ি",
+   "en": "watch",
+   "b": 1,
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "ghaliya": {
+   "ar": "غَالِيَةٌ",
+   "bn": "দামি (স্ত্রীলিঙ্গ)",
+   "en": "expensive (feminine)",
+   "b": 3,
+   "l": 1
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু, মাত্র",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "ukhra": {
+   "ar": "أُخْرَى",
+   "bn": "আরেকটি, অন্য (স্ত্রী)",
+   "en": "another, other (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "imraa": {
+   "ar": "امْرَأَةٌ",
+   "bn": "মহিলা, নারী",
+   "en": "woman",
+   "b": 2,
+   "l": 3
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওটা, ঐ (স্ত্রীলিঙ্গ, দূরের)",
+   "en": "that (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "hamra": {
+   "ar": "حَمْرَاءُ",
+   "bn": "লাল (স্ত্রী)",
+   "en": "red (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "zawj": {
+   "ar": "زَوْجٌ",
+   "bn": "স্বামী",
+   "en": "husband",
+   "b": 1,
+   "l": 10
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "b": 2,
+   "l": 4
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "akhar": {
+   "ar": "آخَرُ",
+   "bn": "আরেকটি, অন্য (পুং)",
+   "en": "another, other (masculine)",
+   "b": 4,
+   "l": 6
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ, বয়স্ক মানুষ",
+   "en": "old man, shaykh",
+   "b": 1,
+   "l": 5
+  },
+  "ashara": {
+   "ar": "عَشَرَةٌ",
+   "bn": "দশ",
+   "en": "ten",
+   "b": 2,
+   "l": 9
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "qarya": {
+   "ar": "قَرْيَةٌ",
+   "bn": "গ্রাম",
+   "en": "village",
+   "b": 2,
+   "l": 3
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "jazaka": {
+   "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+   "bn": "আল্লাহ তোমাকে উত্তম প্রতিদান দিন",
+   "en": "may Allah reward you with good",
+   "b": 4,
+   "l": 9
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "utla": {
+   "ar": "عُطْلَةٌ",
+   "bn": "ছুটি",
+   "en": "holiday",
+   "b": 4,
+   "l": 7
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক, একটি",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "ithnan": {
+   "ar": "اثْنَانِ",
+   "bn": "দুই",
+   "en": "two (masculine)",
+   "b": 2,
+   "l": 9
+  },
+  "madud": {
+   "ar": "مَعْدُودٌ",
+   "bn": "মা'দূদ (গণিত বিশেষ্য, যা গোনা হয়)",
+   "en": "ma'dud, the counted noun (after a number)",
+   "b": 3,
+   "l": 6
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "thalatha": {
+   "ar": "ثَلَاثَةٌ",
+   "bn": "তিন",
+   "en": "three",
+   "b": 2,
+   "l": 9
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "b": 3,
+   "l": 9
+  },
+  "sahih": {
+   "ar": "صَحِيحٌ",
+   "bn": "সঠিক, সত্য",
+   "en": "correct, true",
+   "b": 3,
+   "l": 7
+  },
+  "kayfa": {
+   "ar": "كَيْفَ",
+   "bn": "কেমন, কীভাবে",
+   "en": "how",
+   "b": 2,
+   "l": 2
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা, ওই (দূরের জিনিস, পুংলিঙ্গ)",
+   "en": "that (masculine)",
+   "b": 1,
+   "l": 2
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "arbaun": {
+   "ar": "أَرْبَعُونَ",
+   "bn": "চল্লিশ",
+   "en": "forty",
+   "b": 5,
+   "l": 3
+  },
+  "khamsun": {
+   "ar": "خَمْسُونَ",
+   "bn": "পঞ্চাশ",
+   "en": "fifty",
+   "b": 5,
+   "l": 3
+  },
+  "sittun": {
+   "ar": "سِتُّونَ",
+   "bn": "ষাট",
+   "en": "sixty",
+   "b": 5,
+   "l": 3
+  },
+  "sabun": {
+   "ar": "سَبْعُونَ",
+   "bn": "সত্তর",
+   "en": "seventy",
+   "b": 5,
+   "l": 3
+  },
+  "thamanun": {
+   "ar": "ثَمَانُونَ",
+   "bn": "আশি",
+   "en": "eighty",
+   "b": 5,
+   "l": 3
+  },
+  "tisun": {
+   "ar": "تِسْعُونَ",
+   "bn": "নব্বই",
+   "en": "ninety",
+   "b": 5,
+   "l": 3
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "دُكَّانُ عَمِّي",
+   "bn": "আমার চাচার দোকান",
+   "en": "My uncle’s shop"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi عُطْلَةِ|utlat_sayf الصَّيْفِ|utlat_sayf عَمِلَ|amila عَلِيٌّ|ali فِي|fi دُكَّانِ|dukkan عَمِّهِ|amm+hu فِي|fi السُّوقِ.|suq",
+    "bn": "গ্রীষ্মের ছুটিতে আলী বাজারে তার চাচার দোকানে কাজ করল।",
+    "en": "In the summer holidays Ali worked in his uncle’s shop in the market."
+   },
+   {
+    "ar": "الدُّكَّانُ|dukkan كَبِيرٌ،|kabir فِيهِ|fihi أَرْبَعُونَ|arbaun دَرَّاجَةً،|darraja وَسَاعَاتٌ|wa+saat وَمَصَاحِفُ|wa+mushaf كَثِيرَةٌ.|kathir",
+    "bn": "দোকানটা বড়; তাতে চল্লিশটা সাইকেল আছে, আর অনেক ঘড়ি ও মুসহাফ।",
+    "en": "The shop is big: it has forty bicycles, and many watches and copies of the Qur’an."
+   },
+   {
+    "ar": "قَالَ|qala لَهُ|li+hu عَمُّهُ:|amm+hu «أُجْرَتُكَ|ujra+ka خَمْسُونَ|khamsun رِيَالًا|riyal كُلَّ|kull يَوْمٍ.»|yawm فَفَرِحَ|fa+fariha عَلِيٌّ|ali كَثِيرًا.|kathiran",
+    "bn": "তার চাচা তাকে বললেন, «তোমার মজুরি প্রতিদিন পঞ্চাশ রিয়াল।» এতে আলী খুব খুশি হলো।",
+    "en": "His uncle said to him, “Your wage is fifty riyals every day.” Ali was very pleased."
+   },
+   {
+    "ar": "جَاءَ|jaa رَجُلٌ|rajul وَسَأَلَ:|wa+saala «بِكَمْ|bi+kam هَذِهِ|hadhihi السَّاعَةُ؟»|saa قَالَ|qala عَلِيٌّ:|ali «بِخَمْسِمِائَةِ|bi+khamsumia رِيَالٍ.»|riyal",
+    "bn": "একজন লোক এসে জিজ্ঞেস করল, «এই ঘড়িটার দাম কত?» আলী বলল, «পাঁচশো রিয়াল।»",
+    "en": "A man came and asked, “How much is this watch?” Ali said, “Five hundred riyals.”"
+   },
+   {
+    "ar": "قَالَ|qala الرَّجُلُ:|rajul «هِيَ|hiya غَالِيَةٌ|ghaliya جِدًّا!|jiddan عِنْدِي|inda+i ثَلَاثُمِائَةِ|thalathumia رِيَالٍ|riyal فَقَطْ.»|faqat",
+    "bn": "লোকটি বলল, «এটা খুব দামি! আমার কাছে মাত্র তিনশো রিয়াল আছে।»",
+    "en": "The man said, “It is very expensive! I have only three hundred riyals.”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «هَذِهِ|hadhihi سَاعَةٌ|saa أُخْرَى|ukhra بِمِائَتَيْ|bi+miatani رِيَالٍ.»|riyal فَاشْتَرَاهَا|fa+ishtara+ha الرَّجُلُ|rajul وَخَرَجَ.|wa+kharaja",
+    "bn": "আলী বলল, «এই যে আরেকটা ঘড়ি, দুইশো রিয়াল।» লোকটি সেটা কিনে বেরিয়ে গেল।",
+    "en": "Ali said, “Here is another watch for two hundred riyals.” So the man bought it and went out."
+   },
+   {
+    "ar": "ثُمَّ|thumma جَاءَتِ|jaa امْرَأَةٌ|imraa وَقَالَتْ:|wa+qala «أُرِيدُ|arada دَرَّاجَةً|darraja لِابْنِي|li+ibn+i الصَّغِيرِ.»|saghir",
+    "bn": "তারপর একজন মহিলা এসে বললেন, «আমি আমার ছোট ছেলের জন্য একটা সাইকেল চাই।»",
+    "en": "Then a woman came and said, “I want a bicycle for my little son.”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «هَذِهِ|hadhihi بِأَرْبَعِمِائَةِ|bi+arbaumia رِيَالٍ،|riyal وَتِلْكَ|wa+tilka بِسَبْعِمِائَةٍ،|bi+sabumia وَتِلْكَ|wa+tilka الْحَمْرَاءُ|hamra بِتِسْعِمِائَةٍ.»|bi+tisumia",
+    "bn": "আলী বলল, «এটা চারশো রিয়াল, ওটা সাতশো, আর ওই লালটা নয়শো।»",
+    "en": "Ali said, “This one is four hundred riyals, that one seven hundred, and that red one nine hundred.”"
+   },
+   {
+    "ar": "قَالَتِ|qala الْمَرْأَةُ:|imraa «بِتِسْعِمِائَةٍ؟|bi+tisumia مُرَتَّبُ|murattab زَوْجِي|zawj+i أَلْفَا|alfani رِيَالٍ|riyal فِي|fi الشَّهْرِ،|shahr وَابْنِي|wa+ibn+i صَغِيرٌ!»|saghir",
+    "bn": "মহিলা বললেন, «নয়শো? আমার স্বামীর বেতন মাসে দুই হাজার রিয়াল, আর আমার ছেলে ছোট!»",
+    "en": "The woman said, “Nine hundred? My husband’s salary is two thousand riyals a month, and my son is little!”"
+   },
+   {
+    "ar": "فَضَحِكَ|fa+dahika الْعَمُّ|amm وَقَالَ:|wa+qala «وَهَذِهِ|wa+hadhihi دَرَّاجَةٌ|darraja صَغِيرَةٌ|saghir بِتِسْعِينَ|bi+tisun رِيَالًا.»|riyal",
+    "bn": "চাচা হেসে বললেন, «আর এই যে একটা ছোট সাইকেল, নব্বই রিয়াল।»",
+    "en": "The uncle laughed and said, “And here is a small bicycle for ninety riyals.”"
+   },
+   {
+    "ar": "قَالَتْ:|qala «عِنْدِي|inda+i سَبْعُونَ|sabun رِيَالًا|riyal فَقَطْ.»|faqat قَالَ|qala الْعَمُّ:|amm «خُذِيهَا|akhadha+ha بِسَبْعِينَ|bi+sabun يَا|ya أُخْتِي.»|ukht+i",
+    "bn": "তিনি বললেন, «আমার কাছে মাত্র সত্তর রিয়াল আছে।» চাচা বললেন, «বোন, সত্তরেই নিয়ে নিন।»",
+    "en": "She said, “I have only seventy riyals.” The uncle said, “Take it for seventy, my sister.”"
+   },
+   {
+    "ar": "فَفَرِحَتِ|fa+fariha الْمَرْأَةُ،|imraa وَأَخَذَتِ|wa+akhadha الدَّرَّاجَةَ|darraja وَخَرَجَتْ.|wa+kharaja",
+    "bn": "মহিলা খুশি হয়ে সাইকেলটা নিয়ে বেরিয়ে গেলেন।",
+    "en": "The woman was pleased; she took the bicycle and went out."
+   },
+   {
+    "ar": "وَفِي|wa+fi يَوْمٍ|yawm آخَرَ|akhar جَاءَ|jaa شَيْخٌ|shaykh وَقَالَ:|wa+qala «أُرِيدُ|arada عَشَرَةَ|ashara مَصَاحِفَ|mushaf لِمَسْجِدِ|li+masjid قَرْيَتِنَا.»|qarya+na",
+    "bn": "আরেক দিন একজন বৃদ্ধ এসে বললেন, «আমি আমাদের গ্রামের মসজিদের জন্য দশটা মুসহাফ চাই।»",
+    "en": "Another day an old man came and said, “I want ten copies of the Qur’an for the mosque of our village.”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «الْمُصْحَفُ|mushaf بِثَمَانِينَ|bi+thamanun رِيَالًا،|riyal فَعَشَرَةُ|fa+ashara مَصَاحِفَ|mushaf بِثَمَانِمِائَةِ|bi+thamanimia رِيَالٍ.»|riyal",
+    "bn": "আলী বলল, «একটা মুসহাফ আশি রিয়াল, তাই দশটা মুসহাফ আটশো রিয়াল।»",
+    "en": "Ali said, “A copy is eighty riyals, so ten copies are eight hundred riyals.”"
+   },
+   {
+    "ar": "قَالَ|qala الْعَمُّ:|amm «هِيَ|hiya لِلْمَسْجِدِ،|li+masjid فَخُذْهَا|fa+akhadha+ha بِسِتِّمِائَةٍ|bi+sittumia يَا|ya شَيْخُ.»|shaykh",
+    "bn": "চাচা বললেন, «এগুলো তো মসজিদের জন্য; শাইখ, ছয়শো রিয়ালেই নিয়ে নিন।»",
+    "en": "The uncle said, “They are for the mosque, so take them for six hundred, Shaykh.”"
+   },
+   {
+    "ar": "فَأَخَذَهَا|fa+akhadha+ha الشَّيْخُ|shaykh وَقَالَ:|wa+qala «جَزَاكَ|jazaka اللَّهُ|jazaka خَيْرًا!»|jazaka",
+    "bn": "শাইখ সেগুলো নিলেন এবং বললেন, «জাযাকাল্লাহু খাইরান!»",
+    "en": "The shaykh took them and said, “May Allah reward you with good!”"
+   },
+   {
+    "ar": "بَعْدَ|bada الْعُطْلَةِ|utla رَجَعَ|rajaa عَلِيٌّ|ali إِلَى|ila الْمَدْرَسَةِ.|madrasa سَأَلَ|saala الْمُدَرِّسُ:|mudarris «مَا|ma أَحْوَالُ|ahwal الْعَدَدِ|adad يَا|ya عَلِيُّ؟»|ali",
+    "bn": "ছুটির পর আলী স্কুলে ফিরে এল। শিক্ষক জিজ্ঞেস করলেন, «আলী, সংখ্যার নিয়মগুলো কী কী?»",
+    "en": "After the holidays Ali went back to school. The teacher asked, “What are the rules of the number, Ali?”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «وَاحِدٌ|wahid وَاثْنَانِ|wa+ithnan عَلَى|ala_wafq وَفْقِ|ala_wafq الْمَعْدُودِ،|madud وَالْأَعْدَادُ|wa+adad مِنْ|min ثَلَاثَةٍ|thalatha إِلَى|ila عَشَرَةٍ|ashara عَلَى|ala_aks عَكْسِ|ala_aks الْمَعْدُودِ.»|madud",
+    "bn": "আলী বলল, «এক ও দুই মা'দূদের সাথে মিল রেখে আসে, আর তিন থেকে দশ পর্যন্ত সংখ্যাগুলো মা'দূদের বিপরীত হয়।»",
+    "en": "Ali said, “One and two agree with the counted noun, and the numbers from three to ten are the opposite of the counted noun.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «أَحْسَنْتَ!|ahsanta عَمِلَ|amila رَجُلٌ|rajul سِتِّينَ|sittun يَوْمًا،|yawm وَأُجْرَتُهُ|wa+ujra+hu خَمْسُونَ|khamsun رِيَالًا|riyal كُلَّ|kull يَوْمٍ.|yawm كَمْ|kam رِيَالًا|riyal أَخَذَ؟»|akhadha",
+    "bn": "শিক্ষক বললেন, «শাবাশ! একজন লোক ষাট দিন কাজ করল, আর তার মজুরি প্রতিদিন পঞ্চাশ রিয়াল। সে কত রিয়াল পেল?»",
+    "en": "The teacher said, “Well done! A man worked sixty days, and his wage is fifty riyals every day. How many riyals did he get?”"
+   },
+   {
+    "ar": "قَالَ|qala عَلِيٌّ:|ali «أَخَذَ|akhadha ثَلَاثَةَ|thalatha آلَافِ|alaf رِيَالٍ.»|riyal قَالَ|qala الْمُدَرِّسُ:|mudarris «صَحِيحٌ!|sahih كَيْفَ|kayfa عَرَفْتَ|arafa ذَلِكَ؟»|dhalika",
+    "bn": "আলী বলল, «সে তিন হাজার রিয়াল পেল।» শিক্ষক বললেন, «ঠিক! তুমি কীভাবে জানলে?»",
+    "en": "Ali said, “He got three thousand riyals.” The teacher said, “Correct! How did you know that?”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika عَلِيٌّ|ali وَقَالَ:|wa+qala «يَا|ya أُسْتَاذُ،|ustadh ذَلِكَ|dhalika الرَّجُلُ|rajul أَنَا!|ana هَذِهِ|hadhihi أُجْرَتِي|ujra+i فِي|fi دُكَّانِ|dukkan عَمِّي.»|amm+i",
+    "bn": "আলী হেসে বলল, «স্যার, ওই লোকটা তো আমি! এটা চাচার দোকানে আমার মজুরি।»",
+    "en": "Ali laughed and said, “Sir, that man is me! This is my wage from my uncle’s shop.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "كَمْ أُجْرَةُ عَلِيٍّ كُلَّ يَوْمٍ؟",
+   "bn": "প্রতিদিন আলীর মজুরি কত?",
+   "en": "How much is Ali’s wage every day?",
+   "o": [
+    "خَمْسُونَ رِيَالًا",
+    "أَرْبَعُونَ رِيَالًا",
+    "ثَمَانُونَ رِيَالًا",
+    "مِائَتَا رِيَالٍ"
+   ]
+  },
+  {
+   "q": "بِكَمِ اشْتَرَى الرَّجُلُ السَّاعَةَ؟",
+   "bn": "লোকটি ঘড়িটা কত দিয়ে কিনল?",
+   "en": "For how much did the man buy the watch?",
+   "o": [
+    "بِمِائَتَيْ رِيَالٍ",
+    "بِخَمْسِمِائَةِ رِيَالٍ",
+    "بِثَلَاثِمِائَةِ رِيَالٍ",
+    "بِتِسْعِينَ رِيَالًا"
+   ]
+  },
+  {
+   "q": "بِكَمْ أَخَذَ الشَّيْخُ الْمَصَاحِفَ؟",
+   "bn": "শাইখ মুসহাফগুলো কত দিয়ে নিলেন?",
+   "en": "For how much did the shaykh take the copies of the Qur’an?",
+   "o": [
+    "بِسِتِّمِائَةِ رِيَالٍ",
+    "بِثَمَانِمِائَةِ رِيَالٍ",
+    "بِثَمَانِينَ رِيَالًا",
+    "بِسَبْعِينَ رِيَالًا"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "miatani",
+   "a": "أُرِيدُ",
+   "b": "رِيَالٍ.",
+   "o": [
+    "مِائَتَيْ",
+    "مِائَتَا",
+    "سِتِّينَ",
+    "سَبْعُونَ"
+   ],
+   "bn": "আমি দুইশো রিয়াল চাই।",
+   "en": "I want two hundred riyals."
+  },
+  {
+   "w": "alfani",
+   "a": "عِنْدَ عَمِّي",
+   "b": "رِيَالٍ.",
+   "o": [
+    "أَلْفَا",
+    "أَلْفَيْ",
+    "أَلْفَانِ",
+    "ثَمَانُونَ"
+   ],
+   "bn": "আমার চাচার কাছে দুই হাজার রিয়াল আছে।",
+   "en": "My uncle has two thousand riyals."
+  },
+  {
+   "w": "alaf",
+   "a": "فِي الْجَامِعَةِ ثَلَاثَةُ",
+   "b": "طَالِبٍ.",
+   "o": [
+    "آلَافِ",
+    "أَلْفِ",
+    "أَلْفَيْ",
+    "آلَافًا"
+   ],
+   "bn": "বিশ্ববিদ্যালয়ে তিন হাজার ছাত্র আছে।",
+   "en": "There are three thousand students in the university."
+  },
+  {
+   "w": "thalathumia",
+   "a": "ثَمَنُ السَّاعَةِ",
+   "b": "رِيَالٍ.",
+   "o": [
+    "ثَلَاثُمِائَةِ",
+    "ثَلَاثُونَ",
+    "ثَلَاثَةُ",
+    "ثَلَاثَ عَشْرَةَ"
+   ],
+   "bn": "ঘড়িটার দাম তিনশো রিয়াল।",
+   "en": "The price of the watch is three hundred riyals."
+  },
+  {
+   "w": "khamsumia",
+   "a": "اشْتَرَيْتُ الدَّرَّاجَةَ",
+   "b": "رِيَالٍ.",
+   "o": [
+    "بِخَمْسِمِائَةِ",
+    "بِخَمْسِينَ",
+    "بِخَمْسَةَ عَشَرَ",
+    "خَمْسُونَ"
+   ],
+   "bn": "আমি সাইকেলটা পাঁচশো রিয়ালে কিনলাম।",
+   "en": "I bought the bicycle for five hundred riyals."
+  },
+  {
+   "w": "ujra",
+   "a": "",
+   "b": "الْحَلَّاقِ عِشْرُونَ رِيَالًا.",
+   "o": [
+    "أُجْرَةُ",
+    "ذَهَبَ",
+    "فِي",
+    "لَنْ"
+   ],
+   "bn": "নাপিতের মজুরি বিশ রিয়াল।",
+   "en": "The barber’s fee is twenty riyals."
+  },
+  {
+   "w": "murattab",
+   "a": "",
+   "b": "أَبِي أَلْفَا رِيَالٍ فِي الشَّهْرِ.",
+   "o": [
+    "مُرَتَّبُ",
+    "خَرَجَ",
+    "ذَهَبَ",
+    "لَمْ"
+   ],
+   "bn": "আমার বাবার বেতন মাসে দুই হাজার রিয়াল।",
+   "en": "My father’s salary is two thousand riyals a month."
+  },
+  {
+   "w": "adad",
+   "a": "مَا",
+   "b": "الطُّلَّابِ فِي فَصْلِكَ؟",
+   "o": [
+    "عَدَدُ",
+    "ثَلَاثُونَ",
+    "رَجَعَ",
+    "إِلَى"
+   ],
+   "bn": "তোমার ক্লাসে ছাত্রের সংখ্যা কত?",
+   "en": "What is the number of students in your class?"
+  },
+  {
+   "w": "ahwal",
+   "a": "دَرَسْنَا",
+   "b": "الْعَدَدِ.",
+   "o": [
+    "أَحْوَالَ",
+    "أَحْوَالُ",
+    "لَمْ",
+    "ذَهَبَ"
+   ],
+   "bn": "আমরা সংখ্যার নিয়মগুলো পড়লাম।",
+   "en": "We studied the rules of the number."
+  },
+  {
+   "w": "ala_wafq",
+   "a": "الْعَدَدُ وَاحِدٌ",
+   "b": "الْمَعْدُودِ.",
+   "o": [
+    "عَلَى وَفْقِ",
+    "عَلَى عَكْسِ",
+    "مِائَتَا",
+    "لَنْ"
+   ],
+   "bn": "‘এক’ সংখ্যাটি মা'দূদের সাথে মিল রেখে আসে।",
+   "en": "The number one agrees with the counted noun."
+  },
+  {
+   "w": "ala_aks",
+   "a": "الْعَدَدُ خَمْسَةٌ",
+   "b": "الْمَعْدُودِ.",
+   "o": [
+    "عَلَى عَكْسِ",
+    "عَلَى وَفْقِ",
+    "أَلْفَا",
+    "لَمْ"
+   ],
+   "bn": "‘পাঁচ’ সংখ্যাটি মা'দূদের বিপরীত হয়।",
+   "en": "The number five is the opposite of the counted noun."
+  },
+  {
+   "w": "thamanimia",
+   "a": "فِي الْقَرْيَةِ",
+   "b": "رَجُلٍ.",
+   "o": [
+    "ثَمَانِمِائَةِ",
+    "ثَمَانُونَ",
+    "ثَمَانِيَةُ",
+    "ثَمَانِيَ عَشْرَةَ"
+   ],
+   "bn": "গ্রামে আটশো পুরুষ আছে।",
+   "en": "There are eight hundred men in the village."
+  },
+  {
+   "w": "tisumia",
+   "a": "مُرَتَّبُ الْمُدَرِّسِ",
+   "b": "دُولَارٍ.",
+   "o": [
+    "تِسْعُمِائَةِ",
+    "تِسْعِمِائَةِ",
+    "تِسْعُونَ",
+    "تِسْعَةُ"
+   ],
+   "bn": "শিক্ষকের বেতন নয়শো ডলার।",
+   "en": "The teacher’s salary is nine hundred dollars."
+  },
+  {
+   "w": "sittumia",
+   "a": "فِي الْكِتَابِ",
+   "b": "صَفْحَةٍ.",
+   "o": [
+    "سِتُّمِائَةِ",
+    "سِتُّونَ",
+    "سِتُّ",
+    "سِتَّةَ عَشَرَ"
+   ],
+   "bn": "বইটিতে ছয়শো পৃষ্ঠা আছে।",
+   "en": "There are six hundred pages in the book."
+  }
+ ]
+}

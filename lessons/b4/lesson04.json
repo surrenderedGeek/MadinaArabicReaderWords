@@ -1,0 +1,1290 @@
+{
+ "book": 4,
+ "lesson": 4,
+ "title": {
+  "en": "The imperative (al-amr)",
+  "bn": "আদেশসূচক ক্রিয়া (আমর)"
+ },
+ "focus": {
+  "en": "The imperative (الْأَمْرُ) is made from the present of “you”: drop the تَـ and the final -u, then put a hamzat al-wasl in front, with damma if the middle letter has damma and kasra otherwise: تَكْتُبُ → اُكْتُبْ، تَجْلِسُ → اِجْلِسْ، تَفْتَحُ → اِفْتَحْ. To a woman add ـِي, to men ـُوا, to women ـْنَ: اُكْتُبِي، اُكْتُبُوا، اُكْتُبْنَ. Before ال the final sukun becomes kasra (اِفْتَحِ الْبَابَ), and كُلْ and خُذْ drop their hamza. فَإِنَّ means “because”.",
+  "bn": "আদেশসূচক ক্রিয়া (الْأَمْرُ) তৈরি হয় \"তুমি\"-র মুযারে থেকে: শুরুর تَـ আর শেষের পেশ বাদ দিয়ে সামনে হামযাতুল ওয়াসল বসাতে হয়; মাঝের অক্ষরে পেশ থাকলে হামযায় পেশ, নইলে যের: تَكْتُبُ → اُكْتُبْ، تَجْلِسُ → اِجْلِسْ، تَفْتَحُ → اِفْتَحْ। একজন নারীকে বললে ـِي, পুরুষদের ـُوا, নারীদের ـْنَ যোগ হয়: اُكْتُبِي، اُكْتُبُوا، اُكْتُبْنَ। ال-এর আগে শেষের সাকিন যের হয়ে যায় (اِفْتَحِ الْبَابَ), আর كُلْ ও خُذْ-এ হামযা বাদ পড়ে। فَإِنَّ মানে \"কেননা\"।"
+ },
+ "words": {
+  "aqrab": {
+   "ar": "عَقْرَبٌ",
+   "bn": "বিচ্ছু",
+   "en": "scorpion",
+   "t": "n",
+   "g": "f",
+   "note_en": "The book treats it as feminine: هِيَ، هَذِهِ الْعَقْرَبُ، اُقْتُلْهَا.",
+   "note_bn": "বইয়ে শব্দটি স্ত্রীলিঙ্গ হিসেবে ব্যবহৃত: هِيَ، هَذِهِ الْعَقْرَبُ، اُقْتُلْهَا।"
+  },
+  "aydin": {
+   "ar": "أَيْدٍ",
+   "bn": "হাতগুলো",
+   "en": "hands",
+   "t": "n",
+   "g": "f",
+   "sg": "يَدٌ",
+   "note_en": "With ال: الْأَيْدِي; as an object: أَيْدِيَكُمْ.",
+   "note_bn": "ال সহ: الْأَيْدِي; কর্ম হলে: أَيْدِيَكُمْ।"
+  },
+  "waraqa": {
+   "ar": "وَرَقَةٌ",
+   "bn": "কাগজের টুকরো, এক পাতা কাগজ",
+   "en": "piece of paper",
+   "t": "n",
+   "g": "f"
+  },
+  "midhya": {
+   "ar": "مِذْيَاعٌ",
+   "bn": "রেডিও",
+   "en": "radio set",
+   "t": "n",
+   "g": "m"
+  },
+  "muzlim": {
+   "ar": "مُظْلِمٌ",
+   "bn": "অন্ধকার",
+   "en": "dark",
+   "t": "a"
+  },
+  "quwwa": {
+   "ar": "قُوَّةٌ",
+   "bn": "শক্তি",
+   "en": "strength",
+   "t": "n",
+   "g": "f"
+  },
+  "biquwwa": {
+   "ar": "بِقُوَّةٍ",
+   "bn": "জোরে, শক্ত করে",
+   "en": "strongly, hard",
+   "t": "x"
+  },
+  "hidha": {
+   "ar": "حِذَاءٌ",
+   "bn": "জুতা",
+   "en": "shoe",
+   "t": "n",
+   "g": "m",
+   "pl": "أَحْذِيَةٌ"
+  },
+  "akwab": {
+   "ar": "أَكْوَابٌ",
+   "bn": "গ্লাসগুলো, কাপগুলো",
+   "en": "glasses, cups",
+   "t": "n",
+   "g": "m",
+   "sg": "كُوبٌ"
+  },
+  "gharib": {
+   "ar": "غَرِيبٌ",
+   "bn": "অপরিচিত লোক, আগন্তুক",
+   "en": "stranger",
+   "t": "n",
+   "g": "m",
+   "pl": "غُرَبَاءُ"
+  },
+  "musan": {
+   "ar": "مُوسَى",
+   "bn": "ক্ষুর",
+   "en": "razor",
+   "t": "n",
+   "g": "m",
+   "note_en": "Written like the name مُوسَى (Musa).",
+   "note_bn": "লেখা হয় মূসা (مُوسَى) নামের মতোই।"
+  },
+  "nasan": {
+   "ar": "نَعْسَانُ",
+   "bn": "ঘুম ঘুম, তন্দ্রাচ্ছন্ন",
+   "en": "sleepy",
+   "t": "a",
+   "note_en": "Feminine: نَعْسَى. No tanwin.",
+   "note_bn": "স্ত্রীলিঙ্গ: نَعْسَى। তানবীন হয় না।"
+  },
+  "alaq": {
+   "ar": "عَلَقٌ",
+   "bn": "জমাট রক্ত",
+   "en": "clot of blood",
+   "t": "n",
+   "g": "m",
+   "note_en": "Surat al-Alaq: سُورَةُ الْعَلَقِ.",
+   "note_bn": "সূরা আল-আলাক: سُورَةُ الْعَلَقِ।"
+  },
+  "sawt": {
+   "ar": "صَوْتٌ",
+   "bn": "আওয়াজ, কণ্ঠস্বর",
+   "en": "voice, sound",
+   "t": "n",
+   "g": "m",
+   "pl": "أَصْوَاتٌ"
+  },
+  "sakata": {
+   "ar": "سَكَتَ",
+   "bn": "চুপ থাকা",
+   "en": "to keep quiet",
+   "t": "v",
+   "pres": "يَسْكُتُ",
+   "mas": "سُكُوتٌ"
+  },
+  "tabakha": {
+   "ar": "طَبَخَ",
+   "bn": "রান্না করা",
+   "en": "to cook",
+   "t": "v",
+   "pres": "يَطْبُخُ",
+   "mas": "طَبْخٌ"
+  },
+  "kanasa": {
+   "ar": "كَنَسَ",
+   "bn": "ঝাড়ু দেওয়া",
+   "en": "to sweep",
+   "t": "v",
+   "pres": "يَكْنُسُ",
+   "mas": "كَنْسٌ"
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "t": "v",
+   "pres": "يَنْظُرُ",
+   "mas": "نَظَرٌ",
+   "note_en": "\"To look at\" is نَظَرَ إِلَى.",
+   "note_bn": "\"কিছুর দিকে তাকানো\" = نَظَرَ إِلَى।"
+  },
+  "abada": {
+   "ar": "عَبَدَ",
+   "bn": "ইবাদত করা",
+   "en": "to worship",
+   "t": "v",
+   "pres": "يَعْبُدُ",
+   "mas": "عِبَادَةٌ"
+  },
+  "manaa": {
+   "ar": "مَنَعَ",
+   "bn": "বাধা দেওয়া, নিষেধ করা",
+   "en": "to prevent, to stop",
+   "t": "v",
+   "pres": "يَمْنَعُ",
+   "mas": "مَنْعٌ"
+  },
+  "jamaa": {
+   "ar": "جَمَعَ",
+   "bn": "জড়ো করা, জমা করা",
+   "en": "to gather, to collect",
+   "t": "v",
+   "pres": "يَجْمَعُ",
+   "mas": "جَمْعٌ"
+  },
+  "qataa": {
+   "ar": "قَطَعَ",
+   "bn": "কাটা",
+   "en": "to cut",
+   "t": "v",
+   "pres": "يَقْطَعُ",
+   "mas": "قَطْعٌ"
+  },
+  "adha": {
+   "ar": "عَاذَ",
+   "bn": "আশ্রয় চাওয়া",
+   "en": "to seek refuge",
+   "t": "v",
+   "pres": "يَعُوذُ",
+   "mas": "عَوْذٌ",
+   "note_en": "أَعُوذُ بِاللَّهِ = I seek refuge with Allah.",
+   "note_bn": "أَعُوذُ بِاللَّهِ = আমি আল্লাহর কাছে আশ্রয় চাই।"
+  },
+  "halaqa": {
+   "ar": "حَلَقَ",
+   "bn": "মুণ্ডন করা, কামানো",
+   "en": "to shave",
+   "t": "v",
+   "pres": "يَحْلِقُ",
+   "mas": "حَلْقٌ"
+  },
+  "alima": {
+   "ar": "عَلِمَ",
+   "bn": "জানা",
+   "en": "to know",
+   "t": "v",
+   "pres": "يَعْلَمُ",
+   "mas": "عِلْمٌ"
+  },
+  "hahuna": {
+   "ar": "هَهُنَا",
+   "bn": "এই যে এখানে",
+   "en": "here (is)",
+   "t": "p"
+  },
+  "fa_inna": {
+   "ar": "فَإِنَّ",
+   "bn": "কেননা, কারণ",
+   "en": "for, because",
+   "t": "p",
+   "note_en": "The noun after it is mansub: فَإِنَّ الْغُرْفَةَ مُظْلِمَةٌ، فَإِنَّكَ جَوْعَانُ.",
+   "note_bn": "এর পরের ইসম মানসূব হয়: فَإِنَّ الْغُرْفَةَ مُظْلِمَةٌ، فَإِنَّكَ جَوْعَانُ।"
+  },
+  "shaytan": {
+   "ar": "الشَّيْطَانُ",
+   "bn": "শয়তান",
+   "en": "Satan, the devil",
+   "t": "n",
+   "g": "m"
+  },
+  "rajim": {
+   "ar": "الرَّجِيمُ",
+   "bn": "বিতাড়িত, অভিশপ্ত",
+   "en": "the accursed (outcast)",
+   "t": "a",
+   "note_en": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ = I seek refuge with Allah from the accursed Satan.",
+   "note_bn": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ = বিতাড়িত শয়তান থেকে আমি আল্লাহর কাছে আশ্রয় চাই।"
+  },
+  "amr": {
+   "ar": "الْأَمْرُ",
+   "bn": "আদেশসূচক ক্রিয়া (আমর)",
+   "en": "the imperative (command form)",
+   "t": "n",
+   "g": "m",
+   "note_en": "أَقْسَامُ الْفِعْلِ ثَلَاثَةٌ: مَاضٍ وَمُضَارِعٌ وَأَمْرٌ (ذَهَبَ، يَذْهَبُ، اِذْهَبْ).",
+   "note_bn": "ক্রিয়া তিন প্রকার: মাযী, মুযারে ও আমর (ذَهَبَ، يَذْهَبُ، اِذْهَبْ)।"
+  },
+  "uktub": {
+   "ar": "اُكْتُبْ",
+   "bn": "লেখো (একজন পুরুষকে)",
+   "en": "write! (to one man)",
+   "t": "v",
+   "verb": "كَتَبَ",
+   "note_en": "From تَكْتُبُ: hamzat al-wasl takes damma because the middle letter has damma.",
+   "note_bn": "تَكْتُبُ থেকে: মাঝের অক্ষরে পেশ, তাই হামযাতুল ওয়াসলেও পেশ।"
+  },
+  "ijlis": {
+   "ar": "اِجْلِسْ",
+   "bn": "বসো (একজন পুরুষকে)",
+   "en": "sit! (to one man)",
+   "t": "v",
+   "verb": "جَلَسَ",
+   "note_en": "From تَجْلِسُ: the middle letter has kasra, so the hamzat al-wasl takes kasra.",
+   "note_bn": "تَجْلِسُ থেকে: মাঝের অক্ষরে যের, তাই হামযাতুল ওয়াসলে যের।"
+  },
+  "iftah": {
+   "ar": "اِفْتَحْ",
+   "bn": "খোলো (একজন পুরুষকে)",
+   "en": "open! (to one man)",
+   "t": "v",
+   "verb": "فَتَحَ",
+   "note_en": "Before ال the sukun becomes kasra: اِفْتَحِ الْبَابَ.",
+   "note_bn": "ال-এর আগে সাকিন যের হয়ে যায়: اِفْتَحِ الْبَابَ।"
+  },
+  "kul": {
+   "ar": "كُلْ",
+   "bn": "খাও (একজন পুরুষকে)",
+   "en": "eat! (to one man)",
+   "t": "v",
+   "verb": "أَكَلَ",
+   "note_en": "Irregular: the hamza of تَأْكُلُ is dropped.",
+   "note_bn": "অনিয়মিত: تَأْكُلُ-এর হামযা বাদ পড়ে।"
+  },
+  "uktubi": {
+   "ar": "اُكْتُبِي",
+   "bn": "লেখো (একজন নারীকে)",
+   "en": "write! (to one woman)",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "uktubu": {
+   "ar": "اُكْتُبُوا",
+   "bn": "তোমরা লেখো (পুরুষদের)",
+   "en": "write! (to men)",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "humayun": {
+   "ar": "هُمَايُونُ",
+   "bn": "হুমায়ুন",
+   "en": "Humayun",
+   "t": "m"
+  },
+  "yahya": {
+   "ar": "يَحْيَى",
+   "bn": "ইয়াহইয়া",
+   "en": "Yahya",
+   "t": "m"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "lahm": {
+   "ar": "لَحْمٌ",
+   "bn": "মাংস",
+   "en": "meat",
+   "b": 1,
+   "l": 3
+  },
+  "matbakh": {
+   "ar": "مَطْبَخٌ",
+   "bn": "রান্নাঘর",
+   "en": "kitchen",
+   "b": 1,
+   "l": 4
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ras": {
+   "ar": "رَأْسٌ",
+   "bn": "মাথা",
+   "en": "head",
+   "b": 1,
+   "l": 3
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "hammam": {
+   "ar": "حَمَّامٌ",
+   "bn": "গোসলখানা",
+   "en": "bathroom",
+   "b": 1,
+   "l": 4
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "amina": {
+   "ar": "آمِنَةُ",
+   "bn": "আমিনা",
+   "en": "Aminah",
+   "b": 1,
+   "l": 4
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5,
+   "verb": "سَمِعَ"
+  },
+  "khabar_n": {
+   "ar": "خَبَرٌ",
+   "bn": "খবর, সংবাদ",
+   "en": "piece of news",
+   "b": 3,
+   "l": 7
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "aal": {
+   "ar": "عَالٍ",
+   "bn": "উঁচু; উচ্চ (শব্দ)",
+   "en": "high; loud",
+   "b": 3,
+   "l": 7
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3,
+   "verb": "جَاءَ"
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under, beneath",
+   "b": 1,
+   "l": 5
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "লেখার টেবিল, ডেস্ক",
+   "en": "desk, writing table",
+   "b": 1,
+   "l": 1
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "qatala": {
+   "ar": "قَتَلَ",
+   "bn": "মেরে ফেলা, হত্যা করা",
+   "en": "to kill",
+   "b": 3,
+   "l": 5,
+   "verb": "قَتَلَ"
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2,
+   "verb": "لَيْسَ"
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "fataha": {
+   "ar": "فَتَحَ",
+   "bn": "খোলা",
+   "en": "to open",
+   "b": 3,
+   "l": 5,
+   "verb": "فَتَحَ"
+  },
+  "nafidha": {
+   "ar": "نَافِذَةٌ",
+   "bn": "জানালা",
+   "en": "window",
+   "b": 1,
+   "l": 6
+  },
+  "jayyidan": {
+   "ar": "جَيِّدًا",
+   "bn": "ভালোভাবে",
+   "en": "well",
+   "b": 3,
+   "l": 5
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7,
+   "verb": "أَخَذَ"
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (স্ত্রী)",
+   "en": "your (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "sura_pic": {
+   "ar": "صُورَةٌ",
+   "bn": "ছবি",
+   "en": "picture",
+   "b": 3,
+   "l": 7
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক, খুব",
+   "en": "very much, a lot",
+   "b": 2,
+   "l": 11
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3
+  },
+  "dafatir": {
+   "ar": "دَفَاتِرُ",
+   "bn": "খাতাগুলো",
+   "en": "notebooks",
+   "b": 2,
+   "l": 6
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রীলিঙ্গ)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি, আমার ভালো লাগে",
+   "en": "I love, I like",
+   "b": 2,
+   "l": 1,
+   "verb": "أُحِبُّ"
+  },
+  "awlad": {
+   "ar": "أَوْلَادٌ",
+   "bn": "ছেলেরা",
+   "en": "boys",
+   "b": 2,
+   "l": 3
+  },
+  "ghasala": {
+   "ar": "غَسَلَ",
+   "bn": "ধোয়া",
+   "en": "to wash",
+   "b": 3,
+   "l": 5,
+   "verb": "غَسَلَ"
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "hatu": {
+   "ar": "هَاتُوا",
+   "bn": "তোমরা দাও, এনে দাও (পুরুষদের)",
+   "en": "give!, bring! (said to men)",
+   "b": 3,
+   "l": 6
+  },
+  "sikkin": {
+   "ar": "سِكِّينٌ",
+   "bn": "ছুরি",
+   "en": "knife",
+   "b": 1,
+   "l": 8
+  },
+  "jawan": {
+   "ar": "جَوْعَانُ",
+   "bn": "ক্ষুধার্ত",
+   "en": "hungry",
+   "b": 1,
+   "l": 9
+  },
+  "jami": {
+   "ar": "الْجَمِيعُ",
+   "bn": "সবাই",
+   "en": "everyone, all",
+   "b": 3,
+   "l": 7
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5,
+   "verb": "أَكَلَ"
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ, যেহেতু",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "sarir": {
+   "ar": "سَرِيرٌ",
+   "bn": "খাট",
+   "en": "bed",
+   "b": 1,
+   "l": 1
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "kursi": {
+   "ar": "كُرْسِيٌّ",
+   "bn": "চেয়ার",
+   "en": "chair",
+   "b": 1,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "hafiza": {
+   "ar": "حَفِظَ",
+   "bn": "মুখস্থ করা",
+   "en": "to memorise",
+   "b": 3,
+   "l": 5,
+   "verb": "حَفِظَ"
+  },
+  "sura": {
+   "ar": "سُورَةٌ",
+   "bn": "সূরা",
+   "en": "surah (chapter of the Qur'an)",
+   "b": 3,
+   "l": 5
+  },
+  "ayyu": {
+   "ar": "أَيُّ",
+   "bn": "কোন",
+   "en": "which",
+   "b": 2,
+   "l": 4
+  },
+  "muslim": {
+   "ar": "مُسْلِمٌ",
+   "bn": "মুসলিম",
+   "en": "Muslim",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5,
+   "verb": "قَرَأَ"
+  },
+  "quran": {
+   "ar": "الْقُرْآنُ",
+   "bn": "কুরআন",
+   "en": "the Qur'an",
+   "b": 1,
+   "l": 3
+  },
+  "naim": {
+   "ar": "نَائِمٌ",
+   "bn": "ঘুমন্ত",
+   "en": "asleep, sleeping",
+   "b": 3,
+   "l": 2
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "b": 3,
+   "l": 6
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে, কন্যা",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "অচিরেই, -বে (ভবিষ্যৎ বোঝাতে)",
+   "en": "will (future prefix)",
+   "b": 4,
+   "l": 1
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2,
+   "verb": "ضَحِكَ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "عَقْرَبٌ تَحْتَ الْمَكْتَبِ!",
+   "bn": "টেবিলের নিচে বিচ্ছু!",
+   "en": "A scorpion under the desk!"
+  },
+  "lines": [
+   {
+    "ar": "هُمَايُونُ|humayun فِي|fi غُرْفَتِهِ،|ghurfa+hu وَالْغُرْفَةُ|wa+ghurfa مُظْلِمَةٌ.|muzlim هُوَ|huwa نَعْسَانُ|nasan جِدًّا.|jiddan",
+    "bn": "হুমায়ুন তার ঘরে, আর ঘরটা অন্ধকার। তার খুব ঘুম পাচ্ছে।",
+    "en": "Humayun is in his room, and the room is dark. He is very sleepy."
+   },
+   {
+    "ar": "أُمُّهُ|umm+hu تَطْبُخُ|tabakha اللَّحْمَ|lahm فِي|fi الْمَطْبَخِ،|matbakh وَأَبُوهُ|wa+ab+hu يَحْلِقُ|halaqa رَأْسَهُ|ras+hu بِالْمُوسَى|bi+musan فِي|fi الْحَمَّامِ.|hammam",
+    "bn": "তার মা রান্নাঘরে মাংস রান্না করছেন, আর তার বাবা গোসলখানায় ক্ষুর দিয়ে মাথা কামাচ্ছেন।",
+    "en": "His mother is cooking meat in the kitchen, and his father is shaving his head with a razor in the bathroom."
+   },
+   {
+    "ar": "وَأُخْتُهُ|wa+ukht+hu آمِنَةُ|amina مَعَهُ|maa+hu فِي|fi الْغُرْفَةِ،|ghurfa تَسْمَعُ|samia الْأَخْبَارَ|khabar_n مِنَ|min الْمِذْيَاعِ.|midhya",
+    "bn": "আর তার বোন আমিনা তার সঙ্গে ঘরে বসে রেডিওতে খবর শুনছে।",
+    "en": "And his sister Aminah is with him in the room, listening to the news on the radio."
+   },
+   {
+    "ar": "صَوْتُ|sawt الْمِذْيَاعِ|midhya عَالٍ.|aal ثُمَّ|thumma قَالَتْ|qala آمِنَةُ|amina بِصَوْتٍ|bi+sawt عَالٍ:|aal «يَا|ya أَبِي!|ab+i هَهُنَا|hahuna عَقْرَبٌ!»|aqrab",
+    "bn": "রেডিওর আওয়াজ জোরে। তারপর আমিনা জোর গলায় বলল, «আব্বু! এই যে এখানে একটা বিচ্ছু!»",
+    "en": "The radio is loud. Then Aminah said in a loud voice, “Father! There’s a scorpion here!”"
+   },
+   {
+    "ar": "جَاءَ|jaa الْأَبُ|ab مِنَ|min الْحَمَّامِ|hammam وَقَالَ:|wa+qala «أَعَقْرَبٌ|a+aqrab فِي|fi الْبَيْتِ؟!|bayt أَيْنَ|ayna هِيَ؟»|hiya",
+    "bn": "বাবা গোসলখানা থেকে এসে বললেন, «ঘরে বিচ্ছু?! কোথায় সেটা?»",
+    "en": "The father came from the bathroom and said, “A scorpion in the house?! Where is it?”"
+   },
+   {
+    "ar": "قَالَتْ|qala آمِنَةُ:|amina «هِيَ|hiya تَحْتَ|tahta مَكْتَبِ|maktab هُمَايُونَ.|humayun اُنْظُرْ|nazara هُنَاكَ|hunaka يَا|ya أَبِي!»|ab+i",
+    "bn": "আমিনা বলল, «সেটা হুমায়ুনের টেবিলের নিচে। ওখানে দেখুন, আব্বু!»",
+    "en": "Aminah said, “It is under Humayun’s desk. Look there, Father!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «يَا|ya هُمَايُونُ،|humayun خُذْ|khudh حِذَاءَكَ|hidha+ka وَاقْتُلْهَا|wa+qatala+ha بِقُوَّةٍ!»|biquwwa",
+    "bn": "বাবা বললেন, «হুমায়ুন, তোমার জুতাটা নাও আর জোরে মেরে ওটাকে শেষ করো!»",
+    "en": "The father said, “Humayun, take your shoe and kill it with a hard blow!”"
+   },
+   {
+    "ar": "قَالَ|qala هُمَايُونُ:|humayun «لَيْسَتْ|laysa لِي|li+i قُوَّةٌ|quwwa يَا|ya أَبِي،|ab+i أَنَا|ana نَعْسَانُ.|nasan وَحِذَائِي|wa+hidha+i فِي|fi الْحَمَّامِ!»|hammam",
+    "bn": "হুমায়ুন বলল, «আমার গায়ে শক্তি নেই, আব্বু, আমার ঘুম পাচ্ছে। আর আমার জুতা তো গোসলখানায়!»",
+    "en": "Humayun said, “I have no strength, Father, I am sleepy. And my shoe is in the bathroom!”"
+   },
+   {
+    "ar": "قَالَتِ|qala الْأُمُّ|umm مِنَ|min الْمَطْبَخِ:|matbakh «اِفْتَحِ|iftah النَّافِذَةَ|nafidha يَا|ya هُمَايُونُ،|humayun وَانْظُرْ|wa+nazara جَيِّدًا،|jayyidan فَإِنَّ|fa_inna الْغُرْفَةَ|ghurfa مُظْلِمَةٌ!»|muzlim",
+    "bn": "মা রান্নাঘর থেকে বললেন, «হুমায়ুন, জানালাটা খোলো আর ভালো করে দেখো, কেননা ঘরটা অন্ধকার!»",
+    "en": "The mother said from the kitchen, “Open the window, Humayun, and look carefully, because the room is dark!”"
+   },
+   {
+    "ar": "فَتَحَ|fataha هُمَايُونُ|humayun النَّافِذَةَ،|nafidha وَأَخَذَ|wa+akhadha حِذَاءَ|hidha أَبِيهِ،|ab+hu وَنَظَرَ|wa+nazara تَحْتَ|tahta الْمَكْتَبِ.|maktab",
+    "bn": "হুমায়ুন জানালা খুলল, বাবার জুতাটা নিল, আর টেবিলের নিচে তাকাল।",
+    "en": "Humayun opened the window, took his father’s shoe and looked under the desk."
+   },
+   {
+    "ar": "ثُمَّ|thumma ضَحِكَ|dahika وَقَالَ:|wa+qala «يَا|ya آمِنَةُ،|amina لَيْسَتْ|laysa هَذِهِ|hadhihi بِعَقْرَبٍ!|bi+aqrab هِيَ|hiya وَرَقَةٌ|waraqa مِنْ|min دَفْتَرِكِ،|daftar+ki وَعَلَيْهَا|wa+ala+ha صُورَةُ|sura_pic عَقْرَبٍ.»|aqrab",
+    "bn": "তারপর সে হেসে বলল, «আমিনা, এটা বিচ্ছু নয়! এটা তোমার খাতার একটা কাগজ, আর তাতে একটা বিচ্ছুর ছবি আঁকা।»",
+    "en": "Then he laughed and said, “Aminah, this is not a scorpion! It is a piece of paper from your notebook, with a picture of a scorpion on it.”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْأَبُ|ab كَثِيرًا،|kathiran وَسَكَتَتْ|wa+sakata آمِنَةُ.|amina",
+    "bn": "বাবা খুব হাসলেন, আর আমিনা চুপ করে রইল।",
+    "en": "The father laughed a lot, and Aminah kept quiet."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «يَا|ya آمِنَةُ،|amina اجْمَعِي|jamaa كُتُبَكِ|kutub+ki وَدَفَاتِرَكِ،|wa+dafatir+ki وَاقْطَعِي|wa+qataa هَذِهِ|hadhihi الْوَرَقَةَ!»|waraqa قَالَتْ:|qala «لَا|la يَا|ya أَبِي،|ab+i هِيَ|hiya صُورَةٌ|sura_pic جَمِيلَةٌ،|jamila وَأَنَا|wa+ana أُحِبُّهَا.»|uhibbu+ha",
+    "bn": "বাবা বললেন, «আমিনা, তোমার বই-খাতা গুছিয়ে নাও, আর এই কাগজটা কেটে ফেলো!» সে বলল, «না আব্বু, এটা একটা সুন্দর ছবি, আমার এটা ভালো লাগে।»",
+    "en": "The father said, “Aminah, gather your books and notebooks, and cut up this piece of paper!” She said, “No, Father, it is a beautiful picture, and I like it.”"
+   },
+   {
+    "ar": "قَالَتِ|qala الْأُمُّ:|umm «يَا|ya أَوْلَادُ،|awlad اغْسِلُوا|ghasala أَيْدِيَكُمْ،|aydin+kum وَهَاتُوا|wa+hatu الْأَكْوَابَ|akwab مِنَ|min الْغُرْفَةِ.»|ghurfa",
+    "bn": "মা বললেন, «বাচ্চারা, হাত ধুয়ে নাও, আর ঘর থেকে গ্লাসগুলো নিয়ে এসো।»",
+    "en": "The mother said, “Children, wash your hands, and bring the glasses from the room.”"
+   },
+   {
+    "ar": "قَطَعَتِ|qataa الْأُمُّ|umm اللَّحْمَ|lahm بِالسِّكِّينِ،|bi+sikkin وَقَالَتْ:|wa+qala «كُلْ|kul يَا|ya هُمَايُونُ،|humayun فَإِنَّكَ|fa_inna+ka جَوْعَانُ.»|jawan وَأَكَلَ|wa+akala الْجَمِيعُ.|jami",
+    "bn": "মা ছুরি দিয়ে মাংস কাটলেন আর বললেন, «খাও হুমায়ুন, কেননা তোমার খিদে পেয়েছে।» আর সবাই খেল।",
+    "en": "The mother cut the meat with the knife and said, “Eat, Humayun, because you are hungry.” And everyone ate."
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala الْأَبُ:|ab «يَا|ya هُمَايُونُ،|humayun اكْنُسِ|kanasa الْمَطْبَخَ،|matbakh وَاغْسِلِ|wa+ghasala الْأَكْوَابَ.»|akwab",
+    "bn": "তারপর বাবা বললেন, «হুমায়ুন, রান্নাঘরটা ঝাড়ু দাও, আর গ্লাসগুলো ধুয়ে ফেলো।»",
+    "en": "Then the father said, “Humayun, sweep the kitchen and wash the glasses.”"
+   },
+   {
+    "ar": "قَالَ|qala هُمَايُونُ:|humayun «لِمَاذَا|limadha أَنَا؟|ana أَنَا|ana نَعْسَانُ!»|nasan قَالَ|qala الْأَبُ:|ab «لِأَنَّكَ|li_anna+ka قَتَلْتَ|qatala الْعَقْرَبَ|aqrab الْيَوْمَ!»|alyawma",
+    "bn": "হুমায়ুন বলল, «আমি কেন? আমার তো ঘুম পাচ্ছে!» বাবা বললেন, «কারণ আজ তুমিই তো বিচ্ছুটা মেরেছ!»",
+    "en": "Humayun said, “Why me? I am sleepy!” The father said, “Because you killed the scorpion today!”"
+   },
+   {
+    "ar": "كَنَسَ|kanasa هُمَايُونُ|humayun الْمَطْبَخَ،|matbakh ثُمَّ|thumma قَالَ:|qala «سَأَذْهَبُ|sa+dhahaba إِلَى|ila سَرِيرِي|sarir+i الْآنَ.»|alana",
+    "bn": "হুমায়ুন রান্নাঘর ঝাড়ু দিল, তারপর বলল, «আমি এখন বিছানায় যাব।»",
+    "en": "Humayun swept the kitchen, then said, “I will go to my bed now.”"
+   },
+   {
+    "ar": "فَمَنَعَتْهُ|fa+manaa+hu آمِنَةُ|amina وَقَالَتْ:|wa+qala «أَتَعْلَمُ|a+alima أَنَّ|anna تَحْتَ|tahta سَرِيرِكَ|sarir+ka عَقْرَبًا؟»|aqrab",
+    "bn": "তখন আমিনা তাকে থামিয়ে বলল, «তুমি কি জানো যে তোমার খাটের নিচে একটা বিচ্ছু আছে?»",
+    "en": "So Aminah stopped him and said, “Do you know that there is a scorpion under your bed?”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «اِجْلِسْ|ijlis مَعَنَا|maa+na يَا|ya هُمَايُونُ.»|humayun فَجَلَسَ|fa+jalasa هُمَايُونُ|humayun عَلَى|ala الْكُرْسِيِّ.|kursi",
+    "bn": "বাবা বললেন, «হুমায়ুন, আমাদের সঙ্গে বসো।» তাই হুমায়ুন চেয়ারে বসল।",
+    "en": "The father said, “Sit with us, Humayun.” So Humayun sat on the chair."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «يَا|ya آمِنَةُ،|amina أَيَّ|ayyu سُورَةٍ|sura تَحْفَظِينَ|hafiza الْآنَ؟»|alana قَالَتْ:|qala «أَحْفَظُ|hafiza سُورَةَ|sura الْعَلَقِ.»|alaq",
+    "bn": "বাবা বললেন, «আমিনা, তুমি এখন কোন সূরা মুখস্থ করছ?» সে বলল, «আমি সূরা আল-আলাক মুখস্থ করছি।»",
+    "en": "The father said, “Aminah, which surah are you memorising now?” She said, “I am memorising Surat al-Alaq.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «الْمُسْلِمُ|muslim يَعْبُدُ|abada اللَّهَ|allah وَيَقْرَأُ|wa+qaraa الْقُرْآنَ.|quran اِقْرَئِيهَا|qaraa+ha لَنَا|li+na يَا|ya بِنْتِي.»|bint+i",
+    "bn": "বাবা বললেন, «মুসলিম আল্লাহর ইবাদত করে আর কুরআন পড়ে। মা, সূরাটা আমাদের পড়ে শোনাও।»",
+    "en": "The father said, “A Muslim worships Allah and reads the Qur’an. Recite it for us, my daughter.”"
+   },
+   {
+    "ar": "قَالَتْ|qala آمِنَةُ:|amina «أَعُوذُ|adha بِاللَّهِ|bi+allah مِنَ|min الشَّيْطَانِ|shaytan الرَّجِيمِ.»|rajim ثُمَّ|thumma قَرَأَتِ|qaraa السُّورَةَ|sura بِصَوْتٍ|bi+sawt جَمِيلٍ.|jamil",
+    "bn": "আমিনা বলল, «আউযু বিল্লাহি মিনাশ শাইতানির রাজীম।» তারপর সে সুন্দর কণ্ঠে সূরাটা পড়ল।",
+    "en": "Aminah said, “I seek refuge with Allah from the accursed Satan.” Then she recited the surah in a beautiful voice."
+   },
+   {
+    "ar": "ثُمَّ|thumma نَظَرَ|nazara الْجَمِيعُ|jami إِلَى|ila هُمَايُونَ:|humayun هُوَ|huwa نَائِمٌ|naim عَلَى|ala الْكُرْسِيِّ،|kursi وَحِذَاءُ|wa+hidha أَبِيهِ|ab+hu فِي|fi يَدِهِ!|yad+hu",
+    "bn": "তারপর সবাই হুমায়ুনের দিকে তাকাল: সে চেয়ারে ঘুমিয়ে আছে, আর তার হাতে বাবার জুতা!",
+    "en": "Then everyone looked at Humayun: he was asleep on the chair, with his father’s shoe in his hand!"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا كَانَ تَحْتَ مَكْتَبِ هُمَايُونَ؟",
+   "bn": "হুমায়ুনের টেবিলের নিচে কী ছিল?",
+   "en": "What was under Humayun’s desk?",
+   "o": [
+    "وَرَقَةٌ عَلَيْهَا صُورَةُ عَقْرَبٍ",
+    "عَقْرَبٌ كَبِيرَةٌ",
+    "حِذَاءُ الْأَبِ",
+    "الْمِذْيَاعُ"
+   ]
+  },
+  {
+   "q": "مَاذَا يَفْعَلُ الْأَبُ فِي الْحَمَّامِ؟",
+   "bn": "বাবা গোসলখানায় কী করছেন?",
+   "en": "What is the father doing in the bathroom?",
+   "o": [
+    "يَحْلِقُ رَأْسَهُ",
+    "يَطْبُخُ اللَّحْمَ",
+    "يَسْمَعُ الْأَخْبَارَ",
+    "يَكْنُسُ الْمَطْبَخَ"
+   ]
+  },
+  {
+   "q": "مَنْ كَنَسَ الْمَطْبَخَ؟",
+   "bn": "রান্নাঘর কে ঝাড়ু দিল?",
+   "en": "Who swept the kitchen?",
+   "o": [
+    "هُمَايُونُ",
+    "آمِنَةُ",
+    "الْأُمُّ",
+    "الْأَبُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "aqrab",
+   "a": "اُقْتُلْ هَذِهِ",
+   "b": "يَا بِلَالُ.",
+   "o": [
+    "الْعَقْرَبَ",
+    "الْمِذْيَاعَ",
+    "الْكُوبَ",
+    "الْحِذَاءَ"
+   ],
+   "bn": "বিলাল, এই বিচ্ছুটাকে মেরে ফেলো।",
+   "en": "Kill this scorpion, Bilal."
+  },
+  {
+   "w": "midhya",
+   "a": "أَسْمَعُ الْأَخْبَارَ مِنَ",
+   "b": ".",
+   "o": [
+    "الْمِذْيَاعِ",
+    "الْحِذَاءِ",
+    "الْعَلَقِ",
+    "الْمُوسَى"
+   ],
+   "bn": "আমি রেডিও থেকে খবর শুনি।",
+   "en": "I listen to the news on the radio."
+  },
+  {
+   "w": "hidha",
+   "a": "قَتَلْتُ الْعَقْرَبَ",
+   "b": ".",
+   "o": [
+    "بِحِذَائِي",
+    "بِصَوْتِي",
+    "بِنَعْسَانَ",
+    "بِمُظْلِمٍ"
+   ],
+   "bn": "আমি জুতা দিয়ে বিচ্ছুটাকে মেরেছি।",
+   "en": "I killed the scorpion with my shoe."
+  },
+  {
+   "w": "waraqa",
+   "a": "اُكْتُبِ اسْمَكَ عَلَى هَذِهِ",
+   "b": ".",
+   "o": [
+    "الْوَرَقَةِ",
+    "الْجَوِّ",
+    "الْقُوَّةِ",
+    "الصَّوْتِ"
+   ],
+   "bn": "এই কাগজটার ওপর তোমার নাম লেখো।",
+   "en": "Write your name on this piece of paper."
+  },
+  {
+   "w": "muzlim",
+   "a": "اِفْتَحِ النَّافِذَةَ، فَإِنَّ الْغُرْفَةَ",
+   "b": ".",
+   "o": [
+    "مُظْلِمَةٌ",
+    "نَعْسَانُ",
+    "غَرِيبٌ",
+    "عَقْرَبٌ"
+   ],
+   "bn": "জানালাটা খোলো, কেননা ঘরটা অন্ধকার।",
+   "en": "Open the window, because the room is dark."
+  },
+  {
+   "w": "nasan",
+   "a": "أَنَا",
+   "b": "، سَأَذْهَبُ إِلَى سَرِيرِي.",
+   "o": [
+    "نَعْسَانُ",
+    "مُظْلِمٌ",
+    "عَلَقٌ",
+    "مِذْيَاعٌ"
+   ],
+   "bn": "আমার ঘুম পাচ্ছে, আমি বিছানায় যাব।",
+   "en": "I am sleepy; I will go to my bed."
+  },
+  {
+   "w": "gharib",
+   "a": "مَنْ هَذَا الرَّجُلُ؟ هُوَ",
+   "b": ".",
+   "o": [
+    "غَرِيبٌ",
+    "مِذْيَاعٌ",
+    "وَرَقَةٌ",
+    "قُوَّةٌ"
+   ],
+   "bn": "এই লোকটা কে? সে একজন অপরিচিত লোক।",
+   "en": "Who is this man? He is a stranger."
+  },
+  {
+   "w": "tabakha",
+   "a": "أُمِّي",
+   "b": "اللَّحْمَ فِي الْمَطْبَخِ.",
+   "o": [
+    "تَطْبُخُ",
+    "يَطْبُخُ",
+    "تَطْبُخِينَ",
+    "نَطْبُخُ"
+   ],
+   "bn": "আমার মা রান্নাঘরে মাংস রান্না করছেন।",
+   "en": "My mother is cooking meat in the kitchen."
+  },
+  {
+   "w": "halaqa",
+   "a": "أَبِي",
+   "b": "رَأْسَهُ بِالْمُوسَى.",
+   "o": [
+    "يَحْلِقُ",
+    "تَحْلِقِينَ",
+    "أَحْلِقُ",
+    "نَحْلِقُ"
+   ],
+   "bn": "আমার বাবা ক্ষুর দিয়ে মাথা কামান।",
+   "en": "My father shaves his head with a razor."
+  },
+  {
+   "w": "kanasa",
+   "a": "",
+   "b": "الْغُرْفَةَ يَا آمِنَةُ.",
+   "o": [
+    "اُكْنُسِي",
+    "اُكْنُسْ",
+    "اُكْنُسُوا",
+    "اُكْنُسْنَ"
+   ],
+   "bn": "আমিনা, ঘরটা ঝাড়ু দাও।",
+   "en": "Aminah, sweep the room."
+  },
+  {
+   "w": "nazara",
+   "a": "",
+   "b": "إِلَى هَذِهِ الصُّورَةِ يَا حَامِدُ.",
+   "o": [
+    "اُنْظُرْ",
+    "اِنْظُرْ",
+    "اُنْظُرِي",
+    "اُنْظُرُوا"
+   ],
+   "bn": "হামিদ, এই ছবিটার দিকে তাকাও।",
+   "en": "Look at this picture, Hamid."
+  },
+  {
+   "w": "jamaa",
+   "a": "",
+   "b": "الْأَكْوَابَ يَا إِخْوَانُ.",
+   "o": [
+    "اِجْمَعُوا",
+    "اُجْمَعُوا",
+    "اِجْمَعِي",
+    "اِجْمَعْنَ"
+   ],
+   "bn": "ভাইয়েরা, গ্লাসগুলো জড়ো করো।",
+   "en": "Brothers, collect the glasses."
+  },
+  {
+   "w": "qataa",
+   "a": "",
+   "b": "الْخُبْزَ بِالسِّكِّينِ يَا خَدِيجَةُ.",
+   "o": [
+    "اِقْطَعِي",
+    "اِقْطَعْ",
+    "اُقْطُعِي",
+    "اِقْطَعُوا"
+   ],
+   "bn": "খাদিজা, ছুরি দিয়ে রুটিটা কাটো।",
+   "en": "Khadijah, cut the bread with the knife."
+  },
+  {
+   "w": "sakata",
+   "a": "",
+   "b": "يَا أَوْلَادُ، فَإِنَّ أَبِي نَائِمٌ.",
+   "o": [
+    "اُسْكُتُوا",
+    "اُسْكُتْ",
+    "اُسْكُتِي",
+    "اُسْكُتْنَ"
+   ],
+   "bn": "বাচ্চারা, চুপ করো, কেননা আমার বাবা ঘুমাচ্ছেন।",
+   "en": "Be quiet, children, because my father is asleep."
+  }
+ ]
+}

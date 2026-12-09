@@ -1,0 +1,1424 @@
+{
+ "book": 5,
+ "lesson": 10,
+ "title": {
+  "en": "Dual verbs and pronouns",
+  "bn": "দ্বিবচনের ক্রিয়া ও সর্বনাম"
+ },
+ "focus": {
+  "en": "This lesson joins the verb to the dual pronouns. Past: ذَهَبَا (they two went), ذَهَبَتَا (they two, f.), ذَهَبْتُمَا (you two went); present: يَذْهَبَانِ، تَذْهَبَانِ; command: اذْهَبَا. These dual presents are among the 'five verb forms' (الْأَفْعَالُ الْخَمْسَةُ), which keep the nun in the marfu' and drop it in the mansub and majzum: لَنْ يَذْهَبَا، لَمْ تَذْهَبَا. The dual pronouns are هُمَا، أَنْتُمَا، ـكُمَا, and نَحْنُ serves for 'we two'.",
+  "bn": "এই পাঠে ক্রিয়াকে দ্বিবচনের সর্বনামের সাথে যুক্ত করা শেখানো হয়েছে। অতীত: ذَهَبَا (তারা দুজন গেল), ذَهَبَتَا (তারা দুজন, স্ত্রী), ذَهَبْتُمَا (তোমরা দুজন গেলে); বর্তমান: يَذْهَبَانِ، تَذْهَبَانِ; আদেশ: اذْهَبَا। দ্বিবচনের এই মুযারি রূপগুলো 'আফআলে খামসা'র (الْأَفْعَالُ الْخَمْسَةُ) অন্তর্ভুক্ত: মারফূ অবস্থায় নূন থাকে, মানসূব ও মাজযূম অবস্থায় নূন পড়ে যায়: لَنْ يَذْهَبَا، لَمْ تَذْهَبَا। দ্বিবচনের সর্বনাম হলো هُمَا، أَنْتُمَا، ـكُمَا, আর 'আমরা দুজন' বোঝাতে نَحْنُ ব্যবহৃত হয়।"
+ },
+ "words": {
+  "tawaman": {
+   "ar": "تَوْءَمَانِ",
+   "bn": "যমজ (দুজন)",
+   "en": "twins",
+   "t": "n",
+   "g": "m",
+   "note_en": "Singular تَوْءَمٌ (a twin). نَحْنُ تَوْءَمَانِ = we are twins.",
+   "note_bn": "একবচন تَوْءَمٌ (যমজের একজন)। نَحْنُ تَوْءَمَانِ = আমরা যমজ।"
+  },
+  "shabah": {
+   "ar": "شَبَهٌ",
+   "bn": "মিল, সাদৃশ্য",
+   "en": "similarity, resemblance",
+   "t": "n",
+   "g": "m",
+   "note_en": "الشَّبَهُ الَّذِي بَيْنَكُمَا = the likeness between you two.",
+   "note_bn": "الشَّبَهُ الَّذِي بَيْنَكُمَا = তোমাদের দুজনের মধ্যকার মিল।"
+  },
+  "khutut_jawwiyya": {
+   "ar": "خُطُوطٌ جَوِّيَّةٌ",
+   "bn": "এয়ারলাইনস, বিমান সংস্থা",
+   "en": "airlines",
+   "t": "n",
+   "g": "m",
+   "note_en": "Literally 'air lines'; singular خَطٌّ جَوِّيٌّ (an airline). خَطٌّ alone is also 'handwriting'.",
+   "note_bn": "শাব্দিক অর্থ 'আকাশপথের লাইন'; একবচন خَطٌّ جَوِّيٌّ (একটি এয়ারলাইন)। শুধু خَطٌّ মানে হাতের লেখাও।"
+  },
+  "maktab_khutut": {
+   "ar": "مَكْتَبُ خُطُوطٍ جَوِّيَّةٍ",
+   "bn": "এয়ারলাইনসের অফিস",
+   "en": "airlines office",
+   "t": "n",
+   "g": "m"
+  },
+  "mahad": {
+   "ar": "مَعْهَدٌ",
+   "bn": "ইনস্টিটিউট, শিক্ষাপ্রতিষ্ঠান",
+   "en": "institute",
+   "t": "n",
+   "g": "m",
+   "note_en": "مَعْهَدُ اللُّغَةِ الْعَرَبِيَّةِ = the Arabic Language Institute.",
+   "note_bn": "مَعْهَدُ اللُّغَةِ الْعَرَبِيَّةِ = আরবি ভাষা ইনস্টিটিউট।"
+  },
+  "waffaqaka": {
+   "ar": "وَفَّقَكَ اللَّهُ",
+   "bn": "আল্লাহ তোমাকে তাওফীক দিন (সফল করুন)",
+   "en": "may Allah grant you success",
+   "t": "x",
+   "note_en": "To two people: وَفَّقَكُمَا اللَّهُ.",
+   "note_bn": "দুজনকে বললে: وَفَّقَكُمَا اللَّهُ।"
+  },
+  "sighar": {
+   "ar": "صِغَرٌ",
+   "bn": "শৈশব, ছোটবেলা",
+   "en": "childhood",
+   "t": "n",
+   "g": "m",
+   "note_en": "فِي الصِّغَرِ = in childhood; مُنْذُ الصِّغَرِ = since childhood.",
+   "note_bn": "فِي الصِّغَرِ = ছোটবেলায়; مُنْذُ الصِّغَرِ = ছোটবেলা থেকে।"
+  },
+  "kutub_muqarrara": {
+   "ar": "كُتُبٌ مُقَرَّرَةٌ",
+   "bn": "নির্ধারিত পাঠ্যবই",
+   "en": "prescribed textbooks",
+   "t": "x",
+   "note_en": "With ال: الْكُتُبُ الْمُقَرَّرَةُ (the set books of a course).",
+   "note_bn": "ال সহ: الْكُتُبُ الْمُقَرَّرَةُ (কোর্সের নির্ধারিত বইগুলো)।"
+  },
+  "ukhrayan": {
+   "ar": "أُخْرَيَانِ",
+   "bn": "অন্য দুটি, অন্য দুজন (স্ত্রী)",
+   "en": "two other (f.), dual of أُخْرَى",
+   "t": "a",
+   "note_en": "أُخْتَانِ أُخْرَيَانِ = two other sisters; الْأُخْرَيَانِ = the other two (f.).",
+   "note_bn": "أُخْتَانِ أُخْرَيَانِ = অন্য দুই বোন; الْأُخْرَيَانِ = বাকি দুজন (স্ত্রী)।"
+  },
+  "fatayan": {
+   "ar": "فَتَيَانِ",
+   "sg": "فَتًى",
+   "bn": "দুই যুবক",
+   "en": "two young men",
+   "t": "n",
+   "g": "m",
+   "note_en": "Dual of فَتًى: the final alif becomes yā' before the ending: فَتَيَانِ.",
+   "note_bn": "فَتًى-এর দ্বিবচন: শেষের আলিফ ইয়া হয়ে যায়: فَتَيَانِ।"
+  },
+  "marhaban": {
+   "ar": "مَرْحَبًا",
+   "bn": "স্বাগতম",
+   "en": "welcome",
+   "t": "x",
+   "note_en": "مَرْحَبًا بِكَ (to one man), مَرْحَبًا بِكُمَا (to two).",
+   "note_bn": "مَرْحَبًا بِكَ (একজন পুরুষকে), مَرْحَبًا بِكُمَا (দুজনকে)।"
+  },
+  "antuma": {
+   "ar": "أَنْتُمَا",
+   "bn": "তোমরা দুজন",
+   "en": "you two (m. and f.)",
+   "t": "r",
+   "note_en": "The same for two men and two women.",
+   "note_bn": "দুই পুরুষ ও দুই নারী উভয়ের জন্য একই।"
+  },
+  "kuma": {
+   "ar": "كُمَا",
+   "bn": "তোমাদের দুজনের; তোমাদের দুজনকে",
+   "en": "your, you (two; attached)",
+   "t": "r",
+   "note_en": "أَبُوكُمَا = your (two) father; رَأَيْتُكُمَا = I saw you two.",
+   "note_bn": "أَبُوكُمَا = তোমাদের দুজনের বাবা; رَأَيْتُكُمَا = আমি তোমাদের দুজনকে দেখলাম।"
+  },
+  "muraqib": {
+   "ar": "مُرَاقِبٌ",
+   "bn": "তত্ত্বাবধায়ক, সুপারভাইজার",
+   "en": "supervisor",
+   "t": "n",
+   "g": "m"
+  },
+  "intiha": {
+   "ar": "انْتِهَاءٌ",
+   "bn": "শেষ হওয়া, সমাপ্তি",
+   "en": "end, ending",
+   "t": "n",
+   "g": "m",
+   "note_en": "بَعْدَ انْتِهَاءِ الْحِصَّةِ = after the end of the period.",
+   "note_bn": "بَعْدَ انْتِهَاءِ الْحِصَّةِ = ক্লাসের ঘণ্টা শেষ হওয়ার পরে।"
+  },
+  "musalla": {
+   "ar": "مُصَلًّى",
+   "bn": "নামাজের স্থান, মুসাল্লা",
+   "en": "prayer place, prayer hall",
+   "t": "n",
+   "g": "m",
+   "note_en": "With ال: الْمُصَلَّى. Not to be confused with مُصَلٍّ (one who is praying).",
+   "note_bn": "ال সহ: الْمُصَلَّى। مُصَلٍّ (নামাজি) শব্দের সাথে গুলিয়ে ফেলবে না।"
+  },
+  "wujuh": {
+   "ar": "وُجُوهٌ",
+   "sg": "وَجْهٌ",
+   "bn": "মুখমণ্ডলগুলো",
+   "en": "faces",
+   "t": "n",
+   "g": "m",
+   "note_en": "اغْسِلَا وُجُوهَكُمَا = wash your faces (two people): each has only one face, so the plural is used, not the dual.",
+   "note_bn": "اغْسِلَا وُجُوهَكُمَا = তোমরা দুজন মুখ ধোও: প্রত্যেকের মুখ একটিই, তাই দ্বিবচন নয়, বহুবচন হয়।"
+  },
+  "ruus": {
+   "ar": "رُءُوسٌ",
+   "sg": "رَأْسٌ",
+   "bn": "মাথাগুলো",
+   "en": "heads",
+   "t": "n",
+   "g": "m",
+   "note_en": "حَلَقَ الْوَلَدَانِ رُءُوسَهُمَا = the two boys shaved their heads (plural for two).",
+   "note_bn": "حَلَقَ الْوَلَدَانِ رُءُوسَهُمَا = ছেলে দুটি মাথা মুণ্ডন করল (দুজনের জন্য বহুবচন)।"
+  },
+  "dirasa": {
+   "ar": "دِرَاسَةٌ",
+   "bn": "পড়াশোনা, অধ্যয়ন",
+   "en": "study, studying",
+   "t": "n",
+   "g": "f",
+   "note_en": "A masdar of دَرَسَ: بَعْدَ دِرَاسَةِ اللُّغَةِ الْعَرَبِيَّةِ = after studying Arabic.",
+   "note_bn": "دَرَسَ-এর মাসদার: بَعْدَ دِرَاسَةِ اللُّغَةِ الْعَرَبِيَّةِ = আরবি ভাষা পড়ার পরে।"
+  },
+  "kulliyyat_quran": {
+   "ar": "كُلِّيَّةُ الْقُرْآنِ الْكَرِيمِ",
+   "bn": "কুরআনুল কারীম অনুষদ",
+   "en": "faculty of the Noble Qur'an",
+   "t": "n",
+   "g": "f"
+  },
+  "afal_khamsa": {
+   "ar": "الْأَفْعَالُ الْخَمْسَةُ",
+   "bn": "আফআলে খামসা (পাঁচটি ক্রিয়ারূপ)",
+   "en": "the five verb forms",
+   "t": "x",
+   "note_en": "يَذْهَبَانِ، تَذْهَبَانِ، يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ: marfu' with the nun, mansub and majzum without it.",
+   "note_bn": "يَذْهَبَانِ، تَذْهَبَانِ، يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ: নূন থাকলে মারফূ, নূন পড়ে গেলে মানসূব ও মাজযূম।"
+  },
+  "munasib": {
+   "ar": "مُنَاسِبٌ",
+   "bn": "উপযুক্ত, মানানসই",
+   "en": "suitable, appropriate",
+   "t": "a",
+   "note_en": "الضَّمِيرُ الْمُنَاسِبُ = the suitable pronoun.",
+   "note_bn": "الضَّمِيرُ الْمُنَاسِبُ = উপযুক্ত সর্বনাম।"
+  },
+  "dhahaba_du": {
+   "ar": "ذَهَبَا",
+   "verb": "ذَهَبَ",
+   "bn": "তারা দুজন গেল",
+   "en": "they two (m.) went",
+   "t": "v",
+   "note_en": "الرَّجُلَانِ ذَهَبَا: the alif is the dual pronoun.",
+   "note_bn": "الرَّجُلَانِ ذَهَبَا: আলিফটি দ্বিবচনের সর্বনাম।"
+  },
+  "dhahabata": {
+   "ar": "ذَهَبَتَا",
+   "verb": "ذَهَبَ",
+   "bn": "তারা দুজন (স্ত্রী) গেল",
+   "en": "they two (f.) went",
+   "t": "v",
+   "note_en": "الطَّالِبَتَانِ ذَهَبَتَا.",
+   "note_bn": "الطَّالِبَتَانِ ذَهَبَتَا।"
+  },
+  "dhahabtuma": {
+   "ar": "ذَهَبْتُمَا",
+   "verb": "ذَهَبَ",
+   "bn": "তোমরা দুজন গেলে",
+   "en": "you two went (m. and f.)",
+   "t": "v",
+   "note_en": "The same for two men and two women. There is no first-person dual: نَحْنُ ذَهَبْنَا.",
+   "note_bn": "দুই পুরুষ ও দুই নারী উভয়ের জন্য একই। উত্তম পুরুষে দ্বিবচন নেই: نَحْنُ ذَهَبْنَا।"
+  },
+  "yadhhabani": {
+   "ar": "يَذْهَبَانِ",
+   "verb": "ذَهَبَ",
+   "bn": "তারা দুজন যায়",
+   "en": "they two (m.) go",
+   "t": "v",
+   "note_en": "After أَنْ / لَنْ / لَمْ the nun drops: لَنْ يَذْهَبَا، لَمْ يَذْهَبَا.",
+   "note_bn": "أَنْ / لَنْ / لَمْ-এর পরে নূন পড়ে যায়: لَنْ يَذْهَبَا، لَمْ يَذْهَبَا।"
+  },
+  "tadhhabani": {
+   "ar": "تَذْهَبَانِ",
+   "verb": "ذَهَبَ",
+   "bn": "তোমরা দুজন যাও; তারা দুজন (স্ত্রী) যায়",
+   "en": "you two go; they two (f.) go",
+   "t": "v",
+   "note_en": "أَنْتُمَا تَذْهَبَانِ، الطَّالِبَتَانِ تَذْهَبَانِ. Without the nun: لَمْ تَذْهَبَا، لَا تَذْهَبَا.",
+   "note_bn": "أَنْتُمَا تَذْهَبَانِ، الطَّالِبَتَانِ تَذْهَبَانِ। নূন ছাড়া: لَمْ تَذْهَبَا، لَا تَذْهَبَا।"
+  },
+  "idhhaba": {
+   "ar": "اذْهَبَا",
+   "verb": "ذَهَبَ",
+   "bn": "তোমরা দুজন যাও! (আদেশ)",
+   "en": "go! (to two, m. or f.)",
+   "t": "v",
+   "note_en": "اذْهَبَا يَا أَخَوَانِ، اذْهَبَا يَا أُخْتَانِ.",
+   "note_bn": "اذْهَبَا يَا أَخَوَانِ، اذْهَبَا يَا أُخْتَانِ।"
+  }
+ },
+ "known": {
+  "yasir": {
+   "ar": "يَاسِرٌ",
+   "bn": "ইয়াসির",
+   "en": "Yasir",
+   "b": 1,
+   "l": 4
+  },
+  "ammar": {
+   "ar": "عَمَّارٌ",
+   "bn": "আম্মার",
+   "en": "Ammar",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "filibbin": {
+   "ar": "الْفِلِبِّينُ",
+   "bn": "ফিলিপাইন",
+   "en": "the Philippines",
+   "b": 1,
+   "l": 4
+  },
+  "wasala": {
+   "ar": "وَصَلَ",
+   "bn": "পৌঁছা",
+   "en": "to arrive",
+   "b": 5,
+   "l": 6
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -এ",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "umra": {
+   "ar": "عُمْرَةٌ",
+   "bn": "উমরা",
+   "en": "Umrah",
+   "b": 4,
+   "l": 9
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "huma": {
+   "ar": "هُمَا",
+   "bn": "তারা দুজন; তাদের দুজনের",
+   "en": "they two; their (two)",
+   "b": 2,
+   "l": 8
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "দিয়ে, সাথে",
+   "en": "with, by",
+   "b": 1,
+   "l": 10
+  },
+  "hatif": {
+   "ar": "هَاتِفٌ",
+   "bn": "টেলিফোন",
+   "en": "telephone",
+   "b": 4,
+   "l": 2
+  },
+  "mata": {
+   "ar": "مَتَى",
+   "bn": "কখন",
+   "en": "when",
+   "b": 2,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "ghasala": {
+   "ar": "غَسَلَ",
+   "bn": "ধোয়া",
+   "en": "to wash",
+   "b": 3,
+   "l": 5
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "বের হওয়া",
+   "en": "to go out",
+   "b": 1,
+   "l": 4
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তখন, তাই",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "for, to",
+   "b": 1,
+   "l": 6
+  },
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "b": 1,
+   "l": 9
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি (ভাষা)",
+   "en": "Arabic (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এই",
+   "en": "this (m.)",
+   "b": 1,
+   "l": 1
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "asma": {
+   "ar": "أَسْمَاءٌ",
+   "bn": "নামগুলো",
+   "en": "names",
+   "b": 2,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (বর্তমান কালের সাথে)",
+   "en": "not (with the present tense)",
+   "b": 4,
+   "l": 1
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "farq": {
+   "ar": "فَرْقٌ",
+   "bn": "পার্থক্য",
+   "en": "difference",
+   "b": 5,
+   "l": 1
+  },
+  "bayna": {
+   "ar": "بَيْنَ",
+   "bn": "মাঝে, মধ্যে",
+   "en": "between",
+   "b": 3,
+   "l": 7
+  },
+  "mundhu": {
+   "ar": "مُنْذُ",
+   "bn": "থেকে (সময়)",
+   "en": "since",
+   "b": 4,
+   "l": 7
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "makka": {
+   "ar": "مَكَّةُ",
+   "bn": "মক্কা",
+   "en": "Makkah",
+   "b": 2,
+   "l": 12
+  },
+  "halaqa": {
+   "ar": "حَلَقَ",
+   "bn": "মুণ্ডন করা",
+   "en": "to shave",
+   "b": 4,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our; us",
+   "b": 2,
+   "l": 4
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "akbar_cmp": {
+   "ar": "أَكْبَرُ",
+   "bn": "বেশি বড়",
+   "en": "bigger, greater",
+   "b": 3,
+   "l": 3
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "amila": {
+   "ar": "عَمِلَ",
+   "bn": "কাজ করা",
+   "en": "to work",
+   "b": 3,
+   "l": 10
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "amal": {
+   "ar": "عَمَلٌ",
+   "bn": "কাজ",
+   "en": "work",
+   "b": 4,
+   "l": 2
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "প্রত্যেক, সব",
+   "en": "every, all",
+   "b": 2,
+   "l": 9
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "অফিস",
+   "en": "office",
+   "b": 3,
+   "l": 10
+  },
+  "tabiba": {
+   "ar": "طَبِيبَةٌ",
+   "bn": "ডাক্তার (নারী)",
+   "en": "doctor (woman)",
+   "b": 1,
+   "l": 6
+  },
+  "arba": {
+   "ar": "أَرْبَعُ",
+   "bn": "চার (স্ত্রী)",
+   "en": "four (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3
+  },
+  "ithnatani": {
+   "ar": "اثْنَتَانِ",
+   "bn": "দুই (স্ত্রী)",
+   "en": "two (f.)",
+   "b": 2,
+   "l": 10
+  },
+  "hunna": {
+   "ar": "هُنَّ",
+   "bn": "তারা (স্ত্রী); তাদের",
+   "en": "they (f.); them",
+   "b": 2,
+   "l": 3
+  },
+  "thanawiyya": {
+   "ar": "الْمَدْرَسَةُ الثَّانَوِيَّةُ",
+   "bn": "মাধ্যমিক বিদ্যালয়",
+   "en": "secondary school",
+   "b": 4,
+   "l": 1
+  },
+  "am": {
+   "ar": "عَامٌ",
+   "bn": "বছর",
+   "en": "year",
+   "b": 4,
+   "l": 9
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small, young",
+   "b": 1,
+   "l": 3
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "darasa": {
+   "ar": "دَرَسَ",
+   "bn": "পড়াশোনা করা",
+   "en": "to study",
+   "b": 4,
+   "l": 1
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধের لَا (করো না)",
+   "en": "don't (lā of prohibition)",
+   "b": 4,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে, তিনি",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "mashghul": {
+   "ar": "مَشْغُولٌ",
+   "bn": "ব্যস্ত",
+   "en": "busy",
+   "b": 5,
+   "l": 7
+  },
+  "waqt": {
+   "ar": "وَقْتٌ",
+   "bn": "সময়",
+   "en": "time",
+   "b": 4,
+   "l": 2
+  },
+  "hissa": {
+   "ar": "حِصَّةٌ",
+   "bn": "ক্লাসের ঘণ্টা, পিরিয়ড",
+   "en": "class period",
+   "b": 3,
+   "l": 4
+  },
+  "sharaha": {
+   "ar": "شَرَحَ",
+   "bn": "ব্যাখ্যা করা",
+   "en": "to explain",
+   "b": 4,
+   "l": 10
+  },
+  "fil": {
+   "ar": "فِعْلٌ",
+   "bn": "ক্রিয়া",
+   "en": "verb",
+   "b": 3,
+   "l": 4
+  },
+  "muthanna": {
+   "ar": "الْمُثَنَّى",
+   "bn": "দ্বিবচন",
+   "en": "the dual",
+   "b": 4,
+   "l": 10
+  },
+  "mithal": {
+   "ar": "مِثَالٌ",
+   "bn": "উদাহরণ",
+   "en": "example",
+   "b": 3,
+   "l": 1
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "যাওয়া",
+   "en": "to go",
+   "b": 1,
+   "l": 4
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3
+  },
+  "baqiya": {
+   "ar": "بَقِيَ",
+   "bn": "থেকে যাওয়া",
+   "en": "to remain, to stay",
+   "b": 4,
+   "l": 7
+  },
+  "baada_qalil": {
+   "ar": "بَعْدَ قَلِيلٍ",
+   "bn": "একটু পরে",
+   "en": "after a little while",
+   "b": 3,
+   "l": 9
+  },
+  "qabla_qalil": {
+   "ar": "قَبْلَ قَلِيلٍ",
+   "bn": "একটু আগে",
+   "en": "a little while ago",
+   "b": 5,
+   "l": 3
+  },
+  "lima": {
+   "ar": "لِمَ",
+   "bn": "কেন",
+   "en": "why?",
+   "b": 3,
+   "l": 6
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "ফিরে আসা",
+   "en": "to return",
+   "b": 2,
+   "l": 5
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে (সম্বোধন)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, উস্তায",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওই, সে",
+   "en": "that (m.)",
+   "b": 1,
+   "l": 2
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার; তাকে",
+   "en": "his; him",
+   "b": 1,
+   "l": 10
+  },
+  "mithl": {
+   "ar": "مِثْلٌ",
+   "bn": "মতো",
+   "en": "like",
+   "b": 4,
+   "l": 8
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "mirah": {
+   "ar": "مِرْآةٌ",
+   "bn": "আয়না",
+   "en": "mirror",
+   "b": 4,
+   "l": 10
+  },
+  "thani": {
+   "ar": "الثَّانِي",
+   "bn": "দ্বিতীয়",
+   "en": "the second",
+   "b": 3,
+   "l": 1
+  },
+  "akhawani": {
+   "ar": "أَخَوَانِ",
+   "bn": "দুই ভাই",
+   "en": "two brothers",
+   "b": 2,
+   "l": 8
+  },
+  "maktaba": {
+   "ar": "مَكْتَبَةٌ",
+   "bn": "লাইব্রেরি",
+   "en": "library",
+   "b": 1,
+   "l": 9
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "assalam": {
+   "ar": "السَّلَامُ عَلَيْكُمْ",
+   "bn": "আসসালামু আলাইকুম",
+   "en": "peace be upon you",
+   "b": 3,
+   "l": 1
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks",
+   "b": 2,
+   "l": 9
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4
+  },
+  "lastu": {
+   "ar": "لَسْتُ",
+   "bn": "আমি নই",
+   "en": "I am not",
+   "b": 3,
+   "l": 2
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এই (স্ত্রী)",
+   "en": "this (f.)",
+   "b": 1,
+   "l": 6
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, -ও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "isnad": {
+   "ar": "إِسْنَادٌ",
+   "bn": "ইসনাদ (ক্রিয়াকে কর্তা-সর্বনামের সাথে যুক্ত করা)",
+   "en": "joining a verb to its subject pronoun (isnad)",
+   "b": 5,
+   "l": 8
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "تَوْءَمَانِ وَتَوْءَمَانِ",
+   "bn": "যমজ আর যমজ",
+   "en": "Twins and Twins"
+  },
+  "lines": [
+   {
+    "ar": "يَاسِرٌ|yasir وَعَمَّارٌ|wa+ammar تَوْءَمَانِ|tawaman مِنَ|min الْفِلِبِّينِ.|filibbin وَصَلَا|wasala إِلَى|ila الْمَدِينَةِ|madina الْمُنَوَّرَةِ|madina أَمْسِ|amsi بَعْدَ|bada الْعُمْرَةِ.|umra",
+    "bn": "ইয়াসির আর আম্মার ফিলিপাইনের যমজ দুই ভাই। উমরার পরে তারা গতকাল মদীনা মুনাওয়ারায় পৌঁছেছে।",
+    "en": "Yasir and Ammar are twins from the Philippines. They arrived in Madinah yesterday after the Umrah."
+   },
+   {
+    "ar": "فِي|fi الْمَسَاءِ|masa سَأَلَهُمَا|saala+huma أَبُوهُمَا|ab+huma بِالْهَاتِفِ|bi+hatif مِنْ|min مَكْتَبِهِ|maktab+hu فِي|fi الْخُطُوطِ|khutut_jawwiyya الْجَوِّيَّةِ:|khutut_jawwiyya «مَتَى|mata تَذْهَبَانِ|tadhhabani إِلَى|ila الْمَعْهَدِ؟»|mahad قَالَا:|qala «غَدًا،|ghadan إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "সন্ধ্যায় তাদের বাবা এয়ারলাইনসে তাঁর অফিস থেকে ফোন করে জিজ্ঞেস করলেন, «তোমরা দুজন কবে ইনস্টিটিউটে যাবে?» তারা বলল, «আগামীকাল, ইনশাআল্লাহ।»",
+    "en": "In the evening their father asked them on the telephone from his office at the airline, “When are you two going to the institute?” They said, “Tomorrow, if Allah wills.”"
+   },
+   {
+    "ar": "فِي|fi الصَّبَاحِ|sabah غَسَلَ|ghasala الْفَتَيَانِ|fatayan وُجُوهَهُمَا|wujuh+huma وَذَهَبَا|wa+dhahaba_du إِلَى|ila الْمُصَلَّى،|musalla ثُمَّ|thumma خَرَجَا|kharaja إِلَى|ila الْمَعْهَدِ.|mahad",
+    "bn": "সকালে যুবক দুজন মুখ ধুয়ে মুসাল্লায় গেল, তারপর ইনস্টিটিউটের দিকে বেরিয়ে পড়ল।",
+    "en": "In the morning the two young men washed their faces and went to the prayer hall, then they set out for the institute."
+   },
+   {
+    "ar": "دَخَلَا|dakhala الْفَصْلَ،|fasl فَقَالَ|fa+qala الْمُدَرِّسُ:|mudarris «مَرْحَبًا|marhaban بِكُمَا!|bi+kuma أَأَنْتُمَا|a+antuma الطَّالِبَانِ|talib الْجَدِيدَانِ؟»|jadid",
+    "bn": "তারা ক্লাসে ঢুকতেই শিক্ষক বললেন, «স্বাগতম তোমাদের দুজনকে! তোমরাই কি নতুন দুই ছাত্র?»",
+    "en": "They entered the classroom, and the teacher said, “Welcome to you both! Are you the two new students?”"
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «نَعَمْ،|naam نَحْنُ|nahnu تَوْءَمَانِ،|tawaman وَجِئْنَا|wa+jaa لِدِرَاسَةِ|li+dirasa اللُّغَةِ|lugha الْعَرَبِيَّةِ|arabiyya فِي|fi هَذَا|hadha الْمَعْهَدِ.»|mahad",
+    "bn": "ইয়াসির বলল, «হ্যাঁ, আমরা যমজ, আর এই ইনস্টিটিউটে আরবি ভাষা পড়তে এসেছি।»",
+    "en": "Yasir said, “Yes, we are twins, and we have come to study the Arabic language at this institute.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «مَا|ma أَسْمَاؤُكُمَا؟|asma+kuma أَنَا|ana لَا|la_nafy أَرَى|raa فَرْقًا|farq بَيْنَكُمَا!»|bayna+kuma",
+    "bn": "শিক্ষক বললেন, «তোমাদের নাম কী? আমি তো তোমাদের দুজনের মধ্যে কোনো পার্থক্য দেখছি না!»",
+    "en": "The teacher said, “What are your names? I can’t see any difference between you two!”"
+   },
+   {
+    "ar": "قَالَ|qala عَمَّارٌ:|ammar «أَنَا|ana عَمَّارٌ،|ammar وَهَذَا|wa+hadha يَاسِرٌ.|yasir مُنْذُ|mundhu الصِّغَرِ|sighar لَا|la_nafy يَعْرِفُ|arafa النَّاسُ|nas مَنْ|man يَاسِرٌ|yasir وَمَنْ|wa+man عَمَّارٌ!»|ammar",
+    "bn": "আম্মার বলল, «আমি আম্মার, আর এ ইয়াসির। ছোটবেলা থেকেই লোকে বুঝতে পারে না কে ইয়াসির আর কে আম্মার!»",
+    "en": "Ammar said, “I am Ammar, and this is Yasir. Since childhood people haven’t known who is Yasir and who is Ammar!”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «أَذَهَبْتُمَا|a+dhahabtuma إِلَى|ila مَكَّةَ|makka لِلْعُمْرَةِ؟»|li+umra قَالَ|qala يَاسِرٌ:|yasir «نَعَمْ،|naam وَحَلَقْنَا|wa+halaqa رُءُوسَنَا|ruus+na هُنَاكَ.»|hunaka",
+    "bn": "শিক্ষক বললেন, «তোমরা দুজন কি উমরার জন্য মক্কায় গিয়েছিলে?» ইয়াসির বলল, «হ্যাঁ, আর সেখানে আমরা মাথা মুণ্ডন করেছি।»",
+    "en": "The teacher said, “Did you two go to Makkah for Umrah?” Yasir said, “Yes, and we shaved our heads there.”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْمُدَرِّسُ|mudarris وَقَالَ:|wa+qala «فَالشَّبَهُ|fa+shabah الْآنَ|alana أَكْبَرُ!|akbar_cmp مَاذَا|madha يَعْمَلُ|amila أَبُوكُمَا؟»|ab+kuma",
+    "bn": "শিক্ষক হেসে বললেন, «তাহলে তো এখন মিল আরও বেশি! তোমাদের বাবা কী কাজ করেন?»",
+    "en": "The teacher laughed and said, “So now the likeness is even greater! What does your father do?”"
+   },
+   {
+    "ar": "قَالَ|qala عَمَّارٌ:|ammar «أَبُونَا|ab+na وَأُمُّنَا|wa+umm+na يَذْهَبَانِ|yadhhabani إِلَى|ila الْعَمَلِ|amal كُلَّ|kull يَوْمٍ.|yawm أَبُونَا|ab+na يَعْمَلُ|amila فِي|fi مَكْتَبِ|maktab_khutut خُطُوطٍ|maktab_khutut جَوِّيَّةٍ،|maktab_khutut وَأُمُّنَا|wa+umm+na طَبِيبَةٌ.»|tabiba",
+    "bn": "আম্মার বলল, «আমাদের বাবা-মা দুজনেই প্রতিদিন কাজে যান। বাবা একটি এয়ারলাইনসের অফিসে কাজ করেন, আর মা ডাক্তার।»",
+    "en": "Ammar said, “Our father and mother both go to work every day. Our father works in an airlines office, and our mother is a doctor.”"
+   },
+   {
+    "ar": "«وَلَنَا|wa+li+na أَرْبَعُ|arba أَخَوَاتٍ.|akhawat اثْنَتَانِ|ithnatani مِنْهُنَّ|min+hunna ذَهَبَتَا|dhahabata إِلَى|ila الْمَدْرَسَةِ|thanawiyya الثَّانَوِيَّةِ|thanawiyya هَذَا|hadha الْعَامَ،|am وَالْأُخْرَيَانِ|wa+ukhrayan صَغِيرَتَانِ.»|saghir",
+    "bn": "«আমাদের চার বোন আছে। তাদের দুজন এ বছর মাধ্যমিক স্কুলে উঠেছে, আর বাকি দুজন ছোট।»",
+    "en": "“And we have four sisters. Two of them went up to secondary school this year, and the other two are little.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «وَأَنْتُمَا،|wa+antuma مَاذَا|madha تُرِيدَانِ|arada أَنْ|an_sub تَدْرُسَا|darasa بَعْدَ|bada الْمَعْهَدِ؟»|mahad",
+    "bn": "শিক্ষক বললেন, «আর তোমরা দুজন? ইনস্টিটিউটের পরে কী পড়তে চাও?»",
+    "en": "The teacher said, “And you two, what do you want to study after the institute?”"
+   },
+   {
+    "ar": "قَالَ|qala يَاسِرٌ:|yasir «نُرِيدُ|arada أَنْ|an_sub نَدْرُسَ|darasa فِي|fi كُلِّيَّةِ|kulliyyat_quran الْقُرْآنِ|kulliyyat_quran الْكَرِيمِ.»|kulliyyat_quran",
+    "bn": "ইয়াসির বলল, «আমরা কুরআনুল কারীম অনুষদে পড়তে চাই।»",
+    "en": "Yasir said, “We want to study at the Faculty of the Noble Qur’an.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «وَفَّقَكُمَا|waffaqaka اللَّهُ!|waffaqaka اذْهَبَا|idhhaba إِلَى|ila الْمُرَاقِبِ،|muraqib وَخُذَا|wa+akhadha مِنْهُ|min+hu الْكُتُبَ|kutub_muqarrara الْمُقَرَّرَةَ.»|kutub_muqarrara",
+    "bn": "শিক্ষক বললেন, «আল্লাহ তোমাদের দুজনকে তাওফীক দিন! তোমরা সুপারভাইজারের কাছে যাও, আর তাঁর কাছ থেকে নির্ধারিত পাঠ্যবইগুলো নিয়ে নাও।»",
+    "en": "The teacher said, “May Allah grant you both success! Go to the supervisor and take the set textbooks from him.”"
+   },
+   {
+    "ar": "«لَكِنْ|lakin لَا|la_nahiya تَخْرُجَا|kharaja الْآنَ،|alana فَهُوَ|fa+huwa مَشْغُولٌ.|mashghul الْوَقْتُ|waqt الْمُنَاسِبُ|munasib بَعْدَ|bada انْتِهَاءِ|intiha الْحِصَّةِ.»|hissa",
+    "bn": "«কিন্তু এখন বের হয়ো না, কারণ তিনি ব্যস্ত। উপযুক্ত সময় হলো ক্লাসের ঘণ্টা শেষ হওয়ার পরে।»",
+    "en": "“But don’t go out now, because he is busy. The right time is after the end of the period.”"
+   },
+   {
+    "ar": "فِي|fi الْحِصَّةِ|hissa شَرَحَ|sharaha الْمُدَرِّسُ|mudarris الْأَفْعَالَ|afal_khamsa الْخَمْسَةَ|afal_khamsa وَإِسْنَادَ|wa+isnad الْفِعْلِ|fil إِلَى|ila الْمُثَنَّى،|muthanna وَقَالَ|wa+qala لِلتَّوْءَمَيْنِ:|li+tawaman «أَنْتُمَا|antuma مِثَالٌ|mithal جَيِّدٌ!»|jayyid",
+    "bn": "ক্লাসে শিক্ষক আফআলে খামসা আর দ্বিবচনের সাথে ক্রিয়ার ইসনাদ বুঝিয়ে দিলেন, আর যমজ দুজনকে বললেন, «তোমরা দুজন একটা চমৎকার উদাহরণ!»",
+    "en": "In the period the teacher explained the five verb forms and joining the verb to the dual, and he said to the twins, “You two are a good example!”"
+   },
+   {
+    "ar": "بَعْدَ|bada انْتِهَاءِ|intiha الْحِصَّةِ|hissa ذَهَبَ|dhahaba يَاسِرٌ|yasir إِلَى|ila مَكْتَبِ|maktab الْمُرَاقِبِ|muraqib وَأَخَذَ|wa+akhadha الْكُتُبَ،|kutub وَبَقِيَ|wa+baqiya عَمَّارٌ|ammar فِي|fi الْفَصْلِ.|fasl",
+    "bn": "ক্লাসের ঘণ্টা শেষ হলে ইয়াসির সুপারভাইজারের অফিসে গিয়ে বইগুলো নিল, আর আম্মার ক্লাসেই রয়ে গেল।",
+    "en": "After the end of the period Yasir went to the supervisor’s office and took the books, and Ammar stayed in the classroom."
+   },
+   {
+    "ar": "بَعْدَ|baada_qalil قَلِيلٍ|baada_qalil دَخَلَ|dakhala عَمَّارٌ،|ammar فَقَالَ|fa+qala الْمُرَاقِبُ:|muraqib «أَخَذْتَ|akhadha الْكُتُبَ|kutub قَبْلَ|qabla_qalil قَلِيلٍ!|qabla_qalil لِمَ|lima رَجَعْتَ؟»|rajaa",
+    "bn": "একটু পরে আম্মার ঢুকল। সুপারভাইজার বললেন, «তুমি তো একটু আগেই বইগুলো নিয়ে গেলে! আবার ফিরে এলে কেন?»",
+    "en": "A little later Ammar came in, and the supervisor said, “You took the books a little while ago! Why have you come back?”"
+   },
+   {
+    "ar": "قَالَ|qala عَمَّارٌ:|ammar «لَا|la يَا|ya أُسْتَاذُ،|ustadh ذَلِكَ|dhalika أَخِي|akh+i يَاسِرٌ.|yasir نَحْنُ|nahnu تَوْءَمَانِ!»|tawaman",
+    "bn": "আম্মার বলল, «না, উস্তায, সে ছিল আমার ভাই ইয়াসির। আমরা যমজ!»",
+    "en": "Ammar said, “No, sir, that was my brother Yasir. We are twins!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْمُرَاقِبُ|muraqib وَقَالَ:|wa+qala «أَنْتُمَا|antuma مِثْلُ|mithl رَجُلٍ|rajul وَاحِدٍ|wahid فِي|fi الْمِرْآةِ!»|mirah ثُمَّ|thumma أَخَذَ|akhadha عَمَّارٌ|ammar كُتُبَهُ.|kutub+hu",
+    "bn": "সুপারভাইজার হেসে বললেন, «তোমরা দুজন যেন আয়নায় একই মানুষ!» তারপর আম্মার তার বইগুলো নিল।",
+    "en": "The supervisor laughed and said, “You two are like one man in a mirror!” Then Ammar took his books."
+   },
+   {
+    "ar": "فِي|fi الْيَوْمِ|yawm الثَّانِي|thani ذَهَبَ|dhahaba الْأَخَوَانِ|akhawani إِلَى|ila الْمَكْتَبَةِ،|maktaba فَوَجَدَا|fa+wajada مُدَرِّسَهُمَا|mudarris+huma هُنَاكَ.|hunaka",
+    "bn": "পরের দিন দুই ভাই লাইব্রেরিতে গেল, আর সেখানে তাদের শিক্ষককে দেখতে পেল।",
+    "en": "The next day the two brothers went to the library and found their teacher there."
+   },
+   {
+    "ar": "قَالَا|qala لَهُ:|li+hu «السَّلَامُ|assalam عَلَيْكُمْ|assalam يَا|ya أُسْتَاذُ!|ustadh أَخَذْنَا|akhadha الْكُتُبَ|kutub_muqarrara الْمُقَرَّرَةَ،|kutub_muqarrara وَشُكْرًا.»|wa+shukran",
+    "bn": "তারা তাঁকে বলল, «আসসালামু আলাইকুম, উস্তায! আমরা নির্ধারিত পাঠ্যবইগুলো নিয়েছি, ধন্যবাদ।»",
+    "en": "They said to him, “Peace be upon you, sir! We have taken the set textbooks, thank you.”"
+   },
+   {
+    "ar": "نَظَرَ|nazara إِلَيْهِمَا|ila+huma الرَّجُلُ|rajul وَقَالَ:|wa+qala «مَنْ|man أَنْتُمَا؟|antuma أَنَا|ana لَسْتُ|lastu مُدَرِّسَكُمَا.|mudarris+kuma أَنَا|ana أَخُوهُ،|akh+hu وَأَعْمَلُ|wa+amila فِي|fi هَذِهِ|hadhihi الْمَكْتَبَةِ.»|maktaba",
+    "bn": "লোকটি তাদের দিকে তাকিয়ে বললেন, «তোমরা কারা? আমি তোমাদের শিক্ষক নই। আমি তাঁর ভাই, এই লাইব্রেরিতে কাজ করি।»",
+    "en": "The man looked at them and said, “Who are you two? I am not your teacher. I am his brother, and I work in this library.”"
+   },
+   {
+    "ar": "«نَحْنُ|nahnu أَيْضًا|aydan تَوْءَمَانِ!»|tawaman فَضَحِكَ|fa+dahika الْأَخَوَانِ،|akhawani وَقَالَ|wa+qala عَمَّارٌ:|ammar «الْآنَ|alana لَا|la_nafy نَعْرِفُ|arafa نَحْنُ|nahnu مَنِ|man الْمُدَرِّسُ|mudarris وَمَنْ|wa+man أَخُوهُ!»|akh+hu",
+    "bn": "«আমরাও যমজ!» তখন দুই ভাই হেসে ফেলল, আর আম্মার বলল, «এবার আমরাই বুঝতে পারছি না কে শিক্ষক আর কে তাঁর ভাই!»",
+    "en": "“We are twins too!” The two brothers laughed, and Ammar said, “Now it is we who don’t know who is the teacher and who is his brother!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ يَاسِرٌ وَعَمَّارٌ؟",
+   "bn": "ইয়াসির আর আম্মার কোথাকার?",
+   "en": "Where are Yasir and Ammar from?",
+   "o": [
+    "مِنَ الْفِلِبِّينِ",
+    "مِنَ الصِّينِ",
+    "مِنَ الْهِنْدِ",
+    "مِنَ الْيَابَانِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ يَعْمَلُ أَبُوهُمَا؟",
+   "bn": "তাদের বাবা কোথায় কাজ করেন?",
+   "en": "Where does their father work?",
+   "o": [
+    "فِي مَكْتَبِ خُطُوطٍ جَوِّيَّةٍ",
+    "فِي الْمُسْتَشْفَى",
+    "فِي الْمَكْتَبَةِ",
+    "فِي الْمَعْهَدِ"
+   ]
+  },
+  {
+   "q": "مَنِ الرَّجُلُ الَّذِي وَجَدَهُ الْأَخَوَانِ فِي الْمَكْتَبَةِ؟",
+   "bn": "দুই ভাই লাইব্রেরিতে যে লোকটিকে পেল, তিনি কে?",
+   "en": "Who was the man the two brothers found in the library?",
+   "o": [
+    "أَخُو الْمُدَرِّسِ",
+    "الْمُدَرِّسُ",
+    "الْمُرَاقِبُ",
+    "أَبُوهُمَا"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "tawaman",
+   "a": "يَاسِرٌ وَعَمَّارٌ",
+   "b": ".",
+   "o": [
+    "تَوْءَمَانِ",
+    "انْتِهَاءٌ",
+    "مَعْهَدٌ",
+    "صِغَرٌ"
+   ],
+   "bn": "ইয়াসির আর আম্মার যমজ।",
+   "en": "Yasir and Ammar are twins."
+  },
+  {
+   "w": "mahad",
+   "a": "نَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي",
+   "b": ".",
+   "o": [
+    "الْمَعْهَدِ",
+    "الشَّبَهِ",
+    "الْمُرَاقِبِ",
+    "الْوُجُوهِ"
+   ],
+   "bn": "আমরা ইনস্টিটিউটে আরবি ভাষা পড়ি।",
+   "en": "We study the Arabic language at the institute."
+  },
+  {
+   "w": "sighar",
+   "a": "أَحْفَظُ الْقُرْآنَ مُنْذُ",
+   "b": ".",
+   "o": [
+    "الصِّغَرِ",
+    "الْمُصَلَّى",
+    "الشَّبَهِ",
+    "الْمُرَاقِبِ"
+   ],
+   "bn": "আমি ছোটবেলা থেকে কুরআন মুখস্থ করছি।",
+   "en": "I have been memorising the Qur’an since childhood."
+  },
+  {
+   "w": "muraqib",
+   "a": "خُذِ الْكُتُبَ مِنَ",
+   "b": ".",
+   "o": [
+    "الْمُرَاقِبِ",
+    "الشَّبَهِ",
+    "الصِّغَرِ",
+    "الِانْتِهَاءِ"
+   ],
+   "bn": "সুপারভাইজারের কাছ থেকে বইগুলো নাও।",
+   "en": "Take the books from the supervisor."
+  },
+  {
+   "w": "intiha",
+   "a": "اذْهَبْ إِلَيْهِ بَعْدَ",
+   "b": "الْحِصَّةِ.",
+   "o": [
+    "انْتِهَاءِ",
+    "صِغَرِ",
+    "شَبَهِ",
+    "وُجُوهِ"
+   ],
+   "bn": "ক্লাসের ঘণ্টা শেষ হওয়ার পরে তাঁর কাছে যাও।",
+   "en": "Go to him after the end of the period."
+  },
+  {
+   "w": "kutub_muqarrara",
+   "a": "أَخَذْنَا الْكُتُبَ",
+   "b": "مِنَ الْمَكْتَبَةِ.",
+   "o": [
+    "الْمُقَرَّرَةَ",
+    "الْمُرَاقِبَ",
+    "الصِّغَرَ",
+    "الشَّبَهَ"
+   ],
+   "bn": "আমরা লাইব্রেরি থেকে নির্ধারিত পাঠ্যবইগুলো নিয়েছি।",
+   "en": "We took the set textbooks from the library."
+  },
+  {
+   "w": "ukhrayan",
+   "a": "أَيْنَ الْأُخْتَانِ",
+   "b": "؟",
+   "o": [
+    "الْأُخْرَيَانِ",
+    "الْمَعْهَدُ",
+    "الشَّبَهُ",
+    "الصِّغَرُ"
+   ],
+   "bn": "অন্য দুই বোন কোথায়?",
+   "en": "Where are the other two sisters?"
+  },
+  {
+   "w": "antuma",
+   "a": "مِنْ أَيْنَ",
+   "b": "يَا أَخَوَانِ؟",
+   "o": [
+    "أَنْتُمَا",
+    "أَنْتَ",
+    "أَنْتِ",
+    "أَنْتُنَّ"
+   ],
+   "bn": "ভাইয়েরা, তোমরা দুজন কোথাকার?",
+   "en": "Where are you two from, brothers?"
+  },
+  {
+   "w": "kuma",
+   "a": "مَرْحَبًا",
+   "b": "يَا أَخَوَانِ.",
+   "o": [
+    "بِكُمَا",
+    "بِكَ",
+    "بِكِ",
+    "بِكُنَّ"
+   ],
+   "bn": "স্বাগতম তোমাদের দুজনকে, ভাইয়েরা।",
+   "en": "Welcome to you both, brothers."
+  },
+  {
+   "w": "dhahabtuma",
+   "a": "مَتَى",
+   "b": "إِلَى مَكَّةَ يَا أَخَوَانِ؟",
+   "o": [
+    "ذَهَبْتُمَا",
+    "ذَهَبْتَ",
+    "ذَهَبَتَا",
+    "ذَهَبْتِ"
+   ],
+   "bn": "ভাইয়েরা, তোমরা দুজন কখন মক্কায় গিয়েছিলে?",
+   "en": "When did you two go to Makkah, brothers?"
+  },
+  {
+   "w": "yadhhabani",
+   "a": "الطَّالِبَانِ",
+   "b": "إِلَى الْمَعْهَدِ.",
+   "o": [
+    "يَذْهَبَانِ",
+    "تَذْهَبَانِ",
+    "يَذْهَبُونَ",
+    "يَذْهَبَا"
+   ],
+   "bn": "ছাত্র দুজন ইনস্টিটিউটে যায়।",
+   "en": "The two students go to the institute."
+  },
+  {
+   "w": "yadhhabani",
+   "a": "يُرِيدُ الْأَخَوَانِ أَنْ",
+   "b": "إِلَى الْمَعْهَدِ.",
+   "o": [
+    "يَذْهَبَا",
+    "يَذْهَبَانِ",
+    "يَذْهَبُوا",
+    "تَذْهَبِي"
+   ],
+   "bn": "দুই ভাই ইনস্টিটিউটে যেতে চায়।",
+   "en": "The two brothers want to go to the institute."
+  },
+  {
+   "w": "tadhhabani",
+   "a": "الْأُخْتَانِ",
+   "b": "إِلَى الْمُصَلَّى.",
+   "o": [
+    "تَذْهَبَانِ",
+    "يَذْهَبَانِ",
+    "تَذْهَبْنَ",
+    "تَذْهَبَا"
+   ],
+   "bn": "দুই বোন মুসাল্লায় যায়।",
+   "en": "The two sisters go to the prayer hall."
+  },
+  {
+   "w": "idhhaba",
+   "a": "يَا بِنْتَانِ،",
+   "b": "إِلَى الْمَكْتَبَةِ الْآنَ.",
+   "o": [
+    "اذْهَبَا",
+    "اذْهَبْ",
+    "اذْهَبِي",
+    "اذْهَبُوا"
+   ],
+   "bn": "মেয়েরা, তোমরা দুজন এখন লাইব্রেরিতে যাও।",
+   "en": "Girls, go to the library now, you two."
+  }
+ ]
+}

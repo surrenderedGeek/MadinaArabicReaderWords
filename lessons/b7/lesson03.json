@@ -1,0 +1,1193 @@
+{
+ "book": 7,
+ "lesson": 3,
+ "title": {
+  "en": "Definite and indefinite nouns",
+  "bn": "মারিফা ও নাকিরা"
+ },
+ "focus": {
+  "en": "Every noun is either definite (مَعْرِفَةٌ) or indefinite (نَكِرَةٌ): قَلَمٌ is indefinite, الْقَلَمُ is definite. Seven kinds are definite: pronouns, names, demonstratives, relatives, nouns with ال, an idafah whose second word is definite, and a called person such as يَا وَلَدُ. The command تَعَالَ has forms for each person: تَعَالَيْ، تَعَالَوْا.",
+  "bn": "প্রতিটি বিশেষ্য হয় মারিফা (নির্দিষ্ট) নয় নাকিরা (অনির্দিষ্ট): قَلَمٌ নাকিরা, الْقَلَمُ মারিফা। সাত ধরনের শব্দ মারিফা: সর্বনাম, নাম, ইশারাবাচক শব্দ, সংযোজক শব্দ, ال-যুক্ত শব্দ, মারিফা শব্দের দিকে ইদাফা, এবং নির্দিষ্ট করে ডাকা ব্যক্তি, যেমন يَا وَلَدُ। আদেশসূচক تَعَالَ-এর প্রতিটি পুরুষের রূপ আছে: تَعَالَيْ، تَعَالَوْا।"
+ },
+ "words": {
+  "hibr": {
+   "ar": "حِبْرٌ",
+   "bn": "কালি",
+   "en": "ink",
+   "t": "n",
+   "g": "m",
+   "note_en": "قَلَمُ حِبْرٍ = fountain pen (a pen of ink).",
+   "note_bn": "قَلَمُ حِبْرٍ = ফাউন্টেন পেন (কালির কলম)।"
+  },
+  "jaff": {
+   "ar": "جَافٌّ",
+   "bn": "শুকনো",
+   "en": "dry",
+   "t": "a",
+   "note_en": "قَلَمٌ جَافٌّ = ball-point pen (a dry pen).",
+   "note_bn": "قَلَمٌ جَافٌّ = বলপয়েন্ট কলম (শুকনো কলম)।"
+  },
+  "rasas": {
+   "ar": "رَصَاصٌ",
+   "bn": "সিসা",
+   "en": "lead",
+   "t": "n",
+   "g": "m",
+   "note_en": "قَلَمُ رَصَاصٍ = pencil.",
+   "note_bn": "قَلَمُ رَصَاصٍ = পেন্সিল।"
+  },
+  "kharita": {
+   "ar": "خَرِيطَةٌ",
+   "bn": "মানচিত্র",
+   "en": "map",
+   "t": "n",
+   "g": "f",
+   "pl": "خَرَائِطُ"
+  },
+  "islami": {
+   "ar": "إِسْلَامِيٌّ",
+   "bn": "ইসলামি",
+   "en": "Islamic",
+   "t": "a",
+   "note_en": "الْعَالَمُ الْإِسْلَامِيُّ = the Islamic world.",
+   "note_bn": "الْعَالَمُ الْإِسْلَامِيُّ = ইসলামি বিশ্ব।"
+  },
+  "kis": {
+   "ar": "كِيسٌ",
+   "bn": "থলে, ব্যাগ",
+   "en": "bag",
+   "t": "n",
+   "g": "m",
+   "pl": "أَكْيَاسٌ"
+  },
+  "qima": {
+   "ar": "قِيمَةٌ",
+   "bn": "মূল্য, দাম",
+   "en": "value, price",
+   "t": "n",
+   "g": "f",
+   "pl": "قِيَمٌ"
+  },
+  "lawha": {
+   "ar": "لَوْحَةٌ",
+   "bn": "ফলক, লেখা-সহ বোর্ড",
+   "en": "plaque, chart, board with writing",
+   "t": "n",
+   "g": "f",
+   "pl": "لَوْحَاتٌ"
+  },
+  "mushtar": {
+   "ar": "مُشْتَرٍ",
+   "bn": "ক্রেতা",
+   "en": "buyer",
+   "t": "n",
+   "g": "m",
+   "pl": "مُشْتَرُونَ",
+   "note_en": "With ال: الْمُشْتَرِي.",
+   "note_bn": "ال সহ: الْمُشْتَرِي।"
+  },
+  "muayyan": {
+   "ar": "مُعَيَّنٌ",
+   "bn": "নির্দিষ্ট",
+   "en": "particular, specified",
+   "t": "a"
+  },
+  "maqsud_nida": {
+   "ar": "مَقْصُودٌ بِالنِّدَاءِ",
+   "bn": "ডাকের মাধ্যমে নির্দিষ্ট করা",
+   "en": "specified by calling",
+   "t": "x",
+   "note_en": "A noun called out to a particular person: يَا رَجُلُ.",
+   "note_bn": "নির্দিষ্ট কাউকে ডাকা শব্দ: يَا رَجُلُ।"
+  },
+  "didd": {
+   "ar": "ضِدٌّ",
+   "bn": "বিপরীত",
+   "en": "opposite",
+   "t": "n",
+   "g": "m",
+   "pl": "أَضْدَادٌ"
+  },
+  "fawqa": {
+   "ar": "فَوْقَ",
+   "bn": "উপরে",
+   "en": "above",
+   "t": "p"
+  },
+  "ahadith": {
+   "ar": "أَحَادِيثُ",
+   "bn": "হাদীসসমূহ",
+   "en": "hadiths",
+   "t": "n",
+   "g": "m",
+   "sg": "حَدِيثٌ",
+   "note_en": "Plural of حَدِيثٌ.",
+   "note_bn": "حَدِيثٌ-এর বহুবচন।"
+  },
+  "baqin": {
+   "ar": "بَاقٍ",
+   "bn": "স্থায়ী, অবশিষ্ট",
+   "en": "lasting, remaining",
+   "t": "a"
+  },
+  "aama": {
+   "ar": "الْأَعْمَى",
+   "bn": "অন্ধ লোক",
+   "en": "the blind man",
+   "t": "n",
+   "g": "m"
+  },
+  "marifa": {
+   "ar": "مَعْرِفَةٌ",
+   "bn": "নির্দিষ্ট শব্দ (মারিফা)",
+   "en": "definite noun",
+   "t": "n",
+   "g": "f"
+  },
+  "nakira": {
+   "ar": "نَكِرَةٌ",
+   "bn": "অনির্দিষ্ট শব্দ (নাকিরা)",
+   "en": "indefinite noun",
+   "t": "n",
+   "g": "f"
+  },
+  "alam_name": {
+   "ar": "عَلَمٌ",
+   "bn": "নামবাচক শব্দ",
+   "en": "proper name",
+   "t": "n",
+   "g": "m",
+   "note_en": "Not the same as عَالَمٌ (world).",
+   "note_bn": "عَالَمٌ (জগৎ) থেকে আলাদা শব্দ।"
+  },
+  "ishara": {
+   "ar": "إِشَارَةٌ",
+   "bn": "ইশারা",
+   "en": "pointing",
+   "t": "n",
+   "g": "f",
+   "note_en": "اسْمُ الْإِشَارَةِ = demonstrative (هَذَا، ذَلِكَ).",
+   "note_bn": "اسْمُ الْإِشَارَةِ = ইশারাবাচক শব্দ (هَذَا، ذَلِكَ)।"
+  },
+  "mawsul": {
+   "ar": "مَوْصُولٌ",
+   "bn": "সংযোজক",
+   "en": "relative, joined",
+   "t": "a",
+   "note_en": "اسْمٌ مَوْصُولٌ = relative pronoun (الَّذِي).",
+   "note_bn": "اسْمٌ مَوْصُولٌ = সংযোজক সর্বনাম (الَّذِي)।"
+  },
+  "muhalla": {
+   "ar": "الِاسْمُ الْمُحَلَّى بِالْ",
+   "bn": "আল-যুক্ত বিশেষ্য",
+   "en": "a noun with al-",
+   "t": "x",
+   "note_en": "Literally: a noun decorated with ال.",
+   "note_bn": "আক্ষরিক অর্থ: ال দিয়ে সাজানো বিশেষ্য।"
+  },
+  "tahliya": {
+   "ar": "تَحْلِيَةٌ",
+   "bn": "সাজানো; ال যোগ করা",
+   "en": "adorning; adding al-",
+   "t": "n",
+   "g": "f",
+   "note_en": "تَحْلِيَةُ الِاسْمِ بِالْ = adding ال to the noun.",
+   "note_bn": "تَحْلِيَةُ الِاسْمِ بِالْ = বিশেষ্যে ال যোগ করা।"
+  },
+  "ata": {
+   "ar": "أَعْطَى",
+   "bn": "দেওয়া",
+   "en": "to give",
+   "t": "v",
+   "pres": "يُعْطِي",
+   "mas": "إِعْطَاءٌ",
+   "note_en": "أَعْطِنِي = give me.",
+   "note_bn": "أَعْطِنِي = আমাকে দাও।"
+  },
+  "nafida": {
+   "ar": "نَفِدَ",
+   "bn": "ফুরিয়ে যাওয়া",
+   "en": "to run out, be exhausted",
+   "t": "v",
+   "pres": "يَنْفَدُ",
+   "mas": "نَفَادٌ"
+  },
+  "halla": {
+   "ar": "حَلَّى",
+   "bn": "অলংকৃত করা",
+   "en": "to adorn",
+   "t": "v",
+   "pres": "يُحَلِّي",
+   "mas": "تَحْلِيَةٌ"
+  },
+  "salima": {
+   "ar": "سَلِمَ",
+   "bn": "নিরাপদ থাকা",
+   "en": "to be safe, unhurt",
+   "t": "v",
+   "pres": "يَسْلَمُ",
+   "mas": "سَلَامَةٌ"
+  },
+  "sallama_li": {
+   "ar": "سَلَّمَ",
+   "bn": "হস্তান্তর করা, তুলে দেওয়া",
+   "en": "to hand over",
+   "t": "v",
+   "pres": "يُسَلِّمُ",
+   "mas": "تَسْلِيمٌ",
+   "note_en": "سَلَّمَ لَهُ الشَّيْءَ = he handed him the thing (سَلَّمَ عَلَيْهِ = he greeted him).",
+   "note_bn": "سَلَّمَ لَهُ الشَّيْءَ = সে তাকে জিনিসটি দিল (সালাম দেওয়া: سَلَّمَ عَلَيْهِ)।"
+  },
+  "dafaa_pay": {
+   "ar": "دَفَعَ",
+   "bn": "মূল্য পরিশোধ করা",
+   "en": "to pay",
+   "t": "v",
+   "pres": "يَدْفَعُ",
+   "mas": "دَفْعٌ",
+   "note_en": "Earlier you met دَفَعَ as 'to push'.",
+   "note_bn": "আগে دَفَعَ এসেছে 'ধাক্কা দেওয়া' অর্থে।"
+  },
+  "taalaw": {
+   "ar": "تَعَالَوْا",
+   "bn": "তোমরা এসো (পুরুষদের)",
+   "en": "come! (to several men)",
+   "t": "v",
+   "verb": "تَعَالَ",
+   "note_en": "Command forms of تَعَالَ: تَعَالَيْ (to a woman), تَعَالَيَا (to two), تَعَالَوْا (to men), تَعَالَيْنَ (to women).",
+   "note_bn": "تَعَالَ-এর আদেশরূপ: تَعَالَيْ (নারীকে), تَعَالَيَا (দুজনকে), تَعَالَوْا (পুরুষদের), تَعَالَيْنَ (নারীদের)।"
+  },
+  "taalay": {
+   "ar": "تَعَالَيْ",
+   "bn": "তুমি এসো (নারীকে)",
+   "en": "come! (to one woman)",
+   "t": "v",
+   "verb": "تَعَالَ"
+  },
+  "taalaya": {
+   "ar": "تَعَالَيَا",
+   "bn": "তোমরা দুজন এসো",
+   "en": "come! (to two people)",
+   "t": "v",
+   "verb": "تَعَالَ"
+  },
+  "taalayna": {
+   "ar": "تَعَالَيْنَ",
+   "bn": "তোমরা এসো (নারীদের)",
+   "en": "come! (to several women)",
+   "t": "v",
+   "verb": "تَعَالَ"
+  },
+  "hadaya": {
+   "ar": "هَدَايَا",
+   "bn": "উপহারসমূহ",
+   "en": "gifts",
+   "t": "n",
+   "g": "f",
+   "sg": "هَدِيَّةٌ"
+  },
+  "anwa": {
+   "ar": "أَنْوَاعٌ",
+   "bn": "প্রকারসমূহ",
+   "en": "kinds",
+   "t": "n",
+   "g": "m",
+   "sg": "نَوْعٌ"
+  },
+  "aqsam": {
+   "ar": "أَقْسَامٌ",
+   "bn": "বিভাগসমূহ, প্রকারসমূহ",
+   "en": "sections, parts",
+   "t": "n",
+   "g": "m",
+   "sg": "قِسْمٌ"
+  },
+  "ghulaf": {
+   "ar": "غُلُفٌ",
+   "bn": "মলাটসমূহ",
+   "en": "covers",
+   "t": "n",
+   "g": "m",
+   "sg": "غِلَافٌ"
+  },
+  "alsina": {
+   "ar": "أَلْسِنَةٌ",
+   "bn": "জিহ্বাসমূহ",
+   "en": "tongues",
+   "t": "n",
+   "g": "f",
+   "sg": "لِسَانٌ"
+  }
+ },
+ "known": {
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "b": 1,
+   "l": 4
+  },
+  "tilmidh": {
+   "ar": "تِلْمِيذٌ",
+   "bn": "ছাত্র (স্কুলের)",
+   "en": "pupil, schoolboy",
+   "b": 4,
+   "l": 2
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "hadiyya": {
+   "ar": "هَدِيَّةٌ",
+   "bn": "উপহার",
+   "en": "gift, present",
+   "b": 5,
+   "l": 8
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "b": 1,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "sallama": {
+   "ar": "سَلَّمَ",
+   "bn": "সালাম দেওয়া",
+   "en": "to greet (سَلَّمَ عَلَى)",
+   "b": 6,
+   "l": 5
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "bai": {
+   "ar": "بَائِعٌ",
+   "bn": "বিক্রেতা",
+   "en": "seller",
+   "b": 6,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "qalam": {
+   "ar": "قَلَمٌ",
+   "bn": "কলম",
+   "en": "pen",
+   "b": 1,
+   "l": 1
+  },
+  "ayyu": {
+   "ar": "أَيُّ",
+   "bn": "কোন",
+   "en": "which",
+   "b": 2,
+   "l": 4
+  },
+  "naw": {
+   "ar": "نَوْعٌ",
+   "bn": "প্রকার, ধরন",
+   "en": "kind, type",
+   "b": 5,
+   "l": 9
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "mukhtalifa": {
+   "ar": "مُخْتَلِفَةٌ",
+   "bn": "বিভিন্ন, ভিন্ন ভিন্ন",
+   "en": "different",
+   "b": 2,
+   "l": 9
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "b": 3,
+   "l": 3
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যা (পুং. একবচন)",
+   "en": "who, which (masculine singular)",
+   "b": 1,
+   "l": 9
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "alam": {
+   "ar": "عَالَمٌ",
+   "bn": "জগৎ, দুনিয়া",
+   "en": "world",
+   "b": 3,
+   "l": 3
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "qalil": {
+   "ar": "قَلِيلٌ",
+   "bn": "অল্প, কম",
+   "en": "few, little",
+   "b": 2,
+   "l": 12
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "walad": {
+   "ar": "وَلَدٌ",
+   "bn": "ছেলে, বালক",
+   "en": "boy",
+   "b": 1,
+   "l": 1
+  },
+  "da": {
+   "ar": "ضَعْ",
+   "bn": "রাখো!",
+   "en": "put! place! (to one man)",
+   "b": 5,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ayah": {
+   "ar": "آيَةٌ",
+   "bn": "আয়াত",
+   "en": "verse (of the Qur'an), ayah",
+   "b": 3,
+   "l": 6
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks, thank you",
+   "b": 2,
+   "l": 9
+  },
+  "jazaka": {
+   "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+   "bn": "আল্লাহ তোমাকে উত্তম প্রতিদান দিন",
+   "en": "may Allah reward you with good",
+   "b": 4,
+   "l": 9
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "shabb": {
+   "ar": "شَابٌّ",
+   "bn": "যুবক",
+   "en": "young man, youth",
+   "b": 6,
+   "l": 5
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "ikhwan": {
+   "ar": "إِخْوَانٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "b": 2,
+   "l": 4
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under, beneath",
+   "b": 1,
+   "l": 5
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "ghayr": {
+   "ar": "غَيْرُ",
+   "bn": "-নয়, অ-, ছাড়া",
+   "en": "not, non-, other than",
+   "b": 4,
+   "l": 6
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রীলিঙ্গ)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "la_bas": {
+   "ar": "لَا بَأْسَ",
+   "bn": "কোনো অসুবিধা নেই (অসুস্থকে সান্ত্বনা দিতে বলা হয়)",
+   "en": "no harm; never mind (said to one who is sick)",
+   "b": 3,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "nada": {
+   "ar": "نَادَى",
+   "bn": "ডাকা",
+   "en": "to call",
+   "b": 7,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْقَلَمُ وَالْخَرِيطَةُ",
+   "bn": "কলম আর মানচিত্র",
+   "en": "The Pen and the Map"
+  },
+  "lines": [
+   {
+    "ar": "خَالِدٌ|khalid تِلْمِيذٌ|tilmidh فِي|fi الْمَدْرَسَةِ.|madrasa يُرِيدُ|arada أَنْ|an_sub يَشْتَرِيَ|ishtara هَدِيَّةً|hadiyya لِأُسْتَاذِهِ.|li+ustadh+hu",
+    "bn": "খালিদ স্কুলের একজন ছাত্র। সে তার শিক্ষকের জন্য একটি উপহার কিনতে চায়।",
+    "en": "Khalid is a pupil at school. He wants to buy a gift for his teacher."
+   },
+   {
+    "ar": "فَذَهَبَ|fa+dhahaba خَالِدٌ|khalid إِلَى|ila دُكَّانٍ|dukkan كَبِيرٍ|kabir فِي|fi الْمَدِينَةِ.|madina وَالْمُشْتَرُونَ|wa+mushtar هُنَاكَ|hunaka كَثِيرُونَ،|kathir وَلِلدُّكَّانِ|wa+li+dukkan أَقْسَامٌ|aqsam كَثِيرَةٌ.|kathir",
+    "bn": "তাই খালিদ শহরের একটি বড় দোকানে গেল। সেখানে ক্রেতা অনেক, আর দোকানের অনেক বিভাগ আছে।",
+    "en": "So Khalid went to a big shop in the city. The buyers there are many, and the shop has many sections."
+   },
+   {
+    "ar": "سَلَّمَ|sallama خَالِدٌ|khalid عَلَى|ala الْبَائِعِ|bai وَقَالَ:|wa+qala «أَعْطِنِي|ata قَلَمًا.»|qalam",
+    "bn": "খালিদ বিক্রেতাকে সালাম দিল এবং বলল, «আমাকে একটি কলম দিন।»",
+    "en": "Khalid greeted the seller and said, “Give me a pen.”"
+   },
+   {
+    "ar": "قَالَ|qala الْبَائِعُ:|bai «أَيُّ|ayyu نَوْعٍ|naw تُرِيدُ؟|arada هُنَا|huna أَنْوَاعٌ|anwa مُخْتَلِفَةٌ:|mukhtalifa هَذَا|hadha قَلَمٌ|qalam جَافٌّ،|jaff وَهَذَا|wa+hadha قَلَمُ|qalam حِبْرٍ.»|hibr",
+    "bn": "বিক্রেতা বলল, «কোন ধরনের চাও? এখানে নানা রকম আছে: এটি বলপয়েন্ট কলম, আর এটি কালির কলম।»",
+    "en": "The seller said, “Which kind do you want? There are different kinds here: this is a ball-point pen and this is a fountain pen.”"
+   },
+   {
+    "ar": "قَالَ|qala خَالِدٌ:|khalid «أُرِيدُ|urid الَّذِي|alladhi فَوْقَ|fawqa الدَّفْتَرِ.»|daftar",
+    "bn": "খালিদ বলল, «খাতার উপরে যেটা আছে, সেটা চাই।»",
+    "en": "Khalid said, “I want the one above the notebook.”"
+   },
+   {
+    "ar": "فَسَلَّمَ|fa+sallama_li لَهُ|li+hu الْبَائِعُ|bai الْقَلَمَ|qalam فِي|fi كِيسٍ|kis صَغِيرٍ.|saghir",
+    "bn": "বিক্রেতা কলমটি একটি ছোট থলেতে করে তার হাতে তুলে দিল।",
+    "en": "The seller handed him the pen in a small bag."
+   },
+   {
+    "ar": "وَرَأَى|wa+raa خَالِدٌ|khalid خَرِيطَةً|kharita لِلْعَالَمِ|li+alam الْإِسْلَامِيِّ.|islami فَقَالَ:|fa+qala «كَمْ|kam قِيمَةُ|qima هَذِهِ|hadhihi الْخَرِيطَةِ؟»|kharita",
+    "bn": "খালিদ ইসলামি বিশ্বের একটি মানচিত্র দেখল। তাই সে বলল, «এই মানচিত্রের দাম কত?»",
+    "en": "Khalid saw a map of the Islamic world. So he said, “How much is this map?”"
+   },
+   {
+    "ar": "قَالَ|qala الْبَائِعُ:|bai «قِيمَتُهَا|qima+ha قَلِيلَةٌ.»|qalil فَدَفَعَ|fa+dafaa_pay خَالِدٌ|khalid قِيمَةَ|qima الْقَلَمِ|qalam وَالْخَرِيطَةِ.|wa+kharita",
+    "bn": "বিক্রেতা বলল, «এর দাম কম।» তখন খালিদ কলম ও মানচিত্রের দাম দিয়ে দিল।",
+    "en": "The seller said, “Its price is low.” So Khalid paid the price of the pen and the map."
+   },
+   {
+    "ar": "ثُمَّ|thumma نَادَى|nada الْبَائِعُ|bai ابْنَهُ:|ibn+hu «يَا|ya وَلَدُ،|walad ضَعِ|da الْخَرِيطَةَ|kharita فِي|fi الْكِيسِ.»|kis",
+    "bn": "তারপর বিক্রেতা তার ছেলেকে ডাকল, «ও ছেলে, মানচিত্রটি থলেতে রাখো।»",
+    "en": "Then the seller called his son, “Boy, put the map in the bag.”"
+   },
+   {
+    "ar": "وَأَعْطَى|wa+ata خَالِدًا|khalid لَوْحَةً|lawha فِيهَا|fi+ha أَحَادِيثُ|ahadith وَآيَاتٌ.|wa+ayah",
+    "bn": "আর সে খালিদকে একটি ফলক দিল, যাতে হাদীস ও আয়াত লেখা আছে।",
+    "en": "And he gave Khalid a plaque with hadiths and verses on it."
+   },
+   {
+    "ar": "فَقَالَ|fa+qala خَالِدٌ:|khalid «شُكْرًا،|shukran جَزَاكَ|jazaka اللَّهُ|jazaka خَيْرًا.»|jazaka",
+    "bn": "খালিদ বলল, «ধন্যবাদ, আল্লাহ আপনাকে উত্তম প্রতিদান দিন।»",
+    "en": "Khalid said, “Thank you, may Allah reward you with good.”"
+   },
+   {
+    "ar": "وَخَرَجَ|wa+kharaja خَالِدٌ|khalid مِنَ|min الدُّكَّانِ.|dukkan وَنَادَاهُ|wa+nada+hu الْأَعْمَى:|aama «يَا|ya شَابُّ،|shabb خُذْ|khudh بِيَدِي.»|bi+yad+i",
+    "bn": "খালিদ দোকান থেকে বের হলো। তখন অন্ধ লোকটি তাকে ডাকল, «ও যুবক, আমার হাত ধরো।»",
+    "en": "Khalid went out of the shop. The blind man called him, “Young man, take my hand.”"
+   },
+   {
+    "ar": "جَاءَتْ|jaa سَيَّارَةٌ|sayyara كَبِيرَةٌ،|kabir فَأَخَذَ|fa+akhadha خَالِدٌ|khalid بِيَدِهِ،|bi+yad+hu فَسَلِمَ|fa+salima الْأَعْمَى.|aama",
+    "bn": "একটি বড় গাড়ি এলো। খালিদ তার হাত ধরল, ফলে অন্ধ লোকটি নিরাপদে রইল।",
+    "en": "A big car came. Khalid took his hand, and the blind man was safe."
+   },
+   {
+    "ar": "قَالَ|qala الْأَعْمَى:|aama «جَزَاكَ|jazaka اللَّهُ|jazaka خَيْرًا|jazaka يَا|ya أَخِي.»|akh+i",
+    "bn": "অন্ধ লোকটি বলল, «ভাই, আল্লাহ আপনাকে উত্তম প্রতিদান দিন।»",
+    "en": "The blind man said, “Brother, may Allah reward you with good.”"
+   },
+   {
+    "ar": "وَفِي|wa+fi الْفَصْلِ|fasl قَالَ|qala الْأُسْتَاذُ:|ustadh «تَعَالَوْا|taalaw يَا|ya إِخْوَانُ.|ikhwan مَا|ma ضِدُّ|didd فَوْقَ؟»|fawqa",
+    "bn": "ক্লাসে শিক্ষক বললেন, «ভাইয়েরা, তোমরা এসো। ‘ফাওকা’ (উপরে) এর বিপরীত কী?»",
+    "en": "In the classroom the teacher said, “Come, brothers. What is the opposite of ‘fawqa’ (above)?”"
+   },
+   {
+    "ar": "قَالَ|qala خَالِدٌ:|khalid «ضِدُّهُ|didd+hu تَحْتَ.»|tahta",
+    "bn": "খালিদ বলল, «এর বিপরীত ‘তাহতা’ (নিচে)।»",
+    "en": "Khalid said, “Its opposite is ‘tahta’ (below).”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «هَذَا|hadha اسْمُ|ism إِشَارَةٍ،|ishara وَالَّذِي|wa+alladhi اسْمٌ|ism مَوْصُولٌ.»|mawsul",
+    "bn": "শিক্ষক বললেন, «‘হাযা’ ইশারাবাচক শব্দ, আর ‘আল্লাযী’ সংযোজক শব্দ।»",
+    "en": "The teacher said, “‘Hadha’ is a demonstrative, and ‘alladhi’ is a relative.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «خَالِدٌ|khalid عَلَمٌ،|alam_name فَهُوَ|fa+huwa مَعْرِفَةٌ.|marifa وَقَلَمٌ|wa+qalam نَكِرَةٌ،|nakira وَالْقَلَمُ|wa+qalam مَعْرِفَةٌ.»|marifa",
+    "bn": "তারপর বললেন, «খালিদ একটি নাম, তাই সে মারিফা। ‘কলম’ (একটি কলম) নাকিরা, আর ‘আল-কলম’ (সেই কলম) মারিফা।»",
+    "en": "Then he said, “Khalid is a name, so it is definite. ‘A pen’ is indefinite, and ‘the pen’ is definite.”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala أَيْضًا:|aydan «الْمَعْرِفَةُ|marifa مُعَيَّنَةٌ،|muayyan وَالنَّكِرَةُ|wa+nakira غَيْرُ|ghayr مُعَيَّنَةٍ.»|muayyan",
+    "bn": "তিনি আরও বললেন, «মারিফা নির্দিষ্ট, আর নাকিরা অনির্দিষ্ট।»",
+    "en": "He also said, “The definite is specific, and the indefinite is not specific.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma أَعْطَى|ata خَالِدٌ|khalid الْأُسْتَاذَ|ustadh الْكِيسَ|kis وَقَالَ:|wa+qala «هَذِهِ|hadhihi هَدِيَّةٌ|hadiyya لَكَ|li+ka يَا|ya أُسْتَاذُ.»|ustadh",
+    "bn": "তারপর খালিদ শিক্ষককে থলেটি দিয়ে বলল, «ওস্তাদ, এটা আপনার জন্য উপহার।»",
+    "en": "Then Khalid gave the teacher the bag and said, “Teacher, this is a gift for you.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأُسْتَاذُ:|ustadh «شُكْرًا|shukran يَا|ya خَالِدُ.|khalid عِنْدِي|inda+i هَدَايَا|hadaya كَثِيرَةٌ،|kathir وَهَذِهِ|wa+hadhihi جَمِيلَةٌ|jamila جِدًّا.»|jiddan",
+    "bn": "শিক্ষক বললেন, «ধন্যবাদ, খালিদ। আমার অনেক উপহার আছে, আর এটি খুব সুন্দর।»",
+    "en": "The teacher said, “Thank you, Khalid. I have many gifts, and this one is very beautiful.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma كَتَبَ|kataba بِالْقَلَمِ|bi+qalam وَقَالَ:|wa+qala «نَفِدَ|nafida الْحِبْرُ!»|hibr",
+    "bn": "তারপর তিনি কলম দিয়ে লিখলেন এবং বললেন, «কালি ফুরিয়ে গেছে!»",
+    "en": "Then he wrote with the pen and said, “The ink has run out!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika خَالِدٌ|khalid وَقَالَ:|wa+qala «لَا|la_bas بَأْسَ،|la_bas فَحِبْرُ|fa+hibr أَبِي|ab+i بَاقٍ|baqin فِي|fi الْبَيْتِ.»|bayt",
+    "bn": "খালিদ হেসে বলল, «কোনো সমস্যা নেই, আমার বাবার কালি ঘরে আছে।»",
+    "en": "Khalid laughed and said, “No harm, my father’s ink is still at home.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "إِلَى أَيْنَ ذَهَبَ خَالِدٌ؟",
+   "bn": "খালিদ কোথায় গেল?",
+   "en": "Where did Khalid go?",
+   "o": [
+    "إِلَى دُكَّانٍ",
+    "إِلَى مَكَّةَ",
+    "إِلَى الْجَامِعَةِ",
+    "إِلَى مَكْتَبَةٍ"
+   ]
+  },
+  {
+   "q": "بِيَدِ مَنْ أَخَذَ خَالِدٌ؟",
+   "bn": "খালিদ কার হাত ধরল?",
+   "en": "Whose hand did Khalid take?",
+   "o": [
+    "بِيَدِ الْأَعْمَى",
+    "بِيَدِ الْبَائِعِ",
+    "بِيَدِ الْأُسْتَاذِ",
+    "بِيَدِ ابْنِ الْبَائِعِ"
+   ]
+  },
+  {
+   "q": "مَاذَا نَفِدَ فِي الْقَلَمِ؟",
+   "bn": "কলমে কী ফুরিয়ে গেল?",
+   "en": "What ran out in the pen?",
+   "o": [
+    "الْحِبْرُ",
+    "الْوَرَقُ",
+    "الْكِيسُ",
+    "الدَّفْتَرُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "hibr",
+   "a": "نَفِدَ",
+   "b": "فِي الْقَلَمِ.",
+   "o": [
+    "الْحِبْرُ",
+    "الْكُرْسِيُّ",
+    "الْبَيْتُ",
+    "الْجَامِعَةُ"
+   ],
+   "bn": "কলমের কালি ফুরিয়ে গেছে।",
+   "en": "The ink in the pen has run out."
+  },
+  {
+   "w": "jaff",
+   "a": "هَذَا قَلَمٌ",
+   "b": "",
+   "o": [
+    "جَافٌّ",
+    "ذَهَبَ",
+    "فِي",
+    "عَلَى"
+   ],
+   "bn": "এটি একটি বলপয়েন্ট কলম।",
+   "en": "This is a ball-point pen."
+  },
+  {
+   "w": "kharita",
+   "a": "رَأَى خَالِدٌ",
+   "b": "لِلْعَالَمِ.",
+   "o": [
+    "خَرِيطَةً",
+    "ذَهَبَ",
+    "فِي",
+    "هُوَ"
+   ],
+   "bn": "খালিদ বিশ্বের একটি মানচিত্র দেখল।",
+   "en": "Khalid saw a map of the world."
+  },
+  {
+   "w": "kis",
+   "a": "ضَعِ الْقَلَمَ فِي",
+   "b": "",
+   "o": [
+    "الْكِيسِ",
+    "أَعْطَى",
+    "كَبِيرٌ",
+    "ثُمَّ"
+   ],
+   "bn": "কলমটি থলেতে রাখো।",
+   "en": "Put the pen in the bag."
+  },
+  {
+   "w": "qima",
+   "a": "كَمْ",
+   "b": "هَذِهِ الْخَرِيطَةِ؟",
+   "o": [
+    "قِيمَةُ",
+    "ذَهَبَ",
+    "فِي",
+    "أَنَا"
+   ],
+   "bn": "এই মানচিত্রের দাম কত?",
+   "en": "How much is this map?"
+  },
+  {
+   "w": "dafaa_pay",
+   "a": "",
+   "b": "خَالِدٌ قِيمَةَ الْقَلَمِ.",
+   "o": [
+    "دَفَعَ",
+    "ذَهَبَ",
+    "جَلَسَ",
+    "خَرَجَ"
+   ],
+   "bn": "খালিদ কলমের দাম দিল।",
+   "en": "Khalid paid the price of the pen."
+  },
+  {
+   "w": "ata",
+   "a": "",
+   "b": "خَالِدٌ الْأُسْتَاذَ كِيسًا.",
+   "o": [
+    "أَعْطَى",
+    "جَلَسَ",
+    "خَرَجَ",
+    "ذَهَبَ"
+   ],
+   "bn": "খালিদ শিক্ষককে একটি থলে দিল।",
+   "en": "Khalid gave the teacher a bag."
+  },
+  {
+   "w": "fawqa",
+   "a": "الْقَلَمُ",
+   "b": "الدَّفْتَرِ.",
+   "o": [
+    "فَوْقَ",
+    "كَبِيرٌ",
+    "أَنَا",
+    "ثُمَّ"
+   ],
+   "bn": "কলমটি খাতার উপরে।",
+   "en": "The pen is above the notebook."
+  },
+  {
+   "w": "didd",
+   "a": "مَا",
+   "b": "الْكَبِيرِ؟ الصَّغِيرُ.",
+   "o": [
+    "ضِدُّ",
+    "ذَهَبَ",
+    "فِي",
+    "هَذَا"
+   ],
+   "bn": "‘বড়’-এর বিপরীত কী? ‘ছোট’।",
+   "en": "What is the opposite of “big”? “Small”."
+  },
+  {
+   "w": "aama",
+   "a": "نَادَى",
+   "b": "خَالِدًا.",
+   "o": [
+    "الْأَعْمَى",
+    "الْقَلَمُ",
+    "الْكِيسُ",
+    "الدَّفْتَرُ"
+   ],
+   "bn": "অন্ধ লোকটি খালিদকে ডাকল।",
+   "en": "The blind man called Khalid."
+  },
+  {
+   "w": "nakira",
+   "a": "«كِتَابٌ»",
+   "b": "، وَ«الْكِتَابُ» مَعْرِفَةٌ.",
+   "o": [
+    "نَكِرَةٌ",
+    "مَعْرِفَةٌ",
+    "جَمِيلَةٌ",
+    "صَغِيرَةٌ"
+   ],
+   "bn": "‘কিতাবুন’ নাকিরা, আর ‘আল-কিতাবু’ মারিফা।",
+   "en": "“Kitabun” is indefinite, and “al-kitabu” is definite."
+  },
+  {
+   "w": "salima",
+   "a": "جَاءَتْ سَيَّارَةٌ، لَكِنَّ الْأَعْمَى",
+   "b": "",
+   "o": [
+    "سَلِمَ",
+    "فِي",
+    "هَذَا",
+    "كَبِيرٌ"
+   ],
+   "bn": "একটি গাড়ি এলো, কিন্তু অন্ধ লোকটি নিরাপদ রইল।",
+   "en": "A car came, but the blind man was safe."
+  },
+  {
+   "w": "sallama_li",
+   "a": "",
+   "b": "لَهُ الْبَائِعُ الْقَلَمَ.",
+   "o": [
+    "سَلَّمَ",
+    "جَلَسَ",
+    "خَرَجَ",
+    "ذَهَبَ"
+   ],
+   "bn": "বিক্রেতা তাকে কলমটি তুলে দিল।",
+   "en": "The seller handed him the pen."
+  }
+ ]
+}

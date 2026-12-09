@@ -1,0 +1,705 @@
+{
+ "book": 1,
+ "lesson": 8,
+ "title": {
+  "en": "This man; in front and behind",
+  "bn": "এই লোকটি; সামনে ও পেছনে"
+ },
+ "focus": {
+  "en": "A demonstrative followed by a noun with ال is not yet a sentence: هَذَا الْكِتَابُ means “this book”; add a predicate to make a sentence: هَذَا الْكِتَابُ جَدِيدٌ (this book is new). The adverbs أَمَامَ (in front of) and خَلْفَ (behind) put the next noun in the genitive: خَلْفَ الْمَسْجِدِ. Names ending in a long ā such as أَمْرِيكَا never change, and you meet the verb جَلَسَ (he sat).",
+  "bn": "ইশারাবাচক শব্দের পরে ال-যুক্ত বিশেষ্য এলে তা এখনও পূর্ণ বাক্য নয়: هَذَا الْكِتَابُ মানে «এই বইটি»; বাক্য বানাতে খবর যোগ করতে হয়: هَذَا الْكِتَابُ جَدِيدٌ (এই বইটি নতুন)। أَمَامَ (সামনে) ও خَلْفَ (পেছনে)-এর পরের বিশেষ্য মাজরূর হয়: خَلْفَ الْمَسْجِدِ। أَمْرِيكَا-র মতো দীর্ঘ আ-কারান্ত নাম কখনো বদলায় না, আর এ পাঠে আছে ক্রিয়া جَلَسَ (সে বসল)।"
+ },
+ "words": {
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "t": "p",
+   "note_en": "the noun after it is genitive: أَمَامَ الْمُدَرِّسِ",
+   "note_bn": "এর পরের বিশেষ্য মাজরূর হয়: أَمَامَ الْمُدَرِّسِ"
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "t": "p",
+   "note_en": "the noun after it is genitive: خَلْفَ الْمَسْجِدِ",
+   "note_bn": "এর পরের বিশেষ্য মাজরূর হয়: خَلْفَ الْمَسْجِدِ"
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "t": "p",
+   "note_en": "always with ال and always ends in fathah",
+   "note_bn": "সবসময় ال-সহ এবং শেষে যবর থাকে"
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "t": "v",
+   "verb": "جَلَسَ"
+  },
+  "mustashfa": {
+   "ar": "مُسْتَشْفًى",
+   "bn": "হাসপাতাল",
+   "en": "hospital",
+   "t": "n",
+   "g": "m",
+   "note_en": "ends in ى (alif): with ال it never changes: فِي الْمُسْتَشْفَى",
+   "note_bn": "শেষে ى (আলিফ), ال-সহ এর শেষ কখনো বদলায় না: فِي الْمُسْتَشْفَى"
+  },
+  "sikkin": {
+   "ar": "سِكِّينٌ",
+   "bn": "ছুরি",
+   "en": "knife",
+   "t": "n",
+   "g": "m"
+  },
+  "sabbura": {
+   "ar": "سَبُّورَةٌ",
+   "bn": "বোর্ড, ব্ল্যাকবোর্ড",
+   "en": "blackboard",
+   "t": "n",
+   "g": "f"
+  },
+  "mihrab": {
+   "ar": "مِحْرَابٌ",
+   "bn": "মিহরাব (মসজিদে ইমামের সামনের খিলান)",
+   "en": "mihrab (prayer niche)",
+   "t": "n",
+   "g": "m"
+  },
+  "amrika": {
+   "ar": "أَمْرِيكَا",
+   "bn": "আমেরিকা",
+   "en": "America",
+   "t": "c",
+   "note_en": "ends in long ā: it never changes (مِنْ أَمْرِيكَا)",
+   "note_bn": "দীর্ঘ আ-কারান্ত, তাই কখনো বদলায় না (مِنْ أَمْرِيكَا)"
+  },
+  "faransa": {
+   "ar": "فَرَنْسَا",
+   "bn": "ফ্রান্স",
+   "en": "France",
+   "t": "c"
+  },
+  "inkiltara": {
+   "ar": "إِنْكِلْتَرَا",
+   "bn": "ইংল্যান্ড",
+   "en": "England",
+   "t": "c"
+  },
+  "almaniya": {
+   "ar": "أَلْمَانِيَا",
+   "bn": "জার্মানি",
+   "en": "Germany",
+   "t": "c"
+  },
+  "swisra": {
+   "ar": "سُوِيسْرَا",
+   "bn": "সুইজারল্যান্ড",
+   "en": "Switzerland",
+   "t": "c"
+  },
+  "mahmud": {
+   "ar": "مَحْمُودٌ",
+   "bn": "মাহমূদ",
+   "en": "Mahmud",
+   "t": "m"
+  },
+  "abdullah": {
+   "ar": "عَبْدُ اللَّهِ",
+   "bn": "আবদুল্লাহ",
+   "en": "Abdullah",
+   "t": "m",
+   "note_en": "the first part takes the case ending: خَلْفَ عَبْدِ اللَّهِ",
+   "note_bn": "প্রথম অংশে ই'রাব বদলায়: خَلْفَ عَبْدِ اللَّهِ"
+  },
+  "isa": {
+   "ar": "عِيسَى",
+   "bn": "ঈসা",
+   "en": "Isa",
+   "t": "m",
+   "note_en": "ends in long ā: it never changes (لِعِيسَى)",
+   "note_bn": "দীর্ঘ আ-কারান্ত, তাই বদলায় না (لِعِيسَى)"
+  },
+  "musa": {
+   "ar": "مُوسَى",
+   "bn": "মূসা",
+   "en": "Musa",
+   "t": "m"
+  }
+ },
+ "known": {
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এই (পুরুষ)",
+   "en": "this (masculine)",
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "l": 6
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটি, ওই (পুরুষ)",
+   "en": "that (masculine)",
+   "l": 2
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওটি, ওই (স্ত্রী)",
+   "en": "that (feminine)",
+   "l": 7
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "l": 1
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "l": 1
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "l": 1
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "l": 1
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "l": 1
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "l": 1
+  },
+  "tabib": {
+   "ar": "طَبِيبٌ",
+   "bn": "ডাক্তার",
+   "en": "doctor",
+   "l": 1
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "l": 1
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "ডেস্ক, টেবিল",
+   "en": "desk",
+   "l": 1
+  },
+  "sarir": {
+   "ar": "سَرِيرٌ",
+   "bn": "খাট, বিছানা",
+   "en": "bed",
+   "l": 1
+  },
+  "imam": {
+   "ar": "إِمَامٌ",
+   "bn": "ইমাম",
+   "en": "imam",
+   "l": 2
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "l": 3
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "l": 3
+  },
+  "nazif": {
+   "ar": "نَظِيفٌ",
+   "bn": "পরিষ্কার",
+   "en": "clean",
+   "l": 3
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসে আছে এমন",
+   "en": "sitting",
+   "l": 3
+  },
+  "tuffah": {
+   "ar": "تُفَّاحٌ",
+   "bn": "আপেল",
+   "en": "apples",
+   "l": 3
+  },
+  "hulw": {
+   "ar": "حُلْوٌ",
+   "bn": "মিষ্টি",
+   "en": "sweet",
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "l": 4
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "l": 4
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "l": 4
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he, it",
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "l": 4
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "l": 4
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "l": 4
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "l": 4
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "l": 5
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে (সম্বোধন)",
+   "en": "O (calling someone)",
+   "l": 5
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "উস্তাদ, শিক্ষক",
+   "en": "teacher, sir",
+   "l": 5
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "l": 5
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "l": 5
+  },
+  "iraq": {
+   "ar": "الْعِرَاقُ",
+   "bn": "ইরাক",
+   "en": "Iraq",
+   "l": 5
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য",
+   "en": "belonging to, for",
+   "l": 6
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "l": 6
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "l": 6
+  },
+  "mumarrida": {
+   "ar": "مُمَرِّضَةٌ",
+   "bn": "নার্স",
+   "en": "nurse",
+   "l": 7
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "أَيْنَ عِيسَى؟",
+   "bn": "ঈসা কোথায়?",
+   "en": "Where is Isa?"
+  },
+  "lines": [
+   {
+    "ar": "هَذِهِ|hadhihi الْمَدْرَسَةُ|madrasa أَمَامَ|amama الْمَسْجِدِ،|masjid وَذَلِكَ|wa+dhalika الْمُسْتَشْفَى|mustashfa خَلْفَ|khalfa الْمَسْجِدِ.|masjid",
+    "bn": "এই স্কুলটি মসজিদের সামনে, আর ওই হাসপাতালটি মসজিদের পেছনে।",
+    "en": "This school is in front of the mosque, and that hospital is behind the mosque."
+   },
+   {
+    "ar": "هَذَا|hadha الرَّجُلُ|rajul مُدَرِّسٌ.|mudarris اسْمُ|ism الْمُدَرِّسِ|mudarris مُوسَى،|musa وَهُوَ|wa+huwa مِنْ|min إِنْكِلْتَرَا.|inkiltara",
+    "bn": "এই লোকটি একজন শিক্ষক। শিক্ষকের নাম মূসা, আর তিনি ইংল্যান্ডের।",
+    "en": "This man is a teacher. The teacher's name is Musa, and he is from England."
+   },
+   {
+    "ar": "مُوسَى|musa الْآنَ|alana فِي|fi الْفَصْلِ.|fasl هُوَ|huwa أَمَامَ|amama السَّبُّورَةِ.|sabbura",
+    "bn": "মূসা এখন শ্রেণিকক্ষে। তিনি বোর্ডের সামনে।",
+    "en": "Musa is in the classroom now. He is in front of the blackboard."
+   },
+   {
+    "ar": "جَلَسَ|jalasa عَبْدُ|abdullah اللَّهِ|abdullah أَمَامَ|amama الْمُدَرِّسِ،|mudarris وَجَلَسَ|wa+jalasa مَحْمُودٌ|mahmud خَلْفَ|khalfa عَبْدِ|abdullah اللَّهِ.|abdullah",
+    "bn": "আবদুল্লাহ শিক্ষকের সামনে বসল, আর মাহমূদ আবদুল্লাহর পেছনে বসল।",
+    "en": "Abdullah sat in front of the teacher, and Mahmud sat behind Abdullah."
+   },
+   {
+    "ar": "هَذَا|hadha الطَّالِبُ|talib عَبْدُ|abdullah اللَّهِ،|abdullah وَهُوَ|wa+huwa مِنْ|min فَرَنْسَا.|faransa وَذَلِكَ|wa+dhalika الطَّالِبُ|talib مَحْمُودٌ،|mahmud وَهُوَ|wa+huwa مِنْ|min أَمْرِيكَا.|amrika",
+    "bn": "এই ছাত্রটি আবদুল্লাহ, সে ফ্রান্সের। আর ওই ছাত্রটি মাহমূদ, সে আমেরিকার।",
+    "en": "This student is Abdullah, and he is from France. And that student is Mahmud, and he is from America."
+   },
+   {
+    "ar": "مُوسَى:|musa «لِمَنْ|li+man هَذَا|hadha الْمَكْتَبُ؟»|maktab مَحْمُودٌ:|mahmud «هُوَ|huwa لِعِيسَى|li+isa يَا|ya أُسْتَاذُ.»|ustadh",
+    "bn": "মূসা: «এই ডেস্কটি কার?» মাহমূদ: «এটি ঈসার, উস্তাদ।»",
+    "en": "Musa: “Whose is this desk?” Mahmud: “It is Isa's, sir.”"
+   },
+   {
+    "ar": "مُوسَى:|musa «وَأَيْنَ|wa+ayna عِيسَى؟»|isa عَبْدُ|abdullah اللَّهِ:|abdullah «هُوَ|huwa الْآنَ|alana فِي|fi الْمُسْتَشْفَى.»|mustashfa",
+    "bn": "মূসা: «আর ঈসা কোথায়?» আবদুল্লাহ: «সে এখন হাসপাতালে।»",
+    "en": "Musa: “And where is Isa?” Abdullah: “He is in the hospital now.”"
+   },
+   {
+    "ar": "مُوسَى:|musa «أَهُوَ|a+huwa مَرِيضٌ؟»|marid مَحْمُودٌ:|mahmud «نَعَمْ،|naam هُوَ|huwa مَرِيضٌ.»|marid",
+    "bn": "মূসা: «সে কি অসুস্থ?» মাহমূদ: «হ্যাঁ, সে অসুস্থ।»",
+    "en": "Musa: “Is he sick?” Mahmud: “Yes, he is sick.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja مُوسَى|musa مِنَ|min الْمَدْرَسَةِ،|madrasa وَذَهَبَ|wa+dhahaba إِلَى|ila الْمُسْتَشْفَى.|mustashfa",
+    "bn": "মূসা স্কুল থেকে বের হলেন এবং হাসপাতালে গেলেন।",
+    "en": "Musa went out of the school and went to the hospital."
+   },
+   {
+    "ar": "هَذَا|hadha الْمُسْتَشْفَى|mustashfa كَبِيرٌ|kabir وَنَظِيفٌ.|wa+nazif ذَلِكَ|dhalika الطَّبِيبُ|tabib مِنْ|min سُوِيسْرَا،|swisra وَتِلْكَ|wa+tilka الْمُمَرِّضَةُ|mumarrida مِنَ|min الْعِرَاقِ.|iraq",
+    "bn": "এই হাসপাতালটি বড় ও পরিষ্কার। ওই ডাক্তার সুইজারল্যান্ডের, আর ওই নার্স ইরাকের।",
+    "en": "This hospital is big and clean. That doctor is from Switzerland, and that nurse is from Iraq."
+   },
+   {
+    "ar": "مُوسَى:|musa «أَيْنَ|ayna عِيسَى؟»|isa الْمُمَرِّضَةُ:|mumarrida «هُوَ|huwa هُنَاكَ،|hunaka فِي|fi الْغُرْفَةِ.»|ghurfa",
+    "bn": "মূসা: «ঈসা কোথায়?» নার্স: «সে ওখানে, কক্ষের ভেতরে।»",
+    "en": "Musa: “Where is Isa?” The nurse: “He is there, in the room.”"
+   },
+   {
+    "ar": "عِيسَى|isa جَالِسٌ|jalis عَلَى|ala السَّرِيرِ.|sarir التُّفَّاحُ|tuffah وَالسِّكِّينُ|wa+sikkin عَلَى|ala الْمَكْتَبِ.|maktab",
+    "bn": "ঈসা খাটের উপর বসে আছে। আপেল আর ছুরি টেবিলের উপরে।",
+    "en": "Isa is sitting on the bed. The apples and the knife are on the table."
+   },
+   {
+    "ar": "مُوسَى:|musa «لِمَنْ|li+man هَذَا|hadha التُّفَّاحُ؟»|tuffah عِيسَى:|isa «هُوَ|huwa لِلْمُدَرِّسِ!»|li+mudarris",
+    "bn": "মূসা: «এই আপেলগুলো কার?» ঈসা: «এগুলো শিক্ষকের জন্য!»",
+    "en": "Musa: “Whose are these apples?” Isa: “They are for the teacher!”"
+   },
+   {
+    "ar": "مُوسَى:|musa «وَهَذَا|wa+hadha السِّكِّينُ؟»|sikkin عِيسَى:|isa «هُوَ|huwa مِنْ|min أَلْمَانِيَا،|almaniya وَهُوَ|wa+huwa لِلْمُمَرِّضَةِ.»|li+mumarrida",
+    "bn": "মূসা: «আর এই ছুরিটি?» ঈসা: «এটি জার্মানির, আর এটি নার্সের।»",
+    "en": "Musa: “And this knife?” Isa: “It is from Germany, and it belongs to the nurse.”"
+   },
+   {
+    "ar": "جَلَسَ|jalasa مُوسَى|musa أَمَامَ|amama السَّرِيرِ.|sarir التُّفَّاحُ|tuffah حُلْوٌ|hulw جِدًّا!|jiddan",
+    "bn": "মূসা খাটের সামনে বসলেন। আপেলগুলো খুব মিষ্টি!",
+    "en": "Musa sat in front of the bed. The apples are very sweet!"
+   },
+   {
+    "ar": "خَرَجَ|kharaja مُوسَى|musa مِنَ|min الْمُسْتَشْفَى،|mustashfa وَذَهَبَ|wa+dhahaba إِلَى|ila الْمَسْجِدِ.|masjid",
+    "bn": "মূসা হাসপাতাল থেকে বের হলেন এবং মসজিদে গেলেন।",
+    "en": "Musa went out of the hospital and went to the mosque."
+   },
+   {
+    "ar": "الْإِمَامُ|imam أَمَامَ|amama الْمِحْرَابِ،|mihrab وَجَلَسَ|wa+jalasa مُوسَى|musa خَلْفَ|khalfa الْإِمَامِ.|imam",
+    "bn": "ইমাম মিহরাবের সামনে, আর মূসা ইমামের পেছনে বসলেন।",
+    "en": "The imam is in front of the mihrab, and Musa sat behind the imam."
+   },
+   {
+    "ar": "وَمَنْ|wa+man خَلْفَ|khalfa مُوسَى؟|musa هُوَ|huwa عِيسَى!|isa خَرَجَ|kharaja عِيسَى|isa مِنَ|min الْمُسْتَشْفَى|mustashfa الْآنَ.|alana",
+    "bn": "আর মূসার পেছনে কে? সে ঈসা! ঈসা এইমাত্র হাসপাতাল থেকে বের হয়েছে।",
+    "en": "And who is behind Musa? It is Isa! Isa has just come out of the hospital."
+   },
+   {
+    "ar": "عِيسَى:|isa «الْحَمْدُ|hamd لِلَّهِ|li+allah يَا|ya أُسْتَاذُ!»|ustadh",
+    "bn": "ঈসা: «আলহামদুলিল্লাহ, উস্তাদ!»",
+    "en": "Isa: “Praise belongs to Allah, sir!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ مُوسَى؟",
+   "bn": "মূসা কোথাকার?",
+   "en": "Where is Musa from?",
+   "o": [
+    "مِنْ إِنْكِلْتَرَا",
+    "مِنْ فَرَنْسَا",
+    "مِنْ أَمْرِيكَا",
+    "مِنْ سُوِيسْرَا"
+   ]
+  },
+  {
+   "q": "أَيْنَ جَلَسَ مَحْمُودٌ فِي الْفَصْلِ؟",
+   "bn": "মাহমূদ শ্রেণিকক্ষে কোথায় বসল?",
+   "en": "Where did Mahmud sit in the classroom?",
+   "o": [
+    "خَلْفَ عَبْدِ اللَّهِ",
+    "خَلْفَ الْإِمَامِ",
+    "أَمَامَ الْمِحْرَابِ",
+    "عَلَى السَّرِيرِ"
+   ]
+  },
+  {
+   "q": "مَنْ خَلْفَ مُوسَى فِي الْمَسْجِدِ؟",
+   "bn": "মসজিদে মূসার পেছনে কে?",
+   "en": "Who is behind Musa in the mosque?",
+   "o": [
+    "عِيسَى",
+    "مَحْمُودٌ",
+    "عَبْدُ اللَّهِ",
+    "الطَّبِيبُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "amama",
+   "a": "جَلَسَ عَبْدُ اللَّهِ",
+   "b": "الْمُدَرِّسِ.",
+   "o": [
+    "أَمَامَ",
+    "أَيْنَ",
+    "هُوَ",
+    "مَنْ"
+   ],
+   "bn": "আবদুল্লাহ শিক্ষকের সামনে বসল।",
+   "en": "Abdullah sat in front of the teacher."
+  },
+  {
+   "w": "khalfa",
+   "a": "الْمَدْرَسَةُ أَمَامَ الْمَسْجِدِ، وَالْمُسْتَشْفَى",
+   "b": "الْمَسْجِدِ.",
+   "o": [
+    "خَلْفَ",
+    "أَنَا",
+    "هِيَ",
+    "مَنْ"
+   ],
+   "bn": "স্কুলটি মসজিদের সামনে, আর হাসপাতালটি মসজিদের পেছনে।",
+   "en": "The school is in front of the mosque, and the hospital is behind the mosque."
+  },
+  {
+   "w": "alana",
+   "a": "أَيْنَ عِيسَى؟ هُوَ",
+   "b": "فِي الْمُسْتَشْفَى.",
+   "o": [
+    "الْآنَ",
+    "أَيْنَ",
+    "لِمَنْ",
+    "تَحْتَ"
+   ],
+   "bn": "ঈসা কোথায়? সে এখন হাসপাতালে।",
+   "en": "Where is Isa? He is in the hospital now."
+  },
+  {
+   "w": "jalasa",
+   "a": "",
+   "b": "مُوسَى أَمَامَ السَّرِيرِ.",
+   "o": [
+    "جَلَسَ",
+    "لِمَنْ",
+    "هِيَ",
+    "جِدًّا"
+   ],
+   "bn": "মূসা খাটের সামনে বসলেন।",
+   "en": "Musa sat in front of the bed."
+  },
+  {
+   "w": "mustashfa",
+   "a": "عِيسَى مَرِيضٌ. هُوَ فِي",
+   "b": ".",
+   "o": [
+    "الْمُسْتَشْفَى",
+    "السِّكِّينِ",
+    "السَّبُّورَةِ",
+    "التُّفَّاحِ"
+   ],
+   "bn": "ঈসা অসুস্থ। সে হাসপাতালে।",
+   "en": "Isa is sick. He is in the hospital."
+  },
+  {
+   "w": "sabbura",
+   "a": "",
+   "b": "خَلْفَ الْمُدَرِّسِ فِي الْفَصْلِ.",
+   "o": [
+    "السَّبُّورَةُ",
+    "الشَّمْسُ",
+    "الْمِحْرَابُ",
+    "الْمُسْتَشْفَى"
+   ],
+   "bn": "শ্রেণিকক্ষে বোর্ডটি শিক্ষকের পেছনে।",
+   "en": "The blackboard is behind the teacher in the classroom."
+  },
+  {
+   "w": "mihrab",
+   "a": "الْإِمَامُ فِي الْمَسْجِدِ، وَهُوَ أَمَامَ",
+   "b": ".",
+   "o": [
+    "الْمِحْرَابِ",
+    "الْمِلْعَقَةِ",
+    "الْبَيْضَةِ",
+    "السِّكِّينِ"
+   ],
+   "bn": "ইমাম মসজিদে, আর তিনি মিহরাবের সামনে।",
+   "en": "The imam is in the mosque, and he is in front of the mihrab."
+  },
+  {
+   "w": "sikkin",
+   "a": "هَذَا",
+   "b": "مِنْ أَلْمَانِيَا.",
+   "o": [
+    "السِّكِّينُ",
+    "السَّيَّارَةُ",
+    "الْمِلْعَقَةُ",
+    "السَّاعَةُ"
+   ],
+   "bn": "এই ছুরিটি জার্মানির।",
+   "en": "This knife is from Germany."
+  },
+  {
+   "w": "amrika",
+   "a": "مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنْ",
+   "b": ".",
+   "o": [
+    "أَمْرِيكَا",
+    "الْمِحْرَابِ",
+    "السِّكِّينِ",
+    "السَّبُّورَةِ"
+   ],
+   "bn": "তুমি কোথা থেকে এসেছ? আমি আমেরিকা থেকে।",
+   "en": "Where are you from? I am from America."
+  },
+  {
+   "w": "almaniya",
+   "a": "هَذَا السِّكِّينُ مِنْ",
+   "b": ".",
+   "o": [
+    "أَلْمَانِيَا",
+    "جَلَسَ",
+    "هُوَ",
+    "أَنَا"
+   ],
+   "bn": "এই ছুরিটি জার্মানির।",
+   "en": "This knife is from Germany."
+  },
+  {
+   "w": "faransa",
+   "a": "ذَهَبَ حَامِدٌ إِلَى",
+   "b": ".",
+   "o": [
+    "فَرَنْسَا",
+    "هُوَ",
+    "أَنْتَ",
+    "جَلَسَ"
+   ],
+   "bn": "হামিদ ফ্রান্সে গেল।",
+   "en": "Hamid went to France."
+  },
+  {
+   "w": "inkiltara",
+   "a": "مُوسَى مِنْ",
+   "b": "، وَهُوَ مُدَرِّسٌ.",
+   "o": [
+    "إِنْكِلْتَرَا",
+    "جَلَسَ",
+    "أَنْتَ",
+    "هِيَ"
+   ],
+   "bn": "মূসা ইংল্যান্ডের, আর তিনি একজন শিক্ষক।",
+   "en": "Musa is from England, and he is a teacher."
+  },
+  {
+   "w": "swisra",
+   "a": "هَذِهِ السَّاعَةُ مِنْ",
+   "b": ".",
+   "o": [
+    "سُوِيسْرَا",
+    "ذَهَبَ",
+    "هُوَ",
+    "أَنَا"
+   ],
+   "bn": "এই ঘড়িটি সুইজারল্যান্ডের।",
+   "en": "This watch is from Switzerland."
+  }
+ ]
+}

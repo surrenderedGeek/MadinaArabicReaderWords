@@ -1,0 +1,832 @@
+{
+ "book": 1,
+ "lesson": 9,
+ "title": {
+  "en": "The adjective after its noun",
+  "bn": "বিশেষ্যের পরে বিশেষণ"
+ },
+ "focus": {
+  "en": "The adjective (na't) comes after its noun and agrees with it in gender, definiteness and case: بَيْتٌ جَدِيدٌ، الْبَيْتُ الْجَدِيدُ، فِي الْبَيْتِ الْجَدِيدِ. Adjectives ending in -ān such as كَسْلَانُ take no tanwin. You also meet الَّذِي (who, which) and عِنْدَ (with, at), which puts the next noun in the genitive.",
+  "bn": "বিশেষণ (না'ত) বিশেষ্যের পরে আসে এবং লিঙ্গ, নির্দিষ্টতা ও ই'রাবে তার সাথে মিলে যায়: بَيْتٌ جَدِيدٌ، الْبَيْتُ الْجَدِيدُ، فِي الْبَيْتِ الْجَدِيدِ। -আন দিয়ে শেষ হওয়া বিশেষণে (যেমন كَسْلَانُ) তানভীন হয় না। এ পাঠে আরও আছে الَّذِي (যে, যা) এবং عِنْدَ (কাছে), যার পরের বিশেষ্য মাজরূর হয়।"
+ },
+ "words": {
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "t": "n",
+   "g": "f"
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি (ভাষা)",
+   "en": "Arabic (the language)",
+   "t": "n",
+   "g": "f",
+   "note_en": "Also an adjective: اللُّغَةُ الْعَرَبِيَّةُ (the Arabic language).",
+   "note_bn": "বিশেষণ হিসেবেও আসে: اللُّغَةُ الْعَرَبِيَّةُ (আরবি ভাষা)।"
+  },
+  "injliziyya": {
+   "ar": "الْإِنْكِلِيزِيَّةُ",
+   "bn": "ইংরেজি (ভাষা)",
+   "en": "English (the language)",
+   "t": "n",
+   "g": "f"
+  },
+  "fakiha": {
+   "ar": "فَاكِهَةٌ",
+   "bn": "ফল",
+   "en": "fruit",
+   "t": "n",
+   "g": "f"
+  },
+  "usfur": {
+   "ar": "عُصْفُورٌ",
+   "bn": "চড়ুই পাখি",
+   "en": "sparrow",
+   "t": "n",
+   "g": "m"
+  },
+  "tair": {
+   "ar": "طَائِرٌ",
+   "bn": "পাখি",
+   "en": "bird",
+   "t": "n",
+   "g": "m"
+  },
+  "kub": {
+   "ar": "كُوبٌ",
+   "bn": "কাপ, গ্লাস",
+   "en": "cup",
+   "t": "n",
+   "g": "m"
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "t": "n",
+   "g": "f"
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "t": "n",
+   "g": "m"
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "t": "p",
+   "note_en": "Means 'today' and always ends in fathah.",
+   "note_bn": "অর্থ 'আজ'; শেষে সবসময় যবর থাকে।"
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "t": "p"
+  },
+  "maktaba": {
+   "ar": "مَكْتَبَةٌ",
+   "bn": "লাইব্রেরি, পাঠাগার",
+   "en": "library",
+   "t": "n",
+   "g": "f"
+  },
+  "mustawsaf": {
+   "ar": "مُسْتَوْصَفٌ",
+   "bn": "ক্লিনিক, ছোট হাসপাতাল",
+   "en": "clinic, small hospital",
+   "t": "n",
+   "g": "m"
+  },
+  "mirwaha": {
+   "ar": "مِرْوَحَةٌ",
+   "bn": "পাখা, ফ্যান",
+   "en": "fan",
+   "t": "n",
+   "g": "f"
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যা (পুং. একবচন)",
+   "en": "who, which (masculine singular)",
+   "t": "r",
+   "note_en": "Who for a person, which for a thing: الرَّجُلُ الَّذِي خَرَجَ.",
+   "note_bn": "মানুষের জন্য 'যে', বস্তুর জন্য 'যা': الرَّجُلُ الَّذِي خَرَجَ।"
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "t": "p",
+   "note_en": "The noun after it is genitive: عِنْدَ الْمُدِيرِ.",
+   "note_bn": "এর পরের বিশেষ্য মাজরূর হয়: عِنْدَ الْمُدِيرِ।"
+  },
+  "sahl": {
+   "ar": "سَهْلٌ",
+   "bn": "সহজ",
+   "en": "easy",
+   "t": "a"
+  },
+  "sab": {
+   "ar": "صَعْبٌ",
+   "bn": "কঠিন",
+   "en": "difficult",
+   "t": "a"
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "t": "a"
+  },
+  "kaslan": {
+   "ar": "كَسْلَانُ",
+   "bn": "অলস",
+   "en": "lazy",
+   "t": "a",
+   "note_en": "Adjectives ending in -ān take no tanwin.",
+   "note_bn": "-আন দিয়ে শেষ হওয়া বিশেষণে তানভীন হয় না।"
+  },
+  "jawan": {
+   "ar": "جَوْعَانُ",
+   "bn": "ক্ষুধার্ত",
+   "en": "hungry",
+   "t": "a",
+   "note_en": "No tanwin: جَوْعَانُ.",
+   "note_bn": "তানভীন হয় না: جَوْعَانُ।"
+  },
+  "atshan": {
+   "ar": "عَطْشَانُ",
+   "bn": "তৃষ্ণার্ত",
+   "en": "thirsty",
+   "t": "a",
+   "note_en": "No tanwin: عَطْشَانُ.",
+   "note_bn": "তানভীন হয় না: عَطْشَانُ।"
+  },
+  "ghadban": {
+   "ar": "غَضْبَانُ",
+   "bn": "রাগান্বিত",
+   "en": "angry",
+   "t": "a",
+   "note_en": "No tanwin: غَضْبَانُ.",
+   "note_bn": "তানভীন হয় না: غَضْبَانُ।"
+  },
+  "malan": {
+   "ar": "مَلْآنُ",
+   "bn": "ভরা, পূর্ণ",
+   "en": "full",
+   "t": "a",
+   "note_en": "No tanwin: مَلْآنُ.",
+   "note_bn": "তানভীন হয় না: مَلْآنُ।"
+  },
+  "shahir": {
+   "ar": "شَهِيرٌ",
+   "bn": "বিখ্যাত",
+   "en": "famous",
+   "t": "a"
+  },
+  "hadd": {
+   "ar": "حَادٌّ",
+   "bn": "ধারালো",
+   "en": "sharp",
+   "t": "a"
+  },
+  "thanawi": {
+   "ar": "ثَانَوِيٌّ",
+   "bn": "মাধ্যমিক",
+   "en": "secondary",
+   "t": "a",
+   "note_en": "الْمَدْرَسَةُ الثَّانَوِيَّةُ = the secondary school.",
+   "note_bn": "الْمَدْرَسَةُ الثَّانَوِيَّةُ = মাধ্যমিক বিদ্যালয়।"
+  },
+  "qahira": {
+   "ar": "الْقَاهِرَةُ",
+   "bn": "কায়রো",
+   "en": "Cairo",
+   "t": "c"
+  },
+  "indunisiya": {
+   "ar": "إِنْدُونِيسِيَا",
+   "bn": "ইন্দোনেশিয়া",
+   "en": "Indonesia",
+   "t": "c"
+  },
+  "kuwait": {
+   "ar": "الْكُوَيْتُ",
+   "bn": "কুয়েত",
+   "en": "Kuwait",
+   "t": "c"
+  }
+ },
+ "known": {
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি (স্ত্রী)",
+   "en": "this (feminine)",
+   "l": 6
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি (পুং)",
+   "en": "this (masculine)",
+   "l": 1
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটি (পুং)",
+   "en": "that (masculine)",
+   "l": 2
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "l": 4
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "l": 3
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "l": 6
+  },
+  "harr": {
+   "ar": "حَارٌّ",
+   "bn": "গরম",
+   "en": "hot",
+   "l": 3
+  },
+  "barid": {
+   "ar": "بَارِدٌ",
+   "bn": "ঠান্ডা",
+   "en": "cold",
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "l": 1
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "l": 4
+  },
+  "maksur": {
+   "ar": "مَكْسُورٌ",
+   "bn": "ভাঙা",
+   "en": "broken",
+   "l": 3
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "l": 4
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she, it",
+   "l": 4
+  },
+  "alan": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "l": 8
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "l": 1
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "l": 5
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "l": 4
+  },
+  "yasir": {
+   "ar": "يَاسِرٌ",
+   "bn": "ইয়াসির",
+   "en": "Yasir",
+   "l": 4
+  },
+  "said": {
+   "ar": "سَعِيدٌ",
+   "bn": "সাঈদ",
+   "en": "Sa'id",
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "l": 4
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "l": 3
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রী)",
+   "en": "new (feminine)",
+   "l": 6
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রী)",
+   "en": "beautiful (feminine)",
+   "l": 6
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "l": 6
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "l": 1
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ওহে",
+   "en": "O (calling someone)",
+   "l": 5
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "l": 4
+  },
+  "nafidha": {
+   "ar": "نَافِذَةٌ",
+   "bn": "জানালা",
+   "en": "window",
+   "l": 6
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "l": 3
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "l": 1
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "l": 4
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "l": 4
+  },
+  "tabib": {
+   "ar": "طَبِيبٌ",
+   "bn": "ডাক্তার",
+   "en": "doctor",
+   "l": 1
+  },
+  "khalf": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "l": 8
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "l": 8
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "l": 8
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "ডেস্ক, টেবিল",
+   "en": "desk",
+   "l": 1
+  },
+  "ladhidh": {
+   "ar": "لَذِيذٌ",
+   "bn": "সুস্বাদু",
+   "en": "delicious",
+   "l": 3
+  },
+  "sikkin": {
+   "ar": "سِكِّينٌ",
+   "bn": "ছুরি",
+   "en": "knife",
+   "l": 8
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "l": 1
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, স্যার",
+   "en": "teacher, sir",
+   "l": 5
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "প্রধান শিক্ষক, পরিচালক",
+   "en": "headmaster, director",
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الطَّالِبُ الْكَسْلَانُ",
+   "bn": "অলস ছাত্র",
+   "en": "The lazy student"
+  },
+  "lines": [
+   {
+    "ar": "هَذِهِ|hadhihi مَدْرَسَةٌ|madrasa ثَانَوِيَّةٌ|thanawi فِي|fi الْقَاهِرَةِ.|qahira الْقَاهِرَةُ|qahira مَدِينَةٌ|madina كَبِيرَةٌ|kabir جِدًّا.|jiddan",
+    "bn": "এটি কায়রোর একটি মাধ্যমিক বিদ্যালয়। কায়রো অনেক বড় একটি শহর।",
+    "en": "This is a secondary school in Cairo. Cairo is a very big city."
+   },
+   {
+    "ar": "هَذَا|hadha يَوْمٌ|yawm حَارٌّ|harr جِدًّا،|jiddan وَمِرْوَحَةُ|wa+mirwaha الْفَصْلِ|fasl مَكْسُورَةٌ.|maksur",
+    "bn": "এটা খুব গরমের একটা দিন, আর শ্রেণিকক্ষের পাখাটি ভাঙা।",
+    "en": "This is a very hot day, and the classroom's fan is broken."
+   },
+   {
+    "ar": "حَامِدٌ|hamid مُدَرِّسٌ|mudarris شَهِيرٌ.|shahir هُوَ|huwa الْآنَ|alan فِي|fi الْفَصْلِ.|fasl",
+    "bn": "হামিদ একজন বিখ্যাত শিক্ষক। তিনি এখন শ্রেণিকক্ষে আছেন।",
+    "en": "Hamid is a famous teacher. He is in the classroom now."
+   },
+   {
+    "ar": "هَذَا|hadha طَالِبٌ|talib مُجْتَهِدٌ،|mujtahid وَذَلِكَ|wa+dhalika طَالِبٌ|talib كَسْلَانُ.|kaslan",
+    "bn": "এ একজন পরিশ্রমী ছাত্র, আর ও একজন অলস ছাত্র।",
+    "en": "This is a hardworking student, and that is a lazy student."
+   },
+   {
+    "ar": "اسْمُ|ism الطَّالِبِ|talib الْمُجْتَهِدِ|mujtahid عَلِيٌّ،|ali وَهُوَ|wa+huwa مِنَ|min الْكُوَيْتِ.|kuwait وَاسْمُ|wa+ism الطَّالِبِ|talib الْكَسْلَانِ|kaslan يَاسِرٌ.|yasir",
+    "bn": "পরিশ্রমী ছাত্রটির নাম আলী, সে কুয়েতের। আর অলস ছাত্রটির নাম ইয়াসির।",
+    "en": "The hardworking student's name is Ali, and he is from Kuwait. And the lazy student's name is Yasir."
+   },
+   {
+    "ar": "وَهَذَا|wa+hadha طَالِبٌ|talib جَدِيدٌ|jadid مِنْ|min إِنْدُونِيسِيَا.|indunisiya اسْمُ|ism الطَّالِبِ|talib الْجَدِيدِ|jadid سَعِيدٌ.|said",
+    "bn": "আর এ ইন্দোনেশিয়া থেকে আসা একজন নতুন ছাত্র। নতুন ছাত্রটির নাম সাঈদ।",
+    "en": "And this is a new student from Indonesia. The new student's name is Sa'id."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «اللُّغَةُ|lugha الْعَرَبِيَّةُ|arabiyya لُغَةٌ|lugha جَمِيلَةٌ.»|jamila عَلِيٌّ:|ali «وَهِيَ|wa+hiya لُغَةٌ|lugha سَهْلَةٌ|sahl أَيْضًا.»|aydan",
+    "bn": "হামিদ: «আরবি ভাষা একটি সুন্দর ভাষা।» আলী: «আর এটি একটি সহজ ভাষাও।»",
+    "en": "Hamid: “The Arabic language is a beautiful language.” Ali: “And it is an easy language too.”"
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «لَا،|la هِيَ|hiya لُغَةٌ|lugha صَعْبَةٌ|sab جِدًّا!|jiddan وَالْإِنْكِلِيزِيَّةُ|wa+injliziyya صَعْبَةٌ|sab أَيْضًا!»|aydan",
+    "bn": "ইয়াসির: «না, এটি খুব কঠিন ভাষা! আর ইংরেজিও কঠিন!»",
+    "en": "Yasir: “No, it is a very difficult language! And English is difficult too!”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «لِمَاذَا|limadha أَنْتَ|anta غَضْبَانُ|ghadban الْيَوْمَ|alyawma يَا|ya يَاسِرُ؟»|yasir يَاسِرٌ:|yasir «أَنَا|ana جَوْعَانُ|jawan وَعَطْشَانُ!»|wa+atshan",
+    "bn": "হামিদ: «ইয়াসির, আজ তুমি রেগে আছ কেন?» ইয়াসির: «আমি ক্ষুধার্ত আর তৃষ্ণার্ত!»",
+    "en": "Hamid: “Why are you angry today, Yasir?” Yasir: “I am hungry and thirsty!”"
+   },
+   {
+    "ar": "سَعِيدٌ:|said «مَا|ma ذَلِكَ|dhalika الطَّائِرُ|tair الَّذِي|alladhi عَلَى|ala النَّافِذَةِ؟»|nafidha عَلِيٌّ:|ali «هُوَ|huwa عُصْفُورٌ|usfur صَغِيرٌ.»|saghir",
+    "bn": "সাঈদ: «জানালার উপরের ওই পাখিটি কী?» আলী: «ওটা একটা ছোট চড়ুই।»",
+    "en": "Sa'id: “What is that bird which is on the window?” Ali: “It is a small sparrow.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja يَاسِرٌ|yasir مِنَ|min الْفَصْلِ.|fasl حَامِدٌ:|hamid «أَيْنَ|ayna يَاسِرٌ؟»|yasir عَلِيٌّ:|ali «هُوَ|huwa عِنْدَ|inda الطَّبِيبِ.»|tabib",
+    "bn": "ইয়াসির শ্রেণিকক্ষ থেকে বের হয়ে গেল। হামিদ: «ইয়াসির কোথায়?» আলী: «সে ডাক্তারের কাছে।»",
+    "en": "Yasir went out of the classroom. Hamid: “Where is Yasir?” Ali: “He is with the doctor.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba حَامِدٌ|hamid إِلَى|ila الْمُسْتَوْصَفِ|mustawsaf الَّذِي|alladhi خَلْفَ|khalf الْمَدْرَسَةِ.|madrasa",
+    "bn": "হামিদ স্কুলের পেছনের ক্লিনিকে গেলেন।",
+    "en": "Hamid went to the clinic which is behind the school."
+   },
+   {
+    "ar": "الطَّبِيبُ:|tabib «خَرَجَ|kharaja يَاسِرٌ|yasir الْآنَ،|alan وَذَهَبَ|wa+dhahaba إِلَى|ila الْمَكْتَبَةِ.»|maktaba حَامِدٌ:|hamid «أَيَاسِرٌ|a+yasir فِي|fi الْمَكْتَبَةِ؟»|maktaba",
+    "bn": "ডাক্তার: «ইয়াসির এইমাত্র বের হয়ে লাইব্রেরিতে গেছে।» হামিদ: «ইয়াসির লাইব্রেরিতে?»",
+    "en": "The doctor: “Yasir went out just now and went to the library.” Hamid: “Yasir is in the library?”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba حَامِدٌ|hamid إِلَى|ila الْمَكْتَبَةِ.|maktaba مِرْوَحَةُ|mirwaha الْمَكْتَبَةِ|maktaba جَدِيدَةٌ.|jadida",
+    "bn": "হামিদ লাইব্রেরিতে গেলেন। লাইব্রেরির পাখাটি নতুন।",
+    "en": "Hamid went to the library. The library's fan is new."
+   },
+   {
+    "ar": "جَلَسَ|jalasa يَاسِرٌ|yasir أَمَامَ|amama الْمِرْوَحَةِ|mirwaha الْجَدِيدَةِ.|jadida الْكُوبُ|kub الَّذِي|alladhi عَلَى|ala الْمَكْتَبِ|maktab مَلْآنُ،|malan وَالْفَاكِهَةُ|wa+fakiha لَذِيذَةٌ،|ladhidh وَالسِّكِّينُ|wa+sikkin حَادٌّ.|hadd",
+    "bn": "ইয়াসির নতুন পাখাটির সামনে বসেছে। টেবিলের উপরের কাপটি ভরা, ফলটি সুস্বাদু, আর ছুরিটি ধারালো।",
+    "en": "Yasir sat in front of the new fan. The cup which is on the desk is full, the fruit is delicious, and the knife is sharp."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «يَا|ya يَاسِرُ!|yasir أَأَنْتَ|a+anta جَوْعَانُ|jawan الْآنَ؟»|alan يَاسِرٌ:|yasir «لَا|la يَا|ya أُسْتَاذُ،|ustadh أَنَا|ana الْآنَ|alan طَالِبٌ|talib مُجْتَهِدٌ!»|mujtahid",
+    "bn": "হামিদ: «ইয়াসির! তুমি কি এখন ক্ষুধার্ত?» ইয়াসির: «না স্যার, আমি এখন একজন পরিশ্রমী ছাত্র!»",
+    "en": "Hamid: “Yasir! Are you hungry now?” Yasir: “No, sir, I am now a hardworking student!”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «أَأَنْتَ|a+anta مُجْتَهِدٌ|mujtahid فِي|fi الْمَكْتَبَةِ|maktaba وَكَسْلَانُ|wa+kaslan فِي|fi الْفَصْلِ؟»|fasl يَاسِرٌ:|yasir «الْفَصْلُ|fasl حَارٌّ،|harr وَالْمَكْتَبَةُ|wa+maktaba بَارِدَةٌ!»|barid",
+    "bn": "হামিদ: «তুমি কি লাইব্রেরিতে পরিশ্রমী আর ক্লাসে অলস?» ইয়াসির: «ক্লাস গরম, আর লাইব্রেরি ঠান্ডা!»",
+    "en": "Hamid: “Are you hardworking in the library and lazy in the classroom?” Yasir: “The classroom is hot, and the library is cold!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja حَامِدٌ|hamid مِنَ|min الْمَكْتَبَةِ|maktaba وَذَهَبَ|wa+dhahaba إِلَى|ila الْمُدِيرِ.|mudir وَالْآنَ|wa+alan مِرْوَحَةُ|mirwaha الْفَصْلِ|fasl جَدِيدَةٌ!|jadida",
+    "bn": "হামিদ লাইব্রেরি থেকে বের হয়ে প্রধান শিক্ষকের কাছে গেলেন। আর এখন শ্রেণিকক্ষের পাখাটি নতুন!",
+    "en": "Hamid went out of the library and went to the headmaster. And now the classroom's fan is new!"
+   },
+   {
+    "ar": "وَيَاسِرٌ؟|wa+yasir هُوَ|huwa الْآنَ|alan طَالِبٌ|talib مُجْتَهِدٌ|mujtahid فِي|fi الْفَصْلِ|fasl أَيْضًا.|aydan",
+    "bn": "আর ইয়াসির? সে এখন ক্লাসেও একজন পরিশ্রমী ছাত্র।",
+    "en": "And Yasir? He is now a hardworking student in the classroom too."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ الطَّالِبُ الْجَدِيدُ؟",
+   "bn": "নতুন ছাত্রটি কোথা থেকে এসেছে?",
+   "en": "Where is the new student from?",
+   "o": [
+    "مِنْ إِنْدُونِيسِيَا",
+    "مِنَ الْكُوَيْتِ",
+    "مِنَ الْقَاهِرَةِ",
+    "مِنَ الْهِنْدِ"
+   ]
+  },
+  {
+   "q": "لِمَاذَا يَاسِرٌ غَضْبَانُ فِي الْفَصْلِ؟",
+   "bn": "ইয়াসির ক্লাসে রেগে আছে কেন?",
+   "en": "Why is Yasir angry in the classroom?",
+   "o": [
+    "هُوَ جَوْعَانُ وَعَطْشَانُ",
+    "الْعُصْفُورُ عَلَى النَّافِذَةِ",
+    "الْمِرْوَحَةُ جَدِيدَةٌ",
+    "عَلِيٌّ طَالِبٌ كَسْلَانُ"
+   ]
+  },
+  {
+   "q": "أَيْنَ جَلَسَ يَاسِرٌ فِي الْمَكْتَبَةِ؟",
+   "bn": "লাইব্রেরিতে ইয়াসির কোথায় বসেছিল?",
+   "en": "Where did Yasir sit in the library?",
+   "o": [
+    "أَمَامَ الْمِرْوَحَةِ الْجَدِيدَةِ",
+    "خَلْفَ الْمُدِيرِ",
+    "عِنْدَ الطَّبِيبِ",
+    "عَلَى النَّافِذَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "sahl",
+   "a": "الْعَرَبِيَّةُ لُغَةٌ",
+   "b": ".",
+   "o": [
+    "سَهْلَةٌ",
+    "سَهْلٌ",
+    "سَهْلَةٍ",
+    "السَّهْلَةُ"
+   ],
+   "bn": "আরবি একটি সহজ ভাষা।",
+   "en": "Arabic is an easy language."
+  },
+  {
+   "w": "kaslan",
+   "a": "خَالِدٌ طَالِبٌ",
+   "b": ".",
+   "o": [
+    "كَسْلَانُ",
+    "كَسْلَانِ",
+    "الْكَسْلَانُ",
+    "لِمَاذَا"
+   ],
+   "bn": "খালিদ একজন অলস ছাত্র।",
+   "en": "Khalid is a lazy student."
+  },
+  {
+   "w": "kub",
+   "a": "",
+   "b": "مَلْآنُ.",
+   "o": [
+    "الْكُوبُ",
+    "الْمَدِينَةُ",
+    "اللُّغَةُ",
+    "الْفَاكِهَةُ"
+   ],
+   "bn": "কাপটি ভরা।",
+   "en": "The cup is full."
+  },
+  {
+   "w": "alladhi",
+   "a": "الطَّبِيبُ",
+   "b": "فِي الْمُسْتَوْصَفِ مِنَ الْهِنْدِ.",
+   "o": [
+    "الَّذِي",
+    "هَذِهِ",
+    "لِمَاذَا",
+    "عِنْدَ"
+   ],
+   "bn": "ক্লিনিকে যে ডাক্তার আছেন, তিনি ভারতের।",
+   "en": "The doctor who is in the clinic is from India."
+  },
+  {
+   "w": "inda",
+   "a": "يَاسِرٌ",
+   "b": "الطَّبِيبِ.",
+   "o": [
+    "عِنْدَ",
+    "لِمَاذَا",
+    "جَوْعَانُ",
+    "الَّذِي"
+   ],
+   "bn": "ইয়াসির ডাক্তারের কাছে।",
+   "en": "Yasir is with the doctor."
+  },
+  {
+   "w": "limadha",
+   "a": "",
+   "b": "أَنْتَ غَضْبَانُ يَا خَالِدُ؟",
+   "o": [
+    "لِمَاذَا",
+    "الَّذِي",
+    "عِنْدَ",
+    "سَهْلٌ"
+   ],
+   "bn": "খালিদ, তুমি রেগে আছ কেন?",
+   "en": "Why are you angry, Khalid?"
+  },
+  {
+   "w": "usfur",
+   "a": "",
+   "b": "طَائِرٌ صَغِيرٌ.",
+   "o": [
+    "الْعُصْفُورُ",
+    "الْمَدِينَةُ",
+    "الْكُوبُ",
+    "الْمَكْتَبَةُ"
+   ],
+   "bn": "চড়ুই একটি ছোট পাখি।",
+   "en": "The sparrow is a small bird."
+  },
+  {
+   "w": "madina",
+   "a": "الْقَاهِرَةُ",
+   "b": "كَبِيرَةٌ.",
+   "o": [
+    "مَدِينَةٌ",
+    "عُصْفُورٌ",
+    "كُوبٌ",
+    "مَدِينَةٍ"
+   ],
+   "bn": "কায়রো একটি বড় শহর।",
+   "en": "Cairo is a big city."
+  },
+  {
+   "w": "mujtahid",
+   "a": "عَلِيٌّ طَالِبٌ",
+   "b": ".",
+   "o": [
+    "مُجْتَهِدٌ",
+    "مُجْتَهِدَةٌ",
+    "الْمُجْتَهِدُ",
+    "مُجْتَهِدٍ"
+   ],
+   "bn": "আলী একজন পরিশ্রমী ছাত্র।",
+   "en": "Ali is a hardworking student."
+  },
+  {
+   "w": "hadd",
+   "a": "هَذَا السِّكِّينُ",
+   "b": ".",
+   "o": [
+    "حَادٌّ",
+    "حَادٍّ",
+    "جَوْعَانُ",
+    "لِمَاذَا"
+   ],
+   "bn": "এই ছুরিটি ধারালো।",
+   "en": "This knife is sharp."
+  },
+  {
+   "w": "alyawma",
+   "a": "أَنَا جَوْعَانُ",
+   "b": ".",
+   "o": [
+    "الْيَوْمَ",
+    "الَّذِي",
+    "عِنْدَ",
+    "لِمَاذَا"
+   ],
+   "bn": "আমি আজ ক্ষুধার্ত।",
+   "en": "I am hungry today."
+  },
+  {
+   "w": "shahir",
+   "a": "حَامِدٌ مُدَرِّسٌ",
+   "b": ".",
+   "o": [
+    "شَهِيرٌ",
+    "شَهِيرَةٌ",
+    "الشَّهِيرُ",
+    "شَهِيرٍ"
+   ],
+   "bn": "হামিদ একজন বিখ্যাত শিক্ষক।",
+   "en": "Hamid is a famous teacher."
+  },
+  {
+   "w": "lugha",
+   "a": "الْإِنْكِلِيزِيَّةُ",
+   "b": "صَعْبَةٌ.",
+   "o": [
+    "لُغَةٌ",
+    "طَائِرٌ",
+    "كُوبٌ",
+    "مُسْتَوْصَفٌ"
+   ],
+   "bn": "ইংরেজি একটি কঠিন ভাষা।",
+   "en": "English is a difficult language."
+  }
+ ]
+}

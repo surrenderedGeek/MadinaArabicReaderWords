@@ -1,0 +1,1252 @@
+{
+ "book": 4,
+ "lesson": 9,
+ "title": {
+  "en": "Lan: the negative future",
+  "bn": "লান: ভবিষ্যতের না-বোধক"
+ },
+ "focus": {
+  "en": "لَنْ makes a future verb negative (“will not”). The present verb after it is mansub, just as after أَنْ, and سَـ is dropped: لَنْ أَذْهَبَ “I will not go”; the final nun falls in forms such as لَنْ يَذْهَبُوا. أَبَدًا strengthens a future negative (“never”), and قَطُّ strengthens a past negative: مَا رَأَيْتُهُ قَطُّ “I never saw him”.",
+  "bn": "لَنْ ভবিষ্যৎ কাজকে না-বোধক করে («করবে না»)। এর পরে মুদারি মানসূব হয়, ঠিক أَنْ-এর পরের মতো, আর سَـ বাদ পড়ে: لَنْ أَذْهَبَ «আমি যাব না»; يَذْهَبُونَ-এর মতো রূপের শেষের ن পড়ে যায়: لَنْ يَذْهَبُوا। ভবিষ্যতের না-বোধককে জোরালো করে أَبَدًا («কখনোই»), আর অতীতের না-বোধককে জোরালো করে قَطُّ: مَا رَأَيْتُهُ قَطُّ «আমি তাকে কখনো দেখিনি»।"
+ },
+ "words": {
+  "asif": {
+   "ar": "آسِفٌ",
+   "bn": "দুঃখিত",
+   "en": "sorry",
+   "t": "a"
+  },
+  "safara": {
+   "ar": "سِفَارَةٌ",
+   "bn": "দূতাবাস",
+   "en": "embassy",
+   "t": "n",
+   "g": "f"
+  },
+  "dunya": {
+   "ar": "الدُّنْيَا",
+   "bn": "দুনিয়া, এই পৃথিবী",
+   "en": "this world",
+   "t": "n",
+   "g": "f"
+  },
+  "mustaqbal": {
+   "ar": "مُسْتَقْبَلٌ",
+   "bn": "ভবিষ্যৎ",
+   "en": "future",
+   "t": "n",
+   "g": "m"
+  },
+  "umra": {
+   "ar": "عُمْرَةٌ",
+   "bn": "উমরা",
+   "en": "Umrah (the lesser pilgrimage)",
+   "t": "n",
+   "g": "f"
+  },
+  "sabara": {
+   "ar": "صَبَرَ",
+   "bn": "ধৈর্য ধরা",
+   "en": "to be patient",
+   "t": "v",
+   "pres": "يَصْبِرُ",
+   "mas": "صَبْرٌ"
+  },
+  "am": {
+   "ar": "عَامٌ",
+   "bn": "বছর",
+   "en": "year",
+   "t": "n",
+   "g": "m",
+   "pl": "أَعْوَامٌ",
+   "note_en": "هَذَا الْعَامَ = this year (accusative of time).",
+   "note_bn": "هَذَا الْعَامَ = এ বছর (সময়বাচক মানসূব)।"
+  },
+  "khamr": {
+   "ar": "خَمْرٌ",
+   "bn": "মদ",
+   "en": "wine, alcoholic drink",
+   "t": "n",
+   "g": "f",
+   "pl": "خُمُورٌ",
+   "note_en": "Usually treated as feminine: الْخَمْرُ مَوْجُودَةٌ.",
+   "note_bn": "সাধারণত স্ত্রীলিঙ্গ ধরা হয়: الْخَمْرُ مَوْجُودَةٌ।"
+  },
+  "mawjud": {
+   "ar": "مَوْجُودٌ",
+   "bn": "উপস্থিত, পাওয়া যায়",
+   "en": "present, available, found",
+   "t": "a"
+  },
+  "harir": {
+   "ar": "حَرِيرٌ",
+   "bn": "রেশম",
+   "en": "silk",
+   "t": "n",
+   "g": "m"
+  },
+  "akhira": {
+   "ar": "الْآخِرَةُ",
+   "bn": "আখিরাত, পরকাল",
+   "en": "the hereafter",
+   "t": "n",
+   "g": "f"
+  },
+  "bad": {
+   "ar": "بَدْءٌ",
+   "bn": "শুরু",
+   "en": "beginning",
+   "t": "n",
+   "g": "m"
+  },
+  "abadan": {
+   "ar": "أَبَدًا",
+   "bn": "কখনোই (ভবিষ্যতে)",
+   "en": "never, ever (with a future negative)",
+   "t": "p",
+   "note_en": "Strengthens لَنْ: لَنْ أَكْذِبَ أَبَدًا = I will never lie.",
+   "note_bn": "لَنْ-কে জোরালো করে: لَنْ أَكْذِبَ أَبَدًا = আমি কখনোই মিথ্যা বলব না।"
+  },
+  "taraka": {
+   "ar": "تَرَكَ",
+   "bn": "ছেড়ে দেওয়া, রেখে যাওয়া",
+   "en": "to leave, to give up",
+   "t": "v",
+   "pres": "يَتْرُكُ",
+   "mas": "تَرْكٌ"
+  },
+  "itamara": {
+   "ar": "اعْتَمَرَ",
+   "bn": "উমরা করা",
+   "en": "to perform Umrah",
+   "t": "v",
+   "pres": "يَعْتَمِرُ",
+   "mas": "اعْتِمَارٌ"
+  },
+  "labisa": {
+   "ar": "لَبِسَ",
+   "bn": "পরা (কাপড়)",
+   "en": "to wear, to put on",
+   "t": "v",
+   "pres": "يَلْبَسُ",
+   "mas": "لُبْسٌ"
+  },
+  "lan": {
+   "ar": "لَنْ",
+   "bn": "না (ভবিষ্যৎ অস্বীকারে)",
+   "en": "will not (negates the future)",
+   "t": "p",
+   "note_en": "The present verb after لَنْ is mansub and سَـ is dropped: سَأَذْهَبُ ← لَنْ أَذْهَبَ.",
+   "note_bn": "لَنْ-এর পরে মুদারি মানসূব হয় এবং سَـ বাদ পড়ে: سَأَذْهَبُ ← لَنْ أَذْهَبَ।"
+  },
+  "qattu": {
+   "ar": "قَطُّ",
+   "bn": "কখনো (অতীতে, না-বোধকের সাথে)",
+   "en": "ever, never (with a past negative)",
+   "t": "p",
+   "note_en": "Strengthens مَا + past: مَا رَأَيْتُهُ قَطُّ = I never saw him.",
+   "note_bn": "مَا + অতীত-কে জোরালো করে: مَا رَأَيْتُهُ قَطُّ = আমি তাকে কখনো দেখিনি।"
+  },
+  "indama": {
+   "ar": "عِنْدَمَا",
+   "bn": "যখন",
+   "en": "when (not a question)",
+   "t": "p"
+  },
+  "qariban": {
+   "ar": "قَرِيبًا",
+   "bn": "শীঘ্রই",
+   "en": "soon",
+   "t": "p"
+  },
+  "jazaka": {
+   "ar": "جَزَاكَ اللَّهُ خَيْرًا",
+   "bn": "আল্লাহ তোমাকে উত্তম প্রতিদান দিন",
+   "en": "may Allah reward you with good",
+   "t": "x"
+  },
+  "taam": {
+   "ar": "طَعَامٌ",
+   "bn": "খাবার",
+   "en": "food",
+   "t": "n",
+   "g": "m"
+  },
+  "ramadan": {
+   "ar": "رَمَضَانُ",
+   "bn": "রমযান",
+   "en": "Ramadan (the month)",
+   "t": "n",
+   "g": "m",
+   "note_en": "A diptote: فِي رَمَضَانَ.",
+   "note_bn": "গাইরে মুনসারিফ: فِي رَمَضَانَ।"
+  },
+  "turkiyya": {
+   "ar": "التُّرْكِيَّةُ",
+   "bn": "তুর্কি ভাষা",
+   "en": "Turkish (the language)",
+   "t": "n",
+   "g": "f"
+  },
+  "isbaniyya": {
+   "ar": "الْإِسْبَانِيَّةُ",
+   "bn": "স্প্যানিশ ভাষা",
+   "en": "Spanish (the language)",
+   "t": "n",
+   "g": "f"
+  },
+  "jafar": {
+   "ar": "جَعْفَرٌ",
+   "bn": "জাফর",
+   "en": "Ja'far",
+   "t": "m"
+  }
+ },
+ "known": {
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he, it",
+   "b": 1,
+   "l": 4
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "mundhu": {
+   "ar": "مُنْذُ",
+   "bn": "থেকে, ধরে (সময়)",
+   "en": "since, for (time)",
+   "b": 4,
+   "l": 7
+  },
+  "utla": {
+   "ar": "عُطْلَةٌ",
+   "bn": "ছুটি",
+   "en": "holiday",
+   "b": 4,
+   "l": 7
+  },
+  "sayf": {
+   "ar": "الصَّيْفُ",
+   "bn": "গ্রীষ্মকাল",
+   "en": "summer",
+   "b": 4,
+   "l": 7
+  },
+  "zara": {
+   "ar": "زَارَ",
+   "bn": "দেখা করতে যাওয়া",
+   "en": "to visit",
+   "b": 4,
+   "l": 7
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার, তাকে (পুরুষ)",
+   "en": "his, him",
+   "b": 1,
+   "l": 10
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "b": 1,
+   "l": 3
+  },
+  "amr": {
+   "ar": "عَمْرٌو",
+   "bn": "আমর",
+   "en": "Amr",
+   "b": 4,
+   "l": 6
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "যাওয়া",
+   "en": "to go",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "hind": {
+   "ar": "الْهِنْدُ",
+   "bn": "ভারত",
+   "en": "India",
+   "b": 1,
+   "l": 4
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no; not",
+   "b": 1,
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝাতে (করবে)",
+   "en": "will (future prefix)",
+   "b": 4,
+   "l": 1
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my, me",
+   "b": 1,
+   "l": 10
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "amila": {
+   "ar": "عَمِلَ",
+   "bn": "কাজ করা",
+   "en": "to work",
+   "b": 3,
+   "l": 10
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, দিয়ে",
+   "en": "at, in, with",
+   "b": 1,
+   "l": 10
+  },
+  "riyadh": {
+   "ar": "الرِّيَاضُ",
+   "bn": "রিয়াদ",
+   "en": "Riyadh",
+   "b": 1,
+   "l": 10
+  },
+  "masha_allah": {
+   "ar": "مَا شَاءَ اللَّهُ",
+   "bn": "মাশাআল্লাহ",
+   "en": "what Allah has willed",
+   "b": 3,
+   "l": 3
+  },
+  "khayr": {
+   "ar": "خَيْرٌ",
+   "bn": "কল্যাণ, ভালো",
+   "en": "good",
+   "b": 2,
+   "l": 2
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য",
+   "en": "for, to",
+   "b": 1,
+   "l": 6
+  },
+  "ahl": {
+   "ar": "أَهْلٌ",
+   "bn": "পরিবার, লোকজন",
+   "en": "family, people",
+   "b": 4,
+   "l": 7
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "balad": {
+   "ar": "بَلَدٌ",
+   "bn": "দেশ",
+   "en": "country",
+   "b": 2,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our, us",
+   "b": 2,
+   "l": 4
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "b": 3,
+   "l": 9
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick, ill",
+   "b": 1,
+   "l": 3
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (অতীত অস্বীকারে)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "landan": {
+   "ar": "لَنْدَنُ",
+   "bn": "লন্ডন",
+   "en": "London",
+   "b": 2,
+   "l": 4
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, কারণ",
+   "en": "so, for",
+   "b": 3,
+   "l": 6
+  },
+  "masrif": {
+   "ar": "مَصْرِفٌ",
+   "bn": "ব্যাংক",
+   "en": "bank",
+   "b": 3,
+   "l": 2
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "b": 3,
+   "l": 6
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "প্রত্যেক, সব",
+   "en": "every, all",
+   "b": 2,
+   "l": 9
+  },
+  "matam": {
+   "ar": "مَطْعَمٌ",
+   "bn": "রেস্তোরাঁ",
+   "en": "restaurant",
+   "b": 2,
+   "l": 3
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 3,
+   "l": 3
+  },
+  "shariba": {
+   "ar": "شَرِبَ",
+   "bn": "পান করা",
+   "en": "to drink",
+   "b": 3,
+   "l": 5
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "tabakha": {
+   "ar": "طَبَخَ",
+   "bn": "রান্না করা",
+   "en": "to cook",
+   "b": 4,
+   "l": 4
+  },
+  "ladhidh": {
+   "ar": "لَذِيذٌ",
+   "bn": "সুস্বাদু",
+   "en": "delicious",
+   "b": 1,
+   "l": 3
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "qamis": {
+   "ar": "قَمِيصٌ",
+   "bn": "জামা",
+   "en": "shirt",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে, -এর তৈরি",
+   "en": "from, of",
+   "b": 1,
+   "l": 4
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "rijal": {
+   "ar": "رِجَالٌ",
+   "bn": "পুরুষেরা",
+   "en": "men",
+   "b": 2,
+   "l": 3,
+   "sg": "رَجُلٌ"
+  },
+  "muslimun": {
+   "ar": "مُسْلِمُونَ",
+   "bn": "মুসলিমরা",
+   "en": "Muslims (m.)",
+   "b": 2,
+   "l": 3,
+   "sg": "مُسْلِمٌ"
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয়",
+   "en": "is not",
+   "b": 3,
+   "l": 2
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি ভাষা",
+   "en": "Arabic (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "injliziyya": {
+   "ar": "الْإِنْكِلِيزِيَّةُ",
+   "bn": "ইংরেজি ভাষা",
+   "en": "English (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "ma_akthara": {
+   "ar": "مَا أَكْثَرَ",
+   "bn": "কত বেশি…!",
+   "en": "how many …!, how much …!",
+   "b": 3,
+   "l": 9
+  },
+  "lughat": {
+   "ar": "لُغَاتٌ",
+   "bn": "ভাষাগুলো",
+   "en": "languages",
+   "b": 2,
+   "l": 7,
+   "sg": "لُغَةٌ"
+  },
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "b": 1,
+   "l": 9
+  },
+  "ukhra": {
+   "ar": "أُخْرَى",
+   "bn": "অন্য (স্ত্রী)",
+   "en": "another (feminine)",
+   "b": 4,
+   "l": 6
+  },
+  "sab": {
+   "ar": "صَعْبٌ",
+   "bn": "কঠিন",
+   "en": "difficult",
+   "b": 1,
+   "l": 9
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওই (স্ত্রী)",
+   "en": "that (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "lahza": {
+   "ar": "لَحْظَةٌ",
+   "bn": "মুহূর্ত",
+   "en": "moment",
+   "b": 3,
+   "l": 9
+  },
+  "ranna": {
+   "ar": "رَنَّ",
+   "bn": "বেজে ওঠা",
+   "en": "to ring",
+   "b": 3,
+   "l": 7
+  },
+  "hatif": {
+   "ar": "هَاتِفٌ",
+   "bn": "টেলিফোন",
+   "en": "telephone",
+   "b": 4,
+   "l": 2
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "kulluna": {
+   "ar": "كُلُّنَا",
+   "bn": "আমরা সবাই",
+   "en": "all of us",
+   "b": 2,
+   "l": 9
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be glad",
+   "b": 3,
+   "l": 6
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "খুব, অনেক",
+   "en": "very much, a lot",
+   "b": 2,
+   "l": 11
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "tuhibbu": {
+   "ar": "تُحِبُّ",
+   "bn": "ভালোবাসে, পছন্দ করে",
+   "en": "you love; she loves",
+   "b": 2,
+   "l": 1
+  },
+  "makka": {
+   "ar": "مَكَّةُ",
+   "bn": "মক্কা",
+   "en": "Makkah",
+   "b": 2,
+   "l": 12
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার, তাকে (স্ত্রী); এটা",
+   "en": "her, it",
+   "b": 1,
+   "l": 10
+  },
+  "hindiyy": {
+   "ar": "هِنْدِيٌّ",
+   "bn": "ভারতীয়",
+   "en": "Indian",
+   "b": 4,
+   "l": 6
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "عُمْرَةٌ فِي رَمَضَانَ",
+   "bn": "রমযানে উমরা",
+   "en": "Umrah in Ramadan"
+  },
+  "lines": [
+   {
+    "ar": "جَعْفَرٌ|jafar طَالِبٌ|talib هِنْدِيٌّ|hindiyy فِي|fi جَامِعَةِ|jamia الْمَدِينَةِ|madina الْمُنَوَّرَةِ،|madina وَهُوَ|wa+huwa هُنَا|huna مُنْذُ|mundhu عَامٍ.|am",
+    "bn": "জাফর মদীনা বিশ্ববিদ্যালয়ের একজন ভারতীয় ছাত্র; সে এক বছর ধরে এখানে আছে।",
+    "en": "Ja'far is an Indian student at the University of Madinah; he has been here for a year."
+   },
+   {
+    "ar": "فِي|fi بَدْءِ|bad عُطْلَةِ|utla الصَّيْفِ|sayf زَارَهُ|zara+hu صَدِيقُهُ|sadiq+hu عَمْرٌو،|amr وَسَأَلَهُ:|wa+saala+hu «أَتَذْهَبُ|a+dhahaba إِلَى|ila الْهِنْدِ|hind فِي|fi هَذِهِ|hadhihi الْعُطْلَةِ؟»|utla",
+    "bn": "গ্রীষ্মের ছুটির শুরুতে তার বন্ধু আমর তার সাথে দেখা করতে এল এবং জিজ্ঞেস করল, «তুমি কি এই ছুটিতে ভারতে যাচ্ছ?»",
+    "en": "At the beginning of the summer holiday his friend Amr visited him and asked, “Are you going to India this holiday?”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «لَا،|la لَنْ|lan أَذْهَبَ|dhahaba إِلَى|ila الْهِنْدِ|hind هَذَا|hadha الْعَامَ.|am سَأَعْتَمِرُ|sa+itamara فِي|fi رَمَضَانَ،|ramadan ثُمَّ|thumma سَأَزُورُ|sa+zara أَخِي.»|akh+i",
+    "bn": "জাফর বলল, «না, এ বছর আমি ভারতে যাব না। আমি রমযানে উমরা করব, তারপর আমার ভাইয়ের সাথে দেখা করতে যাব।»",
+    "en": "Ja'far said, “No, I will not go to India this year. I will perform Umrah in Ramadan, then I will visit my brother.”"
+   },
+   {
+    "ar": "قَالَ|qala عَمْرٌو:|amr «وَأَيْنَ|wa+ayna أَخُوكَ؟»|akh+ka قَالَ|qala جَعْفَرٌ:|jafar «هُوَ|huwa يَعْمَلُ|amila فِي|fi سِفَارَةِ|safara الْهِنْدِ|hind بِالرِّيَاضِ.»|bi+riyadh",
+    "bn": "আমর বলল, «তোমার ভাই কোথায়?» জাফর বলল, «সে রিয়াদে ভারতের দূতাবাসে কাজ করে।»",
+    "en": "Amr said, “And where is your brother?” Ja'far said, “He works at the Indian Embassy in Riyadh.”"
+   },
+   {
+    "ar": "قَالَ|qala عَمْرٌو:|amr «مَا|masha_allah شَاءَ|masha_allah اللَّهُ!|masha_allah الْعُمْرَةُ|umra خَيْرٌ|khayr لَكَ|li+ka فِي|fi الدُّنْيَا|dunya وَالْآخِرَةِ.|wa+akhira وَأَهْلُكَ؟|wa+ahl+ka أَلَنْ|a+lan يَعْتَمِرُوا|itamara مَعَكَ؟»|maa+ka",
+    "bn": "আমর বলল, «মাশাআল্লাহ! উমরা তোমার জন্য দুনিয়া ও আখিরাতে কল্যাণকর। আর তোমার পরিবার? তারা কি তোমার সাথে উমরা করবে না?»",
+    "en": "Amr said, “Masha'Allah! Umrah is good for you in this world and the hereafter. And your family? Won't they perform Umrah with you?”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «نَعَمْ،|naam لَنْ|lan يَتْرُكُوا|taraka بَلَدَنَا|balad+na هَذَا|hadha الْعَامَ،|am لِأَنَّ|li_anna جَدِّي|jadd+i مَرِيضٌ.|marid مَا|ma_neg رَأَيْتُ|raa أُمِّي|umm+i مُنْذُ|mundhu عَامٍ!»|am",
+    "bn": "জাফর বলল, «না, তারা এ বছর আমাদের দেশ ছেড়ে আসবে না, কারণ আমার দাদা অসুস্থ। এক বছর হলো আমি মাকে দেখিনি!»",
+    "en": "Ja'far said, “No, they will not leave our country this year, because my grandfather is ill. I have not seen my mother for a year!”"
+   },
+   {
+    "ar": "قَالَ|qala عَمْرٌو:|amr «اصْبِرْ|sabara يَا|ya جَعْفَرُ،|jafar سَتَرَى|sa+raa أُمَّكَ|umm+ka قَرِيبًا|qariban إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "আমর বলল, «ধৈর্য ধরো, জাফর; ইনশাআল্লাহ শীঘ্রই তুমি তোমার মাকে দেখবে।»",
+    "en": "Amr said, “Be patient, Ja'far; you will see your mother soon, if Allah wills.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala عَمْرٌو:|amr «وَأَنَا|wa+ana سَأَذْهَبُ|sa+dhahaba إِلَى|ila لَنْدَنَ|landan مَعَ|maa أَبِي،|ab+i فَهُوَ|fa+huwa يَعْمَلُ|amila فِي|fi مَصْرِفٍ|masrif هُنَاكَ.|hunaka أَتَذْهَبُ|a+dhahaba مَعَنَا؟»|maa+na",
+    "bn": "তারপর আমর বলল, «আর আমি বাবার সাথে লন্ডনে যাব, কারণ তিনি সেখানে একটা ব্যাংকে কাজ করেন। তুমি কি আমাদের সাথে যাবে?»",
+    "en": "Then Amr said, “And I will go to London with my father, for he works in a bank there. Will you come with us?”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «أَنَا|ana آسِفٌ|asif يَا|ya عَمْرُو،|amr لَنْ|lan أَذْهَبَ|dhahaba مَعَكُمْ.|maa+kum سَمِعْتُ|samia أَنَّ|anna الْخَمْرَ|khamr مَوْجُودَةٌ|mawjud فِي|fi كُلِّ|kull مَطْعَمٍ|matam هُنَاكَ!»|hunaka",
+    "bn": "জাফর বলল, «আমি দুঃখিত, আমর, আমি তোমাদের সাথে যাব না। শুনেছি সেখানে প্রত্যেক রেস্তোরাঁয় মদ পাওয়া যায়!»",
+    "en": "Ja'far said, “I am sorry, Amr, I will not go with you. I have heard that wine is found in every restaurant there!”"
+   },
+   {
+    "ar": "قَالَ|qala عَمْرٌو:|amr «نَعَمْ،|naam وَلَكِنِّي|wa+lakinna+i لَنْ|lan أَشْرَبَهَا|shariba+ha أَبَدًا.|abadan أَنَا|ana مَا|ma_neg شَرِبْتُهَا|shariba+ha قَطُّ!»|qattu",
+    "bn": "আমর বলল, «হ্যাঁ, কিন্তু আমি তা কখনোই পান করব না। আমি তা কখনো পান করিনি!»",
+    "en": "Amr said, “Yes, but I will never drink it. I have never drunk it!”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «وَمَاذَا|wa+madha تَأْكُلُونَ|akala هُنَاكَ؟»|hunaka قَالَ|qala عَمْرٌو:|amr «أُمِّي|umm+i تَطْبُخُ|tabakha لَنَا|li+na طَعَامًا|taam لَذِيذًا|ladhidh كُلَّ|kull يَوْمٍ.»|yawm",
+    "bn": "জাফর বলল, «আর সেখানে তোমরা কী খাও?» আমর বলল, «আমার মা প্রতিদিন আমাদের জন্য মজার খাবার রান্না করেন।»",
+    "en": "Ja'far said, “And what do you eat there?” Amr said, “My mother cooks delicious food for us every day.”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala عَمْرٌو:|amr «اشْتَرَى|ishtara لِي|li+i أَبِي|ab+i قَمِيصًا|qamis مِنْ|min حَرِيرٍ،|harir وَلَكِنِّي|wa+lakinna+i لَنْ|lan أَلْبَسَهُ.»|labisa+hu",
+    "bn": "আমর আরও বলল, «বাবা আমার জন্য রেশমের একটা জামা কিনেছেন, কিন্তু আমি সেটা পরব না।»",
+    "en": "Amr also said, “My father bought me a silk shirt, but I will not wear it.”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «لِمَاذَا؟»|limadha قَالَ|qala عَمْرٌو:|amr «الرِّجَالُ|rijal الْمُسْلِمُونَ|muslimun لَا|la يَلْبَسُونَ|labisa الْحَرِيرَ.|harir سَأَتْرُكُهُ|sa+taraka+hu لِأُخْتِي.»|li+ukht+i",
+    "bn": "জাফর বলল, «কেন?» আমর বলল, «মুসলিম পুরুষেরা রেশম পরে না। আমি এটা আমার বোনের জন্য রেখে দেব।»",
+    "en": "Ja'far said, “Why?” Amr said, “Muslim men do not wear silk. I will leave it for my sister.”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «لِأُخْتِكَ؟|li+ukht+ka لَيْسَ|laysa لَكَ|li+ka أُخْتٌ|ukht يَا|ya عَمْرُو!»|amr فَضَحِكَ|fa+dahika عَمْرٌو|amr وَقَالَ:|wa+qala «فَهُوَ|fa+huwa لِأُمِّي!»|li+umm+i",
+    "bn": "জাফর বলল, «তোমার বোনের জন্য? তোমার তো কোনো বোন নেই, আমর!» তখন আমর হেসে বলল, «তাহলে এটা আমার মায়ের জন্য!»",
+    "en": "Ja'far said, “For your sister? You have no sister, Amr!” So Amr laughed and said, “Then it is for my mother!”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «وَمَاذَا|wa+madha سَتَعْمَلُ|sa+amila فِي|fi الْمُسْتَقْبَلِ|mustaqbal يَا|ya عَمْرُو؟»|amr",
+    "bn": "জাফর বলল, «আর ভবিষ্যতে তুমি কী কাজ করবে, আমর?»",
+    "en": "Ja'far said, “And what work will you do in the future, Amr?”"
+   },
+   {
+    "ar": "قَالَ|qala عَمْرٌو:|amr «سَأَعْمَلُ|sa+amila فِي|fi مَصْرِفٍ|masrif كَبِيرٍ.|kabir أَبِي|ab+i يَعْرِفُ|arafa الْعَرَبِيَّةَ|arabiyya وَالْإِنْكِلِيزِيَّةَ|wa+injliziyya وَالْإِسْبَانِيَّةَ|wa+isbaniyya وَالتُّرْكِيَّةَ،|wa+turkiyya وَأَنَا|wa+ana أَيْضًا!»|aydan",
+    "bn": "আমর বলল, «আমি একটা বড় ব্যাংকে কাজ করব। আমার বাবা আরবি, ইংরেজি, স্প্যানিশ আর তুর্কি জানেন, আমিও জানি!»",
+    "en": "Amr said, “I will work in a big bank. My father knows Arabic, English, Spanish and Turkish, and so do I!”"
+   },
+   {
+    "ar": "قَالَ|qala جَعْفَرٌ:|jafar «مَا|ma_akthara أَكْثَرَ|ma_akthara لُغَاتِ|lughat أَبِيكَ!|ab+ka أَنَا|ana لَنْ|lan أَعْرِفَ|arafa لُغَةً|lugha أُخْرَى|ukhra أَبَدًا،|abadan فَالْعَرَبِيَّةُ|fa+arabiyya صَعْبَةٌ|sab جِدًّا!»|jiddan",
+    "bn": "জাফর বলল, «তোমার বাবা কত ভাষা জানেন! আমি কখনোই আর কোনো ভাষা জানব না, কারণ আরবিই খুব কঠিন!»",
+    "en": "Ja'far said, “How many languages your father knows! I will never know another language, for Arabic is very difficult!”"
+   },
+   {
+    "ar": "فِي|fi تِلْكَ|tilka اللَّحْظَةِ|lahza رَنَّ|ranna الْهَاتِفُ،|hatif وَقَالَ|wa+qala أَبُو|ab جَعْفَرٍ:|jafar «يَا|ya جَعْفَرُ،|jafar جَدُّكَ|jadd+ka لَيْسَ|laysa بِمَرِيضٍ|bi+marid الْآنَ!»|alana",
+    "bn": "ঠিক সেই মুহূর্তে ফোন বেজে উঠল, আর জাফরের বাবা বললেন, «জাফর, তোমার দাদা এখন আর অসুস্থ নন!»",
+    "en": "At that moment the phone rang, and Ja'far's father said, “Ja'far, your grandfather is not ill now!”"
+   },
+   {
+    "ar": "وَقَالَ:|wa+qala «سَنَذْهَبُ|sa+dhahaba كُلُّنَا|kulluna إِلَى|ila مَكَّةَ،|makka وَسَنَعْتَمِرُ|wa+sa+itamara مَعَكَ|maa+ka فِي|fi رَمَضَانَ!»|ramadan",
+    "bn": "তিনি আরও বললেন, «আমরা সবাই মক্কায় যাব, আর রমযানে তোমার সাথে উমরা করব!»",
+    "en": "He also said, “We will all go to Makkah, and we will perform Umrah with you in Ramadan!”"
+   },
+   {
+    "ar": "فَرِحَ|fariha جَعْفَرٌ|jafar كَثِيرًا|kathiran وَقَالَ:|wa+qala «الْحَمْدُ|hamd لِلَّهِ!|li+allah جَزَاكَ|jazaka اللَّهُ|jazaka خَيْرًا|jazaka يَا|ya عَمْرُو!»|amr",
+    "bn": "জাফর খুব খুশি হলো এবং বলল, «আলহামদুলিল্লাহ! আল্লাহ তোমাকে উত্তম প্রতিদান দিন, আমর!»",
+    "en": "Ja'far was very happy and said, “Praise be to Allah! May Allah reward you with good, Amr!”"
+   },
+   {
+    "ar": "قَالَ|qala عَمْرٌو:|amr «وَعِنْدَمَا|wa+indama تَذْهَبُ|dhahaba إِلَى|ila مَكَّةَ،|makka خُذْ|khudh قَمِيصَ|qamis الْحَرِيرِ|harir لِأُمِّكَ.|li+umm+ka أُمِّي|umm+i لَا|la تُحِبُّ|tuhibbu الْحَرِيرَ!»|harir",
+    "bn": "আমর বলল, «আর যখন তুমি মক্কায় যাবে, রেশমের জামাটা তোমার মায়ের জন্য নিয়ে যাও। আমার মা রেশম পছন্দ করেন না!»",
+    "en": "Amr said, “And when you go to Makkah, take the silk shirt for your mother. My mother does not like silk!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "أَيْنَ يَعْمَلُ أَخُو جَعْفَرٍ؟",
+   "bn": "জাফরের ভাই কোথায় কাজ করে?",
+   "en": "Where does Ja'far's brother work?",
+   "o": [
+    "فِي سِفَارَةِ الْهِنْدِ",
+    "فِي مَصْرِفٍ بِلَنْدَنَ",
+    "فِي مَطْعَمٍ بِمَكَّةَ",
+    "فِي جَامِعَةِ الْمَدِينَةِ"
+   ]
+  },
+  {
+   "q": "لِمَاذَا لَنْ يَلْبَسَ عَمْرٌو الْقَمِيصَ؟",
+   "bn": "আমর জামাটা পরবে না কেন?",
+   "en": "Why will Amr not wear the shirt?",
+   "o": [
+    "لِأَنَّهُ مِنْ حَرِيرٍ",
+    "لِأَنَّهُ صَغِيرٌ",
+    "لِأَنَّهُ وَسِخٌ",
+    "لِأَنَّهُ قَدِيمٌ"
+   ]
+  },
+  {
+   "q": "مَعَ مَنْ سَيَعْتَمِرُ جَعْفَرٌ فِي رَمَضَانَ؟",
+   "bn": "রমযানে জাফর কার সাথে উমরা করবে?",
+   "en": "With whom will Ja'far perform Umrah in Ramadan?",
+   "o": [
+    "مَعَ أَهْلِهِ",
+    "مَعَ عَمْرٍو",
+    "مَعَ أُمِّ عَمْرٍو",
+    "مَعَ أُخْتِ عَمْرٍو"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "lan",
+   "a": "",
+   "b": "أَذْهَبَ إِلَى السُّوقِ غَدًا.",
+   "o": [
+    "لَنْ",
+    "مَا",
+    "قَطُّ",
+    "أَبَدًا"
+   ],
+   "bn": "আমি কাল বাজারে যাব না।",
+   "en": "I will not go to the market tomorrow."
+  },
+  {
+   "w": "qattu",
+   "a": "مَا رَأَيْتُ لَنْدَنَ",
+   "b": ".",
+   "o": [
+    "قَطُّ",
+    "لَنْ",
+    "غَدًا",
+    "قَرِيبًا"
+   ],
+   "bn": "আমি কখনো লন্ডন দেখিনি।",
+   "en": "I have never seen London."
+  },
+  {
+   "w": "abadan",
+   "a": "لَنْ أَكْذِبَ",
+   "b": ".",
+   "o": [
+    "أَبَدًا",
+    "قَطُّ",
+    "أَمْسِ",
+    "الْبَارِحَةَ"
+   ],
+   "bn": "আমি কখনোই মিথ্যা বলব না।",
+   "en": "I will never lie."
+  },
+  {
+   "w": "khamr",
+   "a": "الْمُسْلِمُ لَا يَشْرَبُ",
+   "b": ".",
+   "o": [
+    "الْخَمْرَ",
+    "الْحَرِيرَ",
+    "الْعُمْرَةَ",
+    "الْمُسْتَقْبَلَ"
+   ],
+   "bn": "মুসলিম মদ পান করে না।",
+   "en": "A Muslim does not drink wine."
+  },
+  {
+   "w": "labisa",
+   "a": "لَنْ",
+   "b": "هَذَا الْقَمِيصَ.",
+   "o": [
+    "أَلْبَسَ",
+    "أَلْبَسُ",
+    "لَبِسْتُ",
+    "يَلْبَسُونَ"
+   ],
+   "bn": "আমি এই জামাটা পরব না।",
+   "en": "I will not wear this shirt."
+  },
+  {
+   "w": "taraka",
+   "a": "هُمْ لَنْ",
+   "b": "بَلَدَهُمْ.",
+   "o": [
+    "يَتْرُكُوا",
+    "يَتْرُكُونَ",
+    "يَتْرُكَ",
+    "تَرَكُوا"
+   ],
+   "bn": "তারা তাদের দেশ ছাড়বে না।",
+   "en": "They will not leave their country."
+  },
+  {
+   "w": "itamara",
+   "a": "نَحْنُ لَنْ",
+   "b": "فِي هَذَا الشَّهْرِ.",
+   "o": [
+    "نَعْتَمِرَ",
+    "نَعْتَمِرُ",
+    "يَعْتَمِرَ",
+    "اعْتَمَرْنَا"
+   ],
+   "bn": "আমরা এই মাসে উমরা করব না।",
+   "en": "We will not perform Umrah this month."
+  },
+  {
+   "w": "sabara",
+   "a": "",
+   "b": "يَا أَخِي، سَتَرَى أُمَّكَ قَرِيبًا.",
+   "o": [
+    "اصْبِرْ",
+    "اصْبِرِي",
+    "اصْبِرُوا",
+    "صَبَرْنَ"
+   ],
+   "bn": "ধৈর্য ধরো, ভাই; শীঘ্রই তুমি তোমার মাকে দেখবে।",
+   "en": "Be patient, brother; you will see your mother soon."
+  },
+  {
+   "w": "umra",
+   "a": "",
+   "b": "فِي رَمَضَانَ خَيْرٌ كَثِيرٌ.",
+   "o": [
+    "الْعُمْرَةُ",
+    "الْخَمْرُ",
+    "الْهِنْدِيُّ",
+    "الْمُسْتَقْبَلُ"
+   ],
+   "bn": "রমযানে উমরা অনেক বড় কল্যাণ।",
+   "en": "Umrah in Ramadan is a great good."
+  },
+  {
+   "w": "safara",
+   "a": "يَعْمَلُ خَالِي فِي",
+   "b": "الْهِنْدِ.",
+   "o": [
+    "سِفَارَةِ",
+    "سِفَارَةٌ",
+    "حَرِيرِ",
+    "عُمْرَةِ"
+   ],
+   "bn": "আমার মামা ভারতের দূতাবাসে কাজ করেন।",
+   "en": "My uncle works at the Indian Embassy."
+  },
+  {
+   "w": "mawjud",
+   "a": "الْمُدِيرُ",
+   "b": "فِي مَكْتَبِهِ الْآنَ.",
+   "o": [
+    "مَوْجُودٌ",
+    "حَرِيرٌ",
+    "عَامٌ",
+    "مُسْتَقْبَلٌ"
+   ],
+   "bn": "পরিচালক এখন তাঁর অফিসে আছেন।",
+   "en": "The director is present in his office now."
+  },
+  {
+   "w": "asif",
+   "a": "أَنَا",
+   "b": "يَا أُسْتَاذُ، نَسِيتُ دَفْتَرِي.",
+   "o": [
+    "آسِفٌ",
+    "حَرِيرٌ",
+    "عَامٌ",
+    "سِفَارَةٌ"
+   ],
+   "bn": "স্যার, আমি দুঃখিত, আমি আমার খাতা ভুলে গেছি।",
+   "en": "I am sorry, sir; I forgot my notebook."
+  },
+  {
+   "w": "am",
+   "a": "سَأَرْجِعُ إِلَى بَلَدِي فِي",
+   "b": "الْمُقْبِلِ.",
+   "o": [
+    "الْعَامِ",
+    "الْعَامُ",
+    "الدُّنْيَا",
+    "الْحَرِيرِ"
+   ],
+   "bn": "আমি আগামী বছর আমার দেশে ফিরব।",
+   "en": "I will return to my country next year."
+  },
+  {
+   "w": "mustaqbal",
+   "a": "مَاذَا سَتَعْمَلُ فِي",
+   "b": "يَا عَلِيُّ؟",
+   "o": [
+    "الْمُسْتَقْبَلِ",
+    "الْمُسْتَقْبَلُ",
+    "أَمْسِ",
+    "الْخَمْرِ"
+   ],
+   "bn": "আলী, ভবিষ্যতে তুমি কী কাজ করবে?",
+   "en": "What work will you do in the future, Ali?"
+  }
+ ]
+}

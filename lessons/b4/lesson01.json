@@ -1,0 +1,1360 @@
+{
+ "book": 4,
+ "lesson": 1,
+ "title": {
+  "en": "Present tense: more persons",
+  "bn": "মুযারি: আরও পুরুষে, সঙ্গে سَـ ও لَا"
+ },
+ "focus": {
+  "en": "The present tense now takes more persons: يَذْهَبُونَ (they m.), تَذْهَبُ (she / you m.), يَذْهَبْنَ (they f.), أَذْهَبُ (I), تَذْهَبُونَ (you m. pl.). سَـ before it makes it clearly future (سَأَكْتُبُ \"I will write\"), and لَا negates it (لَا أَفْهَمُ). The lesson also teaches the masdar on فُعُولٌ (دُخُولٌ، خُرُوجٌ) and أَمَّا ... فَـ \"as for\".",
+  "bn": "এখন মুযারি আরও কয়েকটি পুরুষে আসে: يَذْهَبُونَ (তারা পুরুষ), تَذْهَبُ (সে নারী / তুমি পুরুষ), يَذْهَبْنَ (তারা নারী), أَذْهَبُ (আমি), تَذْهَبُونَ (তোমরা পুরুষ)। এর আগে سَـ বসলে নিশ্চিত ভবিষ্যৎ বোঝায় (سَأَكْتُبُ «আমি লিখব»), আর لَا বসলে না-বোধক হয় (لَا أَفْهَمُ)। এই পাঠে فُعُولٌ ওজনের মাসদার (دُخُولٌ، خُرُوجٌ) এবং أَمَّا ... فَـ «আর ... তো» শেখানো হয়েছে।"
+ },
+ "words": {
+  "darasa": {
+   "ar": "دَرَسَ",
+   "bn": "পড়াশোনা করা, অধ্যয়ন করা",
+   "en": "to study",
+   "t": "v",
+   "pres": "يَدْرُسُ",
+   "mas": "دَرْسٌ"
+  },
+  "sakana": {
+   "ar": "سَكَنَ",
+   "bn": "বাস করা, থাকা",
+   "en": "to live, to stay",
+   "t": "v",
+   "pres": "يَسْكُنُ",
+   "mas": "سَكَنٌ"
+  },
+  "mata": {
+   "ar": "مَاتَ",
+   "bn": "মারা যাওয়া",
+   "en": "to die",
+   "t": "v",
+   "pres": "يَمُوتُ",
+   "mas": "مَوْتٌ"
+  },
+  "shakara": {
+   "ar": "شَكَرَ",
+   "bn": "ধন্যবাদ দেওয়া, কৃতজ্ঞতা জানানো",
+   "en": "to thank",
+   "t": "v",
+   "pres": "يَشْكُرُ",
+   "mas": "شُكْرٌ"
+  },
+  "saida": {
+   "ar": "صَعِدَ",
+   "bn": "ওপরে ওঠা, চড়া",
+   "en": "to go up, to climb",
+   "t": "v",
+   "pres": "يَصْعَدُ",
+   "mas": "صُعُودٌ"
+  },
+  "nasiya": {
+   "ar": "نَسِيَ",
+   "bn": "ভুলে যাওয়া",
+   "en": "to forget",
+   "t": "v",
+   "pres": "يَنْسَى",
+   "mas": "نِسْيَانٌ",
+   "note_en": "The book lists it as نَسِيتُ \"I forgot\".",
+   "note_bn": "বইয়ে শব্দটি نَسِيتُ «আমি ভুলে গেছি» রূপে দেওয়া আছে।"
+  },
+  "qarib_rel": {
+   "ar": "قَرِيبٌ",
+   "bn": "আত্মীয়",
+   "en": "relative",
+   "t": "n",
+   "g": "m",
+   "pl": "أَقْرِبَاءُ",
+   "note_en": "The same word also means \"near\". قَرِيبٌ لِي = a relative of mine.",
+   "note_bn": "একই শব্দের আরেক অর্থ «কাছে»। قَرِيبٌ لِي = আমার এক আত্মীয়।"
+  },
+  "mahatta": {
+   "ar": "مَحَطَّةٌ",
+   "bn": "স্টেশন, স্টপ",
+   "en": "station, stop",
+   "t": "n",
+   "g": "f",
+   "pl": "مَحَطَّاتٌ"
+  },
+  "hallaq": {
+   "ar": "حَلَّاقٌ",
+   "bn": "নাপিত",
+   "en": "barber",
+   "t": "n",
+   "g": "m",
+   "pl": "حَلَّاقُونَ"
+  },
+  "aruzz": {
+   "ar": "أَرُزٌّ",
+   "bn": "চাল, ভাত",
+   "en": "rice",
+   "t": "n",
+   "g": "m"
+  },
+  "unwan": {
+   "ar": "عُنْوَانٌ",
+   "bn": "ঠিকানা",
+   "en": "address",
+   "t": "n",
+   "g": "m",
+   "pl": "عَنَاوِينُ"
+  },
+  "thiyab": {
+   "ar": "ثِيَابٌ",
+   "bn": "কাপড়চোপড়, জামাকাপড়",
+   "en": "clothes",
+   "t": "n",
+   "g": "m",
+   "sg": "ثَوْبٌ"
+  },
+  "qaadim": {
+   "ar": "قَادِمٌ",
+   "bn": "আগামী, পরের; আগত",
+   "en": "coming, next",
+   "t": "a"
+  },
+  "bitaqa": {
+   "ar": "بِطَاقَةٌ",
+   "bn": "কার্ড, ভিজিটিং কার্ড",
+   "en": "card, visiting card",
+   "t": "n",
+   "g": "f",
+   "pl": "بِطَاقَاتٌ"
+  },
+  "risala": {
+   "ar": "رِسَالَةٌ",
+   "bn": "চিঠি",
+   "en": "letter",
+   "t": "n",
+   "g": "f",
+   "pl": "رَسَائِلُ"
+  },
+  "saydaliyya": {
+   "ar": "صَيْدَلِيَّةٌ",
+   "bn": "ফার্মেসি, ওষুধের দোকান",
+   "en": "pharmacy",
+   "t": "n",
+   "g": "f"
+  },
+  "khayl": {
+   "ar": "خَيْلٌ",
+   "bn": "ঘোড়া (সমষ্টিগত)",
+   "en": "horses",
+   "t": "n",
+   "g": "f",
+   "pl": "خُيُولٌ",
+   "note_en": "A collective word for horses, treated as feminine.",
+   "note_bn": "ঘোড়ার সমষ্টিবাচক শব্দ, স্ত্রীলিঙ্গ হিসেবে ব্যবহৃত হয়।"
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝানোর অব্যয় (করবে)",
+   "en": "will (particle of the future)",
+   "t": "p",
+   "note_en": "Joined to the present tense: سَأَكْتُبُ \"I will write\". Not used in questions.",
+   "note_bn": "মুযারি-র সাথে যুক্ত হয়: سَأَكْتُبُ «আমি লিখব»। প্রশ্নে ব্যবহৃত হয় না।"
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (মুযারি-কে না-বোধক করে)",
+   "en": "not (with the present tense)",
+   "t": "p",
+   "note_en": "The past is negated with مَا, the present with لَا: لَا أَفْهَمُ.",
+   "note_bn": "অতীতকাল মাযি না-বোধক হয় مَا দিয়ে, মুযারি হয় لَا দিয়ে: لَا أَفْهَمُ।"
+  },
+  "amma": {
+   "ar": "أَمَّا",
+   "bn": "আর ... তো, ... এর ব্যাপারে বললে",
+   "en": "as for",
+   "t": "p",
+   "note_en": "What follows takes فَـ: أَمَّا أَنَا فَأَسْكُنُ هُنَا.",
+   "note_bn": "পরের অংশে فَـ যুক্ত হয়: أَمَّا أَنَا فَأَسْكُنُ هُنَا।"
+  },
+  "tabaan": {
+   "ar": "طَبْعًا",
+   "bn": "অবশ্যই",
+   "en": "of course",
+   "t": "p"
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "t": "p"
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "t": "n",
+   "g": "m"
+  },
+  "kulliyyat_ulum": {
+   "ar": "كُلِّيَّةُ الْعُلُومِ",
+   "bn": "বিজ্ঞান অনুষদ",
+   "en": "faculty of science",
+   "t": "x"
+  },
+  "kulliyyat_adab": {
+   "ar": "كُلِّيَّةُ الْآدَابِ",
+   "bn": "কলা অনুষদ, সাহিত্য অনুষদ",
+   "en": "faculty of arts",
+   "t": "x"
+  },
+  "fi_aman": {
+   "ar": "فِي أَمَانِ اللَّهِ",
+   "bn": "আল্লাহর হেফাজতে (বিদায়ের সময়)",
+   "en": "in Allah’s protection (said when parting)",
+   "t": "x"
+  },
+  "ila_liqa": {
+   "ar": "إِلَى اللِّقَاءِ",
+   "bn": "আবার দেখা হবে",
+   "en": "see you again, goodbye",
+   "t": "x"
+  },
+  "masdar": {
+   "ar": "مَصْدَرٌ",
+   "bn": "মাসদার, ক্রিয়াবিশেষ্য",
+   "en": "verbal noun (masdar)",
+   "t": "n",
+   "g": "m",
+   "pl": "مَصَادِرُ"
+  },
+  "harf_istiqbal": {
+   "ar": "حَرْفُ الِاسْتِقْبَالِ",
+   "bn": "ভবিষ্যৎকালের অব্যয় (سَـ)",
+   "en": "the particle of the future (سَـ)",
+   "t": "x"
+  },
+  "dukhul": {
+   "ar": "دُخُولٌ",
+   "bn": "প্রবেশ, ঢোকা",
+   "en": "entering, entry",
+   "t": "n",
+   "g": "m"
+  },
+  "khuruj": {
+   "ar": "خُرُوجٌ",
+   "bn": "বের হওয়া, প্রস্থান",
+   "en": "going out, exit",
+   "t": "n",
+   "g": "m"
+  },
+  "sujud": {
+   "ar": "سُجُودٌ",
+   "bn": "সিজদা",
+   "en": "prostration (sujud)",
+   "t": "n",
+   "g": "m"
+  },
+  "ruku": {
+   "ar": "رُكُوعٌ",
+   "bn": "রুকু",
+   "en": "bowing (ruku’)",
+   "t": "n",
+   "g": "m"
+  },
+  "julus": {
+   "ar": "جُلُوسٌ",
+   "bn": "বসা",
+   "en": "sitting",
+   "t": "n",
+   "g": "m"
+  },
+  "nuzul": {
+   "ar": "نُزُولٌ",
+   "bn": "নামা, অবতরণ",
+   "en": "getting off, coming down",
+   "t": "n",
+   "g": "m"
+  },
+  "rujuu": {
+   "ar": "رُجُوعٌ",
+   "bn": "ফিরে আসা",
+   "en": "returning, return",
+   "t": "n",
+   "g": "m"
+  },
+  "rukub": {
+   "ar": "رُكُوبٌ",
+   "bn": "চড়া, আরোহণ",
+   "en": "riding",
+   "t": "n",
+   "g": "m"
+  },
+  "suud": {
+   "ar": "صُعُودٌ",
+   "bn": "ওপরে ওঠা, আরোহণ",
+   "en": "going up, climbing",
+   "t": "n",
+   "g": "m"
+  },
+  "thanawiyya": {
+   "ar": "الْمَدْرَسَةُ الثَّانَوِيَّةُ",
+   "bn": "মাধ্যমিক বিদ্যালয়",
+   "en": "secondary school",
+   "t": "n",
+   "g": "f"
+  },
+  "mamnu": {
+   "ar": "مَمْنُوعٌ",
+   "bn": "নিষিদ্ধ, নিষেধ",
+   "en": "forbidden, not allowed",
+   "t": "a"
+  },
+  "alhajj": {
+   "ar": "الْحَجُّ",
+   "bn": "হজ",
+   "en": "the Hajj (pilgrimage)",
+   "t": "n",
+   "g": "m"
+  },
+  "yadhhabuna": {
+   "ar": "يَذْهَبُونَ",
+   "bn": "তারা (পুরুষ) যায়",
+   "en": "they (m.) go",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "tadhhabu": {
+   "ar": "تَذْهَبُ",
+   "bn": "সে (নারী) যায়; তুমি (পুরুষ) যাও",
+   "en": "she goes; you (m.) go",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "yadhhabna": {
+   "ar": "يَذْهَبْنَ",
+   "bn": "তারা (নারী) যায়",
+   "en": "they (f.) go",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "adhhabu": {
+   "ar": "أَذْهَبُ",
+   "bn": "আমি যাই",
+   "en": "I go",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "tadhhabuna": {
+   "ar": "تَذْهَبُونَ",
+   "bn": "তোমরা (পুরুষ) যাও",
+   "en": "you (m. pl.) go",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "sayadhhabu": {
+   "ar": "سَيَذْهَبُ",
+   "bn": "সে (পুরুষ) যাবে",
+   "en": "he will go",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "salman": {
+   "ar": "سَلْمَانُ",
+   "bn": "সালমান",
+   "en": "Salman",
+   "t": "m"
+  },
+  "walid": {
+   "ar": "الْوَلِيدُ",
+   "bn": "আল-ওয়ালীদ",
+   "en": "al-Walid",
+   "t": "m"
+  }
+ },
+ "known": {
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ahlan": {
+   "ar": "أَهْلًا وَسَهْلًا وَمَرْحَبًا",
+   "bn": "স্বাগতম, আহলান ওয়া সাহলান",
+   "en": "welcome",
+   "b": 2,
+   "l": 4
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3,
+   "sg": "أُخْتٌ"
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "an": {
+   "ar": "عَنْ",
+   "bn": "থেকে (দূরে)",
+   "en": "from, away from",
+   "b": 3,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "bahatha": {
+   "ar": "بَحَثَ",
+   "bn": "খোঁজা",
+   "en": "to look for",
+   "b": 3,
+   "l": 7
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "bunayya": {
+   "ar": "يَا بُنَيَّ",
+   "bn": "ও আমার ছোট্ট ছেলে! (আদর করে)",
+   "en": "O my little son!",
+   "b": 3,
+   "l": 6
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "faala": {
+   "ar": "فَعَلَ",
+   "bn": "করা",
+   "en": "to do",
+   "b": 3,
+   "l": 10
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be pleased, to be glad",
+   "b": 3,
+   "l": 6
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে (পুংলিঙ্গ)",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hafila": {
+   "ar": "حَافِلَةٌ",
+   "bn": "বাস",
+   "en": "bus",
+   "b": 2,
+   "l": 9
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ (আল্লাহ চাইলে)",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8
+  },
+  "jami": {
+   "ar": "الْجَمِيعُ",
+   "bn": "সবাই",
+   "en": "everyone, all",
+   "b": 3,
+   "l": 7
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "kursi": {
+   "ar": "كُرْسِيٌّ",
+   "bn": "চেয়ার",
+   "en": "chair",
+   "b": 1,
+   "l": 1
+  },
+  "lahm": {
+   "ar": "لَحْمٌ",
+   "bn": "মাংস",
+   "en": "meat",
+   "b": 1,
+   "l": 3
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "masha_allah": {
+   "ar": "مَا شَاءَ اللَّهُ",
+   "bn": "মাশাআল্লাহ (আল্লাহ যা চেয়েছেন)",
+   "en": "what Allah has willed (said in admiration)",
+   "b": 3,
+   "l": 3
+  },
+  "masna": {
+   "ar": "مَصْنَعٌ",
+   "bn": "কারখানা",
+   "en": "factory",
+   "b": 3,
+   "l": 10
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "muhandis": {
+   "ar": "مُهَنْدِسٌ",
+   "bn": "প্রকৌশলী",
+   "en": "engineer",
+   "b": 1,
+   "l": 3
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "nazala": {
+   "ar": "نَزَلَ",
+   "bn": "নামা",
+   "en": "to get off, to come down",
+   "b": 3,
+   "l": 10
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "qama": {
+   "ar": "قَامَ",
+   "bn": "দাঁড়ানো, উঠে দাঁড়ানো",
+   "en": "to stand up",
+   "b": 3,
+   "l": 7
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "b": 1,
+   "l": 3
+  },
+  "qarya": {
+   "ar": "قَرْيَةٌ",
+   "bn": "গ্রাম",
+   "en": "village",
+   "b": 2,
+   "l": 3
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "rakiba": {
+   "ar": "رَكِبَ",
+   "bn": "চড়া, আরোহণ করা",
+   "en": "to ride, to get on (a vehicle)",
+   "b": 3,
+   "l": 10
+  },
+  "rijal": {
+   "ar": "رِجَالٌ",
+   "bn": "পুরুষেরা, লোকেরা",
+   "en": "men",
+   "b": 2,
+   "l": 3,
+   "sg": "رَجُلٌ"
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "saiq": {
+   "ar": "سَائِقٌ",
+   "bn": "চালক, ড্রাইভার",
+   "en": "driver",
+   "b": 3,
+   "l": 9
+  },
+  "sana": {
+   "ar": "سَنَةٌ",
+   "bn": "বছর",
+   "en": "year",
+   "b": 2,
+   "l": 8
+  },
+  "sayyidi": {
+   "ar": "يَا سَيِّدِي",
+   "bn": "জনাব! (পুরুষকে সম্মান করে ডাকা)",
+   "en": "Sir!",
+   "b": 2,
+   "l": 2
+  },
+  "shari": {
+   "ar": "شَارِعٌ",
+   "bn": "রাস্তা",
+   "en": "street",
+   "b": 1,
+   "l": 5
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ, বয়স্ক মানুষ",
+   "en": "old man, shaykh",
+   "b": 1,
+   "l": 5
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "tuhibbu": {
+   "ar": "تُحِبُّ",
+   "bn": "তুমি ভালোবাসো (পুরুষ)",
+   "en": "you love, you like (masculine)",
+   "b": 2,
+   "l": 1,
+   "verb": "أَحَبَّ"
+  },
+  "ula": {
+   "ar": "أُولَى",
+   "bn": "প্রথম (স্ত্রী)",
+   "en": "first (feminine)",
+   "b": 3,
+   "l": 3
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "usbu": {
+   "ar": "أُسْبُوعٌ",
+   "bn": "সপ্তাহ",
+   "en": "week",
+   "b": 2,
+   "l": 5
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  },
+  "yunus": {
+   "ar": "يُونُسُ",
+   "bn": "ইউনুস",
+   "en": "Yunus",
+   "b": 2,
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الشَّيْخُ وَالْبِطَاقَةُ",
+   "bn": "বৃদ্ধ লোক আর কার্ড",
+   "en": "The old man and the card"
+  },
+  "lines": [
+   {
+    "ar": "يُونُسُ|yunus طَالِبٌ|talib فِي|fi كُلِّيَّةِ|kulliyyat_ulum الْعُلُومِ،|kulliyyat_ulum يَدْرُسُ|darasa فِي|fi السَّنَةِ|sana الْأُولَى.|ula",
+    "bn": "ইউনুস বিজ্ঞান অনুষদের ছাত্র, সে প্রথম বর্ষে পড়ে।",
+    "en": "Yunus is a student in the Faculty of Science; he studies in the first year."
+   },
+   {
+    "ar": "يَسْكُنُ|sakana مَعَ|maa أَبِيهِ|ab+hu وَأُمِّهِ،|wa+umm+hu وَبَيْتُهُمْ|wa+bayt+hum قَرِيبٌ|qarib مِنْ|min مَحَطَّةِ|mahatta الْحَافِلَاتِ.|hafila",
+    "bn": "সে বাবা-মায়ের সাথে থাকে, আর তাদের বাড়ি বাস স্টেশনের কাছে।",
+    "en": "He lives with his father and mother, and their house is near the bus station."
+   },
+   {
+    "ar": "كُلَّ|kull صَبَاحٍ|sabah يَرْكَبُ|rakiba الْحَافِلَةَ|hafila إِلَى|ila الْجَامِعَةِ،|jamia وَفِي|wa+fi الْمَسَاءِ|masa يَرْجِعُ|rajaa إِلَى|ila الْبَيْتِ.|bayt",
+    "bn": "প্রতিদিন সকালে সে বাসে চড়ে বিশ্ববিদ্যালয়ে যায়, আর সন্ধ্যায় বাড়ি ফেরে।",
+    "en": "Every morning he takes the bus to the university, and in the evening he returns home."
+   },
+   {
+    "ar": "أَمْسِ|amsi صَعِدَ|saida شَيْخٌ|shaykh كَبِيرٌ|kabir إِلَى|ila الْحَافِلَةِ،|hafila وَفِي|wa+fi يَدِهِ|yad+hu رِسَالَةٌ.|risala",
+    "bn": "গতকাল একজন বৃদ্ধ লোক বাসে উঠলেন, তাঁর হাতে একটা চিঠি।",
+    "en": "Yesterday an old man got on the bus with a letter in his hand."
+   },
+   {
+    "ar": "جَلَسَ|jalasa الشَّيْخُ|shaykh أَمَامَ|amama يُونُسَ|yunus وَقَالَ:|wa+qala «يَا|bunayya بُنَيَّ،|bunayya أَنَا|ana لَا|la_nafy أَعْرِفُ|arafa هَذِهِ|hadhihi الْمَدِينَةَ.»|madina",
+    "bn": "বৃদ্ধ লোকটি ইউনুসের সামনে বসলেন এবং বললেন, «বাবা, আমি এই শহর চিনি না।»",
+    "en": "The old man sat down in front of Yunus and said, “My son, I don’t know this city.”"
+   },
+   {
+    "ar": "«أَتَعْرِفُ|a+arafa هَذَا|hadha الْعُنْوَانَ؟|unwan أَنَا|ana أَبْحَثُ|bahatha عَنْ|an قَرِيبٍ|qarib_rel لِي.»|li+i",
+    "bn": "«তুমি কি এই ঠিকানাটা চেনো? আমি আমার এক আত্মীয়কে খুঁজছি।»",
+    "en": "“Do you know this address? I am looking for a relative of mine.”"
+   },
+   {
+    "ar": "أَخَذَ|akhadha يُونُسُ|yunus الرِّسَالَةَ|risala وَقَرَأَهَا،|wa+qaraa+ha ثُمَّ|thumma قَالَ:|qala «لَيْسَ|laysa فِي|fi الرِّسَالَةِ|risala عُنْوَانٌ|unwan يَا|sayyidi سَيِّدِي!»|sayyidi",
+    "bn": "ইউনুস চিঠিটা নিয়ে পড়ল, তারপর বলল, «জনাব, চিঠিতে তো কোনো ঠিকানা নেই!»",
+    "en": "Yunus took the letter and read it, then said, “There is no address in the letter, sir!”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «الْعُنْوَانُ|unwan عَلَى|ala بِطَاقَةٍ|bitaqa صَغِيرَةٍ.»|saghir وَبَحَثَ|wa+bahatha عَنْهَا|an+ha فِي|fi جَيْبِهِ،|jayb+hu ثُمَّ|thumma قَالَ:|qala «نَسِيتُ|nasiya الْبِطَاقَةَ|bitaqa فِي|fi الْقَرْيَةِ!»|qarya",
+    "bn": "বৃদ্ধ বললেন, «ঠিকানাটা একটা ছোট কার্ডে আছে।» তিনি পকেটে সেটা খুঁজলেন, তারপর বললেন, «কার্ডটা গ্রামে ভুলে রেখে এসেছি!»",
+    "en": "The old man said, “The address is on a small card.” He looked for it in his pocket, then said, “I forgot the card in the village!”"
+   },
+   {
+    "ar": "قَالَ|qala يُونُسُ:|yunus «مَا|ma اسْمُ|ism قَرِيبِكَ؟»|qarib_rel+ka قَالَ|qala الشَّيْخُ:|shaykh «اسْمُهُ|ism+hu حَامِدٌ،|hamid وَهُوَ|wa+huwa مُهَنْدِسٌ|muhandis فِي|fi مَصْنَعٍ.»|masna",
+    "bn": "ইউনুস বলল, «আপনার আত্মীয়ের নাম কী?» বৃদ্ধ বললেন, «তার নাম হামিদ, সে একটা কারখানায় প্রকৌশলী।»",
+    "en": "Yunus said, “What is your relative’s name?” The old man said, “His name is Hamid, and he is an engineer in a factory.”"
+   },
+   {
+    "ar": "فَرِحَ|fariha يُونُسُ|yunus وَقَالَ:|wa+qala «حَامِدٌ|hamid الْمُهَنْدِسُ|muhandis أَبِي!|ab+i أَعْرِفُ|arafa عُنْوَانَهُ|unwan+hu طَبْعًا!»|tabaan",
+    "bn": "ইউনুস খুশি হয়ে বলল, «প্রকৌশলী হামিদ তো আমার বাবা! তাঁর ঠিকানা আমি অবশ্যই জানি!»",
+    "en": "Yunus was glad and said, “Hamid the engineer is my father! Of course I know his address!”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «مَا|masha_allah شَاءَ|masha_allah اللَّهُ!|masha_allah أَنَا|ana عَمُّ|amm أَبِيكَ.|ab+ka أَشْكُرُكَ|shakara+ka يَا|bunayya بُنَيَّ.»|bunayya",
+    "bn": "বৃদ্ধ বললেন, «মাশাআল্লাহ! আমি তোমার বাবার চাচা। তোমাকে ধন্যবাদ, বাবা।»",
+    "en": "The old man said, “Masha’Allah! I am your father’s uncle. Thank you, my son.”"
+   },
+   {
+    "ar": "قَالَ|qala يُونُسُ:|yunus «سَأَنْزِلُ|sa+nazala فِي|fi الْمَحَطَّةِ|mahatta الْقَادِمَةِ،|qaadim وَبَيْتُنَا|wa+bayt+na قَرِيبٌ|qarib مِنْهَا.»|min+ha",
+    "bn": "ইউনুস বলল, «আমি পরের স্টেশনে নামব, আর আমাদের বাড়ি সেখান থেকে কাছেই।»",
+    "en": "Yunus said, “I will get off at the next station, and our house is near it.”"
+   },
+   {
+    "ar": "قَامَ|qama الشَّيْخُ|shaykh إِلَى|ila الْبَابِ،|bab فَقَالَ|fa+qala السَّائِقُ:|saiq «النُّزُولُ|nuzul مِنْ|min هَذَا|hadha الْبَابِ|bab مَمْنُوعٌ|mamnu يَا|sayyidi سَيِّدِي!»|sayyidi",
+    "bn": "বৃদ্ধ উঠে দরজার দিকে গেলেন, তখন চালক বলল, «জনাব, এই দরজা দিয়ে নামা নিষেধ!»",
+    "en": "The old man got up and went to the door, and the driver said, “Getting off by this door is not allowed, sir!”"
+   },
+   {
+    "ar": "نَزَلَ|nazala يُونُسُ|yunus وَالشَّيْخُ|wa+shaykh مِنَ|min الْحَافِلَةِ.|hafila وَفِي|wa+fi الشَّارِعِ|shari صَيْدَلِيَّةٌ|saydaliyya وَدُكَّانُ|wa+dukkan حَلَّاقٍ.|hallaq",
+    "bn": "ইউনুস আর বৃদ্ধ বাস থেকে নামলেন। রাস্তায় একটা ফার্মেসি আর একটা নাপিতের দোকান আছে।",
+    "en": "Yunus and the old man got off the bus. On the street there is a pharmacy and a barber’s shop."
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «سَأَدْخُلُ|sa+dakhala الصَّيْدَلِيَّةَ،|saydaliyya ثُمَّ|thumma أَذْهَبُ|adhhabu إِلَى|ila الْحَلَّاقِ.»|hallaq",
+    "bn": "বৃদ্ধ বললেন, «আমি ফার্মেসিতে ঢুকব, তারপর নাপিতের কাছে যাব।»",
+    "en": "The old man said, “I will go into the pharmacy, then I’ll go to the barber.”"
+   },
+   {
+    "ar": "بَعْدَ|bada خُرُوجِهِ|khuruj+hu مِنَ|min الصَّيْدَلِيَّةِ|saydaliyya دَخَلَ|dakhala مَعَ|maa يُونُسَ|yunus دُكَّانَ|dukkan الْحَلَّاقِ،|hallaq وَفِيهِ|wa+fihi رَجُلٌ|rajul عَلَى|ala الْكُرْسِيِّ.|kursi",
+    "bn": "ফার্মেসি থেকে বের হওয়ার পর তিনি ইউনুসকে নিয়ে নাপিতের দোকানে ঢুকলেন; সেখানে চেয়ারে একজন লোক বসা।",
+    "en": "After coming out of the pharmacy, he went into the barber’s shop with Yunus, and there was a man in the chair."
+   },
+   {
+    "ar": "قَالَ|qala يُونُسُ:|yunus «أَبِي!|ab+i مَاذَا|madha تَفْعَلُ|faala هُنَا؟»|huna فَقَالَ|fa+qala أَبُوهُ:|ab+hu «مَاذَا|madha يَفْعَلُ|faala الرِّجَالُ|rijal عِنْدَ|inda الْحَلَّاقِ؟»|hallaq",
+    "bn": "ইউনুস বলল, «আব্বু! আপনি এখানে কী করছেন?» তার বাবা বললেন, «পুরুষেরা নাপিতের কাছে কী করে?»",
+    "en": "Yunus said, “Father! What are you doing here?” His father said, “What do men do at the barber’s?”"
+   },
+   {
+    "ar": "ثُمَّ|thumma رَأَى|raa حَامِدٌ|hamid الشَّيْخَ|shaykh فَقَالَ:|fa+qala «عَمِّي!|amm+i أَهْلًا|ahlan وَسَهْلًا!|ahlan مِنْ|min أَيْنَ|ayna أَنْتَ|anta قَادِمٌ؟»|qaadim",
+    "bn": "তারপর হামিদ বৃদ্ধকে দেখে বললেন, «চাচা! স্বাগতম! আপনি কোথা থেকে আসছেন?»",
+    "en": "Then Hamid saw the old man and said, “My uncle! Welcome! Where are you coming from?”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «مِنَ|min الْقَرْيَةِ.|qarya سَأَذْهَبُ|sa+adhhabu إِلَى|ila الْحَجِّ|alhajj بَعْدَ|bada أُسْبُوعٍ|usbu إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "বৃদ্ধ বললেন, «গ্রাম থেকে। ইনশাআল্লাহ এক সপ্তাহ পরে আমি হজে যাব।»",
+    "en": "The old man said, “From the village. I will go on Hajj in a week, in sha’ Allah.”"
+   },
+   {
+    "ar": "قَالَ|qala سَلْمَانُ|salman الْحَلَّاقُ|hallaq لَهُمْ:|li+hum «إِلَى|ila_liqa اللِّقَاءِ!»|ila_liqa وَقَالَ|wa+qala حَامِدٌ:|hamid «فِي|fi_aman أَمَانِ|fi_aman اللَّهِ.»|fi_aman",
+    "bn": "নাপিত সালমান তাদের বলল, «আবার দেখা হবে!» আর হামিদ বললেন, «আল্লাহর হেফাজতে থাকুন।»",
+    "en": "Salman the barber said to them, “See you again!” And Hamid said, “In Allah’s protection.”"
+   },
+   {
+    "ar": "وَبَعْدَ|wa+bada رُجُوعِهِمْ|rujuu+hum إِلَى|ila الْبَيْتِ|bayt أَكَلَ|akala الْجَمِيعُ|jami الْأَرُزَّ|aruzz وَاللَّحْمَ.|wa+lahm",
+    "bn": "বাড়ি ফেরার পর সবাই ভাত আর মাংস খেল।",
+    "en": "After they returned home, everyone ate rice and meat."
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «عِنْدِي|inda+i خَيْلٌ|khayl فِي|fi الْقَرْيَةِ.|qarya أَتُحِبُّ|a+tuhibbu رُكُوبَ|rukub الْخَيْلِ|khayl يَا|ya يُونُسُ؟»|yunus",
+    "bn": "বৃদ্ধ বললেন, «গ্রামে আমার ঘোড়া আছে। ইউনুস, তুমি কি ঘোড়ায় চড়তে ভালোবাসো?»",
+    "en": "The old man said, “I have horses in the village. Do you like riding horses, Yunus?”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «أَنْتَ|anta وَأَخَوَاتُكَ|wa+akhawat+ka تَذْهَبُونَ|tadhhabuna إِلَى|ila الْقَرْيَةِ|qarya غَدًا|ghadan مَعَ|maa عَمِّي.|amm+i أَمَّا|amma أَنَا|ana فَأَذْهَبُ|fa+adhhabu إِلَى|ila الْمَصْنَعِ.»|masna",
+    "bn": "হামিদ বললেন, «তুমি আর তোমার বোনেরা কাল চাচার সাথে গ্রামে যাচ্ছ। আর আমি তো কারখানায় যাচ্ছি।»",
+    "en": "Hamid said, “You and your sisters are going to the village tomorrow with my uncle. As for me, I am going to the factory.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «نَعَمْ،|naam وَلَكِنْ|wa+lakin أَيْنَ|ayna ثِيَابِي؟|thiyab+i نَسِيتُهَا|nasiya+ha فِي|fi الْحَافِلَةِ!»|hafila",
+    "bn": "বৃদ্ধ বললেন, «হ্যাঁ, কিন্তু আমার কাপড়চোপড় কোথায়? ওগুলো তো বাসে ভুলে রেখে এসেছি!»",
+    "en": "The old man said, “Yes, but where are my clothes? I forgot them on the bus!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا نَسِيَ الشَّيْخُ فِي الْقَرْيَةِ؟",
+   "bn": "বৃদ্ধ লোকটি গ্রামে কী ভুলে রেখে এসেছিলেন?",
+   "en": "What did the old man forget in the village?",
+   "o": [
+    "الْبِطَاقَةَ",
+    "الرِّسَالَةَ",
+    "الْأَرُزَّ",
+    "الْخَيْلَ"
+   ]
+  },
+  {
+   "q": "مَنْ حَامِدٌ؟",
+   "bn": "হামিদ কে?",
+   "en": "Who is Hamid?",
+   "o": [
+    "أَبُو يُونُسَ",
+    "سَائِقُ الْحَافِلَةِ",
+    "الْحَلَّاقُ",
+    "أَخُو يُونُسَ"
+   ]
+  },
+  {
+   "q": "أَيْنَ رَأَى يُونُسُ أَبَاهُ؟",
+   "bn": "ইউনুস তার বাবাকে কোথায় দেখল?",
+   "en": "Where did Yunus see his father?",
+   "o": [
+    "عِنْدَ الْحَلَّاقِ",
+    "فِي الصَّيْدَلِيَّةِ",
+    "فِي الْحَافِلَةِ",
+    "فِي الْمَصْنَعِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "darasa",
+   "a": "أَخِي",
+   "b": "فِي كُلِّيَّةِ الطِّبِّ.",
+   "o": [
+    "يَدْرُسُ",
+    "يَدْرُسُونَ",
+    "يَدْرُسْنَ",
+    "تَدْرُسُونَ"
+   ],
+   "bn": "আমার ভাই মেডিকেল কলেজে পড়ে।",
+   "en": "My brother studies in the Faculty of Medicine."
+  },
+  {
+   "w": "sakana",
+   "a": "يَا إِخْوَانُ، أَيْنَ",
+   "b": "أَنْتُمْ؟",
+   "o": [
+    "تَسْكُنُونَ",
+    "يَسْكُنُ",
+    "أَسْكُنُ",
+    "تَسْكُنُ"
+   ],
+   "bn": "ভাইয়েরা, তোমরা কোথায় থাকো?",
+   "en": "Brothers, where do you live?"
+  },
+  {
+   "w": "tadhhabu",
+   "a": "أَيْنَ",
+   "b": "أَنْتَ يَا بِلَالُ؟",
+   "o": [
+    "تَذْهَبُ",
+    "يَذْهَبُونَ",
+    "أَذْهَبُ",
+    "يَذْهَبْنَ"
+   ],
+   "bn": "বিলাল, তুমি কোথায় যাচ্ছ?",
+   "en": "Where are you going, Bilal?"
+  },
+  {
+   "w": "sa",
+   "a": "",
+   "b": "إِلَى السُّوقِ غَدًا إِنْ شَاءَ اللَّهُ.",
+   "o": [
+    "سَأَذْهَبُ",
+    "ذَهَبْتُ",
+    "ذَهَبُوا",
+    "ذَهَبَتْ"
+   ],
+   "bn": "ইনশাআল্লাহ আমি কাল বাজারে যাব।",
+   "en": "I will go to the market tomorrow, in sha’ Allah."
+  },
+  {
+   "w": "la_nafy",
+   "a": "أَنَا",
+   "b": "أَفْهَمُ هَذَا الدَّرْسَ.",
+   "o": [
+    "لَا",
+    "لَيْسَ",
+    "عَلَى",
+    "مِنْ"
+   ],
+   "bn": "আমি এই পাঠটা বুঝি না।",
+   "en": "I don’t understand this lesson."
+  },
+  {
+   "w": "amma",
+   "a": "أَخِي طَبِيبٌ،",
+   "b": "أَنَا فَمُهَنْدِسٌ.",
+   "o": [
+    "أَمَّا",
+    "أَمْ",
+    "أَوْ",
+    "إِنَّ"
+   ],
+   "bn": "আমার ভাই ডাক্তার, আর আমি তো প্রকৌশলী।",
+   "en": "My brother is a doctor; as for me, I am an engineer."
+  },
+  {
+   "w": "mahatta",
+   "a": "سَأَنْزِلُ فِي",
+   "b": "الْقَادِمَةِ.",
+   "o": [
+    "الْمَحَطَّةِ",
+    "الرِّسَالَةِ",
+    "الْبِطَاقَةِ",
+    "الْكَلِمَةِ"
+   ],
+   "bn": "আমি পরের স্টেশনে নামব।",
+   "en": "I will get off at the next station."
+  },
+  {
+   "w": "hallaq",
+   "a": "ذَهَبَ أَبِي إِلَى",
+   "b": "لِأَنَّ شَعْرَهُ طَوِيلٌ.",
+   "o": [
+    "الْحَلَّاقِ",
+    "الْأَرُزِّ",
+    "الْعُنْوَانِ",
+    "الْخَيْلِ"
+   ],
+   "bn": "আমার বাবা নাপিতের কাছে গেলেন, কারণ তাঁর চুল লম্বা।",
+   "en": "My father went to the barber because his hair is long."
+  },
+  {
+   "w": "aruzz",
+   "a": "أَكَلْتُ",
+   "b": "وَاللَّحْمَ.",
+   "o": [
+    "الْأَرُزَّ",
+    "الْمَحَطَّةَ",
+    "الْبِطَاقَةَ",
+    "الْحَلَّاقَ"
+   ],
+   "bn": "আমি ভাত আর মাংস খেলাম।",
+   "en": "I ate rice and meat."
+  },
+  {
+   "w": "risala",
+   "a": "كَتَبْتُ",
+   "b": "إِلَى أُمِّي.",
+   "o": [
+    "رِسَالَةً",
+    "حَلَّاقًا",
+    "أَرُزًّا",
+    "مَحَطَّةً"
+   ],
+   "bn": "আমি মাকে একটা চিঠি লিখলাম।",
+   "en": "I wrote a letter to my mother."
+  },
+  {
+   "w": "unwan",
+   "a": "مَا",
+   "b": "بَيْتِكَ؟",
+   "o": [
+    "عُنْوَانُ",
+    "أَرُزُّ",
+    "خَيْلُ",
+    "نُزُولُ"
+   ],
+   "bn": "তোমার বাড়ির ঠিকানা কী?",
+   "en": "What is the address of your house?"
+  },
+  {
+   "w": "khayl",
+   "a": "يَرْكَبُ الرَّجُلُ",
+   "b": "فِي الْقَرْيَةِ.",
+   "o": [
+    "الْخَيْلَ",
+    "الْأَرُزَّ",
+    "الْعُنْوَانَ",
+    "الرِّسَالَةَ"
+   ],
+   "bn": "লোকটি গ্রামে ঘোড়ায় চড়ে।",
+   "en": "The man rides horses in the village."
+  },
+  {
+   "w": "shakara",
+   "a": "",
+   "b": "الْمُدَرِّسَ عَلَى الدَّرْسِ.",
+   "o": [
+    "شَكَرْتُ",
+    "سَكَنْتُ",
+    "نَزَلْتُ",
+    "صَعِدْتُ"
+   ],
+   "bn": "আমি পাঠের জন্য শিক্ষককে ধন্যবাদ দিলাম।",
+   "en": "I thanked the teacher for the lesson."
+  },
+  {
+   "w": "mamnu",
+   "a": "الدُّخُولُ مِنْ هَذَا الْبَابِ",
+   "b": "",
+   "o": [
+    "مَمْنُوعٌ",
+    "حَلَّاقٌ",
+    "أَرُزٌّ",
+    "عُنْوَانٌ"
+   ],
+   "bn": "এই দরজা দিয়ে প্রবেশ নিষেধ।",
+   "en": "Entering by this door is not allowed."
+  }
+ ]
+}

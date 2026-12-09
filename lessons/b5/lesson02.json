@@ -1,0 +1,995 @@
+{
+ "book": 5,
+ "lesson": 2,
+ "title": {
+  "en": "The three moods of the present",
+  "bn": "মুদারির তিন অবস্থা"
+ },
+ "focus": {
+  "en": "A revision table of the three moods (حَالَاتٌ) of the present tense of ذَهَبَ in every person except the dual: marfu' (يَذْهَبُ), mansub after لَنْ (لَنْ يَذْهَبَ) and majzum after لَمْ (لَمْ يَذْهَبْ). The singular forms and أَنَا / نَحْنُ change only their last vowel; the forms ending in ـُونَ and ـِينَ drop their nun in the mansub and the majzum; the feminine plural in ـْنَ never changes.",
+  "bn": "ذَهَبَ ক্রিয়ার মুদারির তিন অবস্থার (حَالَاتٌ) একটি পুনরালোচনা-ছক, দ্বিবচন ছাড়া সব পুরুষে: মারফূ (يَذْهَبُ), لَنْ-এর পরে মানসূব (لَنْ يَذْهَبَ) এবং لَمْ-এর পরে মাজযূম (لَمْ يَذْهَبْ)। একবচন রূপ এবং أَنَا / نَحْنُ-এর রূপে শুধু শেষ হরকত বদলায়; ـُونَ ও ـِينَ দিয়ে শেষ হওয়া রূপগুলোর নূন মানসূব ও মাজযূমে পড়ে যায়; ـْنَ দিয়ে শেষ হওয়া স্ত্রীলিঙ্গ বহুবচন কখনো বদলায় না।"
+ },
+ "words": {
+  "halah": {
+   "ar": "حَالَةٌ",
+   "pl": "حَالَاتٌ",
+   "t": "n",
+   "g": "f",
+   "bn": "অবস্থা; (ব্যাকরণে) ক্রিয়ার রূপ-অবস্থা",
+   "en": "state; (in grammar) mood",
+   "note_en": "The lesson's title: حَالَاتُ الْمُضَارِعِ الثَّلَاثُ, the three moods of the present tense.",
+   "note_bn": "পাঠের শিরোনাম: حَالَاتُ الْمُضَارِعِ الثَّلَاثُ, মুদারির তিন অবস্থা।"
+  },
+  "mudari_marfu": {
+   "ar": "الْمُضَارِعُ الْمَرْفُوعُ",
+   "t": "x",
+   "bn": "মারফূ মুদারি",
+   "en": "the marfu' present (indicative)",
+   "note_en": "Its normal form: ends in ـُ or keeps its nun: يَذْهَبُ، يَذْهَبُونَ.",
+   "note_bn": "স্বাভাবিক রূপ: শেষে পেশ থাকে বা নূন থাকে: يَذْهَبُ، يَذْهَبُونَ।"
+  },
+  "mudari_mansub": {
+   "ar": "الْمُضَارِعُ الْمَنْصُوبُ",
+   "t": "x",
+   "bn": "মানসূব মুদারি",
+   "en": "the mansub present (subjunctive)",
+   "note_en": "After أَنْ، لَنْ and لِ: ends in ـَ or drops its nun: لَنْ يَذْهَبَ، لَنْ يَذْهَبُوا.",
+   "note_bn": "أَنْ، لَنْ ও لِ-এর পরে: শেষে যবর হয় বা নূন পড়ে যায়: لَنْ يَذْهَبَ، لَنْ يَذْهَبُوا।"
+  },
+  "mudari_majzum": {
+   "ar": "الْمُضَارِعُ الْمَجْزُومُ",
+   "t": "x",
+   "bn": "মাজযূম মুদারি",
+   "en": "the majzum present (jussive)",
+   "note_en": "After لَمْ and لَا of prohibition: ends in sukun or drops its nun: لَمْ يَذْهَبْ، لَمْ يَذْهَبُوا.",
+   "note_bn": "لَمْ ও নিষেধের لَا-এর পরে: শেষে সুকূন হয় বা নূন পড়ে যায়: لَمْ يَذْهَبْ، لَمْ يَذْهَبُوا।"
+  },
+  "yadhhaba": {
+   "ar": "يَذْهَبَ",
+   "verb": "ذَهَبَ",
+   "t": "v",
+   "bn": "(সে) যাবে না — لَنْ-এর পরে মানসূব",
+   "en": "he (will not) go: mansub, as in لَنْ يَذْهَبَ"
+  },
+  "tadhhaba": {
+   "ar": "تَذْهَبَ",
+   "verb": "ذَهَبَ",
+   "t": "v",
+   "bn": "সে (নারী) / তুমি (পুরুষ) যাবে না — মানসূব",
+   "en": "she / you (m.) (will not) go: mansub, as in لَنْ تَذْهَبَ"
+  },
+  "nadhhaba": {
+   "ar": "نَذْهَبَ",
+   "verb": "ذَهَبَ",
+   "t": "v",
+   "bn": "আমরা যাব না — لَنْ-এর পরে মানসূব",
+   "en": "we (will not) go: mansub, as in لَنْ نَذْهَبَ"
+  }
+ },
+ "known": {
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "ফিরে আসা",
+   "en": "to return",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "বসা",
+   "en": "to sit",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "ওপর",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "লেখার টেবিল",
+   "en": "desk",
+   "b": 1,
+   "l": 1
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, its; him",
+   "b": 1,
+   "l": 10
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "ঘর, কামরা",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "wajibat": {
+   "ar": "وَاجِبَاتٌ",
+   "bn": "বাড়ির কাজ, হোমওয়ার্ক",
+   "en": "homework",
+   "b": 4,
+   "l": 2
+  },
+  "sual": {
+   "ar": "سُؤَالٌ",
+   "bn": "প্রশ্ন",
+   "en": "question",
+   "b": 2,
+   "l": 9
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5,
+   "verb": "كَتَبَ"
+  },
+  "mudari": {
+   "ar": "الْمُضَارِعُ",
+   "bn": "মুদারি (বর্তমান-ভবিষ্যৎ কাল)",
+   "en": "the present-future tense",
+   "b": 3,
+   "l": 10
+  },
+  "thalath": {
+   "ar": "ثَلَاثُ",
+   "bn": "তিন (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "three (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "fataha": {
+   "ar": "فَتَحَ",
+   "bn": "খোলা",
+   "en": "to open",
+   "b": 3,
+   "l": 5,
+   "verb": "فَتَحَ"
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "যাওয়া",
+   "en": "to go",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "lan": {
+   "ar": "لَنْ",
+   "bn": "না (ভবিষ্যৎ অস্বীকারে)",
+   "en": "will not",
+   "b": 4,
+   "l": 9
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীত অস্বীকারে, মাজযূম করে)",
+   "en": "did not (makes the present majzum)",
+   "b": 5,
+   "l": 1
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4,
+   "verb": "دَخَلَ"
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small, young",
+   "b": 1,
+   "l": 3
+  },
+  "amina": {
+   "ar": "آمِنَةُ",
+   "bn": "আমিনা",
+   "en": "Aminah",
+   "b": 1,
+   "l": 4
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী); এর",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "b": 3,
+   "l": 3,
+   "verb": "أَرَادَ"
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "laiba": {
+   "ar": "لَعِبَ",
+   "bn": "খেলা",
+   "en": "to play",
+   "b": 3,
+   "l": 7,
+   "verb": "لَعِبَ"
+  },
+  "hadiqa": {
+   "ar": "حَدِيقَةٌ",
+   "bn": "বাগান",
+   "en": "garden",
+   "b": 1,
+   "l": 7
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, তাহলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "বের হওয়া",
+   "en": "to go out",
+   "b": 1,
+   "l": 4,
+   "verb": "خَرَجَ"
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone, someone",
+   "b": 2,
+   "l": 1
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "wadaa": {
+   "ar": "وَضَعَ",
+   "bn": "রাখা",
+   "en": "to put",
+   "b": 3,
+   "l": 7,
+   "verb": "وَضَعَ"
+  },
+  "ulba": {
+   "ar": "عُلْبَةٌ",
+   "bn": "কৌটা, বাক্স",
+   "en": "box, packet",
+   "b": 4,
+   "l": 8
+  },
+  "halwa": {
+   "ar": "حَلْوَى",
+   "bn": "মিষ্টি",
+   "en": "sweets",
+   "b": 4,
+   "l": 6
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে",
+   "en": "who, which (m. sg.)",
+   "b": 1,
+   "l": 9
+  },
+  "hafiza": {
+   "ar": "حَفِظَ",
+   "bn": "মুখস্থ করা",
+   "en": "to memorise",
+   "b": 3,
+   "l": 5,
+   "verb": "حَفِظَ"
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at, by",
+   "b": 1,
+   "l": 9
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (অস্বীকার)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "shay": {
+   "ar": "شَيْءٌ",
+   "bn": "জিনিস, কিছু",
+   "en": "thing, something",
+   "b": 3,
+   "l": 9
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (নারী)",
+   "en": "she",
+   "b": 1,
+   "l": 4
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ)",
+   "en": "they (m.)",
+   "b": 2,
+   "l": 3
+  },
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (নারী)",
+   "en": "you (f. sg.)",
+   "b": 2,
+   "l": 2
+  },
+  "hunna": {
+   "ar": "هُنَّ",
+   "bn": "তারা (নারী)",
+   "en": "they (f.)",
+   "b": 2,
+   "l": 3
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "fil": {
+   "ar": "فِعْلٌ",
+   "bn": "ক্রিয়া",
+   "en": "verb",
+   "b": 3,
+   "l": 4
+  },
+  "mabni": {
+   "ar": "مَبْنِيٌّ",
+   "bn": "মাবনী (অপরিবর্তনীয়)",
+   "en": "indeclinable, fixed",
+   "b": 4,
+   "l": 8
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "b": 3,
+   "l": 9
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7,
+   "verb": "أَخَذَ"
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7,
+   "verb": "وَجَدَ"
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4,
+   "verb": "نَظَرَ"
+  },
+  "fam": {
+   "ar": "فَمٌ",
+   "bn": "মুখ",
+   "en": "mouth",
+   "b": 1,
+   "l": 3
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (m. sg.)",
+   "b": 1,
+   "l": 4
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5,
+   "verb": "أَكَلَ"
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2,
+   "verb": "ضَحِكَ"
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "(ভবিষ্যৎ বোঝাতে) -বে",
+   "en": "will (future particle)",
+   "b": 4,
+   "l": 1
+  },
+  "yadhhab": {
+   "ar": "يَذْهَبْ",
+   "bn": "(সে) যায়নি — لَمْ-এর পরে মাজযূম",
+   "en": "he (did not) go: majzum, as in لَمْ يَذْهَبْ",
+   "b": 5,
+   "l": 1,
+   "verb": "ذَهَبَ"
+  },
+  "adhhab": {
+   "ar": "أَذْهَبْ",
+   "bn": "আমি যাইনি — لَمْ-এর পরে মাজযূম",
+   "en": "I (did not) go: majzum, as in لَمْ أَذْهَبْ",
+   "b": 5,
+   "l": 1,
+   "verb": "ذَهَبَ"
+  },
+  "nadhhab": {
+   "ar": "نَذْهَبْ",
+   "bn": "আমরা যাইনি — لَمْ-এর পরে মাজযূম",
+   "en": "we (did not) go: majzum, as in لَمْ نَذْهَبْ",
+   "b": 5,
+   "l": 1,
+   "verb": "ذَهَبَ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "عُلْبَةُ الْحَلْوَى",
+   "bn": "মিষ্টির বাক্স",
+   "en": "The box of sweets"
+  },
+  "lines": [
+   {
+    "ar": "رَجَعَ|rajaa حَامِدٌ|hamid مِنَ|min الْمَدْرَسَةِ،|madrasa وَجَلَسَ|wa+jalasa عَلَى|ala مَكْتَبِهِ|maktab+hu فِي|fi غُرْفَتِهِ.|ghurfa+hu",
+    "bn": "হামিদ স্কুল থেকে ফিরে এসে নিজের ঘরে তার টেবিলে বসল।",
+    "en": "Hamid came back from school and sat at his desk in his room."
+   },
+   {
+    "ar": "فِي|fi وَاجِبَاتِهِ|wajibat+hu سُؤَالٌ:|sual «اُكْتُبْ|kataba حَالَاتِ|halah الْمُضَارِعِ|mudari الثَّلَاثَ.»|thalath",
+    "bn": "তার হোমওয়ার্কে একটা প্রশ্ন আছে: «মুদারির তিন অবস্থা লেখো।»",
+    "en": "In his homework there is a question: “Write the three moods of the present tense.”"
+   },
+   {
+    "ar": "فَتَحَ|fataha دَفْتَرَهُ|daftar+hu وَكَتَبَ:|wa+kataba «الْمُضَارِعُ|mudari_marfu الْمَرْفُوعُ:|mudari_marfu أَنَا|ana أَذْهَبُ،|dhahaba نَحْنُ|nahnu نَذْهَبُ.»|dhahaba",
+    "bn": "সে খাতা খুলে লিখল: «মারফূ মুদারি: আমি যাই, আমরা যাই।»",
+    "en": "He opened his notebook and wrote: “The marfu' present: I go, we go.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma كَتَبَ:|kataba «الْمُضَارِعُ|mudari_mansub الْمَنْصُوبُ:|mudari_mansub لَنْ|lan أَذْهَبَ،|dhahaba لَنْ|lan نَذْهَبَ.»|nadhhaba",
+    "bn": "তারপর লিখল: «মানসূব মুদারি: আমি যাব না, আমরা যাব না।»",
+    "en": "Then he wrote: “The mansub present: I will not go, we will not go.”"
+   },
+   {
+    "ar": "وَكَتَبَ:|wa+kataba «الْمُضَارِعُ|mudari_majzum الْمَجْزُومُ:|mudari_majzum لَمْ|lam أَذْهَبْ،|adhhab لَمْ|lam نَذْهَبْ.»|nadhhab",
+    "bn": "আর লিখল: «মাজযূম মুদারি: আমি যাইনি, আমরা যাইনি।»",
+    "en": "And he wrote: “The majzum present: I did not go, we did not go.”"
+   },
+   {
+    "ar": "دَخَلَتْ|dakhala أُخْتُهُ|ukht+hu الصَّغِيرَةُ|saghir آمِنَةُ|amina وَقَالَتْ:|wa+qala «يَا|ya حَامِدُ،|hamid أَبِي|ab+i يَذْهَبُ|dhahaba إِلَى|ila السُّوقِ.|suq أَتَذْهَبُ|a+dhahaba مَعَهُ؟»|maa+hu",
+    "bn": "তার ছোট বোন আমিনা ঢুকে বলল, «হামিদ, আব্বু বাজারে যাচ্ছেন। তুমি কি তাঁর সাথে যাবে?»",
+    "en": "His little sister Aminah came in and said, “Hamid, Father is going to the market. Are you going with him?”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «لَا،|la لَنْ|lan أَذْهَبَ.|dhahaba لَمْ|lam أَكْتُبِ|kataba الْوَاجِبَاتِ|wajibat كُلَّهَا.»|kull+ha",
+    "bn": "হামিদ বলল, «না, আমি যাব না। আমি সব হোমওয়ার্ক লিখিনি।»",
+    "en": "Hamid said, “No, I will not go. I have not written all the homework.”"
+   },
+   {
+    "ar": "قَالَتْ|qala آمِنَةُ:|amina «وَأَنَا|wa+ana لَنْ|lan أَذْهَبَ|dhahaba أَيْضًا.|aydan أُرِيدُ|urid أَنْ|an_sub أَلْعَبَ|laiba فِي|fi الْحَدِيقَةِ.»|hadiqa",
+    "bn": "আমিনা বলল, «আমিও যাব না। আমি বাগানে খেলতে চাই।»",
+    "en": "Aminah said, “And I will not go either. I want to play in the garden.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «حَامِدٌ|hamid لَنْ|lan يَذْهَبَ،|yadhhaba وَآمِنَةُ|wa+amina لَنْ|lan تَذْهَبَ!|tadhhaba فَأَنَا|fa+ana أَذْهَبُ.»|dhahaba",
+    "bn": "বাবা বললেন, «হামিদ যাবে না, আমিনাও যাবে না! তাহলে আমিই যাচ্ছি।»",
+    "en": "Father said, “Hamid will not go, and Aminah will not go! So I am going.”"
+   },
+   {
+    "ar": "وَخَرَجَ|wa+kharaja الْأَبُ|ab إِلَى|ila السُّوقِ،|suq وَلَمْ|wa+lam يَذْهَبْ|yadhhab مَعَهُ|maa+hu أَحَدٌ.|ahad",
+    "bn": "বাবা বাজারে বেরিয়ে গেলেন, আর কেউ তাঁর সাথে গেল না।",
+    "en": "Father went out to the market, and nobody went with him."
+   },
+   {
+    "ar": "فِي|fi الْمَسَاءِ|masa رَجَعَ|rajaa الْأَبُ،|ab وَوَضَعَ|wa+wadaa عُلْبَةَ|ulba حَلْوَى|halwa كَبِيرَةً|kabir عَلَى|ala مَكْتَبِ|maktab حَامِدٍ.|hamid",
+    "bn": "সন্ধ্যায় বাবা ফিরলেন, আর হামিদের টেবিলে মিষ্টির একটা বড় বাক্স রাখলেন।",
+    "en": "In the evening Father came back and put a big box of sweets on Hamid’s desk."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «هَذِهِ|hadhihi الْعُلْبَةُ|ulba لِلطَّالِبِ|li+talib الَّذِي|alladhi يَحْفَظُ|hafiza حَالَاتِ|halah الْمُضَارِعِ|mudari الثَّلَاثَ.»|thalath",
+    "bn": "বাবা বললেন, «এই বাক্সটা সেই ছাত্রের জন্য, যে মুদারির তিন অবস্থা মুখস্থ জানে।»",
+    "en": "Father said, “This box is for the student who knows the three moods of the present tense by heart.”"
+   },
+   {
+    "ar": "جَلَسَتْ|jalasa آمِنَةُ|amina عِنْدَ|inda الْعُلْبَةِ،|ulba وَمَا|wa+ma_neg قَالَتْ|qala شَيْئًا.|shay",
+    "bn": "আমিনা বাক্সটার কাছে বসল, কিন্তু কিছুই বলল না।",
+    "en": "Aminah sat down by the box and said nothing."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «يَا|ya حَامِدُ،|hamid هُوَ|huwa يَذْهَبُ،|dhahaba وَالْمُضَارِعُ|wa+mudari_mansub الْمَنْصُوبُ؟»|mudari_mansub قَالَ|qala حَامِدٌ:|hamid «لَنْ|lan يَذْهَبَ.»|yadhhaba",
+    "bn": "বাবা বললেন, «হামিদ, সে যায়; আর মানসূব মুদারি?» হামিদ বলল, «সে যাবে না।»",
+    "en": "Father said, “Hamid, he goes; and the mansub present?” Hamid said, “He will not go.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «هِيَ|hiya تَذْهَبُ،|dhahaba وَالْمُضَارِعُ|wa+mudari_majzum الْمَجْزُومُ؟»|mudari_majzum قَالَ|qala حَامِدٌ:|hamid «لَمْ|lam تَذْهَبْ.»|dhahaba",
+    "bn": "বাবা বললেন, «সে (মেয়ে) যায়; আর মাজযূম মুদারি?» হামিদ বলল, «সে যায়নি।»",
+    "en": "Father said, “She goes; and the majzum present?” Hamid said, “She did not go.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «هُمْ|hum يَذْهَبُونَ؟»|dhahaba قَالَ|qala حَامِدٌ:|hamid «لَنْ|lan يَذْهَبُوا،|dhahaba لَمْ|lam يَذْهَبُوا.»|dhahaba",
+    "bn": "বাবা বললেন, «তারা যায়?» হামিদ বলল, «তারা যাবে না, তারা যায়নি।»",
+    "en": "Father said, “They go?” Hamid said, “They will not go, they did not go.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «وَأَنْتِ|wa+anti تَذْهَبِينَ؟»|dhahaba قَالَ|qala حَامِدٌ:|hamid «لَنْ|lan تَذْهَبِي،|dhahaba لَمْ|lam تَذْهَبِي.»|dhahaba",
+    "bn": "বাবা বললেন, «আর তুমি (মেয়ে) যাও?» হামিদ বলল, «তুমি যাবে না, তুমি যাওনি।»",
+    "en": "Father said, “And you (f.) go?” Hamid said, “You will not go, you did not go.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «وَهُنَّ|wa+hunna يَذْهَبْنَ؟»|dhahaba قَالَ|qala حَامِدٌ:|hamid «لَنْ|lan يَذْهَبْنَ،|dhahaba لَمْ|lam يَذْهَبْنَ.|dhahaba هَذَا|hadha الْفِعْلُ|fil مَبْنِيٌّ!»|mabni",
+    "bn": "বাবা বললেন, «আর তারা (মেয়েরা) যায়?» হামিদ বলল, «তারা যাবে না, তারা যায়নি। এই ক্রিয়াটা মাবনী, বদলায় না!»",
+    "en": "Father said, “And they (f.) go?” Hamid said, “They will not go, they did not go. This verb form is mabni!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «أَحْسَنْتَ|ahsanta يَا|ya حَامِدُ!|hamid خُذِ|akhadha الْعُلْبَةَ.»|ulba",
+    "bn": "বাবা বললেন, «শাবাশ, হামিদ! বাক্সটা নাও।»",
+    "en": "Father said, “Well done, Hamid! Take the box.”"
+   },
+   {
+    "ar": "فَتَحَ|fataha حَامِدٌ|hamid الْعُلْبَةَ،|ulba فَمَا|fa+ma_neg وَجَدَ|wajada فِيهَا|fi+ha شَيْئًا!|shay",
+    "bn": "হামিদ বাক্সটা খুলল, কিন্তু তাতে কিছুই পেল না!",
+    "en": "Hamid opened the box, but he found nothing in it!"
+   },
+   {
+    "ar": "نَظَرَ|nazara حَامِدٌ|hamid إِلَى|ila آمِنَةَ،|amina وَفِي|wa+fi فَمِهَا|fam+ha حَلْوَى.|halwa",
+    "bn": "হামিদ আমিনার দিকে তাকাল, তার মুখে মিষ্টি।",
+    "en": "Hamid looked at Aminah, and there were sweets in her mouth."
+   },
+   {
+    "ar": "قَالَتْ|qala آمِنَةُ:|amina «أَنْتَ|anta تَكْتُبُ:|kataba لَمْ|lam أَذْهَبْ،|adhhab لَنْ|lan أَذْهَبَ.|dhahaba وَأَنَا|wa+ana آكُلُ!»|akala",
+    "bn": "আমিনা বলল, «তুমি লেখো: আমি যাইনি, আমি যাব না। আর আমি খাচ্ছি!»",
+    "en": "Aminah said, “You write: I did not go, I will not go. And I am eating!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْأَبُ،|ab وَقَالَ|wa+qala حَامِدٌ:|hamid «غَدًا|ghadan لَنْ|lan أَجْلِسَ|jalasa هُنَا.|huna سَأَذْهَبُ|sa+dhahaba إِلَى|ila السُّوقِ|suq مَعَ|maa أَبِي!»|ab+i",
+    "bn": "বাবা হেসে ফেললেন, আর হামিদ বলল, «কাল আমি এখানে বসে থাকব না। আমি আব্বুর সাথে বাজারে যাব!»",
+    "en": "Father laughed, and Hamid said, “Tomorrow I will not sit here. I will go to the market with Father!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "لِمَاذَا لَمْ يَذْهَبْ حَامِدٌ إِلَى السُّوقِ؟",
+   "bn": "হামিদ বাজারে গেল না কেন?",
+   "en": "Why did Hamid not go to the market?",
+   "o": [
+    "لِأَنَّ عِنْدَهُ وَاجِبَاتٍ",
+    "لِأَنَّهُ مَرِيضٌ",
+    "لِأَنَّهُ يَلْعَبُ فِي الْحَدِيقَةِ",
+    "لِأَنَّ السُّوقَ بَعِيدٌ"
+   ]
+  },
+  {
+   "q": "مَاذَا وَجَدَ حَامِدٌ فِي الْعُلْبَةِ؟",
+   "bn": "হামিদ বাক্সে কী পেল?",
+   "en": "What did Hamid find in the box?",
+   "o": [
+    "مَا وَجَدَ شَيْئًا",
+    "حَلْوَى كَثِيرَةً",
+    "قَلَمًا جَدِيدًا",
+    "دَفْتَرًا كَبِيرًا"
+   ]
+  },
+  {
+   "q": "مَنْ أَكَلَ الْحَلْوَى؟",
+   "bn": "মিষ্টিগুলো কে খেয়েছে?",
+   "en": "Who ate the sweets?",
+   "o": [
+    "آمِنَةُ",
+    "حَامِدٌ",
+    "الْأَبُ",
+    "الْمُدَرِّسُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "yadhhaba",
+   "a": "لَنْ",
+   "b": "حَامِدٌ إِلَى السُّوقِ غَدًا.",
+   "o": [
+    "يَذْهَبَ",
+    "يَذْهَبْ",
+    "يَذْهَبُ",
+    "ذَهَبَ"
+   ],
+   "bn": "হামিদ আগামীকাল বাজারে যাবে না।",
+   "en": "Hamid will not go to the market tomorrow."
+  },
+  {
+   "w": "yadhhaba",
+   "a": "أَبِي مَرِيضٌ، لَنْ",
+   "b": "إِلَى الْعَمَلِ.",
+   "o": [
+    "يَذْهَبَ",
+    "يَذْهَبْ",
+    "يَذْهَبُ",
+    "تَذْهَبِي"
+   ],
+   "bn": "আমার বাবা অসুস্থ, তিনি কাজে যাবেন না।",
+   "en": "My father is ill; he will not go to work."
+  },
+  {
+   "w": "tadhhaba",
+   "a": "لَنْ",
+   "b": "آمِنَةُ إِلَى الْمَدْرَسَةِ غَدًا.",
+   "o": [
+    "تَذْهَبَ",
+    "تَذْهَبْ",
+    "تَذْهَبُ",
+    "ذَهَبَتْ"
+   ],
+   "bn": "আমিনা আগামীকাল স্কুলে যাবে না।",
+   "en": "Aminah will not go to school tomorrow."
+  },
+  {
+   "w": "tadhhaba",
+   "a": "أَنْتَ مَرِيضٌ، لَنْ",
+   "b": "إِلَى الْمَدْرَسَةِ.",
+   "o": [
+    "تَذْهَبَ",
+    "تَذْهَبِي",
+    "تَذْهَبْ",
+    "نَذْهَبْ"
+   ],
+   "bn": "তুমি অসুস্থ, তুমি স্কুলে যাবে না।",
+   "en": "You are ill; you will not go to school."
+  },
+  {
+   "w": "nadhhaba",
+   "a": "نَحْنُ لَنْ",
+   "b": "إِلَى الْحَدِيقَةِ الْيَوْمَ.",
+   "o": [
+    "نَذْهَبَ",
+    "نَذْهَبْ",
+    "نَذْهَبُ",
+    "أَذْهَبَ"
+   ],
+   "bn": "আমরা আজ বাগানে যাব না।",
+   "en": "We will not go to the garden today."
+  },
+  {
+   "w": "halah",
+   "a": "لِلْمُضَارِعِ ثَلَاثُ",
+   "b": ".",
+   "o": [
+    "حَالَاتٍ",
+    "حَالَةٍ",
+    "حَالَاتٌ",
+    "حَالَةٌ"
+   ],
+   "bn": "মুদারির তিনটি অবস্থা আছে।",
+   "en": "The present tense has three moods."
+  },
+  {
+   "w": "mudari_marfu",
+   "a": "نَحْنُ نَذْهَبُ: هَذَا",
+   "b": ".",
+   "o": [
+    "مُضَارِعٌ مَرْفُوعٌ",
+    "مُضَارِعٌ مَنْصُوبٌ",
+    "مُضَارِعٌ مَجْزُومٌ",
+    "أَمْرٌ"
+   ],
+   "bn": "«আমরা যাই»: এটি মারফূ মুদারি।",
+   "en": "“We go”: this is a marfu' present."
+  },
+  {
+   "w": "mudari_mansub",
+   "a": "لَنْ نَذْهَبَ: هَذَا",
+   "b": ".",
+   "o": [
+    "مُضَارِعٌ مَنْصُوبٌ",
+    "مُضَارِعٌ مَرْفُوعٌ",
+    "مُضَارِعٌ مَجْزُومٌ",
+    "أَمْرٌ"
+   ],
+   "bn": "«আমরা যাব না»: এটি মানসূব মুদারি।",
+   "en": "“We will not go”: this is a mansub present."
+  },
+  {
+   "w": "mudari_majzum",
+   "a": "لَمْ نَذْهَبْ: هَذَا",
+   "b": ".",
+   "o": [
+    "مُضَارِعٌ مَجْزُومٌ",
+    "مُضَارِعٌ مَرْفُوعٌ",
+    "مُضَارِعٌ مَنْصُوبٌ",
+    "أَمْرٌ"
+   ],
+   "bn": "«আমরা যাইনি»: এটি মাজযূম মুদারি।",
+   "en": "“We did not go”: this is a majzum present."
+  },
+  {
+   "w": "nadhhaba",
+   "a": "السُّوقُ بَعِيدٌ، لَنْ",
+   "b": "إِلَيْهِ.",
+   "o": [
+    "نَذْهَبَ",
+    "نَذْهَبْ",
+    "نَذْهَبُ",
+    "ذَهَبْنَا"
+   ],
+   "bn": "বাজার দূরে, আমরা সেখানে যাব না।",
+   "en": "The market is far; we will not go to it."
+  },
+  {
+   "w": "halah",
+   "a": "كَمْ",
+   "b": "لِلْمُضَارِعِ؟",
+   "o": [
+    "حَالَةً",
+    "حَالَاتٍ",
+    "حَالَةٌ",
+    "حَالَاتٌ"
+   ],
+   "bn": "মুদারির কয়টি অবস্থা আছে?",
+   "en": "How many moods does the present tense have?"
+  },
+  {
+   "w": "mudari_majzum",
+   "a": "الْفِعْلُ بَعْدَ لَمْ",
+   "b": ".",
+   "o": [
+    "مُضَارِعٌ مَجْزُومٌ",
+    "مُضَارِعٌ مَرْفُوعٌ",
+    "مُضَارِعٌ مَنْصُوبٌ",
+    "أَمْرٌ"
+   ],
+   "bn": "لَمْ-এর পরের ক্রিয়াটি মাজযূম মুদারি।",
+   "en": "The verb after لَمْ is a majzum present."
+  },
+  {
+   "w": "tadhhaba",
+   "a": "أَلَنْ",
+   "b": "مَعَنَا؟",
+   "o": [
+    "تَذْهَبَ",
+    "تَذْهَبُ",
+    "تَذْهَبْ",
+    "تَذْهَبِينَ"
+   ],
+   "bn": "তুমি কি আমাদের সাথে যাবে না?",
+   "en": "Won't you go with us?"
+  }
+ ]
+}

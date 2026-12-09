@@ -1,0 +1,1195 @@
+{
+ "book": 5,
+ "lesson": 5,
+ "title": {
+  "en": "Kāna and lā yazālu",
+  "bn": "كَانَ ও لَا يَزَالُ"
+ },
+ "focus": {
+  "en": "كَانَ puts a nominal sentence in the past: the mubtada’ becomes ismu kāna (marfū‘) and the khabar becomes khabaru kāna (manṣūb): كَانَ الْمَاءُ بَارِدًا. لَا يَزَالُ “he is still” is a sister of kāna and works the same way: لَا تَزَالُ مَرْيَمُ طَالِبَةً. The lesson also shows أَبٌ and أَخٌ as muḍāf (أَبُوكَ، أَبَاكَ، أَبِيكَ), and قَبْلُ / بَعْدُ ending in ḍammah when their muḍāf ilayhi is left out.",
+  "bn": "كَانَ নামবাচক বাক্যকে অতীতে নিয়ে যায়: মুবতাদা হয় ইসমে কানা (মারফূ), আর খবর হয় খবরে কানা (মানসূব): كَانَ الْمَاءُ بَارِدًا। لَا يَزَالُ 'সে এখনও' كَانَ-এর বোন, একইভাবে কাজ করে: لَا تَزَالُ مَرْيَمُ طَالِبَةً। এ পাঠে আরও আছে মুদাফ অবস্থায় أَبٌ ও أَخٌ-এর ই'রাব (أَبُوكَ، أَبَاكَ، أَبِيكَ), আর মুদাফ ইলাইহি বাদ পড়লে قَبْلُ / بَعْدُ পেশযুক্ত হয়।"
+ },
+ "words": {
+  "safir": {
+   "ar": "سَفِيرٌ",
+   "bn": "রাষ্ট্রদূত",
+   "en": "ambassador",
+   "t": "n",
+   "g": "m",
+   "pl": "سُفَرَاءُ"
+  },
+  "mufattishun": {
+   "ar": "مُفَتِّشُونَ",
+   "sg": "مُفَتِّشٌ",
+   "bn": "পরিদর্শকরা",
+   "en": "inspectors",
+   "t": "n",
+   "g": "m",
+   "note_en": "Sound masculine plural: مُفَتِّشِينَ in nasb and jarr.",
+   "note_bn": "সালিম পুংলিঙ্গ বহুবচন: নসব ও জর অবস্থায় مُفَتِّشِينَ।"
+  },
+  "shurti": {
+   "ar": "شُرْطِيٌّ",
+   "bn": "পুলিশ (একজন পুলিশ সদস্য)",
+   "en": "policeman",
+   "t": "n",
+   "g": "m",
+   "pl": "شُرْطَةٌ",
+   "note_en": "The book gives شُرْطَةٌ as its plural; the word also means 'the police'.",
+   "note_bn": "বইয়ে বহুবচন شُرْطَةٌ দেওয়া আছে; এর অর্থ 'পুলিশ বাহিনী'ও।"
+  },
+  "amid": {
+   "ar": "عَمِيدٌ",
+   "bn": "ডিন, কলেজের অধ্যক্ষ",
+   "en": "dean of a faculty, principal of a college",
+   "t": "n",
+   "g": "m",
+   "pl": "عُمَدَاءُ"
+  },
+  "marda": {
+   "ar": "مَرْضَى",
+   "sg": "مَرِيضٌ",
+   "bn": "রোগীরা, অসুস্থ লোকেরা",
+   "en": "sick people, patients",
+   "t": "n",
+   "g": "m",
+   "note_en": "A plural on فَعْلَى: a diptote, never with tanwin.",
+   "note_bn": "فَعْلَى ওজনের বহুবচন: গাইরে মুনসারিফ, কখনো তানবীন হয় না।"
+  },
+  "mutaqaid": {
+   "ar": "مُتَقَاعِدٌ",
+   "bn": "অবসরপ্রাপ্ত",
+   "en": "retired",
+   "t": "a"
+  },
+  "jami_anha": {
+   "ar": "جَمِيعُ أَنْحَاءِ الْعَالَمِ",
+   "bn": "পৃথিবীর সব প্রান্ত, সারা বিশ্ব",
+   "en": "all parts of the world",
+   "t": "x"
+  },
+  "allafa": {
+   "ar": "أَلَّفَ",
+   "pres": "يُؤَلِّفُ",
+   "mas": "تَأْلِيفٌ",
+   "bn": "(বই) রচনা করা, লেখা",
+   "en": "to write (a book), to compile",
+   "t": "v"
+  },
+  "zala": {
+   "ar": "زَالَ",
+   "pres": "يَزَالُ",
+   "mas": "زَوَالٌ",
+   "bn": "থেমে যাওয়া; لَا يَزَالُ = এখনও (আছে)",
+   "en": "to cease; لَا يَزَالُ = he is still",
+   "t": "v",
+   "note_en": "Used here as لَا يَزَالُ 'he is still' (f. لَا تَزَالُ), a sister of كَانَ: its khabar is mansub: لَا يَزَالُ بِلَالٌ مَرِيضًا.",
+   "note_bn": "এখানে لَا يَزَالُ 'সে এখনও' (স্ত্রী. لَا تَزَالُ) রূপে, এটি كَانَ-এর বোন: এর খবর মানসূব হয়: لَا يَزَالُ بِلَالٌ مَرِيضًا।"
+  },
+  "kharija": {
+   "ar": "خَارِجَ",
+   "bn": "বাইরে",
+   "en": "outside",
+   "t": "p",
+   "note_en": "Followed by a majrur noun: خَارِجَ الْفَصْلِ 'outside the class'.",
+   "note_bn": "পরের শব্দ মাজরূর হয়: خَارِجَ الْفَصْلِ 'ক্লাসের বাইরে'।"
+  },
+  "qatil": {
+   "ar": "قَتِيلٌ",
+   "bn": "নিহত ব্যক্তি",
+   "en": "killed person",
+   "t": "n",
+   "g": "m",
+   "pl": "قَتْلَى"
+  },
+  "asir": {
+   "ar": "أَسِيرٌ",
+   "bn": "বন্দী",
+   "en": "prisoner, captive",
+   "t": "n",
+   "g": "m",
+   "pl": "أَسْرَى"
+  },
+  "jarih": {
+   "ar": "جَرِيحٌ",
+   "bn": "আহত ব্যক্তি",
+   "en": "wounded person",
+   "t": "n",
+   "g": "m",
+   "pl": "جَرْحَى"
+  },
+  "ahmaq": {
+   "ar": "أَحْمَقُ",
+   "bn": "বোকা, নির্বোধ",
+   "en": "stupid, foolish",
+   "t": "a",
+   "pl": "حَمْقَى",
+   "note_en": "A diptote: no tanwin (لِصٌّ أَحْمَقُ، لِصًّا أَحْمَقَ).",
+   "note_bn": "গাইরে মুনসারিফ: তানবীন হয় না (لِصٌّ أَحْمَقُ، لِصًّا أَحْمَقَ)।"
+  },
+  "ism_kana": {
+   "ar": "اسْمُ كَانَ",
+   "bn": "ইসমে কানা (كَانَ-এর পরের মারফূ বিশেষ্য)",
+   "en": "the noun of kana (marfu')",
+   "t": "x"
+  },
+  "khabar_kana": {
+   "ar": "خَبَرُ كَانَ",
+   "bn": "খবরে কানা (মানসূব হয়)",
+   "en": "the predicate of kana (mansub)",
+   "t": "x"
+  },
+  "akhawat_kana": {
+   "ar": "أَخَوَاتُ كَانَ",
+   "bn": "كَانَ-এর বোনেরা (كَانَ-এর মতো কাজ করে এমন ক্রিয়া)",
+   "en": "the sisters of kana (verbs that work like kana)",
+   "t": "x"
+  },
+  "akhtar": {
+   "ar": "أَخْتَرُ",
+   "bn": "আখতার",
+   "en": "Akhtar",
+   "t": "m"
+  }
+ },
+ "known": {
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7,
+   "verb": "أَخَذَ"
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "an": {
+   "ar": "عَنْ",
+   "bn": "থেকে (দূরে)",
+   "en": "from, away from",
+   "b": 3,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "b": 3,
+   "l": 6
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9,
+   "verb": "عَرَفَ"
+  },
+  "ata": {
+   "ar": "أَتَى",
+   "bn": "আসা, কারও কাছে আসা",
+   "en": "to come (to)",
+   "b": 4,
+   "l": 10,
+   "verb": "أَتَى"
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "bitaqa": {
+   "ar": "بِطَاقَةٌ",
+   "bn": "কার্ড, ভিজিটিং কার্ড",
+   "en": "card, visiting card",
+   "b": 4,
+   "l": 1
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2,
+   "verb": "ضَحِكَ"
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4,
+   "verb": "دَخَلَ"
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে (পুংলিঙ্গ)",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "haadith": {
+   "ar": "حَادِثٌ",
+   "bn": "দুর্ঘটনা",
+   "en": "accident",
+   "b": 4,
+   "l": 10
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "b": 3,
+   "l": 9
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসা, বসে থাকা",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7,
+   "verb": "كَانَ"
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4,
+   "verb": "خَرَجَ"
+  },
+  "kitab": {
+   "ar": "كِتَابٌ",
+   "bn": "বই",
+   "en": "book",
+   "b": 1,
+   "l": 1
+  },
+  "kulliyyat_ulum": {
+   "ar": "كُلِّيَّةُ الْعُلُومِ",
+   "bn": "বিজ্ঞান অনুষদ",
+   "en": "faculty of science",
+   "b": 4,
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (মুযারি-কে না-বোধক করে)",
+   "en": "not (with the present tense)",
+   "b": 4,
+   "l": 1
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but (a sister of إِنَّ)",
+   "b": 3,
+   "l": 3
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2,
+   "verb": "لَيْسَ"
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "liss": {
+   "ar": "لِصٌّ",
+   "bn": "চোর",
+   "en": "thief",
+   "b": 4,
+   "l": 10
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "লেখার টেবিল, ডেস্ক",
+   "en": "desk, writing table",
+   "b": 1,
+   "l": 1
+  },
+  "mal": {
+   "ar": "مَالٌ",
+   "bn": "সম্পদ, টাকাপয়সা",
+   "en": "wealth, money",
+   "b": 3,
+   "l": 1
+  },
+  "mansub": {
+   "ar": "مَنْصُوبٌ",
+   "bn": "মানসূব (নসব অবস্থায়)",
+   "en": "mansub (in the accusative case)",
+   "b": 3,
+   "l": 6
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "mithl": {
+   "ar": "مِثْلٌ",
+   "bn": "মতো, অনুরূপ",
+   "en": "like, the like of",
+   "b": 4,
+   "l": 8
+  },
+  "mujam": {
+   "ar": "مُعْجَمٌ",
+   "bn": "অভিধান",
+   "en": "dictionary",
+   "b": 3,
+   "l": 1
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "naim": {
+   "ar": "نَائِمٌ",
+   "bn": "ঘুমন্ত",
+   "en": "asleep, sleeping",
+   "b": 3,
+   "l": 2
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4,
+   "verb": "نَظَرَ"
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "qadima": {
+   "ar": "قَدِيمَةٌ",
+   "bn": "পুরোনো (স্ত্রীলিঙ্গ)",
+   "en": "old (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "qawiyy": {
+   "ar": "قَوِيٌّ",
+   "bn": "শক্তিশালী",
+   "en": "strong",
+   "b": 2,
+   "l": 2
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1,
+   "verb": "رَأَى"
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝানোর অব্যয় (করবে)",
+   "en": "will (particle of the future)",
+   "b": 4,
+   "l": 1
+  },
+  "sad": {
+   "ar": "سَعْدٌ",
+   "bn": "সা'দ",
+   "en": "Sa'd",
+   "b": 2,
+   "l": 2
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "salih": {
+   "ar": "صَالِحٌ",
+   "bn": "নেককার, সৎ",
+   "en": "righteous, good",
+   "b": 2,
+   "l": 11
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5,
+   "verb": "سَمِعَ"
+  },
+  "sana": {
+   "ar": "سَنَةٌ",
+   "bn": "বছর",
+   "en": "year",
+   "b": 2,
+   "l": 8
+  },
+  "shahir": {
+   "ar": "شَهِيرٌ",
+   "bn": "বিখ্যাত",
+   "en": "famous",
+   "b": 1,
+   "l": 9
+  },
+  "shari": {
+   "ar": "شَارِعٌ",
+   "bn": "রাস্তা",
+   "en": "street",
+   "b": 1,
+   "l": 5
+  },
+  "sura": {
+   "ar": "صُورَةٌ",
+   "bn": "ছবি",
+   "en": "picture",
+   "b": 3,
+   "l": 7
+  },
+  "tabib": {
+   "ar": "طَبِيبٌ",
+   "bn": "ডাক্তার",
+   "en": "doctor",
+   "b": 1,
+   "l": 1
+  },
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "taraka": {
+   "ar": "تَرَكَ",
+   "bn": "ছেড়ে দেওয়া, রেখে যাওয়া",
+   "en": "to leave, to give up",
+   "b": 4,
+   "l": 9,
+   "verb": "تَرَكَ"
+  },
+  "thalatha": {
+   "ar": "ثَلَاثَةٌ",
+   "bn": "তিন",
+   "en": "three",
+   "b": 2,
+   "l": 9
+  },
+  "thalathun": {
+   "ar": "ثَلَاثُونَ",
+   "bn": "ত্রিশ",
+   "en": "thirty",
+   "b": 3,
+   "l": 10
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "unwan": {
+   "ar": "عُنْوَانٌ",
+   "bn": "ঠিকানা",
+   "en": "address",
+   "b": 4,
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "waqif": {
+   "ar": "وَاقِفٌ",
+   "bn": "দাঁড়ানো, দাঁড়িয়ে থাকা",
+   "en": "standing",
+   "b": 1,
+   "l": 3
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "yaban": {
+   "ar": "الْيَابَانُ",
+   "bn": "জাপান",
+   "en": "Japan",
+   "b": 1,
+   "l": 4
+  },
+  "yaqub": {
+   "ar": "يَعْقُوبُ",
+   "bn": "ইয়াকুব",
+   "en": "Ya'qub",
+   "b": 2,
+   "l": 4
+  },
+  "zara": {
+   "ar": "زَارَ",
+   "bn": "দেখা করতে যাওয়া, বেড়াতে যাওয়া",
+   "en": "to visit",
+   "b": 4,
+   "l": 7,
+   "verb": "زَارَ"
+  },
+  "zumala": {
+   "ar": "زُمَلَاءُ",
+   "bn": "সহপাঠীরা, সহকর্মীরা",
+   "en": "classmates, colleagues",
+   "b": 2,
+   "l": 3
+  },
+  "qablu": {
+   "ar": "قَبْلُ",
+   "bn": "আগে (مِنْ قَبْلُ = এর আগে)",
+   "en": "before (that), earlier: مِنْ قَبْلُ",
+   "b": 2,
+   "l": 5
+  },
+  "badu": {
+   "ar": "بَعْدُ",
+   "bn": "পরে (مِنْ بَعْدُ = এর পরে)",
+   "en": "after (that), later: مِنْ بَعْدُ",
+   "b": 2,
+   "l": 2
+  },
+  "lisan_arab": {
+   "ar": "لِسَانُ الْعَرَبِ",
+   "bn": "লিসানুল আরব (একটি বিখ্যাত অভিধান)",
+   "en": "Lisan al-Arab (a famous dictionary)",
+   "b": 5,
+   "l": 3
+  },
+  "ibn_manzur": {
+   "ar": "ابْنُ مَنْظُورٍ",
+   "bn": "ইবনে মানযূর",
+   "en": "Ibn Manzur",
+   "b": 5,
+   "l": 3
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "صُوَرُ الْجَدِّ",
+   "bn": "দাদার ছবি",
+   "en": "Grandfather’s pictures"
+  },
+  "lines": [
+   {
+    "ar": "زَارَ|zara سَعْدٌ|sad صَدِيقَهُ|sadiq+hu أَخْتَرَ،|akhtar وَكَانَ|wa+kana أَخْتَرُ|akhtar جَالِسًا|jalis فِي|fi غُرْفَتِهِ|ghurfa+hu مَعَ|maa صُوَرٍ|sura قَدِيمَةٍ.|qadima",
+    "bn": "সা'দ তার বন্ধু আখতারের সাথে দেখা করতে গেল। আখতার তখন নিজের ঘরে কিছু পুরোনো ছবি নিয়ে বসে ছিল।",
+    "en": "Sa'd visited his friend Akhtar. Akhtar was sitting in his room with some old pictures."
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «هَذِهِ|hadhihi صُوَرُ|sura جَدِّي.|jadd+i انْظُرْ،|nazara هَذَا|hadha جَدِّي|jadd+i قَبْلَ|qabla ثَلَاثِينَ|thalathun سَنَةً.»|sana",
+    "bn": "আখতার বলল, «এগুলো আমার দাদার ছবি। দেখো, এই হলেন ত্রিশ বছর আগের আমার দাদা।»",
+    "en": "Akhtar said, “These are my grandfather’s pictures. Look, this is my grandfather thirty years ago.”"
+   },
+   {
+    "ar": "«كَانَ|kana جَدِّي|jadd+i شُرْطِيًّا،|shurti وَهُوَ|wa+huwa الْآنَ|alana مُتَقَاعِدٌ،|mutaqaid وَلَكِنَّهُ|wa+lakinna+hu لَا|la_nafy يَزَالُ|zala قَوِيًّا.»|qawiyy",
+    "bn": "«আমার দাদা পুলিশ ছিলেন, এখন তিনি অবসরপ্রাপ্ত, কিন্তু তিনি এখনও শক্তিশালী।»",
+    "en": "“My grandfather was a policeman, and now he is retired, but he is still strong.”"
+   },
+   {
+    "ar": "قَالَ|qala سَعْدٌ:|sad «جَدُّكَ|jadd+ka هُنَا|huna اسْمُ|ism_kana كَانَ،|ism_kana وَشُرْطِيًّا|wa+shurti خَبَرُ|khabar_kana كَانَ،|khabar_kana وَهُوَ|wa+huwa مَنْصُوبٌ!»|mansub",
+    "bn": "সা'দ বলল, «এখানে তোমার দাদা হলেন ইসমে কানা, আর شُرْطِيًّا হলো খবরে কানা, আর সেটা মানসূব!»",
+    "en": "Sa'd said, “Here your grandfather is the ism of kāna, and shurṭiyyan is the khabar of kāna, and it is manṣūb!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika أَخْتَرُ|akhtar وَقَالَ:|wa+qala «أَنْتَ|anta لَا|la_nafy تَزَالُ|zala فِي|fi الْفَصْلِ|fasl يَا|ya سَعْدُ!»|sad",
+    "bn": "আখতার হেসে বলল, «সা'দ, তুমি এখনও ক্লাসেই আছ!»",
+    "en": "Akhtar laughed and said, “You are still in class, Sa'd!”"
+   },
+   {
+    "ar": "قَالَ|qala سَعْدٌ:|sad «نَعَمْ،|naam وَأَعْرِفُ|wa+arafa أَخَوَاتِ|akhawat_kana كَانَ|akhawat_kana أَيْضًا!»|aydan",
+    "bn": "সা'দ বলল, «হ্যাঁ, আর আমি كَانَ-এর বোনদেরও চিনি!»",
+    "en": "Sa'd said, “Yes, and I know the sisters of kāna too!”"
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «قَالَ|qala لِي|li+i جَدِّي|jadd+i إِنَّ|inna لِصًّا|liss أَحْمَقَ|ahmaq دَخَلَ|dakhala دُكَّانًا|dukkan كَبِيرًا.»|kabir",
+    "bn": "আখতার বলল, «দাদা আমাকে বলেছেন, এক বোকা চোর একটা বড় দোকানে ঢুকেছিল।»",
+    "en": "Akhtar said, “My grandfather told me that a foolish thief went into a big shop.”"
+   },
+   {
+    "ar": "«أَخَذَ|akhadha اللِّصُّ|liss مَالًا|mal كَثِيرًا|kathir وَخَرَجَ،|wa+kharaja وَلَكِنَّهُ|wa+lakinna+hu تَرَكَ|taraka بِطَاقَتَهُ|bitaqa+hu عَلَى|ala الْمَكْتَبِ!»|maktab",
+    "bn": "«চোরটা অনেক টাকা নিয়ে বেরিয়ে গেল, কিন্তু নিজের কার্ডটা টেবিলের ওপর রেখে গেল!»",
+    "en": "“The thief took a lot of money and went out, but he left his card on the desk!”"
+   },
+   {
+    "ar": "«وَكَانَ|wa+kana عَلَى|ala الْبِطَاقَةِ|bitaqa اسْمُهُ|ism+hu وَعُنْوَانُهُ.|wa+unwan+hu فَذَهَبَ|fa+dhahaba جَدِّي|jadd+i إِلَى|ila بَيْتِهِ،|bayt+hu وَكَانَ|wa+kana اللِّصُّ|liss نَائِمًا!»|naim",
+    "bn": "«কার্ডে তার নাম আর ঠিকানা ছিল। তাই দাদা তার বাড়িতে গেলেন, আর চোরটা তখন ঘুমিয়ে ছিল!»",
+    "en": "“His name and his address were on the card. So my grandfather went to his house, and the thief was asleep!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika سَعْدٌ|sad وَقَالَ:|wa+qala «هَذَا|hadha لِصٌّ|liss أَحْمَقُ|ahmaq جِدًّا!»|jiddan",
+    "bn": "সা'দ হেসে বলল, «এ তো খুবই বোকা চোর!»",
+    "en": "Sa'd laughed and said, “This is a very foolish thief!”"
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «وَرَأَى|wa+raa جَدِّي|jadd+i حَادِثًا|haadith فِي|fi الشَّارِعِ.|shari مَا|ma_neg كَانَ|kana فِيهِ|fihi قَتْلَى،|qatil وَلَكِنْ|wa+lakin كَانَ|kana فِيهِ|fihi ثَلَاثَةُ|thalatha جَرْحَى.»|jarih",
+    "bn": "আখতার বলল, «আর দাদা রাস্তায় একটা দুর্ঘটনা দেখেছিলেন। তাতে কেউ নিহত হয়নি, কিন্তু তিনজন আহত হয়েছিল।»",
+    "en": "Akhtar said, “And my grandfather saw an accident in the street. There were no dead in it, but there were three wounded.”"
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «وَهَذَا|wa+hadha أَبِي|ab+i مَعَ|maa زُمَلَائِهِ.|zumala+hu كَانُوا|kana مُفَتِّشِينَ|mufattishun مِنْ|min قَبْلُ،|qablu وَأَبِي|wa+ab+i الْآنَ|alana عَمِيدُ|amid كُلِّيَّةِ|kulliyyat_ulum الْعُلُومِ.»|kulliyyat_ulum",
+    "bn": "আখতার বলল, «আর ইনি আমার বাবা, তাঁর সহকর্মীদের সাথে। এর আগে তাঁরা পরিদর্শক ছিলেন, আর আমার বাবা এখন বিজ্ঞান অনুষদের ডিন।»",
+    "en": "Akhtar said, “And this is my father with his colleagues. They were inspectors before, and my father is now the dean of the faculty of science.”"
+   },
+   {
+    "ar": "قَالَ|qala سَعْدٌ:|sad «أَعْرِفُ|arafa أَبَاكَ،|ab+ka رَأَيْتُهُ|raa+hu فِي|fi الْمَسْجِدِ|masjid أَمْسِ.»|amsi",
+    "bn": "সা'দ বলল, «আমি তোমার বাবাকে চিনি, গতকাল তাঁকে মসজিদে দেখেছি।»",
+    "en": "Sa'd said, “I know your father; I saw him in the mosque yesterday.”"
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «وَهَذَا|wa+hadha عَمِّي.|amm+i كَانَ|kana طَبِيبًا|tabib شَهِيرًا،|shahir وَكَانَ|wa+kana يَأْتِيهِ|ata+hu الْمَرْضَى|marda مِنْ|min جَمِيعِ|jami_anha أَنْحَاءِ|jami_anha الْعَالَمِ.|jami_anha وَهُوَ|wa+huwa الْآنَ|alana سَفِيرٌ|safir فِي|fi الْيَابَانِ.»|yaban",
+    "bn": "আখতার বলল, «আর ইনি আমার চাচা। তিনি বিখ্যাত ডাক্তার ছিলেন, সারা বিশ্ব থেকে রোগীরা তাঁর কাছে আসত। এখন তিনি জাপানে রাষ্ট্রদূত।»",
+    "en": "Akhtar said, “And this is my uncle. He was a famous doctor, and sick people came to him from all parts of the world. Now he is an ambassador in Japan.”"
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «وَجَدِّي|wa+jadd+i أَيْضًا|aydan أَلَّفَ|allafa كِتَابًا|kitab عَنِ|an اللُّصُوصِ|liss الْحَمْقَى!»|ahmaq",
+    "bn": "আখতার বলল, «আর আমার দাদাও বোকা চোরদের নিয়ে একটা বই লিখেছেন!»",
+    "en": "Akhtar said, “And my grandfather also wrote a book about foolish thieves!”"
+   },
+   {
+    "ar": "قَالَ|qala سَعْدٌ:|sad «أَهُوَ|a+huwa كِتَابٌ|kitab كَبِيرٌ|kabir مِثْلُ|mithl لِسَانِ|lisan_arab الْعَرَبِ؟»|lisan_arab",
+    "bn": "সা'দ বলল, «সেটা কি লিসানুল আরবের মতো বড় বই?»",
+    "en": "Sa'd said, “Is it a big book like Lisan al-Arab?”"
+   },
+   {
+    "ar": "قَالَ|qala أَخْتَرُ:|akhtar «لَا!|la لِسَانُ|lisan_arab الْعَرَبِ|lisan_arab مُعْجَمٌ|mujam كَبِيرٌ،|kabir أَلَّفَهُ|allafa+hu ابْنُ|ibn_manzur مَنْظُورٍ.|ibn_manzur وَكِتَابُ|wa+kitab جَدِّي|jadd+i صَغِيرٌ|saghir جِدًّا.»|jiddan",
+    "bn": "আখতার বলল, «না! লিসানুল আরব একটা বড় অভিধান, ইবনে মানযূর সেটা রচনা করেছেন। আর দাদার বইটা খুবই ছোট।»",
+    "en": "Akhtar said, “No! Lisan al-Arab is a big dictionary; Ibn Manzur wrote it. And my grandfather’s book is very small.”"
+   },
+   {
+    "ar": "وَكَانَ|wa+kana يَعْقُوبُ|yaqub أَخُو|akh أَخْتَرَ|akhtar وَاقِفًا|waqif خَارِجَ|kharija الْغُرْفَةِ.|ghurfa",
+    "bn": "আখতারের ভাই ইয়াকুব ঘরের বাইরে দাঁড়িয়ে ছিল।",
+    "en": "Ya'qub, Akhtar’s brother, was standing outside the room."
+   },
+   {
+    "ar": "فَدَخَلَ|fa+dakhala وَقَالَ|wa+qala لِسَعْدٍ:|li+sad «أَنَا|ana شُرْطِيٌّ|shurti مِثْلُ|mithl جَدِّي،|jadd+i وَأَنْتَ|wa+anta أَسِيرِي!»|asir+i",
+    "bn": "সে ভেতরে এসে সা'দকে বলল, «আমি দাদার মতো পুলিশ, আর তুমি আমার বন্দী!»",
+    "en": "He came in and said to Sa'd, “I am a policeman like my grandfather, and you are my prisoner!”"
+   },
+   {
+    "ar": "ثُمَّ|thumma دَخَلَ|dakhala الْجَدُّ،|jadd فَقَالَ|fa+qala لَهُ|li+hu سَعْدٌ:|sad «سَمِعْتُ|samia أَنَّ|anna لِصًّا|liss أَحْمَقَ|ahmaq تَرَكَ|taraka بِطَاقَتَهُ|bitaqa+hu فِي|fi الدُّكَّانِ!»|dukkan",
+    "bn": "তারপর দাদা ঢুকলেন। সা'দ তাঁকে বলল, «শুনেছি এক বোকা চোর দোকানে নিজের কার্ড রেখে গিয়েছিল!»",
+    "en": "Then the grandfather came in, and Sa'd said to him, “I heard that a foolish thief left his card in the shop!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْجَدُّ|jadd وَقَالَ:|wa+qala «نَعَمْ،|naam وَهُوَ|wa+huwa لَا|la_nafy يَزَالُ|zala صَدِيقًا|sadiq لِي!»|li+i",
+    "bn": "দাদা হেসে বললেন, «হ্যাঁ, আর সে এখনও আমার বন্ধু!»",
+    "en": "The grandfather laughed and said, “Yes, and he is still a friend of mine!”"
+   },
+   {
+    "ar": "«لَيْسَ|laysa بِلِصٍّ|bi+liss الْآنَ.|alana كَانَ|kana لِصًّا|liss مِنْ|min قَبْلُ،|qablu وَهُوَ|wa+huwa الْآنَ|alana تَاجِرٌ|tajir صَالِحٌ.»|salih",
+    "bn": "«সে এখন আর চোর নয়। আগে সে চোর ছিল, আর এখন সে একজন সৎ ব্যবসায়ী।»",
+    "en": "“He is not a thief now. He was a thief before, and now he is a good merchant.”"
+   },
+   {
+    "ar": "قَالَ|qala سَعْدٌ:|sad «سَأَذْهَبُ|sa+dhahaba الْآنَ|alana إِلَى|ila الْمَسْجِدِ|masjid مَعَ|maa أَخِيكَ|akh+ka يَعْقُوبَ،|yaqub وَسَنَرْجِعُ|wa+sa+rajaa مِنْ|min بَعْدُ.»|badu",
+    "bn": "সা'দ বলল, «আমি এখন তোমার ভাই ইয়াকুবকে নিয়ে মসজিদে যাব, আর পরে আমরা ফিরে আসব।»",
+    "en": "Sa'd said, “I will go to the mosque now with your brother Ya'qub, and we will come back afterwards.”"
+   },
+   {
+    "ar": "قَالَ|qala يَعْقُوبُ:|yaqub «نَعَمْ،|naam وَلَكِنَّكَ|wa+lakinna+ka لَا|la_nafy تَزَالُ|zala أَسِيرِي!»|asir+i",
+    "bn": "ইয়াকুব বলল, «ঠিক আছে, কিন্তু তুমি এখনও আমার বন্দী!»",
+    "en": "Ya'qub said, “Yes, but you are still my prisoner!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَاذَا كَانَ جَدُّ أَخْتَرَ؟",
+   "bn": "আখতারের দাদা কী ছিলেন?",
+   "en": "What was Akhtar’s grandfather?",
+   "o": [
+    "كَانَ شُرْطِيًّا",
+    "كَانَ سَفِيرًا",
+    "كَانَ طَبِيبًا",
+    "كَانَ لِصًّا"
+   ]
+  },
+  {
+   "q": "مَاذَا تَرَكَ اللِّصُّ فِي الدُّكَّانِ؟",
+   "bn": "চোরটা দোকানে কী রেখে গিয়েছিল?",
+   "en": "What did the thief leave in the shop?",
+   "o": [
+    "بِطَاقَتَهُ",
+    "سَيَّارَتَهُ",
+    "كِتَابَهُ",
+    "مِفْتَاحَهُ"
+   ]
+  },
+  {
+   "q": "مَاذَا يَعْمَلُ عَمُّ أَخْتَرَ الْآنَ؟",
+   "bn": "আখতারের চাচা এখন কী কাজ করেন?",
+   "en": "What does Akhtar’s uncle do now?",
+   "o": [
+    "هُوَ سَفِيرٌ",
+    "هُوَ شُرْطِيٌّ",
+    "هُوَ عَمِيدٌ",
+    "هُوَ مُفَتِّشٌ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "zala",
+   "a": "لَا",
+   "b": "بِلَالٌ مَرِيضًا.",
+   "o": [
+    "يَزَالُ",
+    "تَزَالُ",
+    "أَزَالُ",
+    "نَزَالُ"
+   ],
+   "bn": "বিলাল এখনও অসুস্থ।",
+   "en": "Bilal is still ill."
+  },
+  {
+   "w": "zala",
+   "a": "لَا",
+   "b": "مَرْيَمُ طَالِبَةً.",
+   "o": [
+    "تَزَالُ",
+    "يَزَالُ",
+    "أَزَالُ",
+    "نَزَالُ"
+   ],
+   "bn": "মারইয়াম এখনও ছাত্রী।",
+   "en": "Maryam is still a student."
+  },
+  {
+   "w": "safir",
+   "a": "كَانَ عَمِّي",
+   "b": "فِي لَنْدَنَ.",
+   "o": [
+    "سَفِيرًا",
+    "سَفِيرٌ",
+    "سَفِيرٍ",
+    "سُفَرَاءُ"
+   ],
+   "bn": "আমার চাচা লন্ডনে রাষ্ট্রদূত ছিলেন।",
+   "en": "My uncle was an ambassador in London."
+  },
+  {
+   "w": "shurti",
+   "a": "رَأَيْتُ",
+   "b": "فِي الشَّارِعِ.",
+   "o": [
+    "شُرْطِيًّا",
+    "شُرْطِيٌّ",
+    "شُرْطِيٍّ",
+    "مُتَقَاعِدٌ"
+   ],
+   "bn": "আমি রাস্তায় একজন পুলিশ দেখলাম।",
+   "en": "I saw a policeman in the street."
+  },
+  {
+   "w": "amid",
+   "a": "أَبُوكَ",
+   "b": "كُلِّيَّةِ الْهَنْدَسَةِ.",
+   "o": [
+    "عَمِيدُ",
+    "عَمِيدٌ",
+    "عَمِيدًا",
+    "عُمَدَاءَ"
+   ],
+   "bn": "তোমার বাবা প্রকৌশল অনুষদের ডিন।",
+   "en": "Your father is the dean of the faculty of engineering."
+  },
+  {
+   "w": "mutaqaid",
+   "a": "كَانَ عَمِّي",
+   "b": "قَبْلَ سَنَتَيْنِ.",
+   "o": [
+    "مُتَقَاعِدًا",
+    "مُتَقَاعِدٌ",
+    "مُتَقَاعِدٍ",
+    "مُتَقَاعِدُونَ"
+   ],
+   "bn": "দুই বছর আগে আমার চাচা অবসরপ্রাপ্ত ছিলেন।",
+   "en": "My uncle was retired two years ago."
+  },
+  {
+   "w": "marda",
+   "a": "زَارَ الطَّبِيبُ",
+   "b": "فِي الْمُسْتَشْفَى.",
+   "o": [
+    "الْمَرْضَى",
+    "الْمَرِيضَانِ",
+    "الْمَرِيضُ",
+    "مَرِيضٌ"
+   ],
+   "bn": "ডাক্তার হাসপাতালে রোগীদের দেখতে গেলেন।",
+   "en": "The doctor visited the patients in the hospital."
+  },
+  {
+   "w": "allafa",
+   "a": "ابْنُ مَنْظُورٍ",
+   "b": "لِسَانَ الْعَرَبِ.",
+   "o": [
+    "أَلَّفَ",
+    "أَلَّفَتْ",
+    "أَلَّفُوا",
+    "أَلَّفْتُ"
+   ],
+   "bn": "ইবনে মানযূর লিসানুল আরব রচনা করেছেন।",
+   "en": "Ibn Manzur wrote Lisan al-Arab."
+  },
+  {
+   "w": "kharija",
+   "a": "جَلَسَ الطُّلَّابُ",
+   "b": "الْمَسْجِدِ.",
+   "o": [
+    "خَارِجَ",
+    "عَمِيدَ",
+    "قَتْلَى",
+    "مُتَقَاعِدُ"
+   ],
+   "bn": "ছাত্ররা মসজিদের বাইরে বসল।",
+   "en": "The students sat outside the mosque."
+  },
+  {
+   "w": "jarih",
+   "a": "كَانَ فِي الْحَادِثِ ثَلَاثَةُ",
+   "b": ".",
+   "o": [
+    "جَرْحَى",
+    "جَرِيحٌ",
+    "جَرِيحًا",
+    "جَرِيحَانِ"
+   ],
+   "bn": "দুর্ঘটনায় তিনজন আহত ছিল।",
+   "en": "There were three wounded in the accident."
+  },
+  {
+   "w": "mufattishun",
+   "a": "رَأَيْتُ",
+   "b": "فِي الْمَدْرَسَةِ.",
+   "o": [
+    "الْمُفَتِّشِينَ",
+    "الْمُفَتِّشُونَ",
+    "مُفَتِّشُونَ",
+    "الْمُفَتِّشَانِ"
+   ],
+   "bn": "আমি স্কুলে পরিদর্শকদের দেখলাম।",
+   "en": "I saw the inspectors at the school."
+  },
+  {
+   "w": "ahmaq",
+   "a": "هَذَا اللِّصُّ",
+   "b": ".",
+   "o": [
+    "أَحْمَقُ",
+    "أَحْمَقٌ",
+    "أَحْمَقَ",
+    "حَمْقَى"
+   ],
+   "bn": "এই চোরটা বোকা।",
+   "en": "This thief is foolish."
+  }
+ ]
+}

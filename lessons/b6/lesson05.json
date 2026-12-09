@@ -1,0 +1,1346 @@
+{
+ "book": 6,
+ "lesson": 5,
+ "title": {
+  "en": "Hollow verbs and participles",
+  "bn": "ফাঁপা ক্রিয়া ও ইসমে ফায়েল-মাফউল"
+ },
+ "focus": {
+  "en": "The passive of a hollow verb changes the vowel on the first letter: قَالَ becomes قِيلَ and يَقُولُ becomes يُقَالُ; بَاعَ becomes بِيعَ and يَبِيعُ becomes يُبَاعُ. The active participle of non-sound verbs is also formed on فَاعِلٌ: حَجَّ gives حَاجٌّ, قَالَ gives قَائِلٌ, بَاعَ gives بَائِعٌ and سَقَى gives سَاقٍ. The passive participle drops the middle letter of a hollow verb: قَالَ gives مَقُولٌ and بَاعَ gives مَبِيعٌ.",
+  "bn": "ফাঁপা ক্রিয়ার কর্মবাচ্যে প্রথম বর্ণের হরকত বদলে যায়: قَالَ হয় قِيلَ আর يَقُولُ হয় يُقَالُ; بَاعَ হয় بِيعَ আর يَبِيعُ হয় يُبَاعُ। সালিম নয় এমন ক্রিয়া থেকেও ইসমে ফায়েল فَاعِلٌ ওজনে হয়: حَجَّ থেকে حَاجٌّ, قَالَ থেকে قَائِلٌ, بَاعَ থেকে بَائِعٌ, سَقَى থেকে سَاقٍ। ইসমে মাফউলে ফাঁপা ক্রিয়ার মাঝের বর্ণ বাদ পড়ে: قَالَ থেকে مَقُولٌ, بَاعَ থেকে مَبِيعٌ।"
+ },
+ "words": {
+  "mahdi": {
+   "ar": "مَهْدِيٌّ",
+   "bn": "মাহদী",
+   "en": "Mahdi",
+   "t": "m"
+  },
+  "muhadir": {
+   "ar": "مُحَاضِرٌ",
+   "bn": "প্রভাষক, বক্তা",
+   "en": "lecturer",
+   "t": "n",
+   "g": "m",
+   "pl": "مُحَاضِرُونَ"
+  },
+  "shabb": {
+   "ar": "شَابٌّ",
+   "bn": "যুবক",
+   "en": "young man, youth",
+   "t": "n",
+   "g": "m",
+   "pl": "شُبَّانٌ"
+  },
+  "zair": {
+   "ar": "زَائِرٌ",
+   "bn": "দর্শনার্থী, অতিথি",
+   "en": "visitor",
+   "t": "n",
+   "g": "m",
+   "pl": "زُوَّارٌ"
+  },
+  "daris": {
+   "ar": "دَارِسٌ",
+   "bn": "শিক্ষার্থী",
+   "en": "student (one who studies)",
+   "t": "n",
+   "g": "m",
+   "pl": "دَارِسُونَ"
+  },
+  "fursa": {
+   "ar": "فُرْصَةٌ",
+   "bn": "সুযোগ",
+   "en": "opportunity",
+   "t": "n",
+   "g": "f",
+   "pl": "فُرَصٌ"
+  },
+  "minhaj": {
+   "ar": "مِنْهَجٌ",
+   "bn": "পাঠ্যসূচি",
+   "en": "syllabus, curriculum",
+   "t": "n",
+   "g": "m",
+   "pl": "مَنَاهِجُ"
+  },
+  "shira": {
+   "ar": "شِرَاءٌ",
+   "bn": "কেনা, ক্রয়",
+   "en": "buying, purchase",
+   "t": "n",
+   "g": "m"
+  },
+  "markaz": {
+   "ar": "مَرْكَزٌ",
+   "bn": "কেন্দ্র",
+   "en": "centre",
+   "t": "n",
+   "g": "m",
+   "pl": "مَرَاكِزُ"
+  },
+  "shan": {
+   "ar": "شَأْنٌ",
+   "bn": "বিষয়, ব্যাপার",
+   "en": "matter, affair",
+   "t": "n",
+   "g": "m",
+   "pl": "شُؤُونٌ"
+  },
+  "mazad": {
+   "ar": "مَزَادٌ",
+   "bn": "নিলাম",
+   "en": "auction",
+   "t": "n",
+   "g": "m"
+  },
+  "silaa": {
+   "ar": "سِلْعَةٌ",
+   "bn": "পণ্য",
+   "en": "commodity, goods",
+   "t": "n",
+   "g": "f",
+   "pl": "سِلَعٌ"
+  },
+  "mutamar": {
+   "ar": "مُؤْتَمَرٌ",
+   "bn": "সম্মেলন",
+   "en": "conference",
+   "t": "n",
+   "g": "m",
+   "pl": "مُؤْتَمَرَاتٌ"
+  },
+  "sirr": {
+   "ar": "سِرٌّ",
+   "bn": "গোপন কথা, রহস্য",
+   "en": "secret",
+   "t": "n",
+   "g": "m",
+   "pl": "أَسْرَارٌ"
+  },
+  "jarida": {
+   "ar": "جَرِيدَةٌ",
+   "bn": "সংবাদপত্র",
+   "en": "newspaper",
+   "t": "n",
+   "g": "f"
+  },
+  "milyun": {
+   "ar": "مِلْيُونٌ",
+   "bn": "দশ লাখ, মিলিয়ন",
+   "en": "million",
+   "t": "n",
+   "g": "m"
+  },
+  "tarq": {
+   "ar": "طَرْقٌ",
+   "bn": "কড়া নাড়া, টোকা",
+   "en": "knock, knocking",
+   "t": "n",
+   "g": "m"
+  },
+  "bai": {
+   "ar": "بَائِعٌ",
+   "bn": "বিক্রেতা",
+   "en": "seller",
+   "t": "n",
+   "g": "m",
+   "note_en": "Active participle of بَاعَ: the original يَاء becomes hamza, بَائِعٌ (from بَايِعٌ).",
+   "note_bn": "بَاعَ থেকে ইসমে ফায়েল: মূল ي হামযা হয়ে বদলে যায়, بَائِعٌ (মূল بَايِعٌ)।"
+  },
+  "saqi": {
+   "ar": "سَاقٍ",
+   "bn": "পরিবেশক (যে পানীয় ঢালে)",
+   "en": "cup-bearer, one who serves drinks",
+   "t": "n",
+   "g": "m",
+   "note_en": "Active participle of سَقَى. The last ي drops and the word ends in tanwin kasrah: سَاقٍ, but with ال the ي returns: السَّاقِي.",
+   "note_bn": "سَقَى থেকে ইসমে ফায়েল। শেষের ي পড়ে যায়, তানবীন যেরসহ سَاقٍ; ال থাকলে ي ফিরে আসে: السَّاقِي।"
+  },
+  "majjanan": {
+   "ar": "مَجَّانًا",
+   "bn": "বিনামূল্যে",
+   "en": "free of charge",
+   "t": "p"
+  },
+  "mashi": {
+   "ar": "مَاشٍ",
+   "bn": "হেঁটে চলা",
+   "en": "walking",
+   "t": "a",
+   "note_en": "Active participle of مَشَى (defective): مَاشٍ, الْمَاشِي.",
+   "note_bn": "مَشَى থেকে ইসমে ফায়েল: مَاشٍ, الْمَاشِي।"
+  },
+  "mashwi": {
+   "ar": "مَشْوِيٌّ",
+   "bn": "ঝলসানো, গ্রিল করা",
+   "en": "grilled",
+   "t": "a",
+   "note_en": "Passive participle of شَوَى (defective yā'ī): مَشْوِيٌّ, from مَشْوُوي.",
+   "note_bn": "شَوَى থেকে ইসমে মাফউল: مَشْوِيٌّ (মূল مَشْوُويٌ)।"
+  },
+  "maghsul": {
+   "ar": "مَغْسُولٌ",
+   "bn": "ধোয়া",
+   "en": "washed",
+   "t": "a",
+   "note_en": "Passive participle of غَسَلَ.",
+   "note_bn": "غَسَلَ থেকে ইসমে মাফউল।"
+  },
+  "makwi": {
+   "ar": "مَكْوِيٌّ",
+   "bn": "ইস্ত্রি করা",
+   "en": "ironed",
+   "t": "a",
+   "note_en": "Passive participle of كَوَى.",
+   "note_bn": "كَوَى থেকে ইসমে মাফউল।"
+  },
+  "masun": {
+   "ar": "مَصُونٌ",
+   "bn": "সংরক্ষিত, নিরাপদ",
+   "en": "protected, kept safe",
+   "t": "a",
+   "note_en": "Passive participle of صَانَ يَصُونُ (hollow wāwī): the second radical is omitted, مَصُونٌ (from مَصْوُونٌ).",
+   "note_bn": "صَانَ থেকে ইসমে মাফউল: দ্বিতীয় মূল বর্ণ বাদ পড়ে, مَصُونٌ (মূল مَصْوُونٌ)।"
+  },
+  "qail": {
+   "ar": "قَائِلٌ",
+   "bn": "বক্তা, যে বলে",
+   "en": "one who says, speaker",
+   "t": "a",
+   "note_en": "Active participle of قَالَ يَقُولُ: the middle و becomes hamza, قَائِلٌ (from قَاوِلٌ).",
+   "note_bn": "قَالَ থেকে ইসমে ফায়েল: মাঝের و হামযা হয়, قَائِلٌ (মূল قَاوِلٌ)।"
+  },
+  "saim": {
+   "ar": "صَائِمٌ",
+   "bn": "রোজাদার",
+   "en": "fasting, one who fasts",
+   "t": "a",
+   "note_en": "Active participle of صَامَ.",
+   "note_bn": "صَامَ থেকে ইসমে ফায়েল।"
+  },
+  "sahiba": {
+   "ar": "صَحِبَ",
+   "bn": "সঙ্গে থাকা",
+   "en": "to accompany",
+   "t": "v",
+   "pres": "يَصْحَبُ",
+   "mas": "صُحْبَةٌ"
+  },
+  "hasala": {
+   "ar": "حَصَلَ",
+   "bn": "পাওয়া, অর্জন করা",
+   "en": "to obtain (حَصَلَ عَلَى)",
+   "t": "v",
+   "pres": "يَحْصُلُ",
+   "mas": "حُصُولٌ",
+   "note_en": "Used with عَلَى: حَصَلَ عَلَى الْكِتَابِ.",
+   "note_bn": "عَلَى-এর সঙ্গে ব্যবহৃত হয়: حَصَلَ عَلَى الْكِتَابِ।"
+  },
+  "zada": {
+   "ar": "زَادَ",
+   "bn": "বাড়া, বাড়ানো",
+   "en": "to increase",
+   "t": "v",
+   "pres": "يَزِيدُ",
+   "mas": "زِيَادَةٌ"
+  },
+  "sana": {
+   "ar": "صَانَ",
+   "bn": "রক্ষা করা",
+   "en": "to protect, keep safe",
+   "t": "v",
+   "pres": "يَصُونُ",
+   "mas": "صَوْنٌ"
+  },
+  "naja": {
+   "ar": "نَجَا",
+   "bn": "রক্ষা পাওয়া",
+   "en": "to escape, be saved",
+   "t": "v",
+   "pres": "يَنْجُو",
+   "mas": "نَجَاةٌ"
+  },
+  "lama": {
+   "ar": "لَامَ",
+   "bn": "তিরস্কার করা",
+   "en": "to blame",
+   "t": "v",
+   "pres": "يَلُومُ",
+   "mas": "لَوْمٌ"
+  },
+  "taraqa": {
+   "ar": "طَرَقَ",
+   "bn": "কড়া নাড়া",
+   "en": "to knock",
+   "t": "v",
+   "pres": "يَطْرُقُ",
+   "mas": "طَرْقٌ"
+  },
+  "istadhana": {
+   "ar": "اسْتَأْذَنَ",
+   "bn": "অনুমতি চাওয়া",
+   "en": "to ask permission",
+   "t": "v",
+   "pres": "يَسْتَأْذِنُ",
+   "mas": "اسْتِئْذَانٌ"
+  },
+  "ightanama": {
+   "ar": "اغْتَنَمَ",
+   "bn": "সুযোগ কাজে লাগানো",
+   "en": "to seize (an opportunity)",
+   "t": "v",
+   "pres": "يَغْتَنِمُ",
+   "mas": "اغْتِنَامٌ"
+  },
+  "ittalaa": {
+   "ar": "اطَّلَعَ",
+   "bn": "অবগত হওয়া, জানা",
+   "en": "to look into, to acquaint oneself (اطَّلَعَ عَلَى)",
+   "t": "v",
+   "pres": "يَطَّلِعُ",
+   "mas": "اطِّلَاعٌ",
+   "note_en": "Used with عَلَى: أَطَّلِعُ عَلَى الْمِنْهَجِ.",
+   "note_bn": "عَلَى-এর সঙ্গে ব্যবহৃত হয়: أَطَّلِعُ عَلَى الْمِنْهَجِ।"
+  },
+  "sallama": {
+   "ar": "سَلَّمَ",
+   "bn": "সালাম দেওয়া",
+   "en": "to greet (سَلَّمَ عَلَى)",
+   "t": "v",
+   "pres": "يُسَلِّمُ",
+   "mas": "تَسْلِيمٌ",
+   "note_en": "Used with عَلَى: سَلَّمَ عَلَى الْمُدِيرِ.",
+   "note_bn": "عَلَى-এর সঙ্গে ব্যবহৃত হয়: سَلَّمَ عَلَى الْمُدِيرِ।"
+  },
+  "lahur": {
+   "ar": "لَاهُورُ",
+   "bn": "লাহোর",
+   "en": "Lahore",
+   "t": "c"
+  },
+  "abdulhadi": {
+   "ar": "عَبْدُ الْهَادِي",
+   "bn": "আবদুল হাদী",
+   "en": "Abdul-Hadi",
+   "t": "m"
+  },
+  "abu_hurayra": {
+   "ar": "أَبُو هُرَيْرَةَ",
+   "bn": "আবু হুরাইরা",
+   "en": "Abu Hurayrah",
+   "t": "m"
+  },
+  "tarhal": {
+   "ar": "تَرْحَالٌ",
+   "bn": "ভ্রমণ, সফর",
+   "en": "travel",
+   "t": "n",
+   "g": "m"
+  },
+  "marhab": {
+   "ar": "مَرْحَبٌ",
+   "bn": "প্রশস্ততা",
+   "en": "spaciousness",
+   "t": "n",
+   "g": "m"
+  },
+  "natiq": {
+   "ar": "نَاطِقٌ",
+   "bn": "(কোনো ভাষায়) কথা বলে এমন ব্যক্তি",
+   "en": "speaker (of a language)",
+   "t": "n",
+   "g": "m",
+   "pl": "نَاطِقُونَ"
+  },
+  "juf": {
+   "ar": "جُوفٌ",
+   "bn": "ফাঁপা ক্রিয়াগুলো",
+   "en": "hollow verbs",
+   "t": "n",
+   "g": "m",
+   "sg": "أَجْوَفُ",
+   "note_en": "Plural of أَجْوَفُ, used instead of the feminine singular جَوْفَاءُ.",
+   "note_bn": "أَجْوَفُ-এর বহুবচন; স্ত্রীলিঙ্গ একবচন جَوْفَاءُ-এর বদলে ব্যবহৃত হয়।"
+  },
+  "taalim": {
+   "ar": "تَعْلِيمٌ",
+   "bn": "শিক্ষাদান",
+   "en": "teaching",
+   "t": "n",
+   "g": "m"
+  },
+  "dawa": {
+   "ar": "دَعْوَةٌ",
+   "bn": "আহ্বান, দাওয়াত",
+   "en": "call, invitation",
+   "t": "n",
+   "g": "f"
+  },
+  "salama": {
+   "ar": "سَلَامَةٌ",
+   "bn": "নিরাপত্তা",
+   "en": "safety",
+   "t": "n",
+   "g": "f"
+  },
+  "hudur": {
+   "ar": "حُضُورٌ",
+   "bn": "উপস্থিতি",
+   "en": "attending, presence",
+   "t": "n",
+   "g": "m"
+  },
+  "maqli": {
+   "ar": "مَقْلِيٌّ",
+   "bn": "ভাজা",
+   "en": "fried",
+   "t": "a",
+   "note_en": "Passive participle of قَلَى (defective yā'ī): مَقْلِيٌّ, from مَقْلُويٌ.",
+   "note_bn": "قَلَى থেকে ইসমে মাফউল: مَقْلِيٌّ (মূল مَقْلُويٌ)।"
+  },
+  "sala": {
+   "ar": "سَالَ",
+   "bn": "প্রবাহিত হওয়া",
+   "en": "to flow",
+   "t": "v",
+   "pres": "يَسِيلُ",
+   "mas": "سَيْلٌ"
+  },
+  "mala": {
+   "ar": "مَالَ",
+   "bn": "ঝুঁকে পড়া",
+   "en": "to lean",
+   "t": "v",
+   "pres": "يَمِيلُ",
+   "mas": "مَيْلٌ"
+  },
+  "dalla": {
+   "ar": "ضَلَّ",
+   "bn": "পথভ্রষ্ট হওয়া",
+   "en": "to go astray",
+   "t": "v",
+   "pres": "يَضِلُّ",
+   "mas": "ضَلَالٌ"
+  },
+  "shakka": {
+   "ar": "شَكَّ",
+   "bn": "সন্দেহ করা (فِي)",
+   "en": "to doubt, suspect (شَكَّ فِي)",
+   "t": "v",
+   "pres": "يَشُكُّ",
+   "mas": "شَكٌّ"
+  },
+  "intahaza": {
+   "ar": "انْتَهَزَ",
+   "bn": "সুযোগ কাজে লাগানো",
+   "en": "to seize (an opportunity)",
+   "t": "v",
+   "pres": "يَنْتَهِزُ",
+   "mas": "انْتِهَازٌ"
+  },
+  "tarawaha": {
+   "ar": "تَرَاوَحَ",
+   "bn": "ওঠানামা করা, (মধ্যে) থাকা",
+   "en": "to fluctuate, range",
+   "t": "v",
+   "pres": "يَتَرَاوَحُ",
+   "mas": "تَرَاوُحٌ"
+  },
+  "adhdhana": {
+   "ar": "أَذَّنَ",
+   "bn": "আজান দেওয়া",
+   "en": "to call to prayer",
+   "t": "v",
+   "pres": "يُؤَذِّنُ",
+   "mas": "تَأْذِينٌ"
+  },
+  "qila": {
+   "ar": "قِيلَ",
+   "bn": "বলা হলো",
+   "en": "it was said",
+   "t": "v",
+   "verb": "قَالَ",
+   "note_en": "Passive of the hollow verb قَالَ: kasrah on the first letter with a long ī.",
+   "note_bn": "ফাঁপা ক্রিয়া قَالَ-এর কর্মবাচ্য: প্রথম বর্ণে যের এবং দীর্ঘ ī।"
+  },
+  "yuqalu": {
+   "ar": "يُقَالُ",
+   "bn": "বলা হয়",
+   "en": "it is said",
+   "t": "v",
+   "verb": "قَالَ",
+   "note_en": "Present passive: damma on the first letter and a long ā: يَقُولُ becomes يُقَالُ.",
+   "note_bn": "বর্তমান কর্মবাচ্য: প্রথম বর্ণে পেশ এবং দীর্ঘ ā: يَقُولُ হয়ে যায় يُقَالُ।"
+  },
+  "bia": {
+   "ar": "بِيعَ",
+   "bn": "বিক্রি করা হলো",
+   "en": "it was sold",
+   "t": "v",
+   "verb": "بَاعَ",
+   "note_en": "Passive of بَاعَ. With a feminine subject: بِيعَتْ.",
+   "note_bn": "بَاعَ-এর কর্মবাচ্য। স্ত্রীলিঙ্গ কর্তায়: بِيعَتْ।"
+  },
+  "yubaau": {
+   "ar": "يُبَاعُ",
+   "bn": "বিক্রি হয়",
+   "en": "it is sold",
+   "t": "v",
+   "verb": "بَاعَ",
+   "note_en": "Present passive of بَاعَ. With a feminine subject: تُبَاعُ.",
+   "note_bn": "বর্তমান কর্মবাচ্য। স্ত্রীলিঙ্গ কর্তায়: تُبَاعُ।"
+  },
+  "zida": {
+   "ar": "زِيدَ",
+   "bn": "বাড়ানো হলো",
+   "en": "it was increased",
+   "t": "v",
+   "verb": "زَادَ",
+   "note_en": "Passive of زَادَ.",
+   "note_bn": "زَادَ-এর কর্মবাচ্য।"
+  },
+  "yuzadu": {
+   "ar": "يُزَادُ",
+   "bn": "বাড়ানো হয়",
+   "en": "it is increased",
+   "t": "v",
+   "verb": "زَادَ",
+   "note_en": "Present passive of زَادَ.",
+   "note_bn": "زَادَ-এর বর্তমান কর্মবাচ্য।"
+  }
+ },
+ "known": {
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "bakistan": {
+   "ar": "بَاكِسْتَانُ",
+   "bn": "পাকিস্তান",
+   "en": "Pakistan",
+   "b": 2,
+   "l": 4
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "mahad": {
+   "ar": "مَعْهَدٌ",
+   "bn": "ইনস্টিটিউট",
+   "en": "institute",
+   "b": 5,
+   "l": 10
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "for, belonging to",
+   "b": 1,
+   "l": 6
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, its",
+   "b": 1,
+   "l": 10
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এই (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এই (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, তারপর",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, পর্যন্ত",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "অফিস, দপ্তর",
+   "en": "office",
+   "b": 3,
+   "l": 10
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "পরিচালক",
+   "en": "director, headmaster",
+   "b": 1,
+   "l": 4
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "taala": {
+   "ar": "تَعَالَ",
+   "bn": "এসো (একজন পুরুষকে)",
+   "en": "come! (to one man)",
+   "b": 5,
+   "l": 8
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে, -কে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "marhaban": {
+   "ar": "مَرْحَبًا",
+   "bn": "স্বাগতম",
+   "en": "welcome",
+   "b": 5,
+   "l": 10
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-তে, দিয়ে",
+   "en": "at, in, with",
+   "b": 1,
+   "l": 10
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "ijlis": {
+   "ar": "اِجْلِسْ",
+   "bn": "বসো (একজন পুরুষকে)",
+   "en": "sit! (to one man)",
+   "b": 4,
+   "l": 4
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "b": 3,
+   "l": 3
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "nuskha": {
+   "ar": "نُسْخَةٌ",
+   "bn": "কপি",
+   "en": "copy",
+   "b": 5,
+   "l": 9
+  },
+  "hadiyya": {
+   "ar": "هَدِيَّةٌ",
+   "bn": "উপহার",
+   "en": "gift, present",
+   "b": 5,
+   "l": 8
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (নারী), এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "প্রশ্নবোধক অব্যয়",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (বর্তমানের সঙ্গে)",
+   "en": "not (with the present tense)",
+   "b": 4,
+   "l": 1
+  },
+  "amkana": {
+   "ar": "أَمْكَنَ",
+   "bn": "সম্ভব হওয়া",
+   "en": "to be possible",
+   "b": 4,
+   "l": 7
+  },
+  "sabba_pour": {
+   "ar": "صَبَّ",
+   "bn": "ঢালা",
+   "en": "to pour",
+   "b": 5,
+   "l": 9
+  },
+  "qahwa": {
+   "ar": "قَهْوَةٌ",
+   "bn": "কফি",
+   "en": "coffee",
+   "b": 1,
+   "l": 6
+  },
+  "shariba": {
+   "ar": "شَرِبَ",
+   "bn": "পান করা",
+   "en": "to drink",
+   "b": 3,
+   "l": 5
+  },
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "b": 1,
+   "l": 9
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি (ভাষা)",
+   "en": "Arabic (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (নারী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "riyal": {
+   "ar": "رِيَالٌ",
+   "bn": "রিয়াল",
+   "en": "riyal (money)",
+   "b": 2,
+   "l": 8
+  },
+  "ghalin": {
+   "ar": "غَالٍ",
+   "bn": "দামি",
+   "en": "expensive",
+   "b": 3,
+   "l": 1
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "b": 2,
+   "l": 4
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "(ভবিষ্যৎ) করব",
+   "en": "will (particle of the future)",
+   "b": 4,
+   "l": 1
+  },
+  "zara": {
+   "ar": "زَارَ",
+   "bn": "দেখা করতে যাওয়া",
+   "en": "to visit",
+   "b": 4,
+   "l": 7
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "ila_liqa": {
+   "ar": "إِلَى اللِّقَاءِ",
+   "bn": "আবার দেখা হবে",
+   "en": "see you again, goodbye",
+   "b": 4,
+   "l": 1
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks, thank you",
+   "b": 2,
+   "l": 9
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "বের হওয়া",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "zubayr": {
+   "ar": "الزُّبَيْرُ",
+   "bn": "যুবাইর",
+   "en": "az-Zubayr",
+   "b": 6,
+   "l": 2
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "مَهْدِيٌّ فِي الْمَعْهَدِ",
+   "bn": "মাহদী ইনস্টিটিউটে",
+   "en": "Mahdi at the Institute"
+  },
+  "lines": [
+   {
+    "ar": "مَهْدِيٌّ|mahdi مُحَاضِرٌ|muhadir شَابٌّ|shabb مِنْ|min بَاكِسْتَانَ.|bakistan هُوَ|huwa الْيَوْمَ|alyawma زَائِرٌ|zair فِي|fi مَعْهَدٍ|mahad كَبِيرٍ.|kabir",
+    "bn": "মাহদী পাকিস্তানের একজন তরুণ প্রভাষক। আজ সে একটি বড় ইনস্টিটিউটে অতিথি।",
+    "en": "Mahdi is a young lecturer from Pakistan. Today he is a visitor at a big institute."
+   },
+   {
+    "ar": "قِيلَ|qila لَهُ:|li+hu «فِي|fi هَذَا|hadha الْمَعْهَدِ|mahad دَارِسُونَ|daris كَثِيرُونَ،|kathir وَمَنَاهِجُهُ|wa+minhaj+hu جَيِّدَةٌ.»|jayyid",
+    "bn": "তাকে বলা হলো, «এই ইনস্টিটিউটে অনেক শিক্ষার্থী আছে, আর এর পাঠ্যসূচি ভালো।»",
+    "en": "It was said to him, “This institute has many students, and its syllabi are good.”"
+   },
+   {
+    "ar": "فَاغْتَنَمَ|fa+ightanama مَهْدِيٌّ|mahdi الْفُرْصَةَ|fursa وَذَهَبَ|wa+dhahaba إِلَى|ila مَكْتَبِ|maktab الْمُدِيرِ.|mudir",
+    "bn": "তাই মাহদী সুযোগটা কাজে লাগাল আর পরিচালকের অফিসে গেল।",
+    "en": "So Mahdi seized the opportunity and went to the director’s office."
+   },
+   {
+    "ar": "طَرَقَ|taraqa مَهْدِيٌّ|mahdi الْبَابَ،|bab فَسَمِعَ|fa+samia الْمُدِيرُ|mudir الطَّرْقَ|tarq وَقَالَ:|wa+qala «تَعَالَ.»|taala",
+    "bn": "মাহদী দরজায় কড়া নাড়ল। পরিচালক কড়া নাড়ার শব্দ শুনে বললেন, «এসো।»",
+    "en": "Mahdi knocked on the door. The director heard the knock and said, “Come.”"
+   },
+   {
+    "ar": "دَخَلَ|dakhala مَهْدِيٌّ|mahdi وَسَلَّمَ|wa+sallama عَلَى|ala الْمُدِيرِ.|mudir فَقَالَ|fa+qala الْمُدِيرُ:|mudir «مَرْحَبًا|marhaban بِكَ.|bi+ka اجْلِسْ.»|ijlis",
+    "bn": "মাহদী ঢুকে পরিচালককে সালাম দিল। পরিচালক বললেন, «স্বাগতম। বসো।»",
+    "en": "Mahdi came in and greeted the director. The director said, “Welcome. Sit down.”"
+   },
+   {
+    "ar": "جَلَسَ|jalasa الشَّابُّ|shabb وَقَالَ:|wa+qala «أُرِيدُ|urid أَنْ|an_sub أَطَّلِعَ|ittalaa عَلَى|ala مَنَاهِجِ|minhaj الْمَعْهَدِ.»|mahad",
+    "bn": "যুবকটি বসে বলল, «আমি ইনস্টিটিউটের পাঠ্যসূচিগুলো দেখতে চাই।»",
+    "en": "The young man sat down and said, “I want to look into the institute’s syllabi.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «هَذِهِ|hadhihi نُسْخَةٌ|nuskha مِنَ|min الْمِنْهَجِ.|minhaj هِيَ|hiya هَدِيَّةٌ|hadiyya لَكَ|li+ka مَجَّانًا.»|majjanan",
+    "bn": "পরিচালক বললেন, «এটা পাঠ্যসূচির একটি কপি। এটা তোমার জন্য উপহার, বিনামূল্যে।»",
+    "en": "The director said, “This is a copy of the syllabus. It is a gift for you, free of charge.”"
+   },
+   {
+    "ar": "قَالَ|qala مَهْدِيٌّ:|mahdi «أَتُبَاعُ|a+yubaau كُتُبُ|kutub الْمَعْهَدِ؟»|mahad",
+    "bn": "মাহদী বলল, «ইনস্টিটিউটের বইগুলো কি বিক্রি হয়?»",
+    "en": "Mahdi said, “Are the institute’s books sold?”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «لَا،|la لَا|la_nafy تُبَاعُ.|yubaau يُمْكِنُكَ|amkana+ka أَنْ|an_sub تَحْصُلَ|hasala عَلَيْهَا|ala+ha مِنْ|min مَرْكَزِ|markaz الْمَعْهَدِ.»|mahad",
+    "bn": "পরিচালক বললেন, «না, বিক্রি হয় না। তুমি ইনস্টিটিউটের কেন্দ্র থেকে সেগুলো পেতে পারো।»",
+    "en": "The director said, “No, they are not sold. You can get them from the institute’s centre.”"
+   },
+   {
+    "ar": "دَخَلَ|dakhala السَّاقِي|saqi وَصَبَّ|wa+sabba_pour الْقَهْوَةَ|qahwa لِلْمُدِيرِ|li+mudir وَلِمَهْدِيٍّ.|wa+li+mahdi",
+    "bn": "পরিবেশক ঢুকে পরিচালক ও মাহদীর জন্য কফি ঢালল।",
+    "en": "The server came in and poured coffee for the director and for Mahdi."
+   },
+   {
+    "ar": "شَرِبَ|shariba مَهْدِيٌّ|mahdi الْقَهْوَةَ|qahwa وَقَالَ:|wa+qala «هَذِهِ|hadhihi الْقَهْوَةُ|qahwa جَيِّدَةٌ.»|jayyid",
+    "bn": "মাহদী কফি খেয়ে বলল, «এই কফিটা ভালো।»",
+    "en": "Mahdi drank the coffee and said, “This coffee is good.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «لُغَتُكَ|lugha+ka الْعَرَبِيَّةُ|arabiyya جَيِّدَةٌ|jayyid يَا|ya مَهْدِيُّ.|mahdi مَا|ma سِرُّكَ؟»|sirr+ka",
+    "bn": "পরিচালক বললেন, «মাহদী, তোমার আরবি ভালো। তোমার গোপন কথা কী?»",
+    "en": "The director said, “Your Arabic is good, Mahdi. What is your secret?”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika مَهْدِيٌّ|mahdi وَقَالَ:|wa+qala «سِرِّي|sirr+i كُتُبٌ|kutub كَثِيرَةٌ|kathir وَقَهْوَةٌ|wa+qahwa كَثِيرَةٌ!»|kathir",
+    "bn": "মাহদী হেসে বলল, «আমার গোপন কথা হলো অনেক বই আর অনেক কফি!»",
+    "en": "Mahdi laughed and said, “My secret is many books and a lot of coffee!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْمُدِيرُ|mudir وَقَالَ:|wa+qala «سِرُّكَ|sirr+ka مَصُونٌ|masun عِنْدِي.»|inda+i",
+    "bn": "পরিচালকও হেসে বললেন, «তোমার গোপন কথা আমার কাছে নিরাপদ।»",
+    "en": "The director laughed too and said, “Your secret is safe with me.”"
+   },
+   {
+    "ar": "دَخَلَ|dakhala زُبَيْرٌ،|zubayr وَهُوَ|wa+huwa دَارِسٌ|daris فِي|fi الْمَعْهَدِ،|mahad وَمَعَهُ|wa+maa+hu جَرِيدَةٌ.|jarida",
+    "bn": "জুবাইর ঢুকল। সে ইনস্টিটিউটের একজন শিক্ষার্থী, আর তার সঙ্গে একটি সংবাদপত্র ছিল।",
+    "en": "Zubayr came in. He is a student at the institute, and he had a newspaper with him."
+   },
+   {
+    "ar": "قَالَ|qala زُبَيْرٌ:|zubayr «يُقَالُ|yuqalu إِنَّ|inna هَذِهِ|hadhihi السَّيَّارَةَ|sayyara بِيعَتْ|bia بِمِلْيُونِ|bi+milyun رِيَالٍ|riyal فِي|fi الْمَزَادِ!»|mazad",
+    "bn": "জুবাইর বলল, «বলা হয় যে এই গাড়িটা নিলামে দশ লাখ রিয়ালে বিক্রি হয়েছে!»",
+    "en": "Zubayr said, “It is said that this car was sold at the auction for a million riyals!”"
+   },
+   {
+    "ar": "قَالَ|qala مَهْدِيٌّ:|mahdi «مِلْيُونُ|milyun رِيَالٍ؟|riyal هَذِهِ|hadhihi سِلْعَةٌ|silaa غَالِيَةٌ!»|ghalin",
+    "bn": "মাহদী বলল, «দশ লাখ রিয়াল? এ তো খুব দামি পণ্য!»",
+    "en": "Mahdi said, “A million riyals? This is an expensive item!”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «أَنَا|ana أُرِيدُ|urid شِرَاءَ|shira جَرِيدَةٍ|jarida فَقَطْ!»|faqat",
+    "bn": "পরিচালক বললেন, «আমি তো শুধু একটি সংবাদপত্র কিনতে চাই!»",
+    "en": "The director said, “I only want to buy a newspaper!”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala الْمُدِيرُ:|mudir «فِي|fi بَاكِسْتَانَ|bakistan مُؤْتَمَرٌ|mutamar بَعْدَ|bada شَهْرٍ.|shahr سَأَزُورُكَ|sa+zara+ka فِي|fi لَاهُورَ|lahur إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "তারপর পরিচালক বললেন, «এক মাস পরে পাকিস্তানে একটি সম্মেলন আছে। ইনশাআল্লাহ আমি লাহোরে তোমার সঙ্গে দেখা করব।»",
+    "en": "Then the director said, “There is a conference in Pakistan in a month. God willing, I will visit you in Lahore.”"
+   },
+   {
+    "ar": "قَالَ|qala مَهْدِيٌّ:|mahdi «أَسْتَأْذِنُكَ|istadhana+ka الْآنَ.|alana شُكْرًا.|shukran إِلَى|ila_liqa اللِّقَاءِ.»|ila_liqa",
+    "bn": "মাহদী বলল, «এখন আপনার অনুমতি চাইছি। ধন্যবাদ। আবার দেখা হবে।»",
+    "en": "Mahdi said, “I ask your leave now. Thank you. See you again.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja مَهْدِيٌّ|mahdi وَهُوَ|wa+huwa مَاشٍ|mashi إِلَى|ila السُّوقِ،|suq وَاشْتَرَى|wa+ishtara جَرِيدَةً|jarida مِنَ|min الْبَائِعِ.|bai",
+    "bn": "মাহদী হেঁটে বাজারের দিকে বেরিয়ে গেল এবং বিক্রেতার কাছ থেকে একটি সংবাদপত্র কিনল।",
+    "en": "Mahdi went out, walking to the market, and bought a newspaper from the seller."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ مَهْدِيٌّ؟",
+   "bn": "মাহদী কোথাকার?",
+   "en": "Where is Mahdi from?",
+   "o": [
+    "مِنْ بَاكِسْتَانَ",
+    "مِنْ مَكَّةَ",
+    "مِنْ أَمْرِيكَا",
+    "مِنَ الصِّينِ"
+   ]
+  },
+  {
+   "q": "مَا سِرُّ مَهْدِيٍّ؟",
+   "bn": "মাহদীর গোপন কথা কী?",
+   "en": "What is Mahdi’s secret?",
+   "o": [
+    "كُتُبٌ كَثِيرَةٌ وَقَهْوَةٌ كَثِيرَةٌ",
+    "سَيَّارَةٌ جَدِيدَةٌ",
+    "بَيْتٌ كَبِيرٌ",
+    "مَاءٌ كَثِيرٌ"
+   ]
+  },
+  {
+   "q": "بِكَمْ بِيعَتِ السَّيَّارَةُ؟",
+   "bn": "গাড়িটা কত দামে বিক্রি হয়েছে?",
+   "en": "How much was the car sold for?",
+   "o": [
+    "بِمِلْيُونِ رِيَالٍ",
+    "بِأَلْفِ رِيَالٍ",
+    "بِرِيَالٍ وَاحِدٍ",
+    "مَجَّانًا"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "muhadir",
+   "a": "",
+   "b": "شَابٌّ مِنْ بَاكِسْتَانَ.",
+   "o": [
+    "الْمُحَاضِرُ",
+    "الْقَهْوَةُ",
+    "الْبَابُ",
+    "الْكِتَابُ"
+   ],
+   "bn": "প্রভাষক পাকিস্তানের একজন যুবক।",
+   "en": "The lecturer is a young man from Pakistan."
+  },
+  {
+   "w": "sallama",
+   "a": "دَخَلَ الزَّائِرُ ",
+   "b": " عَلَى الْمُدِيرِ.",
+   "o": [
+    "وَسَلَّمَ",
+    "وَشَرِبَ",
+    "وَأَكَلَ",
+    "وَسَمِعَ"
+   ],
+   "bn": "অতিথি ঢুকে পরিচালককে সালাম দিল।",
+   "en": "The visitor came in and greeted the director."
+  },
+  {
+   "w": "taraqa",
+   "a": "",
+   "b": " الشَّابُّ الْبَابَ.",
+   "o": [
+    "طَرَقَ",
+    "شَرِبَ",
+    "أَكَلَ",
+    "جَلَسَ"
+   ],
+   "bn": "যুবকটি দরজায় কড়া নাড়ল।",
+   "en": "The young man knocked on the door."
+  },
+  {
+   "w": "fursa",
+   "a": "اغْتَنَمَ الشَّابُّ ",
+   "b": ".",
+   "o": [
+    "الْفُرْصَةَ",
+    "الْبَابَ",
+    "الْمَاءَ",
+    "الْبَيْتَ"
+   ],
+   "bn": "যুবকটি সুযোগটা কাজে লাগাল।",
+   "en": "The young man seized the opportunity."
+  },
+  {
+   "w": "hasala",
+   "a": "أُرِيدُ أَنْ ",
+   "b": " عَلَى كِتَابٍ جَدِيدٍ.",
+   "o": [
+    "أَحْصُلَ",
+    "أَشْرَبَ",
+    "أَذْهَبَ",
+    "أَسْمَعَ"
+   ],
+   "bn": "আমি একটি নতুন বই পেতে চাই।",
+   "en": "I want to get a new book."
+  },
+  {
+   "w": "yubaau",
+   "a": "فِي السُّوقِ ",
+   "b": " سِلَعٌ كَثِيرَةٌ.",
+   "o": [
+    "تُبَاعُ",
+    "تَشْرَبُ",
+    "تَضْحَكُ",
+    "تَأْكُلُ"
+   ],
+   "bn": "বাজারে অনেক পণ্য বিক্রি হয়।",
+   "en": "Many goods are sold in the market."
+  },
+  {
+   "w": "bia",
+   "a": "",
+   "b": " الْبَيْتُ بِمِلْيُونِ رِيَالٍ.",
+   "o": [
+    "بِيعَ",
+    "شَرِبَ",
+    "ضَحِكَ",
+    "أَكَلَ"
+   ],
+   "bn": "বাড়িটা দশ লাখ রিয়ালে বিক্রি হলো।",
+   "en": "The house was sold for a million riyals."
+  },
+  {
+   "w": "yuqalu",
+   "a": "",
+   "b": " إِنَّ الْمَعْهَدَ كَبِيرٌ.",
+   "o": [
+    "يُقَالُ",
+    "يَشْرَبُ",
+    "يَأْكُلُ",
+    "يَضْحَكُ"
+   ],
+   "bn": "বলা হয় যে ইনস্টিটিউটটা বড়।",
+   "en": "It is said that the institute is big."
+  },
+  {
+   "w": "markaz",
+   "a": "يَحْصُلُ الدَّارِسُ عَلَى الْكُتُبِ مِنَ ",
+   "b": ".",
+   "o": [
+    "الْمَرْكَزِ",
+    "الْقَهْوَةِ",
+    "الْمَاءِ",
+    "الْقَلَمِ"
+   ],
+   "bn": "শিক্ষার্থী কেন্দ্র থেকে বইগুলো পায়।",
+   "en": "The student gets the books from the centre."
+  },
+  {
+   "w": "saqi",
+   "a": "صَبَّ ",
+   "b": " الْقَهْوَةَ لِلزَّائِرِ.",
+   "o": [
+    "السَّاقِي",
+    "الْبَابُ",
+    "الْكِتَابُ",
+    "الْمِنْهَجُ"
+   ],
+   "bn": "পরিবেশক অতিথির জন্য কফি ঢালল।",
+   "en": "The server poured coffee for the visitor."
+  },
+  {
+   "w": "mazad",
+   "a": "بِيعَتِ السِّلْعَةُ فِي ",
+   "b": ".",
+   "o": [
+    "الْمَزَادِ",
+    "الْقَهْوَةِ",
+    "الْمَاءِ",
+    "الْقَلَمِ"
+   ],
+   "bn": "পণ্যটা নিলামে বিক্রি হলো।",
+   "en": "The item was sold at the auction."
+  },
+  {
+   "w": "mashwi",
+   "a": "هَذَا اللَّحْمُ ",
+   "b": ".",
+   "o": [
+    "مَشْوِيٌّ",
+    "جَالِسٌ",
+    "نَائِمٌ",
+    "مَسْرُورٌ"
+   ],
+   "bn": "এই মাংসটা ঝলসানো।",
+   "en": "This meat is grilled."
+  },
+  {
+   "w": "shira",
+   "a": "أُرِيدُ ",
+   "b": " سَيَّارَةٍ جَدِيدَةٍ.",
+   "o": [
+    "شِرَاءَ",
+    "الْبَابَ",
+    "الْمَاءَ",
+    "الْقَهْوَةَ"
+   ],
+   "bn": "আমি একটি নতুন গাড়ি কিনতে চাই।",
+   "en": "I want to buy a new car."
+  },
+  {
+   "w": "zair",
+   "a": "مَهْدِيٌّ ",
+   "b": " فِي الْمَعْهَدِ.",
+   "o": [
+    "زَائِرٌ",
+    "بَابٌ",
+    "كِتَابٌ",
+    "مَاءٌ"
+   ],
+   "bn": "মাহদী ইনস্টিটিউটে একজন অতিথি।",
+   "en": "Mahdi is a visitor at the institute."
+  }
+ ]
+}

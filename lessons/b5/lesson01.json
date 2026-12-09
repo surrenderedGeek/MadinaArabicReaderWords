@@ -1,0 +1,1135 @@
+{
+ "book": 5,
+ "lesson": 1,
+ "title": {
+  "en": "Lam and lamma: not, not yet",
+  "bn": "لَمْ ও لَمَّا: না, এখনো না"
+ },
+ "focus": {
+  "en": "لَمْ before a present-tense verb makes it a past negative: يَذْهَبُ ← لَمْ يَذْهَبْ, he did not go (= مَا ذَهَبَ). The verb becomes majzum: the final dammah becomes a sukun, the nun of يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ drops (لَمْ يَذْهَبُوا), and يَذْهَبْنَ، تَذْهَبْنَ do not change. Before ال the sukun becomes a kasrah: لَمْ أَفْهَمِ الدَّرْسَ. لَمَّا works the same way and means 'not yet': لَمَّا أَكْتُبْ.",
+  "bn": "মুদারির আগে لَمْ বসলে তা অতীতের না-বোধক অর্থ দেয়: يَذْهَبُ ← لَمْ يَذْهَبْ, সে যায়নি (= مَا ذَهَبَ)। ক্রিয়াটি মাজযূম হয়: শেষের পেশ সুকূন হয়ে যায়, يَذْهَبُونَ، تَذْهَبُونَ، تَذْهَبِينَ-এর নূন পড়ে যায় (لَمْ يَذْهَبُوا), আর يَذْهَبْنَ، تَذْهَبْنَ বদলায় না। ال-এর আগে সুকূন যের হয়ে যায়: لَمْ أَفْهَمِ الدَّرْسَ। لَمَّا একইভাবে কাজ করে, অর্থ 'এখনো না': لَمَّا أَكْتُبْ।"
+ },
+ "words": {
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক; মুদারিকে মাজযূম করে)",
+   "en": "did not (with the jussive present)",
+   "t": "p",
+   "note_en": "لَمْ + present = past negative: لَمْ يَذْهَبْ = مَا ذَهَبَ, he did not go.",
+   "note_bn": "لَمْ + মুদারি = অতীতের না-বোধক: لَمْ يَذْهَبْ = مَا ذَهَبَ, সে যায়নি।"
+  },
+  "lamma": {
+   "ar": "لَمَّا",
+   "bn": "এখনো না",
+   "en": "not yet",
+   "t": "p",
+   "note_en": "Works like لَمْ: لَمَّا أَكْتُبْ, I have not yet written. It can stand alone as an answer.",
+   "note_bn": "لَمْ-এর মতোই কাজ করে: لَمَّا أَكْتُبْ, আমি এখনো লিখিনি। উত্তরে একাই বলা যায়।"
+  },
+  "wala": {
+   "ar": "وَلَا",
+   "bn": "আর … ও না",
+   "en": "nor",
+   "t": "p",
+   "note_en": "After a negative: مَا عِنْدِي قَلَمٌ وَلَا كِتَابٌ, I have neither a pen nor a book.",
+   "note_bn": "না-বোধক বাক্যের পরে: مَا عِنْدِي قَلَمٌ وَلَا كِتَابٌ, আমার কাছে কলমও নেই, বইও নেই।"
+  },
+  "majzum": {
+   "ar": "مَجْزُومٌ",
+   "bn": "মাজযূম (জযম অবস্থায়)",
+   "en": "majzum (in the jussive)",
+   "t": "a"
+  },
+  "alamat_jazm": {
+   "ar": "عَلَامَةُ الْجَزْمِ",
+   "bn": "জযমের চিহ্ন",
+   "en": "the sign of jazm",
+   "t": "n",
+   "g": "f"
+  },
+  "sukun": {
+   "ar": "السُّكُونُ",
+   "bn": "সুকূন (জযম)",
+   "en": "the sukun (no vowel)",
+   "t": "n",
+   "g": "m"
+  },
+  "kasra": {
+   "ar": "الْكَسْرَةُ",
+   "bn": "যের (কাসরা)",
+   "en": "the kasrah (the vowel -i)",
+   "t": "n",
+   "g": "f"
+  },
+  "ism_noun": {
+   "ar": "الِاسْمُ",
+   "bn": "ইসম (বিশেষ্য)",
+   "en": "the noun (part of speech)",
+   "t": "n",
+   "g": "m"
+  },
+  "harf_particle": {
+   "ar": "الْحَرْفُ",
+   "bn": "হরফ (অব্যয়)",
+   "en": "the particle (part of speech)",
+   "t": "n",
+   "g": "m",
+   "note_en": "Here حَرْفٌ is the third part of speech: فِي، مِنْ، لَمْ، لَنْ.",
+   "note_bn": "এখানে حَرْفٌ মানে শব্দের তৃতীয় প্রকার: فِي، مِنْ، لَمْ، لَنْ।"
+  },
+  "nahwa": {
+   "ar": "نَحْوَ",
+   "bn": "যেমন",
+   "en": "for example, such as",
+   "t": "p"
+  },
+  "istiqbal": {
+   "ar": "اسْتِقْبَالٌ",
+   "bn": "অভ্যর্থনা, স্বাগত জানানো",
+   "en": "reception, welcoming",
+   "t": "n",
+   "g": "m"
+  },
+  "rais": {
+   "ar": "رَئِيسٌ",
+   "bn": "প্রধান, প্রেসিডেন্ট",
+   "en": "president, head",
+   "t": "n",
+   "g": "m",
+   "pl": "رُؤَسَاءُ"
+  },
+  "farq": {
+   "ar": "فَرْقٌ",
+   "bn": "পার্থক্য",
+   "en": "difference",
+   "t": "n",
+   "g": "m",
+   "pl": "فُرُوقٌ"
+  },
+  "qism": {
+   "ar": "قِسْمٌ",
+   "bn": "ভাগ, প্রকার",
+   "en": "part, kind",
+   "t": "n",
+   "g": "m",
+   "pl": "أَقْسَامٌ"
+  },
+  "mahlan": {
+   "ar": "مَهْلًا",
+   "bn": "ধীরে, তাড়াহুড়া করো না",
+   "en": "slowly, please don't hurry",
+   "t": "x"
+  },
+  "istarih": {
+   "ar": "اسْتَرِحْ",
+   "bn": "বিশ্রাম নাও",
+   "en": "take a rest! (to a man)",
+   "t": "x",
+   "note_en": "To several men: اسْتَرِيحُوا.",
+   "note_bn": "কয়েকজন পুরুষকে: اسْتَرِيحُوا।"
+  },
+  "allai": {
+   "ar": "اللَّائِي",
+   "bn": "যারা (স্ত্রী, বহুবচন)",
+   "en": "who (feminine plural)",
+   "t": "r",
+   "note_en": "The same as اللَّاتِي.",
+   "note_bn": "اللَّاتِي-এর মতোই।"
+  },
+  "hamida": {
+   "ar": "حَمِدَ",
+   "bn": "প্রশংসা করা",
+   "en": "to praise",
+   "t": "v",
+   "pres": "يَحْمَدُ",
+   "mas": "حَمْدٌ",
+   "note_en": "أَحْمَدُ اللَّهَ وَأَشْكُرُهُ: I praise Allah and thank Him.",
+   "note_bn": "أَحْمَدُ اللَّهَ وَأَشْكُرُهُ: আমি আল্লাহর প্রশংসা করি ও তাঁর শুকরিয়া আদায় করি।"
+  },
+  "iman": {
+   "ar": "الْإِيمَانُ",
+   "bn": "ঈমান, বিশ্বাস",
+   "en": "faith",
+   "t": "n",
+   "g": "m"
+  },
+  "qalb": {
+   "ar": "قَلْبٌ",
+   "bn": "অন্তর, হৃদয়",
+   "en": "heart",
+   "t": "n",
+   "g": "m",
+   "pl": "قُلُوبٌ"
+  },
+  "fawakih": {
+   "ar": "فَوَاكِهُ",
+   "bn": "ফলমূল",
+   "en": "fruits",
+   "t": "n",
+   "g": "f",
+   "sg": "فَاكِهَةٌ"
+  },
+  "yadhhab": {
+   "ar": "يَذْهَبْ",
+   "verb": "ذَهَبَ",
+   "bn": "(لَمْ-এর পরে) সে যায়নি",
+   "en": "(lam) he did not go",
+   "t": "v"
+  },
+  "adhhab": {
+   "ar": "أَذْهَبْ",
+   "verb": "ذَهَبَ",
+   "bn": "(لَمْ-এর পরে) আমি যাইনি",
+   "en": "(lam) I did not go",
+   "t": "v"
+  },
+  "nadhhab": {
+   "ar": "نَذْهَبْ",
+   "verb": "ذَهَبَ",
+   "bn": "(لَمْ-এর পরে) আমরা যাইনি",
+   "en": "(lam) we did not go",
+   "t": "v"
+  },
+  "afham": {
+   "ar": "أَفْهَمْ",
+   "verb": "فَهِمَ",
+   "bn": "(لَمْ-এর পরে) আমি বুঝিনি",
+   "en": "(lam) I did not understand",
+   "t": "v",
+   "note_en": "Before ال the sukun becomes a kasrah: لَمْ أَفْهَمِ الدَّرْسَ.",
+   "note_bn": "ال-এর আগে সুকূন যের হয়ে যায়: لَمْ أَفْهَمِ الدَّرْسَ।"
+  },
+  "yahdur": {
+   "ar": "يَحْضُرْ",
+   "verb": "حَضَرَ",
+   "bn": "(لَمْ-এর পরে) সে উপস্থিত হয়নি",
+   "en": "(lam) he did not attend, did not come",
+   "t": "v"
+  },
+  "harun": {
+   "ar": "هَارُونُ",
+   "bn": "হারূন",
+   "en": "Harun",
+   "t": "m"
+  }
+ },
+ "known": {
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কক্ষ, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "qalat": {
+   "ar": "قَالَتْ",
+   "bn": "সে (মেয়ে) বলল",
+   "en": "she said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "wajibat": {
+   "ar": "وَاجِبَاتٌ",
+   "bn": "বাড়ির কাজ, হোমওয়ার্ক",
+   "en": "homework",
+   "b": 4,
+   "l": 2
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ, পড়া",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "bayna": {
+   "ar": "بَيْنَ",
+   "bn": "মাঝে, মধ্যে",
+   "en": "between",
+   "b": 3,
+   "l": 7
+  },
+  "marfu": {
+   "ar": "مَرْفُوعٌ",
+   "bn": "মারফূ (রফ‘ অবস্থায়)",
+   "en": "marfu' (in the nominative case)",
+   "b": 3,
+   "l": 6
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "salma": {
+   "ar": "سَلْمَى",
+   "bn": "সালমা",
+   "en": "Salma",
+   "b": 2,
+   "l": 10
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "jayyidan": {
+   "ar": "جَيِّدًا",
+   "bn": "ভালোভাবে",
+   "en": "well",
+   "b": 3,
+   "l": 5
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "kalima": {
+   "ar": "كَلِمَةٌ",
+   "bn": "শব্দ",
+   "en": "word",
+   "b": 2,
+   "l": 10
+  },
+  "thalatha": {
+   "ar": "ثَلَاثَةٌ",
+   "bn": "তিন",
+   "en": "three",
+   "b": 2,
+   "l": 9
+  },
+  "fil": {
+   "ar": "فِعْلٌ",
+   "bn": "ক্রিয়া (ফে'ল)",
+   "en": "verb",
+   "b": 3,
+   "l": 4
+  },
+  "mudari": {
+   "ar": "الْمُضَارِعُ",
+   "bn": "মুদারি (বর্তমান-ভবিষ্যৎ কাল)",
+   "en": "the present-future tense",
+   "b": 3,
+   "l": 10
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "alamat_raf": {
+   "ar": "عَلَامَةُ الرَّفْعِ",
+   "bn": "রফের চিহ্ন",
+   "en": "sign of raf‘ (the indicative ending)",
+   "b": 4,
+   "l": 3
+  },
+  "damma": {
+   "ar": "الضَّمَّةُ",
+   "bn": "পেশ (যম্মা)",
+   "en": "the dammah (the vowel -u)",
+   "b": 4,
+   "l": 8
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "fahima": {
+   "ar": "فَهِمَ",
+   "bn": "বোঝা",
+   "en": "to understand",
+   "b": 3,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "b": 3,
+   "l": 9
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "laysat": {
+   "ar": "لَيْسَتْ",
+   "bn": "সে (স্ত্রী) নয়; নেই",
+   "en": "she/it (f.) is not",
+   "b": 3,
+   "l": 2
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "shakara": {
+   "ar": "شَكَرَ",
+   "bn": "ধন্যবাদ দেওয়া, কৃতজ্ঞতা জানানো",
+   "en": "to thank",
+   "b": 4,
+   "l": 1
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (স্ত্রী)",
+   "en": "your (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "qalil": {
+   "ar": "قَلِيلٌ",
+   "bn": "অল্প, কম",
+   "en": "few, little",
+   "b": 2,
+   "l": 12
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "baada_qalil": {
+   "ar": "بَعْدَ قَلِيلٍ",
+   "bn": "একটু পরে",
+   "en": "after a little while",
+   "b": 3,
+   "l": 9
+  },
+  "jumla": {
+   "ar": "جُمْلَةٌ",
+   "bn": "বাক্য",
+   "en": "sentence",
+   "b": 3,
+   "l": 9
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝানোর অব্যয় (করবে)",
+   "en": "will (particle of the future)",
+   "b": 4,
+   "l": 1
+  },
+  "ata": {
+   "ar": "أَتَى",
+   "bn": "আসা, কারও কাছে আসা",
+   "en": "to come (to)",
+   "b": 4,
+   "l": 10
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ (আল্লাহ চাইলে)",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "jawan": {
+   "ar": "جَوْعَانُ",
+   "bn": "ক্ষুধার্ত",
+   "en": "hungry",
+   "b": 1,
+   "l": 9
+  },
+  "hatu": {
+   "ar": "هَاتُوا",
+   "bn": "তোমরা দাও, এনে দাও",
+   "en": "give!, bring! (said to several)",
+   "b": 3,
+   "l": 6
+  },
+  "allati": {
+   "ar": "الَّتِي",
+   "bn": "যে, যা (স্ত্রীলিঙ্গ)",
+   "en": "who, which (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "thallaja": {
+   "ar": "ثَلَّاجَةٌ",
+   "bn": "ফ্রিজ",
+   "en": "fridge",
+   "b": 1,
+   "l": 6
+  },
+  "fataha": {
+   "ar": "فَتَحَ",
+   "bn": "খোলা",
+   "en": "to open",
+   "b": 3,
+   "l": 5
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "laban": {
+   "ar": "لَبَنٌ",
+   "bn": "দুধ",
+   "en": "milk",
+   "b": 1,
+   "l": 2
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who (for people)",
+   "b": 1,
+   "l": 1
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "jara": {
+   "ar": "جَارَةٌ",
+   "bn": "প্রতিবেশিনী",
+   "en": "neighbour (woman)",
+   "b": 4,
+   "l": 8
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রীলিঙ্গ)",
+   "en": "new (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "لَمَّا يَا أُمِّي!",
+   "bn": "এখনো না, মা!",
+   "en": "Not yet, Mother!"
+  },
+  "lines": [
+   {
+    "ar": "رَجَعَ|rajaa هَارُونُ|harun مِنَ|min الْمَدْرَسَةِ،|madrasa وَجَلَسَ|wa+jalasa فِي|fi غُرْفَتِهِ.|ghurfa+hu",
+    "bn": "হারূন স্কুল থেকে ফিরে এসে নিজের ঘরে বসল।",
+    "en": "Harun came back from school and sat in his room."
+   },
+   {
+    "ar": "قَالَتْ|qalat أُمُّهُ:|umm+hu «أَكَتَبْتَ|a+kataba الْوَاجِبَاتِ|wajibat يَا|ya هَارُونُ؟»|harun قَالَ:|qala «لَمَّا|lamma يَا|ya أُمِّي.»|umm+i",
+    "bn": "তার মা বললেন, «হারূন, বাড়ির কাজ লিখেছ?» সে বলল, «এখনো না, মা।»",
+    "en": "His mother said, “Have you written your homework, Harun?” He said, “Not yet, Mother.”"
+   },
+   {
+    "ar": "قَالَتْ:|qalat «لِمَاذَا؟»|limadha قَالَ:|qala «لَمْ|lam أَفْهَمِ|afham الدَّرْسَ.|dars مَا|ma الْفَرْقُ|farq بَيْنَ|bayna الْمَرْفُوعِ|marfu وَالْمَجْزُومِ؟»|wa+majzum",
+    "bn": "মা বললেন, «কেন?» সে বলল, «আমি পড়াটা বুঝিনি। মারফূ আর মাজযূমের মধ্যে পার্থক্য কী?»",
+    "en": "She said, “Why?” He said, “I did not understand the lesson. What is the difference between the marfu‘ and the majzum?”"
+   },
+   {
+    "ar": "قَالَتِ|qalat الْأُمُّ:|umm «أُخْتُكَ|ukht+ka سَلْمَى|salma تَعْرِفُ|arafa هَذَا|hadha جَيِّدًا،|jayyidan فَاسْأَلْهَا.»|fa+saala+ha",
+    "bn": "মা বললেন, «তোমার বোন সালমা এটা ভালো জানে, তাকেই জিজ্ঞেস করো।»",
+    "en": "The mother said, “Your sister Salma knows this well, so ask her.”"
+   },
+   {
+    "ar": "دَخَلَتْ|dakhala سَلْمَى|salma غُرْفَتَهُ|ghurfa+hu وَقَالَتْ:|wa+qalat «لِلْكَلِمَةِ|li+kalima ثَلَاثَةُ|thalatha أَقْسَامٍ:|qism الِاسْمُ،|ism_noun وَالْفِعْلُ،|wa+fil وَالْحَرْفُ.»|wa+harf_particle",
+    "bn": "সালমা তার ঘরে ঢুকে বলল, «শব্দ তিন প্রকার: ইসম, ফে'ল আর হরফ।»",
+    "en": "Salma came into his room and said, “A word has three kinds: the noun, the verb and the particle.”"
+   },
+   {
+    "ar": "«الْمُضَارِعُ،|mudari نَحْوَ:|nahwa يَذْهَبُ،|dhahaba مَرْفُوعٌ،|marfu وَعَلَامَةُ|wa+alamat_raf الرَّفْعِ|alamat_raf الضَّمَّةُ.»|damma",
+    "bn": "«মুদারি, যেমন يَذْهَبُ, মারফূ; আর রফের চিহ্ন হলো পেশ।»",
+    "en": "“The present tense, for example yadhhabu, is marfu‘, and the sign of raf‘ is the dammah.”"
+   },
+   {
+    "ar": "«وَمَعَ|wa+maa لَمْ:|lam لَمْ|lam يَذْهَبْ.|yadhhab هَذَا|hadha مُضَارِعٌ|mudari مَجْزُومٌ،|majzum وَعَلَامَةُ|wa+alamat_jazm الْجَزْمِ|alamat_jazm السُّكُونُ.»|sukun",
+    "bn": "«আর لَمْ-এর সাথে: لَمْ يَذْهَبْ (সে যায়নি)। এটা মাজযূম মুদারি, আর জযমের চিহ্ন হলো সুকূন।»",
+    "en": "“And with lam: lam yadhhab (he did not go). This is a majzum present, and the sign of jazm is the sukun.”"
+   },
+   {
+    "ar": "قَالَ|qala هَارُونُ:|harun «فَهِمْتُ!|fahima أَنَا|ana لَمْ|lam أَذْهَبْ،|adhhab وَنَحْنُ|wa+nahnu لَمْ|lam نَذْهَبْ،|nadhhab وَهُمْ|wa+hum لَمْ|lam يَذْهَبُوا.»|dhahaba",
+    "bn": "হারূন বলল, «বুঝেছি! আমি যাইনি, আমরা যাইনি, আর তারা যায়নি।»",
+    "en": "Harun said, “I understand! I did not go, we did not go, and they did not go.”"
+   },
+   {
+    "ar": "قَالَتْ|qalat سَلْمَى:|salma «أَحْسَنْتَ!|ahsanta وَأَنْتَ|wa+anta قُلْتَ:|qala لَمْ|lam أَفْهَمِ|afham الدَّرْسَ،|dars بِالْكَسْرَةِ،|bi+kasra وَمَا|wa+ma_neg قُلْتَهُ|qala+hu بِالسُّكُونِ.»|bi+sukun",
+    "bn": "সালমা বলল, «শাবাশ! আর তুমি বলেছ لَمْ أَفْهَمِ الدَّرْسَ, যের দিয়ে; সুকূন দিয়ে বলোনি।»",
+    "en": "Salma said, “Well done! And you said lam afhami d-dars with a kasrah; you did not say it with a sukun.”"
+   },
+   {
+    "ar": "قَالَ|qala هَارُونُ:|harun «الْآنَ|alana فَهِمْتُ|fahima الْفَرْقَ.|farq أَحْمَدُ|hamida اللَّهَ|allah وَأَشْكُرُكِ|wa+shakara+ki يَا|ya أُخْتِي!»|ukht+i",
+    "bn": "হারূন বলল, «এখন পার্থক্যটা বুঝলাম। আমি আল্লাহর প্রশংসা করি, আর তোমাকে ধন্যবাদ, আপু!»",
+    "en": "Harun said, “Now I understand the difference. I praise Allah, and I thank you, my sister!”"
+   },
+   {
+    "ar": "قَالَتْ|qalat سَلْمَى:|salma «اسْتَرِحْ|istarih قَلِيلًا،|qalil ثُمَّ|thumma اكْتُبِ|kataba الْوَاجِبَاتِ.»|wajibat",
+    "bn": "সালমা বলল, «একটু বিশ্রাম নাও, তারপর বাড়ির কাজ লেখো।»",
+    "en": "Salma said, “Rest a little, then write your homework.”"
+   },
+   {
+    "ar": "بَعْدَ|baada_qalil قَلِيلٍ|baada_qalil كَتَبَ|kataba هَارُونُ|harun جُمْلَتَيْنِ:|jumla «الْإِيمَانُ|iman فِي|fi الْقَلْبِ.»|qalb «لَمْ|lam يَذْهَبِ|yadhhab الطَّالِبُ.»|talib",
+    "bn": "একটু পরে হারূন দুটি বাক্য লিখল: «ঈমান অন্তরে থাকে।» «ছাত্রটি যায়নি।»",
+    "en": "A little later Harun wrote two sentences: “Faith is in the heart.” “The student did not go.”"
+   },
+   {
+    "ar": "وَفِي|wa+fi الْمَسَاءِ|masa ذَهَبَ|dhahaba أَبُوهُ|ab+hu إِلَى|ila الْمَطَارِ|matar لِاسْتِقْبَالِ|li+istiqbal رَئِيسِ|rais الْجَامِعَةِ.|jamia",
+    "bn": "সন্ধ্যায় তার বাবা বিশ্ববিদ্যালয়ের প্রধানকে স্বাগত জানাতে বিমানবন্দরে গেলেন।",
+    "en": "In the evening his father went to the airport to welcome the head of the university."
+   },
+   {
+    "ar": "ثُمَّ|thumma رَجَعَ|rajaa الْأَبُ|ab وَقَالَ:|wa+qala «الرَّئِيسُ|rais لَمْ|lam يَحْضُرِ|yahdur الْيَوْمَ،|alyawma سَيَأْتِي|sa+ata غَدًا|ghadan إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "তারপর বাবা ফিরে এসে বললেন, «প্রধান আজ আসেননি, ইনশাআল্লাহ কাল আসবেন।»",
+    "en": "Then the father came back and said, “The head did not come today; he will come tomorrow, if Allah wills.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «أَنَا|ana جَوْعَانُ.|jawan هَاتُوا|hatu الْفَوَاكِهَ|fawakih الَّتِي|allati فِي|fi الثَّلَّاجَةِ.»|thallaja",
+    "bn": "বাবা বললেন, «আমার খিদে পেয়েছে। ফ্রিজে যে ফলগুলো আছে, সেগুলো নিয়ে এসো।»",
+    "en": "The father said, “I am hungry. Bring the fruits that are in the fridge.”"
+   },
+   {
+    "ar": "فَتَحَتِ|fataha الْأُمُّ|umm الثَّلَّاجَةَ|thallaja وَقَالَتْ:|wa+qalat «مَا|ma_neg فِيهَا|fi+ha فَوَاكِهُ|fawakih وَلَا|wala لَبَنٌ!»|laban",
+    "bn": "মা ফ্রিজ খুলে বললেন, «এতে ফলও নেই, দুধও নেই!»",
+    "en": "The mother opened the fridge and said, “There are neither fruits nor milk in it!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «مَنْ|man أَكَلَ|akala الْفَوَاكِهَ؟»|fawakih قَالَ|qala هَارُونُ:|harun «أَنَا|ana لَمْ|lam آكُلْهَا|akala+ha يَا|ya أَبِي!»|ab+i",
+    "bn": "বাবা বললেন, «ফলগুলো কে খেয়েছে?» হারূন বলল, «আমি খাইনি, আব্বু!»",
+    "en": "The father said, “Who ate the fruits?” Harun said, “I did not eat them, Father!”"
+   },
+   {
+    "ar": "قَالَتْ|qalat سَلْمَى:|salma «وَأَنَا|wa+ana لَمْ|lam آكُلْ|akala مِنْهَا!»|min+ha",
+    "bn": "সালমা বলল, «আমিও এর থেকে খাইনি!»",
+    "en": "Salma said, “And I did not eat any of them!”"
+   },
+   {
+    "ar": "ضَحِكَتِ|dahika الْأُمُّ|umm وَقَالَتْ:|wa+qalat «أَكَلَتْهَا|akala+ha جَارَاتُنَا|jara+na اللَّائِي|allai جَلَسْنَ|jalasa مَعِي|maa+i فِي|fi الصَّبَاحِ!»|sabah",
+    "bn": "মা হেসে বললেন, «সকালে আমার সাথে যে প্রতিবেশিনীরা বসেছিলেন, তাঁরাই খেয়েছেন!»",
+    "en": "The mother laughed and said, “Our neighbours who sat with me in the morning ate them!”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «سَيَأْتِي|sa+ata الرَّئِيسُ|rais غَدًا،|ghadan وَلَمَّا|wa+lamma نَذْهَبْ|nadhhab إِلَى|ila السُّوقِ!»|suq",
+    "bn": "বাবা বললেন, «প্রধান কাল আসবেন, আর আমরা এখনো বাজারে যাইনি!»",
+    "en": "The father said, “The head is coming tomorrow, and we have not yet gone to the market!”"
+   },
+   {
+    "ar": "قَالَ|qala هَارُونُ:|harun «مَهْلًا|mahlan يَا|ya أَبِي!|ab+i أَنَا|ana أَذْهَبُ|dhahaba مَعَكَ|maa+ka الْآنَ.»|alana",
+    "bn": "হারূন বলল, «তাড়াহুড়া করবেন না, আব্বু! আমি এখনই আপনার সাথে যাচ্ছি।»",
+    "en": "Harun said, “Slowly, Father, don’t hurry! I am going with you now.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala هَارُونُ|harun لِأُمِّهِ:|li+umm+hu «الْفَوَاكِهُ|fawakih الْجَدِيدَةُ|jadida لِلرَّئِيسِ،|li+rais وَلَيْسَتْ|wa+laysat لِلْجَارَاتِ!»|li+jara",
+    "bn": "তারপর হারূন মাকে বলল, «নতুন ফলগুলো প্রধানের জন্য, প্রতিবেশিনীদের জন্য নয়!»",
+    "en": "Then Harun said to his mother, “The new fruits are for the head, not for the neighbours!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "لِمَ لَمْ يَكْتُبْ هَارُونُ الْوَاجِبَاتِ؟",
+   "bn": "হারূন কেন বাড়ির কাজ লেখেনি?",
+   "en": "Why did Harun not write his homework?",
+   "o": [
+    "لِأَنَّهُ لَمْ يَفْهَمِ الدَّرْسَ",
+    "لِأَنَّهُ ذَهَبَ إِلَى الْمَطَارِ",
+    "لِأَنَّهُ أَكَلَ الْفَوَاكِهَ",
+    "لِأَنَّ أُخْتَهُ لَمْ تَحْضُرْ"
+   ]
+  },
+  {
+   "q": "لِمَ ذَهَبَ الْأَبُ إِلَى الْمَطَارِ؟",
+   "bn": "বাবা কেন বিমানবন্দরে গেলেন?",
+   "en": "Why did the father go to the airport?",
+   "o": [
+    "لِاسْتِقْبَالِ رَئِيسِ الْجَامِعَةِ",
+    "لِاسْتِقْبَالِ الْجَارَاتِ",
+    "لِيَأْكُلَ الْفَوَاكِهَ",
+    "لِيَدْرُسَ الدَّرْسَ"
+   ]
+  },
+  {
+   "q": "مَنْ أَكَلَ الْفَوَاكِهَ؟",
+   "bn": "ফলগুলো কে খেয়েছে?",
+   "en": "Who ate the fruits?",
+   "o": [
+    "الْجَارَاتُ",
+    "هَارُونُ",
+    "سَلْمَى",
+    "الرَّئِيسُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "lam",
+   "a": "",
+   "b": "يَذْهَبْ أَخِي إِلَى السُّوقِ أَمْسِ.",
+   "o": [
+    "لَمْ",
+    "لَنْ",
+    "أَنْ",
+    "لَعَلَّ"
+   ],
+   "bn": "আমার ভাই গতকাল বাজারে যায়নি।",
+   "en": "My brother did not go to the market yesterday."
+  },
+  {
+   "w": "adhhab",
+   "a": "أَنَا لَمْ",
+   "b": "إِلَى الْمَدْرَسَةِ الْيَوْمَ.",
+   "o": [
+    "أَذْهَبْ",
+    "أَذْهَبُ",
+    "يَذْهَبْ",
+    "نَذْهَبُ"
+   ],
+   "bn": "আমি আজ স্কুলে যাইনি।",
+   "en": "I did not go to school today."
+  },
+  {
+   "w": "nadhhab",
+   "a": "نَحْنُ لَمْ",
+   "b": "إِلَى الْمُتْحَفِ.",
+   "o": [
+    "نَذْهَبْ",
+    "نَذْهَبُ",
+    "نَذْهَبَ",
+    "تَذْهَبْ"
+   ],
+   "bn": "আমরা জাদুঘরে যাইনি।",
+   "en": "We did not go to the museum."
+  },
+  {
+   "w": "yadhhab",
+   "a": "هُوَ لَمْ",
+   "b": "مَعَ أَبِيهِ.",
+   "o": [
+    "يَذْهَبْ",
+    "يَذْهَبُ",
+    "يَذْهَبُوا",
+    "أَذْهَبْ"
+   ],
+   "bn": "সে তার বাবার সাথে যায়নি।",
+   "en": "He did not go with his father."
+  },
+  {
+   "w": "afham",
+   "a": "لَمْ",
+   "b": "الدَّرْسَ يَا أُسْتَاذُ.",
+   "o": [
+    "أَفْهَمِ",
+    "أَفْهَمْ",
+    "أَفْهَمُ",
+    "أَفْهَمَ"
+   ],
+   "bn": "স্যার, আমি পড়াটা বুঝিনি।",
+   "en": "I did not understand the lesson, sir."
+  },
+  {
+   "w": "yahdur",
+   "a": "الطَّالِبُ الْجَدِيدُ لَمْ",
+   "b": "الْيَوْمَ.",
+   "o": [
+    "يَحْضُرِ",
+    "يَحْضُرُ",
+    "يَحْضُرَ",
+    "تَحْضُرِي"
+   ],
+   "bn": "নতুন ছাত্রটি আজ উপস্থিত হয়নি।",
+   "en": "The new student did not attend today."
+  },
+  {
+   "w": "lamma",
+   "a": "أَخَرَجَ الطُّلَّابُ؟",
+   "b": "",
+   "o": [
+    "لَمَّا",
+    "لَمْ",
+    "لَنْ",
+    "أَنْ"
+   ],
+   "bn": "ছাত্ররা কি বের হয়ে গেছে? এখনো না।",
+   "en": "Have the students gone out? Not yet."
+  },
+  {
+   "w": "wala",
+   "a": "مَا عِنْدِي قَلَمٌ",
+   "b": "دَفْتَرٌ.",
+   "o": [
+    "وَلَا",
+    "لَمْ",
+    "لَمَّا",
+    "لَنْ"
+   ],
+   "bn": "আমার কাছে কলমও নেই, খাতাও নেই।",
+   "en": "I have neither a pen nor a notebook."
+  },
+  {
+   "w": "rais",
+   "a": "",
+   "b": "الْجَامِعَةِ فِي مَكْتَبِهِ.",
+   "o": [
+    "رَئِيسُ",
+    "فَرْقُ",
+    "السُّكُونُ",
+    "الْكَسْرَةُ"
+   ],
+   "bn": "বিশ্ববিদ্যালয়ের প্রধান তাঁর অফিসে আছেন।",
+   "en": "The head of the university is in his office."
+  },
+  {
+   "w": "istiqbal",
+   "a": "ذَهَبْنَا إِلَى الْمَطَارِ",
+   "b": "الضُّيُوفِ.",
+   "o": [
+    "لِاسْتِقْبَالِ",
+    "لِلْكَسْرَةِ",
+    "لِفَرْقِ",
+    "لِلسُّكُونِ"
+   ],
+   "bn": "আমরা মেহমানদের স্বাগত জানাতে বিমানবন্দরে গেলাম।",
+   "en": "We went to the airport to welcome the guests."
+  },
+  {
+   "w": "farq",
+   "a": "مَا",
+   "b": "بَيْنَ الْمَرْفُوعِ وَالْمَجْزُومِ؟",
+   "o": [
+    "الْفَرْقُ",
+    "الرَّئِيسُ",
+    "الْإِيمَانُ",
+    "الِاسْتِقْبَالُ"
+   ],
+   "bn": "মারফূ আর মাজযূমের মধ্যে পার্থক্য কী?",
+   "en": "What is the difference between the marfu‘ and the majzum?"
+  },
+  {
+   "w": "qism",
+   "a": "لِلْكَلِمَةِ ثَلَاثَةُ",
+   "b": "",
+   "o": [
+    "أَقْسَامٍ",
+    "قُلُوبٍ",
+    "رُؤَسَاءَ",
+    "فَوَاكِهَ"
+   ],
+   "bn": "শব্দ তিন প্রকার।",
+   "en": "A word has three kinds."
+  },
+  {
+   "w": "sukun",
+   "a": "لَمْ يَذْهَبْ: عَلَامَةُ الْجَزْمِ",
+   "b": "",
+   "o": [
+    "السُّكُونُ",
+    "الضَّمَّةُ",
+    "الْفَتْحَةُ",
+    "الْإِيمَانُ"
+   ],
+   "bn": "لَمْ يَذْهَبْ: জযমের চিহ্ন হলো সুকূন।",
+   "en": "Lam yadhhab: the sign of jazm is the sukun."
+  },
+  {
+   "w": "istarih",
+   "a": "أَنْتَ مُتْعَبٌ،",
+   "b": "قَلِيلًا.",
+   "o": [
+    "اسْتَرِحْ",
+    "وَلَا",
+    "لَمْ",
+    "لَمَّا"
+   ],
+   "bn": "তুমি ক্লান্ত, একটু বিশ্রাম নাও।",
+   "en": "You are tired; rest a little."
+  }
+ ]
+}

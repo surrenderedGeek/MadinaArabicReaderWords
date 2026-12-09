@@ -1,0 +1,845 @@
+{
+ "book": 2,
+ "lesson": 7,
+ "title": {
+  "en": "More plurals of things",
+  "bn": "বস্তুর বহুবচন: আরও অনুশীলন"
+ },
+ "focus": {
+  "en": "This lesson gives more practice with plurals of things (not people): they take a feminine singular adjective and the pronoun هِيَ, e.g. الْقُمْصَانُ رَخِيصَةٌ (the shirts are cheap), أَيْنَ الْكُتُبُ الْجَدِيدَةُ؟ هِيَ فِي الْمَكْتَبَةِ. Note that حِمَارٌ has two plurals: حُمُرٌ and حَمِيرٌ.",
+  "bn": "এই পাঠে বস্তুর (মানুষ নয়) বহুবচনের আরও অনুশীলন: এর বিশেষণ হয় স্ত্রীলিঙ্গ একবচন আর সর্বনাম হয় هِيَ, যেমন الْقُمْصَانُ رَخِيصَةٌ (জামাগুলো সস্তা), أَيْنَ الْكُتُبُ الْجَدِيدَةُ؟ هِيَ فِي الْمَكْتَبَةِ। লক্ষ করো, حِمَارٌ-এর দুটি বহুবচন: حُمُرٌ ও حَمِيرٌ।"
+ },
+ "words": {
+  "sharika": {
+   "ar": "شَرِكَةٌ",
+   "bn": "কোম্পানি, প্রতিষ্ঠান",
+   "en": "company, firm",
+   "t": "n",
+   "g": "f",
+   "pl": "شَرِكَاتٌ"
+  },
+  "mudir_sharika": {
+   "ar": "مُدِيرُ الشَّرِكَةِ",
+   "bn": "কোম্পানির পরিচালক",
+   "en": "director of the company",
+   "t": "x",
+   "note_en": "An idafah: مُدِيرُ has no ال and no tanwin, الشَّرِكَةِ is genitive.",
+   "note_bn": "এটি ইদাফা: مُدِيرُ-এ ال বা তানউইন নেই, আর الشَّرِكَةِ মাজরূর।"
+  },
+  "rakhis": {
+   "ar": "رَخِيصٌ",
+   "bn": "সস্তা",
+   "en": "cheap",
+   "t": "a",
+   "note_en": "With a plural of things it is feminine: الْقُمْصَانُ رَخِيصَةٌ.",
+   "note_bn": "বস্তুর বহুবচনের সাথে স্ত্রীলিঙ্গ হয়: الْقُمْصَانُ رَخِيصَةٌ।"
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "t": "a",
+   "note_en": "After a plural of things: لُغَاتٌ كَثِيرَةٌ many languages.",
+   "note_bn": "বস্তুর বহুবচনের পরে: لُغَاتٌ كَثِيرَةٌ অনেক ভাষা।"
+  },
+  "yabani": {
+   "ar": "يَابَانِيَّةٌ",
+   "bn": "জাপানি",
+   "en": "Japanese (feminine)",
+   "t": "a",
+   "note_en": "Masculine: يَابَانِيٌّ. Here: السَّاعَةُ الْيَابَانِيَّةُ the Japanese watch.",
+   "note_bn": "পুংলিঙ্গ: يَابَانِيٌّ। যেমন السَّاعَةُ الْيَابَانِيَّةُ জাপানি ঘড়ি।"
+  },
+  "qumsan": {
+   "ar": "قُمْصَانٌ",
+   "bn": "জামাগুলো, অনেক জামা",
+   "en": "shirts",
+   "t": "n",
+   "g": "m",
+   "sg": "قَمِيصٌ"
+  },
+  "manadil": {
+   "ar": "مَنَادِيلُ",
+   "bn": "রুমালগুলো, অনেক রুমাল",
+   "en": "handkerchiefs",
+   "t": "n",
+   "g": "m",
+   "sg": "مِنْدِيلٌ",
+   "note_en": "No tanwin: مَنَادِيلُ, not مَنَادِيلٌ.",
+   "note_bn": "তানউইন হয় না: مَنَادِيلُ, مَنَادِيلٌ নয়।"
+  },
+  "lughat": {
+   "ar": "لُغَاتٌ",
+   "bn": "ভাষাগুলো, অনেক ভাষা",
+   "en": "languages",
+   "t": "n",
+   "g": "f",
+   "sg": "لُغَةٌ"
+  },
+  "hamir": {
+   "ar": "حَمِيرٌ",
+   "bn": "গাধাগুলো, অনেক গাধা",
+   "en": "donkeys",
+   "t": "n",
+   "g": "m",
+   "sg": "حِمَارٌ",
+   "note_en": "حِمَارٌ has two plurals: حُمُرٌ and حَمِيرٌ.",
+   "note_bn": "حِمَارٌ-এর দুটি বহুবচন: حُمُرٌ ও حَمِيرٌ।"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "b": 1,
+   "l": 4
+  },
+  "sayyarat": {
+   "ar": "سَيَّارَاتٌ",
+   "bn": "গাড়িগুলো",
+   "en": "cars",
+   "b": 2,
+   "l": 6,
+   "sg": "سَيَّارَةٌ"
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রী)",
+   "en": "new (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "makatib": {
+   "ar": "مَكَاتِبُ",
+   "bn": "টেবিলগুলো, অফিসগুলো",
+   "en": "desks, offices",
+   "b": 2,
+   "l": 6,
+   "sg": "مَكْتَبٌ"
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her, its",
+   "b": 1,
+   "l": 10
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রী)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "qadima": {
+   "ar": "قَدِيمَةٌ",
+   "bn": "পুরোনো (স্ত্রী)",
+   "en": "old (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "maryam": {
+   "ar": "مَرْيَمُ",
+   "bn": "মারইয়াম",
+   "en": "Maryam",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -এ",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "b": 1,
+   "l": 3
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, -এর জন্য",
+   "en": "for, belonging to",
+   "b": 1,
+   "l": 6
+  },
+  "fallah": {
+   "ar": "فَلَّاحٌ",
+   "bn": "কৃষক",
+   "en": "farmer",
+   "b": 1,
+   "l": 6
+  },
+  "saat": {
+   "ar": "سَاعَاتٌ",
+   "bn": "ঘড়িগুলো",
+   "en": "watches",
+   "b": 2,
+   "l": 6,
+   "sg": "سَاعَةٌ"
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে, এটি (স্ত্রী)",
+   "en": "she, it",
+   "b": 1,
+   "l": 4
+  },
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3,
+   "sg": "كِتَابٌ"
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি ভাষা",
+   "en": "Arabic (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "injliziyya": {
+   "ar": "الْإِنْكِلِيزِيَّةُ",
+   "bn": "ইংরেজি ভাষা",
+   "en": "English (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "urdiyya": {
+   "ar": "الْأُرْدِيَّةُ",
+   "bn": "উর্দু ভাষা",
+   "en": "Urdu (language)",
+   "b": 1,
+   "l": 10
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "hind": {
+   "ar": "الْهِنْدُ",
+   "bn": "ভারত",
+   "en": "India",
+   "b": 1,
+   "l": 4
+  },
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "b": 1,
+   "l": 9
+  },
+  "ayy": {
+   "ar": "أَيُّ",
+   "bn": "কোন",
+   "en": "which",
+   "b": 2,
+   "l": 4
+  },
+  "allati": {
+   "ar": "الَّتِي",
+   "bn": "যে, যা (স্ত্রী)",
+   "en": "which, who (feminine)",
+   "b": 2,
+   "l": 2
+  },
+  "shari": {
+   "ar": "شَارِعٌ",
+   "bn": "রাস্তা",
+   "en": "street",
+   "b": 1,
+   "l": 5
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (স্ত্রী)",
+   "en": "you (feminine)",
+   "b": 2,
+   "l": 2
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "পরিচালক",
+   "en": "director",
+   "b": 1,
+   "l": 4
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "b": 1,
+   "l": 3
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এলো",
+   "en": "he returned",
+   "b": 2,
+   "l": 5,
+   "verb": "رَجَعَ"
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine)",
+   "b": 1,
+   "l": 10
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "b": 1,
+   "l": 5
+  },
+  "sarir": {
+   "ar": "سَرِيرٌ",
+   "bn": "খাট",
+   "en": "bed",
+   "b": 1,
+   "l": 1
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি",
+   "en": "I love",
+   "b": 2,
+   "l": 1,
+   "verb": "أَحَبَّ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "قُمْصَانٌ رَخِيصَةٌ",
+   "bn": "সস্তা জামা",
+   "en": "Cheap shirts"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi الْمَدِينَةِ|madina الْمُنَوَّرَةِ|madina شَرِكَةٌ|sharika يَابَانِيَّةٌ|yabani كَبِيرَةٌ،|kabir وَأَبُو|wa+ab خَالِدٍ|khalid مُدِيرُ|mudir_sharika الشَّرِكَةِ.|mudir_sharika",
+    "bn": "মদীনা মুনাওয়ারায় একটি বড় জাপানি কোম্পানি আছে, আর খালিদের বাবা সেই কোম্পানির পরিচালক।",
+    "en": "In Madinah there is a big Japanese company, and Khalid's father is the director of the company."
+   },
+   {
+    "ar": "سَيَّارَاتُ|sayyarat الشَّرِكَةِ|sharika جَدِيدَةٌ،|jadida وَمَكَاتِبُهَا|wa+makatib+ha جَمِيلَةٌ.|jamila",
+    "bn": "কোম্পানির গাড়িগুলো নতুন, আর এর অফিসগুলো সুন্দর।",
+    "en": "The company's cars are new, and its offices are beautiful."
+   },
+   {
+    "ar": "خَالِدٌ:|khalid «يَا|ya أُمِّي،|umm+i قُمْصَانِي|qumsan+i قَدِيمَةٌ|qadima جِدًّا.»|jiddan",
+    "bn": "খালিদ: «আম্মু, আমার জামাগুলো খুব পুরোনো।»",
+    "en": "Khalid: “Mother, my shirts are very old.”"
+   },
+   {
+    "ar": "مَرْيَمُ|maryam أُخْتُ|ukht خَالِدٍ.|khalid ذَهَبَ|dhahaba خَالِدٌ|khalid مَعَ|maa أُخْتِهِ|ukht+hu إِلَى|ila السُّوقِ.|suq",
+    "bn": "মারইয়াম খালিদের বোন। খালিদ তার বোনের সাথে বাজারে গেল।",
+    "en": "Maryam is Khalid’s sister. Khalid went to the market with his sister."
+   },
+   {
+    "ar": "فِي|fi السُّوقِ|suq دُكَّانٌ|dukkan جَدِيدٌ،|jadid وَأَمَامَ|wa+amama الدُّكَّانِ|dukkan حَمِيرٌ|hamir لِفَلَّاحٍ.|li+fallah",
+    "bn": "বাজারে একটি নতুন দোকান আছে, আর দোকানের সামনে একজন কৃষকের কয়েকটা গাধা আছে।",
+    "en": "In the market there is a new shop, and in front of the shop are a farmer's donkeys."
+   },
+   {
+    "ar": "فِي|fi الدُّكَّانِ|dukkan قُمْصَانٌ|qumsan كَثِيرَةٌ،|kathir وَمَنَادِيلُ|wa+manadil جَمِيلَةٌ،|jamila وَسَاعَاتٌ|wa+saat يَابَانِيَّةٌ.|yabani",
+    "bn": "দোকানে অনেক জামা, সুন্দর সুন্দর রুমাল আর জাপানি ঘড়ি আছে।",
+    "en": "In the shop there are many shirts, beautiful handkerchiefs and Japanese watches."
+   },
+   {
+    "ar": "مَرْيَمُ:|maryam «يَا|ya خَالِدُ،|khalid هَذِهِ|hadhihi الْقُمْصَانُ|qumsan جَمِيلَةٌ!»|jamila خَالِدٌ:|khalid «وَهِيَ|wa+hiya رَخِيصَةٌ|rakhis جِدًّا!»|jiddan",
+    "bn": "মারইয়াম: «খালিদ, এই জামাগুলো সুন্দর!» খালিদ: «আর এগুলো খুব সস্তাও!»",
+    "en": "Maryam: “Khalid, these shirts are beautiful!” Khalid: “And they are very cheap!”"
+   },
+   {
+    "ar": "التَّاجِرُ:|tajir «نَعَمْ،|naam قُمْصَانِي|qumsan+i رَخِيصَةٌ،|rakhis وَهِيَ|wa+hiya مِنْ|min شَرِكَةٍ|sharika يَابَانِيَّةٍ.»|yabani",
+    "bn": "দোকানদার: «হ্যাঁ, আমার জামাগুলো সস্তা, আর এগুলো একটি জাপানি কোম্পানির।»",
+    "en": "The merchant: “Yes, my shirts are cheap, and they are from a Japanese company.”"
+   },
+   {
+    "ar": "وَفِي|wa+fi الدُّكَّانِ|dukkan كُتُبٌ|kutub صَغِيرَةٌ|saghir كَثِيرَةٌ،|kathir وَلُغَاتُهَا|wa+lughat+ha الْعَرَبِيَّةُ|arabiyya وَالْإِنْكِلِيزِيَّةُ|wa+injliziyya وَالْأُرْدِيَّةُ.|wa+urdiyya",
+    "bn": "দোকানে অনেক ছোট ছোট বইও আছে, আর সেগুলোর ভাষা আরবি, ইংরেজি আর উর্দু।",
+    "en": "In the shop there are also many small books, and their languages are Arabic, English and Urdu."
+   },
+   {
+    "ar": "خَالِدٌ:|khalid «مِنْ|min أَيْنَ|ayna أَنْتَ؟»|anta التَّاجِرُ:|tajir «أَنَا|ana مِنَ|min الْهِنْدِ،|hind وَلُغَتِي|wa+lugha+i الْأُرْدِيَّةُ.»|urdiyya",
+    "bn": "খালিদ: «আপনি কোথা থেকে এসেছেন?» দোকানদার: «আমি ভারতের, আর আমার ভাষা উর্দু।»",
+    "en": "Khalid: “Where are you from?” The merchant: “I am from India, and my language is Urdu.”"
+   },
+   {
+    "ar": "مَرْيَمُ:|maryam «مِنْ|min أَيِّ|ayy شَرِكَةٍ|sharika هِيَ؟»|hiya التَّاجِرُ:|tajir «مِنَ|min الشَّرِكَةِ|sharika الْيَابَانِيَّةِ|yabani الَّتِي|allati فِي|fi شَارِعِ|shari الْمَسْجِدِ.»|masjid",
+    "bn": "মারইয়াম: «এগুলো কোন কোম্পানির?» দোকানদার: «মসজিদের রাস্তার ওই জাপানি কোম্পানির।»",
+    "en": "Maryam: “Which company are they from?” The merchant: “From the Japanese company on Mosque Street.”"
+   },
+   {
+    "ar": "مَرْيَمُ:|maryam «أَبُونَا|ab+na مُدِيرُ|mudir_sharika الشَّرِكَةِ!»|mudir_sharika التَّاجِرُ:|tajir «أَأَنْتِ|a+anti بِنْتُ|bint الْمُدِيرِ؟|mudir الْمُدِيرُ|mudir صَدِيقِي!»|sadiq+i",
+    "bn": "মারইয়াম: «আমাদের বাবাই তো কোম্পানির পরিচালক!» দোকানদার: «তুমি পরিচালকের মেয়ে? পরিচালক তো আমার বন্ধু!»",
+    "en": "Maryam: “Our father is the director of the company!” The merchant: “You are the director's daughter? The director is my friend!”"
+   },
+   {
+    "ar": "رَجَعَ|rajaa خَالِدٌ|khalid مَعَ|maa أُخْتِهِ|ukht+hu إِلَى|ila الْبَيْتِ.|bayt",
+    "bn": "খালিদ তার বোনের সাথে বাড়ি ফিরে এলো।",
+    "en": "Khalid returned home with his sister."
+   },
+   {
+    "ar": "خَالِدٌ:|khalid «يَا|ya أُمِّي،|umm+i فِي|fi السُّوقِ|suq قُمْصَانٌ|qumsan رَخِيصَةٌ|rakhis مِنْ|min شَرِكَةِ|sharika أَبِي!»|ab+i",
+    "bn": "খালিদ: «আম্মু, বাজারে আব্বুর কোম্পানির সস্তা জামা আছে!»",
+    "en": "Khalid: “Mother, in the market there are cheap shirts from my father's company!”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «يَا|ya خَالِدُ،|khalid فِي|fi الْبَيْتِ|bayt قُمْصَانٌ|qumsan جَدِيدَةٌ|jadida كَثِيرَةٌ|kathir مِنَ|min الشَّرِكَةِ،|sharika وَهِيَ|wa+hiya لَكَ!»|li+ka",
+    "bn": "মা: «খালিদ, বাড়িতেই তো কোম্পানির অনেক নতুন জামা আছে, আর সেগুলো তোমার জন্য!»",
+    "en": "Mother: “Khalid, there are many new shirts from the company in the house, and they are for you!”"
+   },
+   {
+    "ar": "خَالِدٌ:|khalid «وَأَيْنَ|wa+ayna هِيَ؟»|hiya الْأُمُّ:|umm «هِيَ|hiya هُنَاكَ،|hunaka تَحْتَ|tahta سَرِيرِكَ!»|sarir+ka",
+    "bn": "খালিদ: «সেগুলো কোথায়?» মা: «ওই যে, তোমার খাটের নিচে!»",
+    "en": "Khalid: “And where are they?” Mother: “There, under your bed!”"
+   },
+   {
+    "ar": "مَرْيَمُ:|maryam «يَا|ya خَالِدُ،|khalid الْقُمْصَانُ|qumsan الَّتِي|allati تَحْتَ|tahta سَرِيرِكَ|sarir+ka رَخِيصَةٌ|rakhis جِدًّا!»|jiddan",
+    "bn": "মারইয়াম: «খালিদ, তোমার খাটের নিচের জামাগুলো তো একেবারে সস্তা!»",
+    "en": "Maryam: “Khalid, the shirts under your bed are very cheap indeed!”"
+   },
+   {
+    "ar": "خَالِدٌ:|khalid «الْحَمْدُ|hamd لِلَّهِ!|li+allah أَنَا|ana أُحِبُّ|uhibbu قُمْصَانَ|qumsan الشَّرِكَةِ.»|sharika",
+    "bn": "খালিদ: «আলহামদুলিল্লাহ! কোম্পানির জামা আমার খুব পছন্দ।»",
+    "en": "Khalid: “Praise be to Allah! I love the company's shirts.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ مُدِيرُ الشَّرِكَةِ الْيَابَانِيَّةِ؟",
+   "bn": "জাপানি কোম্পানির পরিচালক কে?",
+   "en": "Who is the director of the Japanese company?",
+   "o": [
+    "أَبُو خَالِدٍ",
+    "التَّاجِرُ",
+    "الْفَلَّاحُ",
+    "مَرْيَمُ"
+   ]
+  },
+  {
+   "q": "مِنْ أَيْنَ التَّاجِرُ؟",
+   "bn": "দোকানদার কোথাকার?",
+   "en": "Where is the merchant from?",
+   "o": [
+    "مِنَ الْهِنْدِ",
+    "مِنَ الْيَابَانِ",
+    "مِنَ الْعِرَاقِ",
+    "مِنَ الصِّينِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ الْقُمْصَانُ الْجَدِيدَةُ فِي الْبَيْتِ؟",
+   "bn": "বাড়িতে নতুন জামাগুলো কোথায়?",
+   "en": "Where are the new shirts in the house?",
+   "o": [
+    "تَحْتَ سَرِيرِ خَالِدٍ",
+    "فِي الْمَطْبَخِ",
+    "عَلَى الْمَكْتَبِ",
+    "فِي السَّيَّارَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "sharika",
+   "a": "هَذِهِ",
+   "b": "يَابَانِيَّةٌ كَبِيرَةٌ.",
+   "o": [
+    "شَرِكَةٌ",
+    "رَخِيصٌ",
+    "كَثِيرٌ",
+    "مُدِيرٌ"
+   ],
+   "bn": "এটি একটি বড় জাপানি কোম্পানি।",
+   "en": "This is a big Japanese company."
+  },
+  {
+   "w": "sharika",
+   "a": "سَيَّارَاتُ",
+   "b": "جَدِيدَةٌ.",
+   "o": [
+    "الشَّرِكَةِ",
+    "قُمْصَانٌ",
+    "كَثِيرٌ",
+    "رَخِيصَةٍ"
+   ],
+   "bn": "কোম্পানির গাড়িগুলো নতুন।",
+   "en": "The company's cars are new."
+  },
+  {
+   "w": "mudir_sharika",
+   "a": "أَبُو خَالِدٍ",
+   "b": ".",
+   "o": [
+    "مُدِيرُ الشَّرِكَةِ",
+    "قُمْصَانُ الشَّرِكَةِ",
+    "سَاعَاتٌ يَابَانِيَّةٌ",
+    "مَنَادِيلُ كَثِيرَةٌ"
+   ],
+   "bn": "খালিদের বাবা কোম্পানির পরিচালক।",
+   "en": "Khalid's father is the director of the company."
+  },
+  {
+   "w": "qumsan",
+   "a": "فِي الدُّكَّانِ",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "قُمْصَانٌ",
+    "قَمِيصٌ",
+    "رَخِيصٌ",
+    "مُدِيرُ"
+   ],
+   "bn": "দোকানে অনেক জামা আছে।",
+   "en": "There are many shirts in the shop."
+  },
+  {
+   "w": "qumsan",
+   "a": "",
+   "b": "قَدِيمَةٌ جِدًّا.",
+   "o": [
+    "قُمْصَانِي",
+    "رَخِيصٌ",
+    "كَثِيرٌ",
+    "فِي"
+   ],
+   "bn": "আমার জামাগুলো খুব পুরোনো।",
+   "en": "My shirts are very old."
+  },
+  {
+   "w": "rakhis",
+   "a": "هَذَا الْقَمِيصُ",
+   "b": ".",
+   "o": [
+    "رَخِيصٌ",
+    "لُغَاتٌ",
+    "شَرِكَةٌ",
+    "قُمْصَانٌ"
+   ],
+   "bn": "এই জামাটি সস্তা।",
+   "en": "This shirt is cheap."
+  },
+  {
+   "w": "rakhis",
+   "a": "الْقُمْصَانُ",
+   "b": "جِدًّا.",
+   "o": [
+    "رَخِيصَةٌ",
+    "رَخِيصٌ",
+    "شَرِكَةٌ",
+    "مَنَادِيلُ"
+   ],
+   "bn": "জামাগুলো খুব সস্তা।",
+   "en": "The shirts are very cheap."
+  },
+  {
+   "w": "kathir",
+   "a": "فِي السُّوقِ سَاعَاتٌ",
+   "b": ".",
+   "o": [
+    "كَثِيرَةٌ",
+    "كَثِيرٌ",
+    "شَرِكَةٌ",
+    "قُمْصَانٌ"
+   ],
+   "bn": "বাজারে অনেক ঘড়ি আছে।",
+   "en": "There are many watches in the market."
+  },
+  {
+   "w": "kathir",
+   "a": "فِي الْبَيْتِ كُتُبٌ",
+   "b": ".",
+   "o": [
+    "كَثِيرَةٌ",
+    "كَثِيرٌ",
+    "مُدِيرُ",
+    "حَمِيرٌ"
+   ],
+   "bn": "বাড়িতে অনেক বই আছে।",
+   "en": "There are many books in the house."
+  },
+  {
+   "w": "yabani",
+   "a": "هَذِهِ السَّاعَاتُ",
+   "b": ".",
+   "o": [
+    "يَابَانِيَّةٌ",
+    "كَثِيرٌ",
+    "مُدِيرٌ",
+    "قُمْصَانٌ"
+   ],
+   "bn": "এই ঘড়িগুলো জাপানি।",
+   "en": "These watches are Japanese."
+  },
+  {
+   "w": "lughat",
+   "a": "الْعَرَبِيَّةُ وَالْأُرْدِيَّةُ وَالْإِنْكِلِيزِيَّةُ",
+   "b": ".",
+   "o": [
+    "لُغَاتٌ",
+    "لُغَةٌ",
+    "شَرِكَةٌ",
+    "حَمِيرٌ"
+   ],
+   "bn": "আরবি, উর্দু আর ইংরেজি হলো ভাষা।",
+   "en": "Arabic, Urdu and English are languages."
+  },
+  {
+   "w": "manadil",
+   "a": "عِنْدِي",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "مَنَادِيلُ",
+    "مِنْدِيلٌ",
+    "رَخِيصٌ",
+    "مُدِيرُ"
+   ],
+   "bn": "আমার অনেক রুমাল আছে।",
+   "en": "I have many handkerchiefs."
+  },
+  {
+   "w": "hamir",
+   "a": "أَمَامَ الدُّكَّانِ",
+   "b": "صَغِيرَةٌ.",
+   "o": [
+    "حَمِيرٌ",
+    "حِمَارٌ",
+    "رَخِيصٌ",
+    "مُدِيرُ"
+   ],
+   "bn": "দোকানের সামনে ছোট ছোট কয়েকটা গাধা আছে।",
+   "en": "In front of the shop are small donkeys."
+  }
+ ]
+}

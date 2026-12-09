@@ -1,0 +1,1167 @@
+{
+ "book": 4,
+ "lesson": 2,
+ "title": {
+  "en": "More present forms; weekdays",
+  "bn": "মুযারি'র আরও রূপ; সপ্তাহের দিন"
+ },
+ "focus": {
+  "en": "The present tense for three more persons: one woman addressed takes ـِينَ (تَذْهَبِينَ), several women addressed take ـْنَ (تَذْهَبْنَ), and 'we' takes the prefix نَـ (نَذْهَبُ). A noun of time used as an adverb (al-maf'ul fihi) is mansub: رَجَعَ بِلَالٌ يَوْمَ السَّبْتِ، ذَهَبْتُ صَبَاحًا. After قَالَ we use إِنَّ, after other verbs أَنَّ: سَمِعْتُ أَنَّ الِامْتِحَانَ غَدًا.",
+  "bn": "আরও তিনটি পুরুষে মুযারি': একজন নারীকে সম্বোধনে ـِينَ (تَذْهَبِينَ), কয়েকজন নারীকে সম্বোধনে ـْنَ (تَذْهَبْنَ), আর 'আমরা'র জন্য শুরুতে نَـ (نَذْهَبُ)। সময়বাচক বিশেষ্য যখন যরফ (মাফঊল ফীহি) হয় তখন মানসূব হয়: رَجَعَ بِلَالٌ يَوْمَ السَّبْتِ، ذَهَبْتُ صَبَاحًا। قَالَ-এর পরে إِنَّ আর অন্য ক্রিয়ার পরে أَنَّ বসে: سَمِعْتُ أَنَّ الِامْتِحَانَ غَدًا।"
+ },
+ "words": {
+  "dawa": {
+   "ar": "دَوَاءٌ",
+   "bn": "ওষুধ",
+   "en": "medicine",
+   "t": "n",
+   "g": "m",
+   "pl": "أَدْوِيَةٌ"
+  },
+  "tilmidh": {
+   "ar": "تِلْمِيذٌ",
+   "bn": "ছাত্র (স্কুলের)",
+   "en": "pupil, schoolboy",
+   "t": "n",
+   "g": "m",
+   "pl": "تَلَامِذَةٌ"
+  },
+  "tilmidha": {
+   "ar": "تِلْمِيذَةٌ",
+   "bn": "ছাত্রী (স্কুলের)",
+   "en": "pupil, schoolgirl",
+   "t": "n",
+   "g": "f",
+   "pl": "تِلْمِيذَاتٌ"
+  },
+  "hatif": {
+   "ar": "هَاتِفٌ",
+   "bn": "টেলিফোন",
+   "en": "telephone",
+   "t": "n",
+   "g": "m",
+   "pl": "هَوَاتِفُ"
+  },
+  "wazir_kharijiyya": {
+   "ar": "وَزِيرُ الْخَارِجِيَّةِ",
+   "bn": "পররাষ্ট্রমন্ত্রী",
+   "en": "foreign minister",
+   "t": "n",
+   "g": "m"
+  },
+  "wajibat": {
+   "ar": "وَاجِبَاتٌ",
+   "bn": "বাড়ির কাজ, হোমওয়ার্ক",
+   "en": "homework",
+   "t": "n",
+   "g": "f",
+   "note_en": "A plural word (sing. وَاجِبٌ, a duty); like other sound feminine plurals it takes kasrah in the accusative: كَتَبْتُ الْوَاجِبَاتِ.",
+   "note_bn": "এটি বহুবচন (একবচন وَاجِبٌ, কর্তব্য); অন্যান্য জমা মুআন্নাস সালিমের মতো মানসূব অবস্থায় যের হয়: كَتَبْتُ الْوَاجِبَاتِ।"
+  },
+  "amal": {
+   "ar": "عَمَلٌ",
+   "bn": "কাজ",
+   "en": "work",
+   "t": "n",
+   "g": "m",
+   "pl": "أَعْمَالٌ"
+  },
+  "jar": {
+   "ar": "جَارٌ",
+   "bn": "প্রতিবেশী",
+   "en": "neighbour",
+   "t": "n",
+   "g": "m",
+   "pl": "جِيرَانٌ"
+  },
+  "raqm": {
+   "ar": "رَقْمٌ",
+   "bn": "নম্বর, সংখ্যা",
+   "en": "number",
+   "t": "n",
+   "g": "m",
+   "pl": "أَرْقَامٌ"
+  },
+  "waqt": {
+   "ar": "وَقْتٌ",
+   "bn": "সময়",
+   "en": "time",
+   "t": "n",
+   "g": "m",
+   "pl": "أَوْقَاتٌ"
+  },
+  "shahida": {
+   "ar": "شَهِدَ",
+   "bn": "সাক্ষ্য দেওয়া",
+   "en": "to bear witness",
+   "t": "v",
+   "pres": "يَشْهَدُ",
+   "mas": "شَهَادَةٌ",
+   "note_en": "Group i-a. Followed by أَنَّ: أَشْهَدُ أَنَّكَ كَتَبْتَهَا.",
+   "note_bn": "ই-আ শ্রেণির ক্রিয়া। পরে أَنَّ আসে: أَشْهَدُ أَنَّكَ كَتَبْتَهَا।"
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "t": "v",
+   "pres": "يَضْحَكُ",
+   "mas": "ضَحِكٌ",
+   "note_en": "Group i-a: ضَحِكَ، يَضْحَكُ.",
+   "note_bn": "ই-আ শ্রেণি: ضَحِكَ، يَضْحَكُ।"
+  },
+  "yawm_ahad": {
+   "ar": "يَوْمُ الْأَحَدِ",
+   "bn": "রবিবার",
+   "en": "Sunday",
+   "t": "n",
+   "g": "m"
+  },
+  "yawm_ithnayn": {
+   "ar": "يَوْمُ الِاثْنَيْنِ",
+   "bn": "সোমবার",
+   "en": "Monday",
+   "t": "n",
+   "g": "m"
+  },
+  "yawm_thulatha": {
+   "ar": "يَوْمُ الثُّلَاثَاءِ",
+   "bn": "মঙ্গলবার",
+   "en": "Tuesday",
+   "t": "n",
+   "g": "m"
+  },
+  "yawm_arbia": {
+   "ar": "يَوْمُ الْأَرْبِعَاءِ",
+   "bn": "বুধবার",
+   "en": "Wednesday",
+   "t": "n",
+   "g": "m"
+  },
+  "yawm_khamis": {
+   "ar": "يَوْمُ الْخَمِيسِ",
+   "bn": "বৃহস্পতিবার",
+   "en": "Thursday",
+   "t": "n",
+   "g": "m",
+   "note_en": "As an adverb يَوْمَ is mansub: سَأَذْهَبُ يَوْمَ الْخَمِيسِ.",
+   "note_bn": "যরফ হিসেবে يَوْمَ মানসূব হয়: سَأَذْهَبُ يَوْمَ الْخَمِيسِ।"
+  },
+  "yawm_jumua": {
+   "ar": "يَوْمُ الْجُمُعَةِ",
+   "bn": "শুক্রবার",
+   "en": "Friday",
+   "t": "n",
+   "g": "m"
+  },
+  "duktura": {
+   "ar": "دُكْتُورَةٌ",
+   "bn": "ডাক্তার (নারী, উপাধি)",
+   "en": "doctor (a woman, as a title)",
+   "t": "n",
+   "g": "f"
+  },
+  "tadhhabina": {
+   "ar": "تَذْهَبِينَ",
+   "bn": "তুমি (নারী) যাও",
+   "en": "you (f. sg.) go",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "Ending ـِينَ for one woman: أَيْنَ تَذْهَبِينَ يَا آمِنَةُ؟",
+   "note_bn": "একজন নারীকে বলতে শেষে ـِينَ: أَيْنَ تَذْهَبِينَ يَا آمِنَةُ؟"
+  },
+  "tadhhabna": {
+   "ar": "تَذْهَبْنَ",
+   "bn": "তোমরা (নারীরা) যাও",
+   "en": "you (f. pl.) go",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "Ending ـْنَ for several women; with the prefix يَـ the same ending gives يَذْهَبْنَ, 'they (f.) go'.",
+   "note_bn": "কয়েকজন নারীকে বলতে শেষে ـْنَ; يَـ দিয়ে একই শেষাংশে يَذْهَبْنَ মানে 'তারা (নারীরা) যায়'।"
+  },
+  "nadhhabu": {
+   "ar": "نَذْهَبُ",
+   "bn": "আমরা যাই",
+   "en": "we go",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "Prefix نَـ for 'we' (men or women).",
+   "note_bn": "'আমরা' বোঝাতে শুরুতে نَـ (পুরুষ বা নারী উভয়ের জন্য)।"
+  },
+  "naktubu": {
+   "ar": "نَكْتُبُ",
+   "bn": "আমরা লিখি",
+   "en": "we write",
+   "t": "v",
+   "verb": "كَتَبَ"
+  },
+  "maful_fih": {
+   "ar": "الْمَفْعُولُ فِيهِ",
+   "bn": "মাফঊল ফীহি (সময় বা স্থানবাচক যরফ)",
+   "en": "adverb of time or place (al-maf'ul fihi)",
+   "t": "n",
+   "g": "m",
+   "note_en": "It is mansub: رَجَعَ بِلَالٌ يَوْمَ السَّبْتِ.",
+   "note_bn": "এটি মানসূব হয়: رَجَعَ بِلَالٌ يَوْمَ السَّبْتِ।"
+  },
+  "shawari": {
+   "ar": "شَوَارِعُ",
+   "bn": "রাস্তাগুলো",
+   "en": "streets",
+   "t": "n",
+   "g": "m",
+   "sg": "شَارِعٌ"
+  },
+  "bashir": {
+   "ar": "بَشِيرٌ",
+   "bn": "বাশীর",
+   "en": "Bashir",
+   "t": "m"
+  },
+  "umm_ahmad": {
+   "ar": "أُمُّ أَحْمَدَ",
+   "bn": "উম্মে আহমাদ",
+   "en": "Umm Ahmad",
+   "t": "m"
+  }
+ },
+ "known": {
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "mutawassita": {
+   "ar": "الْمَدْرَسَةُ الْمُتَوَسِّطَةُ",
+   "bn": "নিম্ন মাধ্যমিক বিদ্যালয়",
+   "en": "middle school",
+   "b": 2,
+   "l": 2
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "maryam": {
+   "ar": "مَرْيَمُ",
+   "bn": "মারইয়াম",
+   "en": "Maryam",
+   "b": 1,
+   "l": 4
+  },
+  "yawm_sabt": {
+   "ar": "يَوْمُ السَّبْتِ",
+   "bn": "শনিবার",
+   "en": "Saturday",
+   "b": 2,
+   "l": 4
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "judud": {
+   "ar": "جُدُدٌ",
+   "bn": "নতুন (বহুবচন)",
+   "en": "new (pl.)",
+   "b": 2,
+   "l": 3
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যা (পুং)",
+   "en": "who, which",
+   "b": 1,
+   "l": 9
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our, us",
+   "b": 2,
+   "l": 4
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "tabiba": {
+   "ar": "طَبِيبَةٌ",
+   "bn": "ডাক্তার (নারী)",
+   "en": "doctor (woman)",
+   "b": 1,
+   "l": 6
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "fatima": {
+   "ar": "فَاطِمَةُ",
+   "bn": "ফাতিমা",
+   "en": "Fatimah",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার",
+   "en": "your (m.)",
+   "b": 1,
+   "l": 10
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O",
+   "b": 1,
+   "l": 5
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "বসা",
+   "en": "to sit",
+   "b": 1,
+   "l": 8
+  },
+  "bayna": {
+   "ar": "بَيْنَ",
+   "bn": "মাঝে",
+   "en": "between",
+   "b": 3,
+   "l": 7
+  },
+  "ali": {
+   "ar": "عَلِيٌّ",
+   "bn": "আলী",
+   "en": "Ali",
+   "b": 1,
+   "l": 4
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "jumla": {
+   "ar": "جُمْلَةٌ",
+   "bn": "বাক্য",
+   "en": "sentence",
+   "b": 3,
+   "l": 9
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "ফেরা",
+   "en": "to return",
+   "b": 2,
+   "l": 5
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তখন, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ!",
+   "en": "well done!",
+   "b": 3,
+   "l": 9
+  },
+  "zamilat": {
+   "ar": "زَمِيلَاتٌ",
+   "bn": "সহপাঠিনীরা",
+   "en": "classmates (f.)",
+   "b": 2,
+   "l": 3
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "faala": {
+   "ar": "فَعَلَ",
+   "bn": "করা",
+   "en": "to do",
+   "b": 3,
+   "l": 10
+  },
+  "banat": {
+   "ar": "بَنَاتٌ",
+   "bn": "মেয়েরা",
+   "en": "girls, daughters",
+   "b": 2,
+   "l": 3
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "hadiqa": {
+   "ar": "حَدِيقَةٌ",
+   "bn": "বাগান, পার্ক",
+   "en": "garden",
+   "b": 1,
+   "l": 7
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no, not",
+   "b": 1,
+   "l": 1
+  },
+  "maktaba": {
+   "ar": "مَكْتَبَةٌ",
+   "bn": "লাইব্রেরি",
+   "en": "library",
+   "b": 1,
+   "l": 9
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নেই, নয়",
+   "en": "is not",
+   "b": 3,
+   "l": 2
+  },
+  "mustashfa": {
+   "ar": "مُسْتَشْفًى",
+   "bn": "হাসপাতাল",
+   "en": "hospital",
+   "b": 1,
+   "l": 8
+  },
+  "baid": {
+   "ar": "بَعِيدٌ",
+   "bn": "দূরে",
+   "en": "far",
+   "b": 1,
+   "l": 3
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি",
+   "en": "this",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "b": 3,
+   "l": 9
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তাকে, তার",
+   "en": "him, his",
+   "b": 1,
+   "l": 10
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "daqiqa": {
+   "ar": "دَقِيقَةٌ",
+   "bn": "মিনিট",
+   "en": "minute",
+   "b": 2,
+   "l": 12
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "ghada": {
+   "ar": "غَدَاءٌ",
+   "bn": "দুপুরের খাবার",
+   "en": "lunch",
+   "b": 1,
+   "l": 3
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য",
+   "en": "for, to",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "sahifa": {
+   "ar": "صَحِيفَةٌ",
+   "bn": "খবরের কাগজ",
+   "en": "newspaper",
+   "b": 3,
+   "l": 7
+  },
+  "anna": {
+   "ar": "أَنَّ",
+   "bn": "যে",
+   "en": "that",
+   "b": 3,
+   "l": 6
+  },
+  "madina": {
+   "ar": "مَدِينَةٌ",
+   "bn": "শহর",
+   "en": "city",
+   "b": 1,
+   "l": 9
+  },
+  "sayyarat": {
+   "ar": "سَيَّارَاتٌ",
+   "bn": "গাড়িগুলো",
+   "en": "cars",
+   "b": 2,
+   "l": 6
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "mutaakhkhiran": {
+   "ar": "مُتَأَخِّرًا",
+   "bn": "দেরিতে",
+   "en": "late",
+   "b": 3,
+   "l": 10
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone",
+   "b": 2,
+   "l": 1
+  },
+  "ni": {
+   "ar": "نِي",
+   "bn": "আমাকে, আমি",
+   "en": "me",
+   "b": 3,
+   "l": 1
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 3,
+   "l": 3
+  },
+  "jawab": {
+   "ar": "جَوَابٌ",
+   "bn": "উত্তর",
+   "en": "answer",
+   "b": 3,
+   "l": 5
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "খুব, অনেক",
+   "en": "a lot",
+   "b": 2,
+   "l": 11
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "শীঘ্রই, -বে (ভবিষ্যৎ)",
+   "en": "will (future prefix)",
+   "b": 4,
+   "l": 1
+  },
+  "masa": {
+   "ar": "مَسَاءٌ",
+   "bn": "সন্ধ্যা",
+   "en": "evening",
+   "b": 4,
+   "l": 1
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "رَقْمُ الْهَاتِفِ",
+   "bn": "ফোন নম্বর",
+   "en": "The phone number"
+  },
+  "lines": [
+   {
+    "ar": "أَنَا|ana بَشِيرٌ،|bashir تِلْمِيذٌ|tilmidh فِي|fi الْمَدْرَسَةِ|mutawassita الْمُتَوَسِّطَةِ،|mutawassita وَأُخْتِي|wa+ukht+i مَرْيَمُ|maryam تِلْمِيذَةٌ.|tilmidha",
+    "bn": "আমি বাশীর, নিম্ন মাধ্যমিক স্কুলের ছাত্র, আর আমার বোন মারইয়াম একজন ছাত্রী।",
+    "en": "I am Bashir, a pupil at the middle school, and my sister Maryam is a schoolgirl."
+   },
+   {
+    "ar": "يَوْمَ|yawm_sabt السَّبْتِ|yawm_sabt قَالَ|qala أَبِي:|ab+i «جَاءَ|jaa جِيرَانٌ|jar جُدُدٌ|judud إِلَى|ila الْبَيْتِ|bayt الَّذِي|alladhi أَمَامَ|amama بَيْتِنَا.»|bayt+na",
+    "bn": "শনিবার বাবা বললেন, «আমাদের বাড়ির সামনের বাড়িটায় নতুন প্রতিবেশীরা এসেছেন।»",
+    "en": "On Saturday my father said, “New neighbours have come to the house in front of our house.”"
+   },
+   {
+    "ar": "قَالَتْ|qala أُمِّي:|umm+i «الْأُمُّ|umm طَبِيبَةٌ،|tabiba اسْمُهَا|ism+ha الدُّكْتُورَةُ|duktura فَاطِمَةُ،|fatima وَابْنُهَا|wa+ibn+ha حَامِدٌ|hamid فِي|fi مَدْرَسَتِكَ|madrasa+ka يَا|ya بَشِيرُ.»|bashir",
+    "bn": "মা বললেন, «ওদের মা একজন ডাক্তার, তাঁর নাম ডাক্তার ফাতিমা। আর বাশীর, তাঁর ছেলে হামিদ তোমার স্কুলেই পড়ে।»",
+    "en": "My mother said, “The mother is a doctor; her name is Dr Fatimah. And her son Hamid is at your school, Bashir.”"
+   },
+   {
+    "ar": "يَوْمَ|yawm_ahad الْأَحَدِ|yawm_ahad جَاءَ|jaa حَامِدٌ|hamid إِلَى|ila فَصْلِنَا،|fasl+na وَجَلَسَ|wa+jalasa بَيْنِي|bayna+i وَبَيْنَ|wa+bayna عَلِيٍّ.|ali",
+    "bn": "রবিবার হামিদ আমাদের ক্লাসে এল এবং আমার আর আলীর মাঝখানে বসল।",
+    "en": "On Sunday Hamid came to our class and sat between me and Ali."
+   },
+   {
+    "ar": "سَأَلَ|saala الْمُدَرِّسُ:|mudarris «مَا|ma الْمَفْعُولُ|maful_fih فِيهِ|maful_fih فِي|fi جُمْلَةِ:|jumla رَجَعْتُ|rajaa مَسَاءً؟»|masa قَالَ|qala حَامِدٌ:|hamid «مَسَاءً.»|masa فَقَالَ:|fa+qala «أَحْسَنْتَ!»|ahsanta",
+    "bn": "শিক্ষক জিজ্ঞেস করলেন, «‹রাজা'তু মাসাআন› বাক্যে মাফঊল ফীহি কোনটি?» হামিদ বলল, «মাসাআন।» তখন তিনি বললেন, «শাবাশ!»",
+    "en": "The teacher asked, “What is the maf'ul fihi in the sentence ‘I returned in the evening’?” Hamid said, “Masā'an (in the evening).” So he said, “Well done!”"
+   },
+   {
+    "ar": "يَوْمَ|yawm_ithnayn الِاثْنَيْنِ|yawm_ithnayn جَاءَتْ|jaa زَمِيلَاتُ|zamilat مَرْيَمَ|maryam إِلَى|ila بَيْتِنَا|bayt+na بَعْدَ|bada الْعَصْرِ.|asr",
+    "bn": "সোমবার আসরের পর মারইয়ামের সহপাঠিনীরা আমাদের বাড়িতে এল।",
+    "en": "On Monday Maryam’s classmates came to our house after Asr."
+   },
+   {
+    "ar": "قَالَتْ|qala أُمِّي:|umm+i «مَاذَا|madha تَفْعَلْنَ|faala يَا|ya بَنَاتُ؟»|banat قَالَتِ|qala الْبَنَاتُ:|banat «نَكْتُبُ|naktubu الْوَاجِبَاتِ.»|wajibat",
+    "bn": "মা বললেন, «মেয়েরা, তোমরা কী করছ?» মেয়েরা বলল, «আমরা বাড়ির কাজ লিখছি।»",
+    "en": "My mother said, “What are you doing, girls?” The girls said, “We are writing our homework.”"
+   },
+   {
+    "ar": "قَالَتْ|qala أُمِّي:|umm+i «أَتَذْهَبْنَ|a+tadhhabna إِلَى|ila الْحَدِيقَةِ|hadiqa بَعْدَ|bada الْوَاجِبَاتِ؟»|wajibat قَالَتْ|qala مَرْيَمُ:|maryam «لَا،|la نَذْهَبُ|nadhhabu إِلَى|ila الْمَكْتَبَةِ.»|maktaba",
+    "bn": "মা বললেন, «বাড়ির কাজের পর তোমরা কি পার্কে যাবে?» মারইয়াম বলল, «না, আমরা লাইব্রেরিতে যাব।»",
+    "en": "My mother said, “Are you going to the park after the homework?” Maryam said, “No, we are going to the library.”"
+   },
+   {
+    "ar": "يَوْمَ|yawm_thulatha الثُّلَاثَاءِ|yawm_thulatha صَبَاحًا|sabah قَالَتْ|qala أُمِّي:|umm+i «أَنَا|ana مَرِيضَةٌ|marid الْيَوْمَ،|alyawma وَلَيْسَ|wa+laysa فِي|fi الْبَيْتِ|bayt دَوَاءٌ.»|dawa",
+    "bn": "মঙ্গলবার সকালে মা বললেন, «আজ আমি অসুস্থ, আর বাড়িতে কোনো ওষুধ নেই।»",
+    "en": "On Tuesday morning my mother said, “I am ill today, and there is no medicine in the house.”"
+   },
+   {
+    "ar": "قَالَ|qala أَبِي:|ab+i «أَتَذْهَبِينَ|a+tadhhabina إِلَى|ila الْمُسْتَشْفَى؟»|mustashfa قَالَتْ:|qala «لَا،|la الْمُسْتَشْفَى|mustashfa بَعِيدٌ،|baid وَهَذَا|wa+hadha وَقْتُ|waqt عَمَلِكَ.»|amal+ka",
+    "bn": "বাবা বললেন, «তুমি কি হাসপাতালে যাবে?» মা বললেন, «না, হাসপাতাল অনেক দূরে, আর এখন তো তোমার কাজের সময়।»",
+    "en": "My father said, “Will you go to the hospital?” She said, “No, the hospital is far, and this is your work time.”"
+   },
+   {
+    "ar": "قُلْتُ:|qala «الدُّكْتُورَةُ|duktura فَاطِمَةُ|fatima مِنْ|min جِيرَانِنَا!»|jar+na قَالَ|qala أَبِي:|ab+i «وَمَنْ|wa+man يَعْرِفُ|arafa رَقْمَ|raqm هَاتِفِهَا؟»|hatif+ha",
+    "bn": "আমি বললাম, «ডাক্তার ফাতিমা তো আমাদের প্রতিবেশী!» বাবা বললেন, «কিন্তু তাঁর ফোন নম্বর কে জানে?»",
+    "en": "I said, “Dr Fatimah is one of our neighbours!” My father said, “And who knows her phone number?”"
+   },
+   {
+    "ar": "قَالَتْ|qala مَرْيَمُ:|maryam «أَنَا|ana لَا|la أَعْرِفُهُ.»|arafa+hu قُلْتُ:|qala «أَنَا|ana أَعْرِفُهُ!|arafa+hu كَتَبَهُ|kataba+hu حَامِدٌ|hamid فِي|fi دَفْتَرِي|daftar+i يَوْمَ|yawm_ahad الْأَحَدِ.»|yawm_ahad",
+    "bn": "মারইয়াম বলল, «আমি তো জানি না।» আমি বললাম, «আমি জানি! রবিবার হামিদ এটা আমার খাতায় লিখে দিয়েছে।»",
+    "en": "Maryam said, “I don’t know it.” I said, “I know it! Hamid wrote it in my notebook on Sunday.”"
+   },
+   {
+    "ar": "وَجَدَ|wajada أَبِي|ab+i الرَّقْمَ|raqm فِي|fi دَفْتَرِي.|daftar+i وَبَعْدَ|wa+bada دَقَائِقَ|daqiqa جَاءَتِ|jaa الدُّكْتُورَةُ|duktura وَمَعَهَا|wa+maa+ha دَوَاءٌ.|dawa",
+    "bn": "বাবা আমার খাতায় নম্বরটা খুঁজে পেলেন। আর কয়েক মিনিট পর ডাক্তার এলেন, তাঁর সাথে ওষুধ ছিল।",
+    "en": "My father found the number in my notebook. A few minutes later the doctor came, and she had medicine with her."
+   },
+   {
+    "ar": "يَوْمَ|yawm_arbia الْأَرْبِعَاءِ|yawm_arbia أَكَلَتْ|akala أُمِّي|umm+i الْغَدَاءَ|ghada مَعَنَا،|maa+na وَالْحَمْدُ|wa+hamd لِلَّهِ.|li+allah",
+    "bn": "বুধবার মা আমাদের সাথে দুপুরের খাবার খেলেন, আলহামদুলিল্লাহ।",
+    "en": "On Wednesday my mother ate lunch with us, praise be to Allah."
+   },
+   {
+    "ar": "يَوْمَ|yawm_khamis الْخَمِيسِ|yawm_khamis قَرَأَ|qaraa أَبِي|ab+i فِي|fi الصَّحِيفَةِ|sahifa أَنَّ|anna وَزِيرَ|wazir_kharijiyya الْخَارِجِيَّةِ|wazir_kharijiyya فِي|fi مَدِينَتِنَا|madina+na الْيَوْمَ.|alyawma",
+    "bn": "বৃহস্পতিবার বাবা খবরের কাগজে পড়লেন যে পররাষ্ট্রমন্ত্রী আজ আমাদের শহরে আছেন।",
+    "en": "On Thursday my father read in the newspaper that the foreign minister was in our city that day."
+   },
+   {
+    "ar": "فِي|fi الشَّوَارِعِ|shawari سَيَّارَاتٌ|sayyarat كَثِيرَةٌ،|kathir فَرَجَعَ|fa+rajaa أَبِي|ab+i مِنْ|min عَمَلِهِ|amal+hu مُتَأَخِّرًا.|mutaakhkhiran",
+    "bn": "রাস্তায় রাস্তায় অনেক গাড়ি, তাই বাবা কাজ থেকে দেরিতে ফিরলেন।",
+    "en": "There were many cars in the streets, so my father came back late from work."
+   },
+   {
+    "ar": "فِي|fi الْمَسَاءِ|masa قُلْتُ|qala لِأَبِي:|li+ab+i «كَتَبْتُ|kataba كُلَّ|kull الْوَاجِبَاتِ،|wajibat وَمَا|wa+ma_neg سَأَلْتُ|saala أَحَدًا!»|ahad",
+    "bn": "সন্ধ্যায় আমি বাবাকে বললাম, «আমি সব বাড়ির কাজ লিখে ফেলেছি, কাউকে কিছু জিজ্ঞেসও করিনি!»",
+    "en": "In the evening I said to my father, “I wrote all the homework, and I didn’t ask anyone!”"
+   },
+   {
+    "ar": "قُلْتُ:|qala «وَمَرْيَمُ|wa+maryam تَشْهَدُ|shahida أَنَّنِي|anna+ni كَتَبْتُهَا.»|kataba+ha",
+    "bn": "আমি বললাম, «আর মারইয়াম সাক্ষী, আমিই এগুলো লিখেছি।»",
+    "en": "I said, “And Maryam bears witness that I wrote it.”"
+   },
+   {
+    "ar": "ضَحِكَتْ|dahika مَرْيَمُ|maryam وَقَالَتْ:|wa+qala «نَعَمْ،|naam أَشْهَدُ|shahida أَنَّكَ|anna+ka كَتَبْتَهَا،|kataba+ha وَلَكِنَّ|wa+lakinna حَامِدًا|hamid قَرَأَ|qaraa لَكَ|li+ka الْأَجْوِبَةَ|jawab عَلَى|ala الْهَاتِفِ!»|hatif",
+    "bn": "মারইয়াম হেসে বলল, «হ্যাঁ, আমি সাক্ষ্য দিচ্ছি যে তুমিই লিখেছ, কিন্তু উত্তরগুলো হামিদ তোমাকে ফোনে পড়ে শুনিয়েছে!»",
+    "en": "Maryam laughed and said, “Yes, I bear witness that you wrote it, but Hamid read you the answers on the phone!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika أَبِي|ab+i كَثِيرًا|kathiran وَقَالَ:|wa+qala «يَوْمَ|yawm_jumua الْجُمُعَةِ|yawm_jumua سَتَكْتُبُ|sa+kataba الْوَاجِبَاتِ|wajibat أَمَامِي|amama+i يَا|ya بَشِيرُ!»|bashir",
+    "bn": "বাবা খুব হাসলেন আর বললেন, «বাশীর, শুক্রবার তুমি আমার সামনে বসে বাড়ির কাজ লিখবে!»",
+    "en": "My father laughed a lot and said, “On Friday you will write your homework in front of me, Bashir!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "فِي أَيِّ يَوْمٍ جَاءَ حَامِدٌ إِلَى الْفَصْلِ؟",
+   "bn": "হামিদ কোন দিন ক্লাসে এসেছিল?",
+   "en": "On which day did Hamid come to the class?",
+   "o": [
+    "يَوْمَ الْأَحَدِ",
+    "يَوْمَ الْخَمِيسِ",
+    "يَوْمَ الْجُمُعَةِ",
+    "يَوْمَ الْأَرْبِعَاءِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ وَجَدَ الْأَبُ رَقْمَ الْهَاتِفِ؟",
+   "bn": "বাবা ফোন নম্বরটা কোথায় পেলেন?",
+   "en": "Where did the father find the phone number?",
+   "o": [
+    "فِي دَفْتَرِ بَشِيرٍ",
+    "فِي الصَّحِيفَةِ",
+    "فِي الْمُسْتَشْفَى",
+    "فِي الْمَكْتَبَةِ"
+   ]
+  },
+  {
+   "q": "مَنْ قَرَأَ الْأَجْوِبَةَ لِبَشِيرٍ؟",
+   "bn": "বাশীরকে উত্তরগুলো কে পড়ে শুনিয়েছিল?",
+   "en": "Who read the answers to Bashir?",
+   "o": [
+    "حَامِدٌ",
+    "مَرْيَمُ",
+    "الْأَبُ",
+    "الْمُدَرِّسُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "tadhhabina",
+   "a": "أَنْتِ",
+   "b": "إِلَى الْمَدْرَسَةِ.",
+   "o": [
+    "تَذْهَبِينَ",
+    "تَذْهَبْنَ",
+    "تَذْهَبُونَ",
+    "نَذْهَبُ"
+   ],
+   "bn": "তুমি (নারী) স্কুলে যাও।",
+   "en": "You (f.) go to school."
+  },
+  {
+   "w": "tadhhabna",
+   "a": "أَنْتُنَّ",
+   "b": "إِلَى السُّوقِ.",
+   "o": [
+    "تَذْهَبْنَ",
+    "تَذْهَبِينَ",
+    "نَذْهَبُ",
+    "يَذْهَبُونَ"
+   ],
+   "bn": "তোমরা (নারীরা) বাজারে যাও।",
+   "en": "You (f. pl.) go to the market."
+  },
+  {
+   "w": "nadhhabu",
+   "a": "نَحْنُ",
+   "b": "إِلَى الْمَسْجِدِ كُلَّ يَوْمٍ.",
+   "o": [
+    "نَذْهَبُ",
+    "تَذْهَبِينَ",
+    "يَذْهَبْنَ",
+    "أَذْهَبُ"
+   ],
+   "bn": "আমরা প্রতিদিন মসজিদে যাই।",
+   "en": "We go to the mosque every day."
+  },
+  {
+   "w": "naktubu",
+   "a": "نَحْنُ",
+   "b": "الْوَاجِبَاتِ الْآنَ.",
+   "o": [
+    "نَكْتُبُ",
+    "تَكْتُبِينَ",
+    "يَكْتُبْنَ",
+    "تَكْتُبُونَ"
+   ],
+   "bn": "আমরা এখন বাড়ির কাজ লিখছি।",
+   "en": "We are writing the homework now."
+  },
+  {
+   "w": "dahika",
+   "a": "لِمَاذَا",
+   "b": "يَا أَوْلَادُ؟",
+   "o": [
+    "تَضْحَكُونَ",
+    "تَضْحَكِينَ",
+    "تَضْحَكْنَ",
+    "دَوَاءٌ"
+   ],
+   "bn": "ছেলেরা, তোমরা হাসছ কেন?",
+   "en": "Why are you laughing, boys?"
+  },
+  {
+   "w": "shahida",
+   "a": "أَنَا",
+   "b": "أَنَّ حَامِدًا كَتَبَهَا.",
+   "o": [
+    "أَشْهَدُ",
+    "نَشْهَدُ",
+    "تَشْهَدِينَ",
+    "يَشْهَدُونَ"
+   ],
+   "bn": "আমি সাক্ষ্য দিচ্ছি যে হামিদ এটা লিখেছে।",
+   "en": "I bear witness that Hamid wrote it."
+  },
+  {
+   "w": "dawa",
+   "a": "أَخَذَتْ أُمِّي",
+   "b": "مِنَ الصَّيْدَلِيَّةِ.",
+   "o": [
+    "الدَّوَاءَ",
+    "نَذْهَبُ",
+    "تَذْهَبِينَ",
+    "وَقْتٌ"
+   ],
+   "bn": "মা ফার্মেসি থেকে ওষুধ নিলেন।",
+   "en": "My mother took the medicine from the pharmacy."
+  },
+  {
+   "w": "hatif",
+   "a": "مَا رَقْمُ",
+   "b": "الْمَدْرَسَةِ؟",
+   "o": [
+    "هَاتِفِ",
+    "دَوَاءِ",
+    "مَسَاءِ",
+    "ضَحِكَ"
+   ],
+   "bn": "স্কুলের ফোন নম্বর কত?",
+   "en": "What is the school’s phone number?"
+  },
+  {
+   "w": "jar",
+   "a": "سَكَنَ",
+   "b": "جَدِيدٌ أَمَامَ بَيْتِنَا.",
+   "o": [
+    "جَارٌ",
+    "وَقْتٌ",
+    "دَوَاءٌ",
+    "هَاتِفٌ"
+   ],
+   "bn": "আমাদের বাড়ির সামনে একজন নতুন প্রতিবেশী থাকতে এসেছেন।",
+   "en": "A new neighbour has come to live in front of our house."
+  },
+  {
+   "w": "waqt",
+   "a": "هَذَا",
+   "b": "الصَّلَاةِ.",
+   "o": [
+    "وَقْتُ",
+    "دَوَاءُ",
+    "هَاتِفُ",
+    "تِلْمِيذُ"
+   ],
+   "bn": "এখন নামাযের সময়।",
+   "en": "This is prayer time."
+  },
+  {
+   "w": "wajibat",
+   "a": "كَتَبَ التِّلْمِيذُ",
+   "b": "فِي دَفْتَرِهِ.",
+   "o": [
+    "الْوَاجِبَاتِ",
+    "تَضْحَكِينَ",
+    "الْجِيرَانَ",
+    "الْهَاتِفَ"
+   ],
+   "bn": "ছাত্রটি তার খাতায় বাড়ির কাজ লিখল।",
+   "en": "The pupil wrote the homework in his notebook."
+  },
+  {
+   "w": "yawm_ahad",
+   "a": "رَجَعَ بِلَالٌ مِنْ مَكَّةَ يَوْمَ",
+   "b": "",
+   "o": [
+    "الْأَحَدِ.",
+    "الْأَحَدُ.",
+    "الْأَحَدَ.",
+    "أَحَدٌ."
+   ],
+   "bn": "বিলাল রবিবার মক্কা থেকে ফিরল।",
+   "en": "Bilal returned from Makkah on Sunday."
+  },
+  {
+   "w": "tilmidha",
+   "a": "مَرْيَمُ",
+   "b": "مُجْتَهِدَةٌ.",
+   "o": [
+    "تِلْمِيذَةٌ",
+    "تِلْمِيذٌ",
+    "دَوَاءٌ",
+    "هَاتِفٌ"
+   ],
+   "bn": "মারইয়াম একজন পরিশ্রমী ছাত্রী।",
+   "en": "Maryam is a hardworking pupil."
+  },
+  {
+   "w": "yawm_jumua",
+   "a": "يَوْمُ",
+   "b": "بَعْدَ يَوْمِ الْخَمِيسِ.",
+   "o": [
+    "الْجُمُعَةِ",
+    "الْأَحَدِ",
+    "الِاثْنَيْنِ",
+    "الثُّلَاثَاءِ"
+   ],
+   "bn": "বৃহস্পতিবারের পরে শুক্রবার।",
+   "en": "Friday comes after Thursday."
+  }
+ ]
+}

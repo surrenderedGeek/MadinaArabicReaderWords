@@ -1,0 +1,1404 @@
+{
+ "book": 3,
+ "lesson": 9,
+ "title": {
+  "en": "-āt in nasb, -nī and mā af'ala",
+  "bn": "জমা মুআন্নাসের নসব, নূনুল বিকায়া ও বিস্ময়"
+ },
+ "focus": {
+  "en": "The sound feminine plural ends in -i in the accusative, just as in the genitive: خَلَقَ اللَّهُ السَّمَوَاتِ. 'Me' after a verb is ـنِي, with the nun of protection (خَلَقَنِي), and wonder is expressed with مَا أَفْعَلَ and an accusative: مَا أَجْمَلَ هَذَا الْيَوْمَ! The lesson also teaches the plural relatives الَّذِينَ and اللَّاتِي, the mansub mudaf after يَا (يَا عَبْدَ اللَّهِ), and مِمَّ، بِمَ، عَمَّ.",
+  "bn": "জমা মুআন্নাস সালিম (-াত বহুবচন) নসব অবস্থায়ও মাজরূরের মতো যের নেয়: خَلَقَ اللَّهُ السَّمَوَاتِ। ক্রিয়ার পরে ‘আমাকে’ হয় ـنِي, মাঝখানে নূনুল বিকায়া থাকে (خَلَقَنِي); আর বিস্ময় প্রকাশ করা হয় مَا أَفْعَلَ ও পরে মানসূব শব্দ দিয়ে: مَا أَجْمَلَ هَذَا الْيَوْمَ! এ পাঠে আরও আছে বহুবচনের ইসমে মাওসূল الَّذِينَ ও اللَّاتِي, يَا-এর পরে মুদাফ হলে মানসূব (يَا عَبْدَ اللَّهِ), এবং مِمَّ، بِمَ، عَمَّ।"
+ },
+ "words": {
+  "qaima": {
+   "ar": "قَائِمَةٌ",
+   "bn": "তালিকা",
+   "en": "list",
+   "t": "n",
+   "g": "f",
+   "pl": "قَوَائِمُ"
+  },
+  "alaqa": {
+   "ar": "عَلَاقَةٌ",
+   "bn": "সম্পর্ক",
+   "en": "connection, relation",
+   "t": "n",
+   "g": "f",
+   "pl": "عَلَاقَاتٌ",
+   "note_en": "لَيْسَتْ لَهُ عَلَاقَةٌ بِـ = it has nothing to do with.",
+   "note_bn": "لَيْسَتْ لَهُ عَلَاقَةٌ بِـ = এর সাথে এর কোনো সম্পর্ক নেই।"
+  },
+  "mana": {
+   "ar": "مَعْنًى",
+   "bn": "অর্থ",
+   "en": "meaning",
+   "t": "n",
+   "g": "m",
+   "note_en": "With a pronoun the final ى is written as alif: مَعْنَاهُ, مَعْنَاهَا.",
+   "note_bn": "সর্বনাম যুক্ত হলে শেষের ى আলিফ হয়ে যায়: مَعْنَاهُ, مَعْنَاهَا।"
+  },
+  "lahza": {
+   "ar": "لَحْظَةٌ",
+   "bn": "মুহূর্ত",
+   "en": "moment",
+   "t": "n",
+   "g": "f"
+  },
+  "idda": {
+   "ar": "عِدَّةٌ",
+   "bn": "কয়েকটি, বেশ কিছু",
+   "en": "a number of, several",
+   "t": "n",
+   "g": "f",
+   "note_en": "Used as mudaf with a plural noun: عِدَّةُ كُتُبٍ, عِدَّةُ أَسْئِلَةٍ.",
+   "note_bn": "বহুবচন বিশেষ্যের সাথে মুদাফ হয়: عِدَّةُ كُتُبٍ (কয়েকটি বই), عِدَّةُ أَسْئِلَةٍ।"
+  },
+  "tin": {
+   "ar": "طِينٌ",
+   "bn": "কাদামাটি",
+   "en": "mud, clay",
+   "t": "n",
+   "g": "m"
+  },
+  "nar": {
+   "ar": "نَارٌ",
+   "bn": "আগুন",
+   "en": "fire",
+   "t": "n",
+   "g": "f"
+  },
+  "asima": {
+   "ar": "عَاصِمَةٌ",
+   "bn": "রাজধানী",
+   "en": "capital city",
+   "t": "n",
+   "g": "f"
+  },
+  "jann": {
+   "ar": "جَانٌّ",
+   "bn": "জিন",
+   "en": "jinn",
+   "t": "n",
+   "g": "m"
+  },
+  "hadid": {
+   "ar": "حَدِيدٌ",
+   "bn": "লোহা",
+   "en": "iron (metal)",
+   "t": "n",
+   "g": "m"
+  },
+  "mukhtalit": {
+   "ar": "مُخْتَلِطٌ",
+   "bn": "মিশ্রিত",
+   "en": "mixed",
+   "t": "a"
+  },
+  "hakadha": {
+   "ar": "هَكَذَا",
+   "bn": "এভাবে, এরকম",
+   "en": "like this, so",
+   "t": "p"
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "t": "x",
+   "note_en": "To a woman: أَحْسَنْتِ; to a group: أَحْسَنْتُمْ.",
+   "note_bn": "নারীকে: أَحْسَنْتِ; একদলকে: أَحْسَنْتُمْ।"
+  },
+  "khalaqa": {
+   "ar": "خَلَقَ",
+   "bn": "সৃষ্টি করা",
+   "en": "to create",
+   "t": "v",
+   "pres": "يَخْلُقُ",
+   "mas": "خَلْقٌ"
+  },
+  "rafaa": {
+   "ar": "رَفَعَ",
+   "bn": "উঠানো, তোলা",
+   "en": "to raise, to lift",
+   "t": "v",
+   "pres": "يَرْفَعُ",
+   "mas": "رَفْعٌ"
+  },
+  "hadara": {
+   "ar": "حَضَرَ",
+   "bn": "উপস্থিত হওয়া, হাজির হওয়া",
+   "en": "to attend, to be present",
+   "t": "v",
+   "pres": "يَحْضُرُ",
+   "mas": "حُضُورٌ"
+  },
+  "aada": {
+   "ar": "عَادَ",
+   "bn": "ফিরে আসা",
+   "en": "to return",
+   "t": "v",
+   "pres": "يَعُودُ",
+   "mas": "عَوْدَةٌ",
+   "note_en": "Same meaning as رَجَعَ.",
+   "note_bn": "رَجَعَ-এর মতোই অর্থ।"
+  },
+  "arafa": {
+   "ar": "عَرَفَ",
+   "bn": "জানা, চেনা",
+   "en": "to know",
+   "t": "v",
+   "pres": "يَعْرِفُ",
+   "mas": "مَعْرِفَةٌ"
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "t": "n",
+   "g": "m",
+   "note_en": "أَبُو الْأَبِ or أَبُو الْأُمِّ.",
+   "note_bn": "أَبُو الْأَبِ (দাদা) বা أَبُو الْأُمِّ (নানা)।"
+  },
+  "insan": {
+   "ar": "الْإِنْسَانُ",
+   "bn": "মানুষ",
+   "en": "man, human being",
+   "t": "n",
+   "g": "m"
+  },
+  "ard": {
+   "ar": "الْأَرْضُ",
+   "bn": "পৃথিবী, মাটি",
+   "en": "the earth",
+   "t": "n",
+   "g": "f"
+  },
+  "samawat": {
+   "ar": "سَمَوَاتٌ",
+   "bn": "আকাশসমূহ",
+   "en": "heavens, skies",
+   "t": "n",
+   "g": "f",
+   "sg": "سَمَاءٌ",
+   "note_en": "A sound feminine plural: kasrah in the accusative, خَلَقَ اللَّهُ السَّمَوَاتِ.",
+   "note_bn": "জমা মুআন্নাস সালিম: নসব অবস্থায়ও যের হয়, خَلَقَ اللَّهُ السَّمَوَاتِ।"
+  },
+  "turab": {
+   "ar": "تُرَابٌ",
+   "bn": "মাটি, ধুলা",
+   "en": "soil, dust",
+   "t": "n",
+   "g": "m"
+  },
+  "shay": {
+   "ar": "شَيْءٌ",
+   "bn": "জিনিস, কিছু",
+   "en": "thing",
+   "t": "n",
+   "g": "m",
+   "note_en": "كُلُّ شَيْءٍ = everything.",
+   "note_bn": "كُلُّ شَيْءٍ = সবকিছু।"
+  },
+  "jumla": {
+   "ar": "جُمْلَةٌ",
+   "bn": "বাক্য",
+   "en": "sentence",
+   "t": "n",
+   "g": "f"
+  },
+  "karim": {
+   "ar": "كَرِيمٌ",
+   "bn": "সম্মানিত, মহান",
+   "en": "noble, generous",
+   "t": "a",
+   "note_en": "الْقُرْآنُ الْكَرِيمُ = the Noble Qur'an.",
+   "note_bn": "الْقُرْآنُ الْكَرِيمُ = মহাগ্রন্থ কুরআন।"
+  },
+  "taala": {
+   "ar": "تَعَالَى",
+   "bn": "মহান (আল্লাহর জন্য)",
+   "en": "the Exalted (said after Allah)",
+   "t": "x"
+  },
+  "imtihan": {
+   "ar": "امْتِحَانٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination",
+   "t": "n",
+   "g": "m"
+  },
+  "saiq": {
+   "ar": "سَائِقٌ",
+   "bn": "চালক, ড্রাইভার",
+   "en": "driver",
+   "t": "n",
+   "g": "m"
+  },
+  "sihah": {
+   "ar": "الصِّحَاحُ السِّتَّةُ",
+   "bn": "সিহাহ সিত্তাহ (ছয়টি বিশুদ্ধ হাদিসগ্রন্থ)",
+   "en": "the Six Authentic Books of hadith",
+   "t": "x"
+  },
+  "fil_taajjub": {
+   "ar": "فِعْلُ التَّعَجُّبِ",
+   "bn": "বিস্ময়সূচক ক্রিয়া (ফে'লুত তাআজ্জুব)",
+   "en": "the verb of wonder (mā af'ala!)",
+   "t": "x",
+   "note_en": "مَا أَفْعَلَ + accusative: مَا أَطْوَلَ هَذَا الرَّجُلَ!",
+   "note_bn": "مَا أَفْعَلَ + মানসূব শব্দ: مَا أَطْوَلَ هَذَا الرَّجُلَ!"
+  },
+  "asma_mawsula": {
+   "ar": "الْأَسْمَاءُ الْمَوْصُولَةُ",
+   "bn": "সংযোজক বিশেষ্য (আসমা মাওসূলা)",
+   "en": "the relative pronouns",
+   "t": "x",
+   "note_en": "الَّذِي، الَّتِي، الَّذِينَ، اللَّاتِي.",
+   "note_bn": "الَّذِي، الَّتِي، الَّذِينَ، اللَّاتِي।"
+  },
+  "baada_qalil": {
+   "ar": "بَعْدَ قَلِيلٍ",
+   "bn": "একটু পরে",
+   "en": "after a little while",
+   "t": "x",
+   "note_en": "Also قَبْلَ قَلِيلٍ = a little while ago.",
+   "note_bn": "তেমনি قَبْلَ قَلِيلٍ = একটু আগে।"
+  },
+  "alladhina": {
+   "ar": "الَّذِينَ",
+   "bn": "যারা (পুরুষ, বহুবচন)",
+   "en": "who, which (masculine plural)",
+   "t": "r",
+   "note_en": "Plural of الَّذِي.",
+   "note_bn": "الَّذِي-এর বহুবচন।"
+  },
+  "allati_pl": {
+   "ar": "اللَّاتِي",
+   "bn": "যারা (নারী, বহুবচন)",
+   "en": "who, which (feminine plural)",
+   "t": "r",
+   "note_en": "Plural of الَّتِي.",
+   "note_bn": "الَّتِي-এর বহুবচন।"
+  },
+  "mimma": {
+   "ar": "مِمَّ",
+   "bn": "কী থেকে?",
+   "en": "from what?",
+   "t": "p",
+   "note_en": "مِنْ + مَا.",
+   "note_bn": "مِنْ + مَا।"
+  },
+  "bima": {
+   "ar": "بِمَ",
+   "bn": "কী দিয়ে? কীসে?",
+   "en": "with what?, by what?",
+   "t": "p",
+   "note_en": "بِ + مَا.",
+   "note_bn": "بِ + مَا।"
+  },
+  "amma_q": {
+   "ar": "عَمَّ",
+   "bn": "কী সম্পর্কে?",
+   "en": "about what?",
+   "t": "p",
+   "note_en": "عَنْ + مَا.",
+   "note_bn": "عَنْ + مَا।"
+  },
+  "ma_ajmala": {
+   "ar": "مَا أَجْمَلَ",
+   "bn": "কী সুন্দর!",
+   "en": "how beautiful …!",
+   "t": "x",
+   "note_en": "The verb of wonder مَا أَفْعَلَ, followed by an accusative: مَا أَجْمَلَ هَذِهِ السَّيَّارَةَ!",
+   "note_bn": "বিস্ময়সূচক ক্রিয়া مَا أَفْعَلَ, পরে মানসূব শব্দ আসে: مَا أَجْمَلَ هَذِهِ السَّيَّارَةَ!"
+  },
+  "ma_akthara": {
+   "ar": "مَا أَكْثَرَ",
+   "bn": "কত বেশি!",
+   "en": "how many …!, how much …!",
+   "t": "x",
+   "note_en": "مَا أَكْثَرَ النُّجُومَ! How numerous the stars are!",
+   "note_bn": "مَا أَكْثَرَ النُّجُومَ! তারা কত অসংখ্য!"
+  },
+  "ma_abada": {
+   "ar": "مَا أَبْعَدَ",
+   "bn": "কত দূরে!",
+   "en": "how far …!",
+   "t": "x"
+  },
+  "khartum": {
+   "ar": "الْخُرْطُومُ",
+   "bn": "খার্তুম",
+   "en": "Khartoum",
+   "t": "c"
+  },
+  "sudan": {
+   "ar": "السُّودَانُ",
+   "bn": "সুদান",
+   "en": "Sudan",
+   "t": "c"
+  },
+  "dimashq": {
+   "ar": "دِمَشْقُ",
+   "bn": "দামেস্ক",
+   "en": "Damascus",
+   "t": "c"
+  },
+  "yaman": {
+   "ar": "الْيَمَنُ",
+   "bn": "ইয়েমেন",
+   "en": "Yemen",
+   "t": "c"
+  },
+  "misr": {
+   "ar": "مِصْرُ",
+   "bn": "মিসর",
+   "en": "Egypt",
+   "t": "c"
+  },
+  "abdurrahman": {
+   "ar": "عَبْدُ الرَّحْمَنِ",
+   "bn": "আবদুর রহমান",
+   "en": "Abdur-Rahman",
+   "t": "m"
+  },
+  "hasan": {
+   "ar": "الْحَسَنُ",
+   "bn": "হাসান",
+   "en": "al-Hasan",
+   "t": "m"
+  },
+  "iblis": {
+   "ar": "إِبْلِيسُ",
+   "bn": "ইবলিস",
+   "en": "Iblis",
+   "t": "m"
+  }
+ },
+ "known": {
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "ayyam": {
+   "ar": "أَيَّامٌ",
+   "bn": "দিন (বহুবচন), দিনগুলো",
+   "en": "days",
+   "b": 2,
+   "l": 9,
+   "sg": "يَوْمٌ"
+  },
+  "ikhwa": {
+   "ar": "إِخْوَةٌ",
+   "bn": "ভাইয়েরা",
+   "en": "brothers",
+   "b": 2,
+   "l": 3,
+   "sg": "أَخٌ"
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "khamsa": {
+   "ar": "خَمْسَةٌ",
+   "bn": "পাঁচ",
+   "en": "five",
+   "b": 2,
+   "l": 9
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3,
+   "sg": "أُخْتٌ"
+  },
+  "thalath": {
+   "ar": "ثَلَاثُ",
+   "bn": "তিন (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "three (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "awlad": {
+   "ar": "أَوْلَادٌ",
+   "bn": "ছেলেরা",
+   "en": "boys",
+   "b": 2,
+   "l": 3,
+   "sg": "وَلَدٌ"
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "b": 1,
+   "l": 5
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "sual": {
+   "ar": "سُؤَالٌ",
+   "bn": "প্রশ্ন",
+   "en": "question",
+   "b": 2,
+   "l": 9
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "mujtahid": {
+   "ar": "مُجْتَهِدٌ",
+   "bn": "পরিশ্রমী",
+   "en": "hardworking",
+   "b": 1,
+   "l": 9
+  },
+  "maryam": {
+   "ar": "مَرْيَمُ",
+   "bn": "মারইয়াম",
+   "en": "Maryam",
+   "b": 1,
+   "l": 4
+  },
+  "suriya": {
+   "ar": "سُورِيَا",
+   "bn": "সিরিয়া",
+   "en": "Syria",
+   "b": 2,
+   "l": 2
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে, কন্যা",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who (for people)",
+   "b": 1,
+   "l": 1
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "yaqub": {
+   "ar": "يَعْقُوبُ",
+   "bn": "ইয়াকুব",
+   "en": "Ya'qub",
+   "b": 2,
+   "l": 4
+  },
+  "sama": {
+   "ar": "سَمَاءٌ",
+   "bn": "আকাশ",
+   "en": "sky",
+   "b": 1,
+   "l": 4
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "kayfa": {
+   "ar": "كَيْفَ",
+   "bn": "কেমন, কীভাবে",
+   "en": "how",
+   "b": 2,
+   "l": 2
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা, ওই (দূরের জিনিস, পুংলিঙ্গ)",
+   "en": "that (masculine)",
+   "b": 1,
+   "l": 2
+  },
+  "quran": {
+   "ar": "الْقُرْآنُ",
+   "bn": "কুরআন",
+   "en": "the Qur'an",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "b": 2,
+   "l": 5
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘড়ি",
+   "en": "watch",
+   "b": 1,
+   "l": 4
+  },
+  "taira": {
+   "ar": "طَائِرَةٌ",
+   "bn": "বিমান, উড়োজাহাজ",
+   "en": "airplane",
+   "b": 2,
+   "l": 6
+  },
+  "saat": {
+   "ar": "سَاعَاتٌ",
+   "bn": "ঘড়িগুলো",
+   "en": "watches, clocks",
+   "b": 2,
+   "l": 6,
+   "sg": "سَاعَةٌ"
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "thalatha": {
+   "ar": "ثَلَاثَةٌ",
+   "bn": "তিন",
+   "en": "three",
+   "b": 2,
+   "l": 9
+  },
+  "rijal": {
+   "ar": "رِجَالٌ",
+   "bn": "পুরুষেরা, লোকেরা",
+   "en": "men",
+   "b": 2,
+   "l": 3,
+   "sg": "رَجُلٌ"
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag, case",
+   "b": 1,
+   "l": 5
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "hawulai": {
+   "ar": "هَؤُلَاءِ",
+   "bn": "এরা (কাছের, বহুবচন)",
+   "en": "these (plural, m. and f.)",
+   "b": 2,
+   "l": 3
+  },
+  "asdiqa": {
+   "ar": "أَصْدِقَاءُ",
+   "bn": "বন্ধুরা",
+   "en": "friends",
+   "b": 2,
+   "l": 3,
+   "sg": "صَدِيقٌ"
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "minhum": {
+   "ar": "مِنْهُمْ",
+   "bn": "তাদের মধ্যে",
+   "en": "of them, among them (literally: from them)",
+   "b": 2,
+   "l": 9
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks, thank you",
+   "b": 2,
+   "l": 9
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "hunna": {
+   "ar": "هُنَّ",
+   "bn": "তারা (স্ত্রী); তাদের (স্ত্রী)",
+   "en": "they (f.); their (f.)",
+   "b": 2,
+   "l": 3
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "hati": {
+   "ar": "هَاتِ",
+   "bn": "দাও, এনে দাও",
+   "en": "give (me), bring (said to a man)",
+   "b": 2,
+   "l": 13
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "maa_water": {
+   "ar": "مَاءٌ",
+   "bn": "পানি",
+   "en": "water",
+   "b": 1,
+   "l": 3
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, তখন",
+   "en": "so, then",
+   "b": 3,
+   "l": 6
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল",
+   "en": "he was",
+   "b": 3,
+   "l": 7
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "awwal": {
+   "ar": "أَوَّلُ",
+   "bn": "প্রথম",
+   "en": "first",
+   "b": 3,
+   "l": 1
+  },
+  "thani": {
+   "ar": "ثَانٍ",
+   "bn": "দ্বিতীয়",
+   "en": "second",
+   "b": 3,
+   "l": 3
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "fataha": {
+   "ar": "فَتَحَ",
+   "bn": "খোলা",
+   "en": "to open",
+   "b": 3,
+   "l": 5
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "পাওয়া, খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয়, নেই",
+   "en": "is not",
+   "b": 3,
+   "l": 2
+  },
+  "ya_bunayya": {
+   "ar": "يَا بُنَيَّ",
+   "bn": "হে আমার ছোট্ট ছেলে",
+   "en": "O my little son",
+   "b": 3,
+   "l": 6
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be glad",
+   "b": 3,
+   "l": 6
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "jaras": {
+   "ar": "جَرَسٌ",
+   "bn": "ঘণ্টা, বেল",
+   "en": "bell",
+   "b": 3,
+   "l": 7
+  },
+  "ranna": {
+   "ar": "رَنَّ",
+   "bn": "বেজে ওঠা (ঘণ্টা)",
+   "en": "to ring",
+   "b": 3,
+   "l": 7
+  },
+  "qama": {
+   "ar": "قَامَ",
+   "bn": "দাঁড়ানো, উঠে দাঁড়ানো",
+   "en": "to stand up",
+   "b": 3,
+   "l": 7
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "jami": {
+   "ar": "الْجَمِيعُ",
+   "bn": "সবাই",
+   "en": "everyone, all",
+   "b": 3,
+   "l": 7
+  },
+  "sahih": {
+   "ar": "صَحِيحٌ",
+   "bn": "সঠিক, বিশুদ্ধ",
+   "en": "correct, right",
+   "b": 3,
+   "l": 7
+  },
+  "jam": {
+   "ar": "جَمْعٌ",
+   "bn": "বহুবচন",
+   "en": "plural",
+   "b": 3,
+   "l": 8
+  },
+  "ni": {
+   "ar": "نِي",
+   "bn": "আমাকে",
+   "en": "me (after a verb)",
+   "b": 3,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "أَسْئِلَةُ جَدِّي",
+   "bn": "দাদার প্রশ্ন",
+   "en": "Grandfather's questions"
+  },
+  "lines": [
+   {
+    "ar": "عَادَ|aada جَدِّي|jadd+i مِنَ|min الْخُرْطُومِ|khartum قَبْلَ|qabla عِدَّةِ|idda أَيَّامٍ،|ayyam فَحَضَرَ|fa+hadara إِخْوَتِي|ikhwa+i الْخَمْسَةُ|khamsa وَأَخَوَاتِي|wa+akhawat+i الثَّلَاثُ|thalath إِلَى|ila بَيْتِهِ.|bayt+hu",
+    "bn": "কয়েক দিন আগে আমার দাদা খার্তুম থেকে ফিরে এসেছেন, তাই আমার পাঁচ ভাই আর তিন বোন তাঁর বাড়িতে হাজির হলো।",
+    "en": "My grandfather came back from Khartoum a few days ago, so my five brothers and my three sisters came to his house."
+   },
+   {
+    "ar": "وَكَانَ|wa+kana أَبِي|ab+i وَأُمِّي|wa+umm+i مَعَنَا.|maa+na قَالَ|qala جَدِّي:|jadd+i «مَا|ma_ajmala أَجْمَلَ|ma_ajmala هَذَا|hadha الْيَوْمَ!»|yawm",
+    "bn": "আমার বাবা আর মা-ও আমাদের সাথে ছিলেন। দাদা বললেন, «আজকের দিনটা কী সুন্দর!»",
+    "en": "My father and mother were with us. Grandfather said, “How beautiful this day is!”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «يَا|ya أَوْلَادَ|awlad ابْنِي،|ibn+i عِنْدِي|inda+i لَكُمْ|li+kum عِدَّةُ|idda أَسْئِلَةٍ.»|sual وَأَخَذَ|wa+akhadha قَائِمَةً|qaima مِنْ|min جَيْبِهِ.|jayb+hu",
+    "bn": "তারপর তিনি বললেন, «হে আমার ছেলের সন্তানেরা, তোমাদের জন্য আমার কাছে কয়েকটি প্রশ্ন আছে।» আর তিনি পকেট থেকে একটা তালিকা নিলেন।",
+    "en": "Then he said, “O children of my son, I have a number of questions for you.” And he took a list from his pocket."
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «السُّؤَالُ|sual الْأَوَّلُ:|awwal مَا|ma عَاصِمَةُ|asima السُّودَانِ؟»|sudan فَرَفَعَ|fa+rafaa أَخِي|akh+i عَبْدُ|abdurrahman الرَّحْمَنِ|abdurrahman يَدَهُ|yad+hu وَقَالَ:|wa+qala «الْخُرْطُومُ.»|khartum",
+    "bn": "দাদা বললেন, «প্রথম প্রশ্ন: সুদানের রাজধানী কী?» তখন আমার ভাই আবদুর রহমান হাত তুলে বলল, «খার্তুম।»",
+    "en": "Grandfather said, “The first question: what is the capital of Sudan?” My brother Abdur-Rahman raised his hand and said, “Khartoum.”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «أَحْسَنْتَ|ahsanta يَا|ya عَبْدَ|abdurrahman الرَّحْمَنِ!|abdurrahman وَمَا|wa+ma عَاصِمَةُ|asima سُورِيَا؟»|suriya قَالَتْ|qala بِنْتُ|bint عَمِّي|amm+i مَرْيَمُ:|maryam «دِمَشْقُ.»|dimashq",
+    "bn": "দাদা বললেন, «শাবাশ, আবদুর রহমান! আর সিরিয়ার রাজধানী কী?» আমার চাচাতো বোন মারইয়াম বলল, «দামেস্ক।»",
+    "en": "Grandfather said, “Well done, Abdur-Rahman! And what is the capital of Syria?” My cousin Maryam said, “Damascus.”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «أَحْسَنْتِ|ahsanta يَا|ya بِنْتَ|bint ابْنِي!|ibn+i السُّؤَالُ|sual الثَّانِي:|thani مَنْ|man خَلَقَ|khalaqa السَّمَوَاتِ|samawat وَالْأَرْضَ؟»|wa+ard قَالَ|qala الْجَمِيعُ:|jami «خَلَقَهَا|khalaqa+ha اللَّهُ.»|allah",
+    "bn": "দাদা বললেন, «শাবাশ, আমার ছেলের মেয়ে! দ্বিতীয় প্রশ্ন: আকাশসমূহ ও পৃথিবী কে সৃষ্টি করেছেন?» সবাই বলল, «আল্লাহ এগুলো সৃষ্টি করেছেন।»",
+    "en": "Grandfather said, “Well done, daughter of my son! The second question: who created the heavens and the earth?” Everyone said, “Allah created them.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma فَتَحَ|fataha جَدِّي|jadd+i دَفْتَرَ|daftar يَعْقُوبَ|yaqub وَقَالَ:|wa+qala «سَمَاءٌ،|sama وَجَمْعُهَا|wa+jam+ha سَمَوَاتٌ.»|samawat",
+    "bn": "তারপর দাদা ইয়াকুবের খাতা খুলে বললেন, «সামা (আকাশ), আর এর বহুবচন সামাওয়াত।»",
+    "en": "Then Grandfather opened Ya'qub’s notebook and said, “samā’ (sky), and its plural is samāwāt.”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «وَمِمَّ|wa+mimma خَلَقَ|khalaqa اللَّهُ|allah الْإِنْسَانَ؟»|insan فَرَفَعَ|fa+rafaa الْحَسَنُ|hasan يَدَهُ|yad+hu وَقَالَ:|wa+qala «خَلَقَهُ|khalaqa+hu مِنْ|min طِينٍ.»|tin",
+    "bn": "দাদা বললেন, «আর আল্লাহ মানুষকে কী থেকে সৃষ্টি করেছেন?» হাসান হাত তুলে বলল, «তিনি তাকে কাদামাটি থেকে সৃষ্টি করেছেন।»",
+    "en": "Grandfather said, “And from what did Allah create man?” Al-Hasan raised his hand and said, “He created him from clay.”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «صَحِيحٌ.|sahih وَمَا|wa+ma مَعْنَى|mana الطِّينِ؟»|tin قَالَ|qala الْحَسَنُ:|hasan «مَعْنَاهُ|mana+hu تُرَابٌ|turab مُخْتَلِطٌ|mukhtalit بِالْمَاءِ.»|bi+maa_water",
+    "bn": "দাদা বললেন, «সঠিক। আর ‘তীন’ শব্দের অর্থ কী?» হাসান বলল, «এর অর্থ পানির সাথে মেশানো মাটি।»",
+    "en": "Grandfather said, “Correct. And what does ‘ṭīn’ mean?” Al-Hasan said, “It means soil mixed with water.”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «أَحْسَنْتَ!|ahsanta هَكَذَا|hakadha الطَّالِبُ|talib الْمُجْتَهِدُ.|mujtahid كَيْفَ|kayfa عَرَفْتَ|arafa ذَلِكَ؟»|dhalika قَالَ:|qala «قَرَأْتُهُ|qaraa+hu فِي|fi الْقُرْآنِ|quran الْكَرِيمِ.»|karim",
+    "bn": "দাদা বললেন, «শাবাশ! পরিশ্রমী ছাত্র এমনই হয়। তুমি এটা কীভাবে জানলে?» সে বলল, «আমি এটা মহাগ্রন্থ কুরআনে পড়েছি।»",
+    "en": "Grandfather said, “Well done! That is how a hardworking student is. How did you know that?” He said, “I read it in the Noble Qur'an.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma سَأَلَ|saala جَدِّي|jadd+i أَخِي|akh+i الصَّغِيرَ|saghir يَعْقُوبَ:|yaqub «مِمَّ|mimma خَلَقَ|khalaqa اللَّهُ|allah الْجَانَّ؟»|jann قَالَ|qala يَعْقُوبُ:|yaqub «مِنْ|min حَدِيدٍ!»|hadid",
+    "bn": "তারপর দাদা আমার ছোট ভাই ইয়াকুবকে জিজ্ঞেস করলেন, «আল্লাহ জিনকে কী থেকে সৃষ্টি করেছেন?» ইয়াকুব বলল, «লোহা থেকে!»",
+    "en": "Then Grandfather asked my little brother Ya'qub, “From what did Allah create the jinn?” Ya'qub said, “From iron!”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «آلْجَانُّ|a+jann مِنْ|min حَدِيدٍ؟|hadid لَا|la يَا|ya_bunayya بُنَيَّ،|ya_bunayya خَلَقَهُ|khalaqa+hu اللَّهُ|allah مِنْ|min نَارٍ.»|nar",
+    "bn": "দাদা বললেন, «জিন লোহা থেকে? না রে বাবা, আল্লাহ তাকে আগুন থেকে সৃষ্টি করেছেন।»",
+    "en": "Grandfather said, “The jinn from iron? No, my little son, Allah created them from fire.”"
+   },
+   {
+    "ar": "قَالَ|qala يَعْقُوبُ:|yaqub «وَمَنْ|wa+man خَلَقَنِي|khalaqa+ni يَا|ya جَدِّي؟»|jadd+i قَالَ:|qala «خَلَقَكَ|khalaqa+ka اللَّهُ،|allah وَخَلَقَ|wa+khalaqa كُلَّ|kull شَيْءٍ.»|shay",
+    "bn": "ইয়াকুব বলল, «আর দাদা, আমাকে কে সৃষ্টি করেছেন?» তিনি বললেন, «আল্লাহ তোমাকে সৃষ্টি করেছেন, আর তিনি সবকিছু সৃষ্টি করেছেন।»",
+    "en": "Ya'qub said, “And who created me, Grandfather?” He said, “Allah created you, and He created everything.”"
+   },
+   {
+    "ar": "قَالَ|qala الْحَسَنُ:|hasan «يَا|ya جَدِّي،|jadd+i سُؤَالِي|sual+i لَيْسَتْ|laysa لَهُ|li+hu عَلَاقَةٌ|alaqa بِقَائِمَتِكَ.»|bi+qaima+ka قَالَ|qala جَدِّي:|jadd+i «عَمَّ|amma_q سُؤَالُكَ؟»|sual+ka",
+    "bn": "হাসান বলল, «দাদা, আমার প্রশ্নের সাথে আপনার তালিকার কোনো সম্পর্ক নেই।» দাদা বললেন, «তোমার প্রশ্ন কী নিয়ে?»",
+    "en": "Al-Hasan said, “Grandfather, my question has nothing to do with your list.” Grandfather said, “What is your question about?”"
+   },
+   {
+    "ar": "قَالَ|qala الْحَسَنُ:|hasan «بِمَ|bima رَجَعْتَ|rajaa مِنَ|min السُّودَانِ؟|sudan وَفِي|wa+fi كَمْ|kam سَاعَةٍ؟»|saa قَالَ|qala جَدِّي:|jadd+i «رَجَعْتُ|rajaa بِالطَّائِرَةِ|bi+taira فِي|fi ثَلَاثِ|thalath سَاعَاتٍ.»|saat",
+    "bn": "হাসান বলল, «আপনি সুদান থেকে কীসে করে ফিরলেন? আর কত ঘণ্টায়?» দাদা বললেন, «আমি বিমানে করে তিন ঘণ্টায় ফিরেছি।»",
+    "en": "Al-Hasan said, “How did you come back from Sudan? And in how many hours?” Grandfather said, “I came back by plane in three hours.”"
+   },
+   {
+    "ar": "قَالَ|qala الْحَسَنُ:|hasan «مَا|ma_abada أَبْعَدَ|ma_abada السُّودَانَ!»|sudan وَبَعْدَ|wa+bada لَحْظَةٍ|lahza رَنَّ|ranna جَرَسُ|jaras الْبَابِ،|bab فَقَامَ|fa+qama أَبِي|ab+i وَفَتَحَ|wa+fataha الْبَابَ.|bab",
+    "bn": "হাসান বলল, «সুদান কত দূরে!» এক মুহূর্ত পরে দরজার বেল বেজে উঠল, তখন বাবা উঠে দাঁড়িয়ে দরজা খুললেন।",
+    "en": "Al-Hasan said, “How far Sudan is!” A moment later the doorbell rang, so my father stood up and opened the door."
+   },
+   {
+    "ar": "فَدَخَلَ|fa+dakhala ثَلَاثَةُ|thalatha رِجَالٍ،|rijal وَمَعَهُمْ|wa+maa+hum حَقِيبَةٌ|haqiba كَبِيرَةٌ.|kabir",
+    "bn": "তখন তিনজন লোক ভেতরে এলেন, তাঁদের সাথে একটা বড় ব্যাগ।",
+    "en": "Three men came in, and they had a big bag with them."
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «هَؤُلَاءِ|hawulai أَصْدِقَائِي|asdiqa+i الَّذِينَ|alladhina رَأَيْتُهُمْ|raa+hum فِي|fi الْخُرْطُومِ.»|khartum",
+    "bn": "দাদা বললেন, «এঁরা আমার সেই বন্ধুরা, যাঁদের সাথে আমি খার্তুমে দেখা করেছিলাম।»",
+    "en": "Grandfather said, “These are my friends whom I saw in Khartoum.”"
+   },
+   {
+    "ar": "قَالَ|qala رَجُلٌ|rajul مِنْهُمْ:|minhum «وَجَدْنَا|wajada هَذِهِ|hadhihi الْحَقِيبَةَ|haqiba فِي|fi الْمَطَارِ.|matar أَهِيَ|a+hiya حَقِيبَتُكَ؟»|haqiba+ka",
+    "bn": "তাঁদের একজন বললেন, «আমরা এই ব্যাগটা বিমানবন্দরে পেয়েছি। এটা কি আপনার ব্যাগ?»",
+    "en": "One of them said, “We found this bag at the airport. Is it your bag?”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «نَعَمْ،|naam شُكْرًا!»|shukran وَفَتَحَهَا،|wa+fataha+ha فَوَجَدْنَا|fa+wajada فِيهَا|fi+ha عِدَّةَ|idda قَوَائِمَ|qaima مِنَ|min الْأَسْئِلَةِ!|sual",
+    "bn": "দাদা বললেন, «হ্যাঁ, ধন্যবাদ!» তিনি ব্যাগটা খুললেন, আর আমরা তাতে প্রশ্নের কয়েকটা তালিকা পেলাম!",
+    "en": "Grandfather said, “Yes, thank you!” He opened it, and we found in it several lists of questions!"
+   },
+   {
+    "ar": "قَالَ|qala الْجَمِيعُ:|jami «يَا|ya جَدِّي،|jadd+i مَا|ma_akthara أَكْثَرَ|ma_akthara أَسْئِلَتَكَ!»|sual+ka",
+    "bn": "সবাই বলল, «দাদা, আপনার প্রশ্ন কত বেশি!»",
+    "en": "Everyone said, “Grandfather, how many questions you have!”"
+   },
+   {
+    "ar": "قَالَ|qala جَدِّي:|jadd+i «هَذِهِ|hadhihi الْقَوَائِمُ|qaima لِأَخَوَاتِكُمُ|li+akhawat+kum اللَّاتِي|allati_pl مَا|ma_neg سَأَلْتُهُنَّ|saala+hunna الْيَوْمَ!»|alyawma",
+    "bn": "দাদা বললেন, «এই তালিকাগুলো তোমাদের সেই বোনদের জন্য, যাদের আমি আজ কিছু জিজ্ঞেস করিনি!»",
+    "en": "Grandfather said, “These lists are for your sisters whom I did not ask today!”"
+   },
+   {
+    "ar": "فَقَالَتْ|fa+qala أَخَوَاتِي|akhawat+i الثَّلَاثُ:|thalath «فَرِحْنَا|fariha بِهَذَا|bi+hadha يَا|ya جَدِّي!|jadd+i هَاتِ|hati الْقَوَائِمَ!»|qaima",
+    "bn": "তখন আমার তিন বোন বলল, «দাদা, এতে আমরা খুব খুশি! তালিকাগুলো দিন!»",
+    "en": "Then my three sisters said, “We are glad of this, Grandfather! Give us the lists!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ عَادَ الْجَدُّ؟",
+   "bn": "দাদা কোথা থেকে ফিরে এসেছেন?",
+   "en": "Where did the grandfather come back from?",
+   "o": [
+    "مِنَ الْخُرْطُومِ",
+    "مِنْ دِمَشْقَ",
+    "مِنْ مِصْرَ",
+    "مِنَ الْيَمَنِ"
+   ]
+  },
+  {
+   "q": "مِمَّ خَلَقَ اللَّهُ الْجَانَّ؟",
+   "bn": "আল্লাহ জিনকে কী থেকে সৃষ্টি করেছেন?",
+   "en": "From what did Allah create the jinn?",
+   "o": [
+    "مِنْ نَارٍ",
+    "مِنْ حَدِيدٍ",
+    "مِنْ طِينٍ",
+    "مِنْ مَاءٍ"
+   ]
+  },
+  {
+   "q": "مَاذَا وَجَدَ الرِّجَالُ الثَّلَاثَةُ فِي الْمَطَارِ؟",
+   "bn": "তিনজন লোক বিমানবন্দরে কী পেয়েছিলেন?",
+   "en": "What did the three men find at the airport?",
+   "o": [
+    "حَقِيبَةَ الْجَدِّ",
+    "دَفْتَرَ يَعْقُوبَ",
+    "سَيَّارَةَ الْجَدِّ",
+    "جَرَسَ الْبَابِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "khalaqa",
+   "a": "مَنْ",
+   "b": "السَّمَوَاتِ وَالْأَرْضَ؟",
+   "o": [
+    "خَلَقَ",
+    "رَنَّ",
+    "حَضَرَ",
+    "عَادَ"
+   ],
+   "bn": "আকাশসমূহ ও পৃথিবী কে সৃষ্টি করেছেন?",
+   "en": "Who created the heavens and the earth?"
+  },
+  {
+   "w": "khalaqa",
+   "a": "مَنْ خَلَقَكَ؟",
+   "b": "اللَّهُ.",
+   "o": [
+    "خَلَقَنِي",
+    "خَلَقَكَ",
+    "خَلَقَهَا",
+    "خَلَقْتَنِي"
+   ],
+   "bn": "তোমাকে কে সৃষ্টি করেছেন? আল্লাহ আমাকে সৃষ্টি করেছেন।",
+   "en": "Who created you? Allah created me."
+  },
+  {
+   "w": "samawat",
+   "a": "خَلَقَ اللَّهُ",
+   "b": "وَالْأَرْضَ.",
+   "o": [
+    "السَّمَوَاتِ",
+    "السَّمَوَاتَ",
+    "السَّمَوَاتُ",
+    "السَّمَوَاتٍ"
+   ],
+   "bn": "আল্লাহ আকাশসমূহ ও পৃথিবী সৃষ্টি করেছেন।",
+   "en": "Allah created the heavens and the earth."
+  },
+  {
+   "w": "rafaa",
+   "a": "",
+   "b": "الطَّالِبُ يَدَهُ.",
+   "o": [
+    "رَفَعَ",
+    "رَنَّ",
+    "عَادَ",
+    "حَضَرَ"
+   ],
+   "bn": "ছাত্রটি তার হাত তুলল।",
+   "en": "The student raised his hand."
+  },
+  {
+   "w": "asima",
+   "a": "الْخُرْطُومُ",
+   "b": "السُّودَانِ.",
+   "o": [
+    "عَاصِمَةُ",
+    "جَرَسُ",
+    "طِينُ",
+    "لَحْظَةُ"
+   ],
+   "bn": "খার্তুম সুদানের রাজধানী।",
+   "en": "Khartoum is the capital of Sudan."
+  },
+  {
+   "w": "nar",
+   "a": "خَلَقَ اللَّهُ الْجَانَّ مِنْ",
+   "b": ".",
+   "o": [
+    "نَارٍ",
+    "قَائِمَةٍ",
+    "عَاصِمَةٍ",
+    "جَرَسٍ"
+   ],
+   "bn": "আল্লাহ জিনকে আগুন থেকে সৃষ্টি করেছেন।",
+   "en": "Allah created the jinn from fire."
+  },
+  {
+   "w": "mana",
+   "a": "مَا",
+   "b": "هَذِهِ الْكَلِمَةِ؟",
+   "o": [
+    "مَعْنَى",
+    "جَرَسُ",
+    "نَارُ",
+    "لَحْظَةُ"
+   ],
+   "bn": "এই শব্দের অর্থ কী?",
+   "en": "What is the meaning of this word?"
+  },
+  {
+   "w": "qaima",
+   "a": "مَا وَجَدْنَا اسْمَهُ فِي",
+   "b": ".",
+   "o": [
+    "الْقَائِمَةِ",
+    "النَّارِ",
+    "الطِّينِ",
+    "الْحَدِيدِ"
+   ],
+   "bn": "আমরা তালিকায় তার নাম পাইনি।",
+   "en": "We did not find his name on the list."
+  },
+  {
+   "w": "idda",
+   "a": "قَرَأْتُ",
+   "b": "كُتُبٍ.",
+   "o": [
+    "عِدَّةَ",
+    "لَحْظَةَ",
+    "نَارَ",
+    "عَلَاقَةَ"
+   ],
+   "bn": "আমি কয়েকটি বই পড়েছি।",
+   "en": "I read a number of books."
+  },
+  {
+   "w": "alladhina",
+   "a": "الطُّلَّابُ",
+   "b": "حَضَرُوا مُجْتَهِدُونَ.",
+   "o": [
+    "الَّذِينَ",
+    "اللَّاتِي",
+    "الَّتِي",
+    "الَّذِي"
+   ],
+   "bn": "যে ছাত্ররা উপস্থিত হয়েছে, তারা পরিশ্রমী।",
+   "en": "The students who attended are hardworking."
+  },
+  {
+   "w": "allati_pl",
+   "a": "الْبَنَاتُ",
+   "b": "جَلَسْنَ هُنَا أَخَوَاتِي.",
+   "o": [
+    "اللَّاتِي",
+    "الَّذِينَ",
+    "الَّذِي",
+    "الَّتِي"
+   ],
+   "bn": "যে মেয়েরা এখানে বসেছিল, তারা আমার বোন।",
+   "en": "The girls who sat here are my sisters."
+  },
+  {
+   "w": "ahsanta",
+   "a": "",
+   "b": "يَا عَبْدَ اللَّهِ!",
+   "o": [
+    "أَحْسَنْتَ",
+    "أَحْسَنْتِ",
+    "أَحْسَنْتُمْ",
+    "عَاصِمَةٌ"
+   ],
+   "bn": "শাবাশ, আবদুল্লাহ!",
+   "en": "Well done, Abdullah!"
+  }
+ ]
+}

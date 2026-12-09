@@ -1,0 +1,1006 @@
+{
+ "book": 2,
+ "lesson": 2,
+ "title": {
+  "en": "Speaking to and about a woman",
+  "bn": "নারীকে সম্বোধন ও নারীর কথা"
+ },
+ "focus": {
+  "en": "This lesson teaches how to speak to one woman: أَنْتِ (you) and the ending كِ (your): مِنْ أَيْنَ أَنْتِ؟ أَيْنَ بَيْتُكِ؟ A verb about a woman ends in تْ, and to a woman in تِ: ذَهَبَتْ (she went), ذَهَبْتِ (you went); before ال the sukun becomes kasrah: ذَهَبَتِ الْبِنْتُ. الَّتِي is the feminine of الَّذِي: الْفَتَاةُ الَّتِي جَلَسَتْ (the girl who sat).",
+  "bn": "এই পাঠে একজন নারীকে সম্বোধন করা শেখানো হয়: أَنْتِ (তুমি) আর শেষে যুক্ত كِ (তোমার): مِنْ أَيْنَ أَنْتِ؟ أَيْنَ بَيْتُكِ؟ নারী সম্পর্কে বললে ক্রিয়ার শেষে تْ, আর নারীকে বললে تِ: ذَهَبَتْ (সে গেল), ذَهَبْتِ (তুমি গেলে); ال-এর আগে সুকূন যের হয়: ذَهَبَتِ الْبِنْتُ। الَّتِي হলো الَّذِي-এর স্ত্রীলিঙ্গ: الْفَتَاةُ الَّتِي جَلَسَتْ (যে মেয়েটি বসেছিল)।"
+ },
+ "words": {
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (স্ত্রী)",
+   "en": "you (feminine singular)",
+   "t": "r",
+   "note_en": "To a woman or girl: مِنْ أَيْنَ أَنْتِ؟ To a man it is أَنْتَ.",
+   "note_bn": "নারী বা মেয়েকে বলা হয়: مِنْ أَيْنَ أَنْتِ؟ পুরুষকে বলা হয় أَنْتَ।"
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (স্ত্রী)",
+   "en": "your (feminine singular)",
+   "t": "r",
+   "note_en": "Attached to a noun: بَيْتُكِ your house (to a woman); بَيْتُكَ is to a man.",
+   "note_bn": "বিশেষ্যের সাথে যুক্ত হয়: بَيْتُكِ তোমার বাড়ি (নারীকে); পুরুষকে বলা হয় بَيْتُكَ।"
+  },
+  "dhahabat": {
+   "ar": "ذَهَبَتْ",
+   "bn": "সে গেল (স্ত্রী)",
+   "en": "she went",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "Before ال the sukun becomes kasrah: ذَهَبَتِ الْبِنْتُ.",
+   "note_bn": "ال-এর আগে সুকূন যের হয়ে যায়: ذَهَبَتِ الْبِنْتُ।"
+  },
+  "dhahabti": {
+   "ar": "ذَهَبْتِ",
+   "bn": "তুমি গেলে (স্ত্রী)",
+   "en": "you went (feminine)",
+   "t": "v",
+   "verb": "ذَهَبَ"
+  },
+  "kharajat": {
+   "ar": "خَرَجَتْ",
+   "bn": "সে বের হলো (স্ত্রী)",
+   "en": "she went out",
+   "t": "v",
+   "verb": "خَرَجَ"
+  },
+  "jalasat": {
+   "ar": "جَلَسَتْ",
+   "bn": "সে বসল (স্ত্রী)",
+   "en": "she sat",
+   "t": "v",
+   "verb": "جَلَسَ"
+  },
+  "allati": {
+   "ar": "الَّتِي",
+   "bn": "যে, যা (স্ত্রীলিঙ্গ)",
+   "en": "who, which (feminine singular)",
+   "t": "r",
+   "note_en": "Feminine of الَّذِي: الْفَتَاةُ الَّتِي جَلَسَتْ the girl who sat.",
+   "note_bn": "الَّذِي-এর স্ত্রীলিঙ্গ: الْفَتَاةُ الَّتِي جَلَسَتْ যে মেয়েটি বসেছিল।"
+  },
+  "kayfa": {
+   "ar": "كَيْفَ",
+   "bn": "কেমন, কীভাবে",
+   "en": "how",
+   "t": "p"
+  },
+  "hal": {
+   "ar": "حَالٌ",
+   "bn": "অবস্থা",
+   "en": "state, condition",
+   "t": "n",
+   "g": "m",
+   "note_en": "كَيْفَ حَالُكَ؟ How are you? (to a man); كَيْفَ حَالُكِ؟ (to a woman).",
+   "note_bn": "كَيْفَ حَالُكَ؟ কেমন আছ? (পুরুষকে); كَيْفَ حَالُكِ؟ (নারীকে)।"
+  },
+  "khayr": {
+   "ar": "خَيْرٌ",
+   "bn": "ভালো, কল্যাণ",
+   "en": "good, well-being",
+   "t": "n",
+   "g": "m",
+   "note_en": "أَنَا بِخَيْرٍ I am fine.",
+   "note_bn": "أَنَا بِخَيْرٍ আমি ভালো আছি।"
+  },
+  "amma": {
+   "ar": "عَمَّةٌ",
+   "bn": "ফুফু",
+   "en": "paternal aunt",
+   "t": "n",
+   "g": "f",
+   "note_en": "Father's sister: أُخْتُ الْأَبِ.",
+   "note_bn": "বাবার বোন: أُخْتُ الْأَبِ।"
+  },
+  "khala": {
+   "ar": "خَالَةٌ",
+   "bn": "খালা",
+   "en": "maternal aunt",
+   "t": "n",
+   "g": "f",
+   "note_en": "Mother's sister: أُخْتُ الْأُمِّ.",
+   "note_bn": "মায়ের বোন: أُخْتُ الْأُمِّ।"
+  },
+  "mustashfa_wilada": {
+   "ar": "مُسْتَشْفَى الْوِلَادَةِ",
+   "bn": "প্রসূতি হাসপাতাল",
+   "en": "maternity hospital",
+   "t": "n",
+   "g": "m"
+  },
+  "sayyidi": {
+   "ar": "يَا سَيِّدِي",
+   "bn": "জনাব! (পুরুষকে সম্মান করে ডাকা)",
+   "en": "Sir!",
+   "t": "x"
+  },
+  "sayyidati": {
+   "ar": "يَا سَيِّدَتِي",
+   "bn": "ম্যাডাম! (নারীকে সম্মান করে ডাকা)",
+   "en": "Madam!",
+   "t": "x"
+  },
+  "shajara": {
+   "ar": "شَجَرَةٌ",
+   "bn": "গাছ",
+   "en": "tree",
+   "t": "n",
+   "g": "f"
+  },
+  "suriya": {
+   "ar": "سُورِيَا",
+   "bn": "সিরিয়া",
+   "en": "Syria",
+   "t": "c"
+  },
+  "mutawassita": {
+   "ar": "الْمَدْرَسَةُ الْمُتَوَسِّطَةُ",
+   "bn": "নিম্ন মাধ্যমিক বিদ্যালয়",
+   "en": "middle school",
+   "t": "n",
+   "g": "f"
+  },
+  "mufattish": {
+   "ar": "مُفَتِّشٌ",
+   "bn": "পরিদর্শক",
+   "en": "inspector",
+   "t": "n",
+   "g": "m"
+  },
+  "fatat": {
+   "ar": "فَتَاةٌ",
+   "bn": "তরুণী, মেয়ে",
+   "en": "young woman, girl",
+   "t": "n",
+   "g": "f",
+   "note_en": "The masculine is فَتًى (young man).",
+   "note_bn": "পুংলিঙ্গ فَتًى (যুবক)।"
+  },
+  "maliziya": {
+   "ar": "مَالِيزِيَا",
+   "bn": "মালয়েশিয়া",
+   "en": "Malaysia",
+   "t": "c"
+  },
+  "ummahat": {
+   "ar": "أُمَّهَاتٌ",
+   "bn": "মায়েরা",
+   "en": "mothers",
+   "t": "n",
+   "g": "f",
+   "sg": "أُمٌّ"
+  },
+  "aba": {
+   "ar": "آبَاءٌ",
+   "bn": "বাবারা",
+   "en": "fathers",
+   "t": "n",
+   "g": "m",
+   "sg": "أَبٌ"
+  },
+  "wuzara": {
+   "ar": "وُزَرَاءُ",
+   "bn": "মন্ত্রীরা",
+   "en": "ministers",
+   "t": "n",
+   "g": "m",
+   "sg": "وَزِيرٌ",
+   "note_en": "No tanwin: وُزَرَاءُ.",
+   "note_bn": "তানউইন হয় না: وُزَرَاءُ।"
+  },
+  "alim": {
+   "ar": "عَالِمٌ",
+   "bn": "আলেম, জ্ঞানী ব্যক্তি",
+   "en": "scholar",
+   "t": "n",
+   "g": "m",
+   "pl": "عُلَمَاءُ"
+  },
+  "qawiyy": {
+   "ar": "قَوِيٌّ",
+   "bn": "শক্তিশালী",
+   "en": "strong",
+   "t": "a",
+   "pl": "أَقْوِيَاءُ"
+  },
+  "daif": {
+   "ar": "ضَعِيفٌ",
+   "bn": "দুর্বল",
+   "en": "weak",
+   "t": "a",
+   "pl": "ضِعَافٌ"
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "t": "p",
+   "note_en": "The noun after it is genitive: بَعْدَ الظُّهْرِ after Dhuhr.",
+   "note_bn": "এর পরের বিশেষ্য মাজরূর হয়: بَعْدَ الظُّهْرِ যোহরের পরে।"
+  },
+  "saudi": {
+   "ar": "الْمَمْلَكَةُ الْعَرَبِيَّةُ السُّعُودِيَّةُ",
+   "bn": "সৌদি আরব",
+   "en": "the Kingdom of Saudi Arabia",
+   "t": "c"
+  },
+  "sad": {
+   "ar": "سَعْدٌ",
+   "bn": "সা'দ",
+   "en": "Sa'd",
+   "t": "m"
+  }
+ },
+ "known": {
+  "fatima": {
+   "ar": "فَاطِمَةُ",
+   "bn": "ফাতিমা",
+   "en": "Fatimah",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she",
+   "b": 1,
+   "l": 4
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "taliba": {
+   "ar": "طَالِبَةٌ",
+   "bn": "ছাত্রী",
+   "en": "student (female)",
+   "b": 1,
+   "l": 6
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "mumarrida": {
+   "ar": "مُمَرِّضَةٌ",
+   "bn": "নার্স",
+   "en": "nurse",
+   "b": 1,
+   "l": 7
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "zuhr": {
+   "ar": "الظُّهْرُ",
+   "bn": "দুপুর; যোহর",
+   "en": "midday; Dhuhr",
+   "b": 1,
+   "l": 3
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "b": 1,
+   "l": 5
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসে আছে এমন",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag",
+   "b": 1,
+   "l": 5
+  },
+  "thaqil": {
+   "ar": "ثَقِيلٌ",
+   "bn": "ভারী",
+   "en": "heavy",
+   "b": 1,
+   "l": 3
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর জন্য, -এর",
+   "en": "for, belonging to",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "b": 1,
+   "l": 5
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রী)",
+   "en": "new (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "khadija": {
+   "ar": "خَدِيجَةُ",
+   "bn": "খাদিজা",
+   "en": "Khadijah",
+   "b": 1,
+   "l": 4
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "tabiba": {
+   "ar": "طَبِيبَةٌ",
+   "bn": "ডাক্তার (নারী)",
+   "en": "doctor (woman)",
+   "b": 1,
+   "l": 6
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটি, ওই",
+   "en": "that",
+   "b": 1,
+   "l": 2
+  },
+  "mustashfa": {
+   "ar": "مُسْتَشْفًى",
+   "bn": "হাসপাতাল",
+   "en": "hospital",
+   "b": 1,
+   "l": 8
+  },
+  "aisha": {
+   "ar": "عَائِشَةُ",
+   "bn": "আয়েশা",
+   "en": "A'ishah",
+   "b": 1,
+   "l": 4
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে, কন্যা",
+   "en": "daughter, girl",
+   "b": 1,
+   "l": 5
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, এই (স্ত্রী)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "waqifa": {
+   "ar": "وَاقِفَةٌ",
+   "bn": "দাঁড়িয়ে আছে এমন (স্ত্রী)",
+   "en": "standing (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "limadha": {
+   "ar": "لِمَاذَا",
+   "bn": "কেন",
+   "en": "why",
+   "b": 1,
+   "l": 9
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি",
+   "en": "I love",
+   "b": 2,
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْفَتَاةُ الَّتِي تَحْتَ الشَّجَرَةِ",
+   "bn": "গাছের নিচের মেয়েটি",
+   "en": "The girl under the tree"
+  },
+  "lines": [
+   {
+    "ar": "فَاطِمَةُ|fatima فَتَاةٌ|fatat مِنْ|min سُورِيَا،|suriya وَهِيَ|wa+hiya الْآنَ|alana فِي|fi الْمَدِينَةِ|madina الْمُنَوَّرَةِ|madina فِي|fi الْمَمْلَكَةِ|saudi الْعَرَبِيَّةِ|saudi السُّعُودِيَّةِ.|saudi",
+    "bn": "ফাতিমা সিরিয়ার একটি মেয়ে, আর সে এখন সৌদি আরবের মদীনা মুনাওয়ারায় আছে।",
+    "en": "Fatimah is a girl from Syria, and she is now in al-Madinah al-Munawwarah in the Kingdom of Saudi Arabia."
+   },
+   {
+    "ar": "هِيَ|hiya طَالِبَةٌ|taliba فِي|fi الْمَدْرَسَةِ|mutawassita الْمُتَوَسِّطَةِ،|mutawassita وَأَبُوهَا|wa+ab+ha مُفَتِّشٌ،|mufattish وَأُمُّهَا|wa+umm+ha مُمَرِّضَةٌ|mumarrida فِي|fi مُسْتَشْفَى|mustashfa_wilada الْوِلَادَةِ.|mustashfa_wilada",
+    "bn": "সে নিম্ন মাধ্যমিক বিদ্যালয়ের ছাত্রী। তার বাবা একজন পরিদর্শক, আর মা প্রসূতি হাসপাতালের নার্স।",
+    "en": "She is a student at the middle school; her father is an inspector, and her mother is a nurse at the maternity hospital."
+   },
+   {
+    "ar": "بَعْدَ|bada الظُّهْرِ|zuhr خَرَجَتْ|kharajat فَاطِمَةُ|fatima مِنَ|min الْمَدْرَسَةِ.|madrasa أَبُوهَا|ab+ha وَأَخُوهَا|wa+akh+ha الصَّغِيرُ|saghir سَعْدٌ|sad فِي|fi السَّيَّارَةِ.|sayyara",
+    "bn": "যোহরের পর ফাতিমা স্কুল থেকে বের হলো। তার বাবা আর ছোট ভাই সা'দ গাড়িতে ছিল।",
+    "en": "After Dhuhr, Fatimah came out of the school. Her father and her little brother Sa'd were in the car."
+   },
+   {
+    "ar": "أَمَامَ|amama الْمَدْرَسَةِ|madrasa شَجَرَةٌ|shajara كَبِيرَةٌ،|kabir وَتَحْتَ|wa+tahta الشَّجَرَةِ|shajara فَتَاةٌ|fatat جَالِسَةٌ،|jalis وَمَعَهَا|wa+maa+ha حَقِيبَةٌ|haqiba ثَقِيلَةٌ.|thaqil",
+    "bn": "স্কুলের সামনে একটা বড় গাছ, আর গাছের নিচে একটি মেয়ে বসে আছে; তার সাথে একটা ভারী ব্যাগ।",
+    "en": "In front of the school there is a big tree, and under the tree a girl is sitting with a heavy bag."
+   },
+   {
+    "ar": "فَاطِمَةُ:|fatima «كَيْفَ|kayfa حَالُكِ؟»|hal+ki الْفَتَاةُ:|fatat «أَنَا|ana بِخَيْرٍ،|bi+khayr وَالْحَمْدُ|wa+hamd لِلَّهِ.»|li+allah",
+    "bn": "ফাতিমা: «তুমি কেমন আছ?» মেয়েটি: «আমি ভালো আছি, আলহামদুলিল্লাহ।»",
+    "en": "Fatimah: “How are you?” The girl: “I am fine, praise be to Allah.”"
+   },
+   {
+    "ar": "فَاطِمَةُ:|fatima «مَا|ma اسْمُكِ؟|ism+ki أَأَنْتِ|a+anti طَالِبَةٌ|taliba جَدِيدَةٌ؟»|jadida الْفَتَاةُ:|fatat «نَعَمْ.|naam اسْمِي|ism+i خَدِيجَةُ،|khadija وَأَنَا|wa+ana مِنْ|min مَالِيزِيَا.»|maliziya",
+    "bn": "ফাতিমা: «তোমার নাম কী? তুমি কি নতুন ছাত্রী?» মেয়েটি: «হ্যাঁ। আমার নাম খাদিজা, আমি মালয়েশিয়ার মেয়ে।»",
+    "en": "Fatimah: “What is your name? Are you a new student?” The girl: “Yes. My name is Khadijah, and I am from Malaysia.”"
+   },
+   {
+    "ar": "فَاطِمَةُ:|fatima «وَأَيْنَ|wa+ayna أُمُّكِ؟»|umm+ki خَدِيجَةُ:|khadija «ذَهَبَتْ|dhahabat إِلَى|ila مُسْتَشْفَى|mustashfa_wilada الْوِلَادَةِ.|mustashfa_wilada هِيَ|hiya طَبِيبَةٌ|tabiba جَدِيدَةٌ|jadida لِلْأُمَّهَاتِ|li+ummahat هُنَاكَ.»|hunaka",
+    "bn": "ফাতিমা: «আর তোমার মা কোথায়?» খাদিজা: «তিনি প্রসূতি হাসপাতালে গেছেন। ওখানে তিনি মায়েদের নতুন ডাক্তার।»",
+    "en": "Fatimah: “And where is your mother?” Khadijah: “She went to the maternity hospital. She is a new doctor for the mothers there.”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «أَبِي|ab+i عَالِمٌ،|alim وَهُوَ|wa+huwa فِي|fi مَالِيزِيَا|maliziya الْآنَ.|alana وَأُمِّي|wa+umm+i مِنْ|min سُورِيَا.»|suriya",
+    "bn": "খাদিজা: «আমার বাবা একজন আলেম, তিনি এখন মালয়েশিয়ায়। আর আমার মা সিরিয়ার।»",
+    "en": "Khadijah: “My father is a scholar, and he is in Malaysia now. And my mother is from Syria.”"
+   },
+   {
+    "ar": "فَاطِمَةُ:|fatima «أُمِّي|umm+i أَيْضًا|aydan مِنْ|min سُورِيَا،|suriya وَهِيَ|wa+hiya مُمَرِّضَةٌ|mumarrida فِي|fi ذَلِكَ|dhalika الْمُسْتَشْفَى.|mustashfa اسْمُهَا|ism+ha عَائِشَةُ.»|aisha",
+    "bn": "ফাতিমা: «আমার মা-ও সিরিয়ার, আর তিনি ওই হাসপাতালের নার্স। তাঁর নাম আয়েশা।»",
+    "en": "Fatimah: “My mother is also from Syria, and she is a nurse in that hospital. Her name is A'ishah.”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «عَائِشَةُ؟|aisha هِيَ|hiya خَالَتِي!|khala+i أُمِّي|umm+i أُخْتُهَا!»|ukht+ha فَاطِمَةُ:|fatima «أَأَنْتِ|a+anti بِنْتُ|bint خَالَتِي؟!»|khala+i",
+    "bn": "খাদিজা: «আয়েশা? উনি তো আমার খালা! আমার মা তাঁর বোন!» ফাতিমা: «তুমি কি আমার খালাতো বোন?!»",
+    "en": "Khadijah: “A'ishah? She is my aunt! My mother is her sister!” Fatimah: “Are you my aunt’s daughter?!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja سَعْدٌ|sad مِنَ|min السَّيَّارَةِ.|sayyara فَاطِمَةُ:|fatima «يَا|ya سَعْدُ،|sad هَذِهِ|hadhihi خَدِيجَةُ،|khadija بِنْتُ|bint خَالَتِكَ!»|khala+ka",
+    "bn": "সা'দ গাড়ি থেকে বের হলো। ফাতিমা: «সা'দ, এ হলো খাদিজা, তোমার খালাতো বোন!»",
+    "en": "Sa'd got out of the car. Fatimah: “Sa'd, this is Khadijah, your aunt’s daughter!”"
+   },
+   {
+    "ar": "سَعْدٌ:|sad «أَهِيَ|a+hiya بِنْتُ|bint عَمَّتِي؟»|amma+i فَاطِمَةُ:|fatima «لَا|la يَا|ya سَعْدُ.|sad أُمُّهَا|umm+ha أُخْتُ|ukht أُمِّكَ،|umm+ka وَهِيَ|wa+hiya خَالَتُكَ.»|khala+ka",
+    "bn": "সা'দ: «ও কি আমার ফুফুর মেয়ে?» ফাতিমা: «না সা'দ। ওর মা তোমার মায়ের বোন, মানে তিনি তোমার খালা।»",
+    "en": "Sa'd: “Is she my paternal aunt’s daughter?” Fatimah: “No, Sa'd. Her mother is your mother’s sister, so she is your maternal aunt.”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «حَقِيبَتِي|haqiba+i ثَقِيلَةٌ|thaqil جِدًّا،|jiddan وَأَنَا|wa+ana ضَعِيفَةٌ.»|daif سَعْدٌ:|sad «أَنَا|ana قَوِيٌّ!»|qawiyy",
+    "bn": "খাদিজা: «আমার ব্যাগটা খুব ভারী, আর আমি দুর্বল।» সা'দ: «আমি শক্তিশালী!»",
+    "en": "Khadijah: “My bag is very heavy, and I am weak.” Sa'd: “I am strong!”"
+   },
+   {
+    "ar": "سَعْدٌ|sad تَحْتَ|tahta الْحَقِيبَةِ|haqiba الثَّقِيلَةِ!|thaqil فَاطِمَةُ:|fatima «أَأَنْتَ|a+anta قَوِيٌّ|qawiyy يَا|ya سَعْدُ؟»|sad سَعْدٌ:|sad «لَا،|la أَنَا|ana ضَعِيفٌ!»|daif",
+    "bn": "সা'দ ভারী ব্যাগের নিচে চাপা! ফাতিমা: «তুমি কি শক্তিশালী, সা'দ?» সা'দ: «না, আমি দুর্বল!»",
+    "en": "Sa'd is under the heavy bag! Fatimah: “Are you strong, Sa'd?” Sa'd: “No, I am weak!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja الْأَبُ|ab مِنَ|min السَّيَّارَةِ.|sayyara الْأَبُ:|ab «مَنِ|man الْفَتَاةُ|fatat الَّتِي|allati جَلَسَتْ|jalasat تَحْتَ|tahta الشَّجَرَةِ؟»|shajara",
+    "bn": "বাবা গাড়ি থেকে নামলেন। বাবা: «গাছের নিচে যে মেয়েটি বসে ছিল, সে কে?»",
+    "en": "The father got out of the car. The father: “Who is the girl who sat under the tree?”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «كَيْفَ|kayfa حَالُكَ|hal+ka يَا|sayyidi سَيِّدِي؟|sayyidi أَنَا|ana خَدِيجَةُ.»|khadija فَاطِمَةُ:|fatima «هِيَ|hiya بِنْتُ|bint خَالَتِي|khala+i يَا|ya أَبِي!»|ab+i",
+    "bn": "খাদিজা: «জনাব, আপনি কেমন আছেন? আমি খাদিজা।» ফাতিমা: «আব্বু, ও আমার খালাতো বোন!»",
+    "en": "Khadijah: “How are you, sir? I am Khadijah.” Fatimah: “She is my aunt’s daughter, Father!”"
+   },
+   {
+    "ar": "الْأَبُ|ab رَجُلٌ|rajul قَوِيٌّ،|qawiyy وَالْحَقِيبَةُ|wa+haqiba الثَّقِيلَةُ|thaqil الْآنَ|alana فِي|fi السَّيَّارَةِ.|sayyara",
+    "bn": "বাবা একজন শক্তিশালী মানুষ, আর ভারী ব্যাগটা এখন গাড়িতে।",
+    "en": "The father is a strong man, and the heavy bag is now in the car."
+   },
+   {
+    "ar": "ذَهَبَتْ|dhahabat خَدِيجَةُ|khadija مَعَ|maa بِنْتِ|bint خَالَتِهَا|khala+ha إِلَى|ila مُسْتَشْفَى|mustashfa_wilada الْوِلَادَةِ.|mustashfa_wilada أَمَامَ|amama الْبَابِ|bab طَبِيبَةٌ|tabiba وَاقِفَةٌ|waqifa مَعَ|maa الْآبَاءِ.|aba",
+    "bn": "খাদিজা তার খালাতো বোনের সাথে প্রসূতি হাসপাতালে গেল। দরজার সামনে একজন ডাক্তার বাবাদের সাথে দাঁড়িয়ে আছেন।",
+    "en": "Khadijah went with her cousin to the maternity hospital. In front of the door a doctor is standing with the fathers."
+   },
+   {
+    "ar": "سَعْدٌ:|sad «يَا|sayyidati سَيِّدَتِي،|sayyidati أَأَنْتِ|a+anti خَالَتِي؟»|khala+i الطَّبِيبَةُ:|tabiba «خَالَتُكَ؟|khala+ka مَنْ|man أُمُّكَ؟»|umm+ka",
+    "bn": "সা'দ: «ম্যাডাম, আপনি কি আমার খালা?» ডাক্তার: «তোমার খালা? তোমার মা কে?»",
+    "en": "Sa'd: “Madam, are you my aunt?” The doctor: “Your aunt? Who is your mother?”"
+   },
+   {
+    "ar": "خَرَجَتْ|kharajat عَائِشَةُ|aisha مِنَ|min الْمُسْتَشْفَى.|mustashfa الطَّبِيبَةُ:|tabiba «عَائِشَةُ!|aisha أُخْتِي!»|ukht+i عَائِشَةُ:|aisha «زَيْنَبُ!|zaynab أُخْتِي!»|ukht+i",
+    "bn": "আয়েশা হাসপাতাল থেকে বের হলেন। ডাক্তার: «আয়েশা! আমার বোন!» আয়েশা: «যায়নাব! আমার বোন!»",
+    "en": "A'ishah came out of the hospital. The doctor: “A'ishah! My sister!” A'ishah: “Zaynab! My sister!”"
+   },
+   {
+    "ar": "عَائِشَةُ:|aisha «لِمَاذَا|limadha ذَهَبْتِ|dhahabti إِلَى|ila الْمُسْتَشْفَى|mustashfa يَا|ya فَاطِمَةُ؟»|fatima فَاطِمَةُ:|fatima «يَا|ya أُمِّي،|umm+i هَذِهِ|hadhihi خَدِيجَةُ،|khadija بِنْتُ|bint أُخْتِكِ!»|ukht+ki",
+    "bn": "আয়েশা: «ফাতিমা, তুমি হাসপাতালে এলে কেন?» ফাতিমা: «আম্মু, এ হলো খাদিজা, তোমার বোনের মেয়ে!»",
+    "en": "A'ishah: “Why did you go to the hospital, Fatimah?” Fatimah: “Mother, this is Khadijah, your sister’s daughter!”"
+   },
+   {
+    "ar": "سَعْدٌ:|sad «أُحِبُّ|uhibbu خَالَتِي|khala+i الْجَدِيدَةَ،|jadida وَبِنْتَ|wa+bint خَالَتِي|khala+i أَيْضًا!»|aydan",
+    "bn": "সা'দ: «আমি আমার নতুন খালাকে ভালোবাসি, আর খালাতো বোনকেও!»",
+    "en": "Sa'd: “I love my new aunt, and my aunt’s daughter too!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مِنْ أَيْنَ خَدِيجَةُ؟",
+   "bn": "খাদিজা কোথাকার?",
+   "en": "Where is Khadijah from?",
+   "o": [
+    "مِنْ مَالِيزِيَا",
+    "مِنَ الْيَابَانِ",
+    "مِنَ الْهِنْدِ",
+    "مِنْ فَرَنْسَا"
+   ]
+  },
+  {
+   "q": "مَنْ زَيْنَبُ؟",
+   "bn": "যায়নাব কে?",
+   "en": "Who is Zaynab?",
+   "o": [
+    "أُمُّ خَدِيجَةَ",
+    "عَمَّةُ خَدِيجَةَ",
+    "أُخْتُ سَعْدٍ",
+    "بِنْتُ فَاطِمَةَ"
+   ]
+  },
+  {
+   "q": "مَنْ تَحْتَ الْحَقِيبَةِ الثَّقِيلَةِ؟",
+   "bn": "ভারী ব্যাগের নিচে কে?",
+   "en": "Who is under the heavy bag?",
+   "o": [
+    "سَعْدٌ",
+    "الْأَبُ",
+    "عَائِشَةُ",
+    "زَيْنَبُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "anti",
+   "a": "مِنْ أَيْنَ",
+   "b": "يَا آمِنَةُ؟",
+   "o": [
+    "أَنْتِ",
+    "أَنْتَ",
+    "فِي",
+    "إِلَى"
+   ],
+   "bn": "আমিনা, তুমি কোথাকার?",
+   "en": "Where are you from, Aminah?"
+  },
+  {
+   "w": "ki",
+   "a": "أَيْنَ",
+   "b": "يَا زَيْنَبُ؟",
+   "o": [
+    "قَلَمُكِ",
+    "قَلَمُكَ",
+    "الَّتِي",
+    "بَعْدَ"
+   ],
+   "bn": "যায়নাব, তোমার কলম কোথায়?",
+   "en": "Where is your pen, Zaynab?"
+  },
+  {
+   "w": "dhahabat",
+   "a": "",
+   "b": "مَرْيَمُ إِلَى الْمَدْرَسَةِ.",
+   "o": [
+    "ذَهَبَتْ",
+    "ذَهَبْتُ",
+    "ذَهَبْتَ",
+    "ذَهَبْتِ"
+   ],
+   "bn": "মারইয়াম স্কুলে গেল।",
+   "en": "Maryam went to school."
+  },
+  {
+   "w": "dhahabti",
+   "a": "أَنْتِ",
+   "b": "إِلَى الْمَكْتَبَةِ.",
+   "o": [
+    "ذَهَبْتِ",
+    "ذَهَبْتَ",
+    "ذَهَبْتُ",
+    "ذَهَبَ"
+   ],
+   "bn": "তুমি (মেয়ে) লাইব্রেরিতে গেলে।",
+   "en": "You (f.) went to the library."
+  },
+  {
+   "w": "jalasat",
+   "a": "",
+   "b": "الطَّالِبَةُ عَلَى الْكُرْسِيِّ.",
+   "o": [
+    "جَلَسَتِ",
+    "جَلَسَ",
+    "ذَهَبْتِ",
+    "أَنْتِ"
+   ],
+   "bn": "ছাত্রীটি চেয়ারে বসল।",
+   "en": "The student (f.) sat on the chair."
+  },
+  {
+   "w": "allati",
+   "a": "مَنِ الْفَتَاةُ",
+   "b": "تَحْتَ الشَّجَرَةِ؟",
+   "o": [
+    "الَّتِي",
+    "الَّذِي",
+    "مِنْ",
+    "أَيْنَ"
+   ],
+   "bn": "গাছের নিচে যে মেয়েটি আছে, সে কে?",
+   "en": "Who is the girl who is under the tree?"
+  },
+  {
+   "w": "kayfa",
+   "a": "",
+   "b": "حَالُكِ يَا أُمِّي؟",
+   "o": [
+    "كَيْفَ",
+    "أَيْنَ",
+    "لِمَنْ",
+    "تَحْتَ"
+   ],
+   "bn": "আম্মু, তুমি কেমন আছ?",
+   "en": "How are you, Mother?"
+  },
+  {
+   "w": "khayr",
+   "a": "أَنَا",
+   "b": "وَالْحَمْدُ لِلَّهِ.",
+   "o": [
+    "بِخَيْرٍ",
+    "كَيْفَ",
+    "الَّتِي",
+    "عَلَى"
+   ],
+   "bn": "আমি ভালো আছি, আলহামদুলিল্লাহ।",
+   "en": "I am fine, praise be to Allah."
+  },
+  {
+   "w": "amma",
+   "a": "أُخْتُ أَبِي هِيَ",
+   "b": "",
+   "o": [
+    "عَمَّتِي",
+    "خَالَتِي",
+    "أُمِّي",
+    "أُخْتِي"
+   ],
+   "bn": "আমার বাবার বোন আমার ফুফু।",
+   "en": "My father’s sister is my paternal aunt."
+  },
+  {
+   "w": "khala",
+   "a": "أُخْتُ أُمِّي هِيَ",
+   "b": "",
+   "o": [
+    "خَالَتِي",
+    "عَمَّتِي",
+    "أَبِي",
+    "أَخِي"
+   ],
+   "bn": "আমার মায়ের বোন আমার খালা।",
+   "en": "My mother’s sister is my maternal aunt."
+  },
+  {
+   "w": "sayyidati",
+   "a": "أَأَنْتِ طَبِيبَةٌ يَا",
+   "b": "؟",
+   "o": [
+    "سَيِّدَتِي",
+    "سَيِّدِي",
+    "أَبِي",
+    "أَخِي"
+   ],
+   "bn": "ম্যাডাম, আপনি কি ডাক্তার?",
+   "en": "Are you a doctor, madam?"
+  },
+  {
+   "w": "qawiyy",
+   "a": "أَخِي",
+   "b": "وَأُخْتِي ضَعِيفَةٌ.",
+   "o": [
+    "قَوِيٌّ",
+    "بَعْدَ",
+    "كَيْفَ",
+    "الَّتِي"
+   ],
+   "bn": "আমার ভাই শক্তিশালী, আর আমার বোন দুর্বল।",
+   "en": "My brother is strong, and my sister is weak."
+  },
+  {
+   "w": "bada",
+   "a": "ذَهَبْتُ إِلَى السُّوقِ",
+   "b": "الظُّهْرِ.",
+   "o": [
+    "بَعْدَ",
+    "تَحْتَ",
+    "عَلَى",
+    "أَيْنَ"
+   ],
+   "bn": "আমি যোহরের পরে বাজারে গেলাম।",
+   "en": "I went to the market after Dhuhr."
+  },
+  {
+   "w": "mufattish",
+   "a": "هُوَ",
+   "b": "فِي الْمَدْرَسَةِ الْمُتَوَسِّطَةِ.",
+   "o": [
+    "مُفَتِّشٌ",
+    "شَجَرَةٌ",
+    "عَمَّةٌ",
+    "سُورِيَا"
+   ],
+   "bn": "তিনি নিম্ন মাধ্যমিক বিদ্যালয়ের পরিদর্শক।",
+   "en": "He is an inspector at the middle school."
+  }
+ ]
+}

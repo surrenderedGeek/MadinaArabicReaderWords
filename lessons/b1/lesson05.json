@@ -1,0 +1,679 @@
+{
+ "book": 1,
+ "lesson": 5,
+ "title": {
+  "en": "Whose book? The possessive",
+  "bn": "কার বই? ইযাফত (সম্বন্ধপদ)"
+ },
+ "focus": {
+  "en": "Idafah joins two nouns to show possession: the first (mudaf) has no ال and no tanwin, and the second (mudaf ilayhi) is genitive: كِتَابُ مُحَمَّدٍ, بَيْتُ الْمُدَرِّسِ. You also learn يَا for calling someone (يَا خَالِدُ, with one dammah), تَحْتَ (under), هُنَا and هُنَاكَ. ابْنٌ and اسْمٌ begin with hamzat al-wasl, so وَاسْمُ is read wa-smu.",
+  "bn": "ইযাফত দুটি বিশেষ্যকে জুড়ে মালিকানা বোঝায়: প্রথমটি (মুযাফ) ال ও তানভীন ছাড়া থাকে, আর দ্বিতীয়টি (মুযাফ ইলাইহি) মাজরূর হয়: كِتَابُ مُحَمَّدٍ, بَيْتُ الْمُدَرِّسِ। এ পাঠে আরও আছে ডাকার জন্য يَا (يَا خَالِدُ, একটি পেশসহ), تَحْتَ (নিচে), هُنَا ও هُنَاكَ। ابْنٌ ও اسْمٌ হামযাতুল ওয়াসল দিয়ে শুরু, তাই وَاسْمُ পড়া হয় ‘ওয়াসমু’।"
+ },
+ "words": {
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "t": "p",
+   "note_en": "The name after يَا takes a single dammah: يَا خَالِدُ, not يَا خَالِدٌ.",
+   "note_bn": "يَا-এর পরের নামে একটি মাত্র পেশ হয়: يَا خَالِدُ, يَا خَالِدٌ নয়।"
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under, beneath",
+   "t": "p",
+   "note_en": "The noun after it is genitive: تَحْتَ الْمَكْتَبِ.",
+   "note_bn": "এর পরের বিশেষ্য মাজরূর হয়: تَحْتَ الْمَكْتَبِ।"
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "t": "r"
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "t": "r"
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "t": "n",
+   "g": "m",
+   "note_en": "Starts with hamzat al-wasl: after another word the first i is not pronounced (wa-bnu).",
+   "note_bn": "শুরুতে হামযাতুল ওয়াসল: আগে শব্দ থাকলে শুরুর ‘ই’ উচ্চারিত হয় না।"
+  },
+  "bint": {
+   "ar": "بِنْتٌ",
+   "bn": "মেয়ে, কন্যা",
+   "en": "daughter, girl",
+   "t": "n",
+   "g": "f",
+   "note_en": "Feminine, although it has no ة.",
+   "note_bn": "শেষে ة নেই, তবু স্ত্রীলিঙ্গ।"
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "t": "n",
+   "g": "m",
+   "note_en": "Starts with hamzat al-wasl, like ابْنٌ: وَاسْمُ is read wa-smu.",
+   "note_bn": "ابْنٌ-এর মতো হামযাতুল ওয়াসল দিয়ে শুরু: وَاسْمُ পড়া হয় ‘ওয়াসমু’।"
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "t": "n",
+   "g": "m"
+  },
+  "khal": {
+   "ar": "خَالٌ",
+   "bn": "মামা",
+   "en": "maternal uncle",
+   "t": "n",
+   "g": "m"
+  },
+  "shari": {
+   "ar": "شَارِعٌ",
+   "bn": "রাস্তা",
+   "en": "street",
+   "t": "n",
+   "g": "m"
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "t": "n",
+   "g": "f"
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag, case",
+   "t": "n",
+   "g": "f"
+  },
+  "mughlaq": {
+   "ar": "مُغْلَقٌ",
+   "bn": "বন্ধ",
+   "en": "closed, shut",
+   "t": "a"
+  },
+  "rasul": {
+   "ar": "رَسُولٌ",
+   "bn": "রাসূল, বার্তাবাহক",
+   "en": "messenger",
+   "t": "n",
+   "g": "m",
+   "note_en": "الرَّسُولُ, the Messenger, means the Prophet Muhammad ﷺ.",
+   "note_bn": "الرَّسُولُ বলতে নবী মুহাম্মাদ ﷺ-কে বোঝায়।"
+  },
+  "kaba": {
+   "ar": "الْكَعْبَةُ",
+   "bn": "কাবা",
+   "en": "the Ka'bah",
+   "t": "n",
+   "g": "f"
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "t": "n",
+   "g": "m",
+   "note_en": "As mudaf ilayhi it is genitive: بَيْتُ اللَّهِ, رَسُولُ اللَّهِ.",
+   "note_bn": "মুযাফ ইলাইহি হলে মাজরূর হয়: بَيْتُ اللَّهِ, رَسُولُ اللَّهِ।"
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, অধ্যাপক",
+   "en": "teacher, professor",
+   "t": "n",
+   "g": "m"
+  },
+  "wazir": {
+   "ar": "وَزِيرٌ",
+   "bn": "মন্ত্রী",
+   "en": "minister",
+   "t": "n",
+   "g": "m"
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ, বয়স্ক মানুষ",
+   "en": "old man, shaykh",
+   "t": "n",
+   "g": "m"
+  },
+  "duktur": {
+   "ar": "دُكْتُورٌ",
+   "bn": "ডাক্তার (উপাধি)",
+   "en": "doctor (as a title)",
+   "t": "n",
+   "g": "m"
+  },
+  "iraq": {
+   "ar": "الْعِرَاقُ",
+   "bn": "ইরাক",
+   "en": "Iraq",
+   "t": "c"
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "t": "c",
+   "note_en": "Fixed name: the Illuminated City.",
+   "note_bn": "নির্দিষ্ট নাম: আলোকিত নগরী মদীনা।"
+  },
+  "salla": {
+   "ar": "صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+   "bn": "সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম",
+   "en": "peace and blessings be upon him",
+   "t": "x",
+   "note_en": "Said after the name of the Prophet ﷺ.",
+   "note_bn": "নবী ﷺ-এর নামের পরে বলা হয়।"
+  },
+  "faysal": {
+   "ar": "فَيْصَلٌ",
+   "bn": "ফয়সাল",
+   "en": "Faysal",
+   "t": "m"
+  },
+  "masud": {
+   "ar": "مَسْعُودٌ",
+   "bn": "মাসঊদ",
+   "en": "Mas'ud",
+   "t": "m"
+  },
+  "abbas": {
+   "ar": "عَبَّاسٌ",
+   "bn": "আব্বাস",
+   "en": "Abbas",
+   "t": "m"
+  },
+  "bilal": {
+   "ar": "بِلَالٌ",
+   "bn": "বিলাল",
+   "en": "Bilal",
+   "t": "m"
+  }
+ },
+ "known": {
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "l": 1
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "l": 4
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "l": 4
+  },
+  "tabib": {
+   "ar": "طَبِيبٌ",
+   "bn": "ডাক্তার",
+   "en": "doctor",
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "l": 1
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "l": 4
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "l": 1
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "l": 3
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "l": 4
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "l": 1
+  },
+  "miftah": {
+   "ar": "مِفْتَاحٌ",
+   "bn": "চাবি",
+   "en": "key",
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "l": 1
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "l": 4
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এই (পুরুষ)",
+   "en": "this (masculine)",
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "l": 1
+  },
+  "imam": {
+   "ar": "إِمَامٌ",
+   "bn": "ইমাম",
+   "en": "imam",
+   "l": 2
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "l": 4
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "مِفْتَاحُ السَّيَّارَةِ",
+   "bn": "গাড়ির চাবি",
+   "en": "The car key"
+  },
+  "lines": [
+   {
+    "ar": "فَيْصَلٌ|faysal طَالِبٌ|talib فِي|fi الْمَدْرَسَةِ.|madrasa هُوَ|huwa ابْنُ|ibn مَسْعُودٍ.|masud",
+    "bn": "ফয়সাল স্কুলের একজন ছাত্র। সে মাসঊদের ছেলে।",
+    "en": "Faysal is a student at the school. He is Mas'ud's son."
+   },
+   {
+    "ar": "مَسْعُودٌ|masud طَبِيبٌ،|tabib وَبَيْتُ|wa+bayt الطَّبِيبِ|tabib هُنَا|huna فِي|fi الْمَدِينَةِ|madina الْمُنَوَّرَةِ.|madina",
+    "bn": "মাসঊদ একজন ডাক্তার, আর ডাক্তারের বাড়ি এখানে, মদীনা মুনাওয়ারায়।",
+    "en": "Mas'ud is a doctor, and the doctor's house is here in al-Madinah al-Munawwarah."
+   },
+   {
+    "ar": "عَمُّ|amm فَيْصَلٍ|faysal أُسْتَاذٌ|ustadh فِي|fi الْجَامِعَةِ،|jamia وَاسْمُ|wa+ism الْعَمِّ|amm بِلَالٌ.|bilal",
+    "bn": "ফয়সালের চাচা বিশ্ববিদ্যালয়ের একজন অধ্যাপক, আর চাচার নাম বিলাল।",
+    "en": "Faysal's paternal uncle is a professor at the university, and the uncle's name is Bilal."
+   },
+   {
+    "ar": "وَخَالُ|wa+khal فَيْصَلٍ|faysal وَزِيرٌ|wazir فِي|fi الْعِرَاقِ.|iraq اسْمُ|ism الْخَالِ|khal عَبَّاسٌ.|abbas",
+    "bn": "আর ফয়সালের মামা ইরাকের একজন মন্ত্রী। মামার নাম আব্বাস।",
+    "en": "And Faysal's maternal uncle is a minister in Iraq. The uncle's name is Abbas."
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba الْوَزِيرُ|wazir مِنَ|min الْعِرَاقِ|iraq إِلَى|ila الْكَعْبَةِ.|kaba الْكَعْبَةُ|kaba بَيْتُ|bayt اللَّهِ.|allah",
+    "bn": "মন্ত্রী ইরাক থেকে কাবায় গেলেন। কাবা আল্লাহর ঘর।",
+    "en": "The minister went from Iraq to the Ka'bah. The Ka'bah is the House of Allah."
+   },
+   {
+    "ar": "وَذَهَبَ|wa+dhahaba إِلَى|ila الْمَدِينَةِ|madina الْمُنَوَّرَةِ.|madina سَيَّارَةُ|sayyara الْوَزِيرِ|wazir هُنَاكَ|hunaka فِي|fi الشَّارِعِ.|shari",
+    "bn": "আর তিনি মদীনা মুনাওয়ারায় গেলেন। মন্ত্রীর গাড়ি ওখানে, রাস্তায়।",
+    "en": "And he went to al-Madinah al-Munawwarah. The minister's car is there in the street."
+   },
+   {
+    "ar": "الْوَزِيرُ:|wazir «يَا|ya فَيْصَلُ،|faysal أَيْنَ|ayna مَسْجِدُ|masjid رَسُولِ|rasul اللَّهِ|allah صَلَّى|salla اللَّهُ|allah عَلَيْهِ|salla وَسَلَّمَ؟»|salla",
+    "bn": "মন্ত্রী: «ফয়সাল, আল্লাহর রাসূল সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের মসজিদ কোথায়?»",
+    "en": "The minister: “Faysal, where is the mosque of the Messenger of Allah, peace and blessings be upon him?”"
+   },
+   {
+    "ar": "فَيْصَلٌ:|faysal «هُوَ|huwa قَرِيبٌ|qarib يَا|ya خَالُ،|khal هُوَ|huwa هُنَاكَ.»|hunaka",
+    "bn": "ফয়সাল: «মামা, সেটি কাছেই, ওই যে ওখানে।»",
+    "en": "Faysal: “It is near, uncle. It is over there.”"
+   },
+   {
+    "ar": "ذَهَبَ|dhahaba الْوَزِيرُ|wazir إِلَى|ila السَّيَّارَةِ.|sayyara بَابُ|bab السَّيَّارَةِ|sayyara مُغْلَقٌ!|mughlaq",
+    "bn": "মন্ত্রী গাড়ির কাছে গেলেন। গাড়ির দরজা বন্ধ!",
+    "en": "The minister went to the car. The car's door is shut!"
+   },
+   {
+    "ar": "الْوَزِيرُ:|wazir «أَيْنَ|ayna مِفْتَاحُ|miftah السَّيَّارَةِ؟|sayyara أَهُوَ|a+huwa فِي|fi الْحَقِيبَةِ؟|haqiba وَأَيْنَ|wa+ayna الْحَقِيبَةُ؟»|haqiba",
+    "bn": "মন্ত্রী: «গাড়ির চাবি কোথায়? সেটি কি ব্যাগে? আর ব্যাগটি কোথায়?»",
+    "en": "The minister: “Where is the car key? Is it in the bag? And where is the bag?”"
+   },
+   {
+    "ar": "فَيْصَلٌ:|faysal «الْحَقِيبَةُ|haqiba فِي|fi السَّيَّارَةِ|sayyara يَا|ya خَالُ!»|khal",
+    "bn": "ফয়সাল: «মামা, ব্যাগটি তো গাড়ির ভেতরে!»",
+    "en": "Faysal: “The bag is in the car, uncle!”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja الطَّبِيبُ|tabib مِنَ|min الْبَيْتِ.|bayt الطَّبِيبُ:|tabib «يَا|ya عَبَّاسُ،|abbas مَسْجِدُ|masjid الرَّسُولِ|rasul قَرِيبٌ!»|qarib",
+    "bn": "ডাক্তার বাড়ি থেকে বের হলেন। ডাক্তার: «আব্বাস, রাসূলের মসজিদ তো কাছেই!»",
+    "en": "The doctor went out of the house. The doctor: “Abbas, the Messenger's mosque is near!”"
+   },
+   {
+    "ar": "زَيْنَبُ|zaynab بِنْتُ|bint بِلَالٍ|bilal هُنَاكَ|hunaka فِي|fi الشَّارِعِ.|shari",
+    "bn": "বিলালের মেয়ে যায়নাব ওখানে, রাস্তায়।",
+    "en": "Zaynab, Bilal's daughter, is there in the street."
+   },
+   {
+    "ar": "زَيْنَبُ:|zaynab «يَا|ya دُكْتُورُ،|duktur مِفْتَاحُ|miftah مَنْ|man هَذَا؟|hadha هُوَ|huwa تَحْتَ|tahta السَّيَّارَةِ.»|sayyara",
+    "bn": "যায়নাব: «ডাক্তার সাহেব, এটা কার চাবি? এটা গাড়ির নিচে।»",
+    "en": "Zaynab: “Doctor, whose key is this? It is under the car.”"
+   },
+   {
+    "ar": "الطَّبِيبُ:|tabib «هَذَا|hadha مِفْتَاحُ|miftah السَّيَّارَةِ|sayyara يَا|ya عَبَّاسُ!»|abbas",
+    "bn": "ডাক্তার: «আব্বাস, এটাই তো গাড়ির চাবি!»",
+    "en": "The doctor: “This is the car key, Abbas!”"
+   },
+   {
+    "ar": "الْوَزِيرُ:|wazir «لَا،|la الْمَسْجِدُ|masjid قَرِيبٌ.»|qarib وَذَهَبَ|wa+dhahaba الْوَزِيرُ|wazir وَفَيْصَلٌ|wa+faysal إِلَى|ila الْمَسْجِدِ.|masjid",
+    "bn": "মন্ত্রী: «না, মসজিদ তো কাছেই।» আর মন্ত্রী ও ফয়সাল মসজিদে গেলেন।",
+    "en": "The minister: “No, the mosque is near.” And the minister and Faysal went to the mosque."
+   },
+   {
+    "ar": "إِمَامُ|imam الْمَسْجِدِ|masjid شَيْخٌ.|shaykh الشَّيْخُ:|shaykh «مَنْ|man أَنْتَ؟»|anta",
+    "bn": "মসজিদের ইমাম একজন বয়স্ক শায়খ। শায়খ: «আপনি কে?»",
+    "en": "The imam of the mosque is an old shaykh. The shaykh: “Who are you?”"
+   },
+   {
+    "ar": "الْوَزِيرُ:|wazir «أَنَا|ana خَالُ|khal فَيْصَلٍ.»|faysal",
+    "bn": "মন্ত্রী: «আমি ফয়সালের মামা।»",
+    "en": "The minister: “I am Faysal's uncle.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَا اسْمُ خَالِ فَيْصَلٍ؟",
+   "bn": "ফয়সালের মামার নাম কী?",
+   "en": "What is the name of Faysal's maternal uncle?",
+   "o": [
+    "عَبَّاسٌ",
+    "بِلَالٌ",
+    "مَسْعُودٌ",
+    "فَيْصَلٌ"
+   ]
+  },
+  {
+   "q": "أَيْنَ الْحَقِيبَةُ؟",
+   "bn": "ব্যাগটি কোথায়?",
+   "en": "Where is the bag?",
+   "o": [
+    "فِي السَّيَّارَةِ",
+    "فِي الْمَسْجِدِ",
+    "فِي الْجَامِعَةِ",
+    "فِي الْعِرَاقِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ مِفْتَاحُ السَّيَّارَةِ؟",
+   "bn": "গাড়ির চাবি কোথায়?",
+   "en": "Where is the car key?",
+   "o": [
+    "تَحْتَ السَّيَّارَةِ",
+    "فِي الْجَامِعَةِ",
+    "فِي الْمَسْجِدِ",
+    "فِي الْعِرَاقِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "ibn",
+   "a": "فَيْصَلٌ طَالِبٌ. هُوَ",
+   "b": "مَسْعُودٍ.",
+   "o": [
+    "ابْنُ",
+    "هُنَا",
+    "يَا",
+    "مُغْلَقٌ"
+   ],
+   "bn": "ফয়সাল একজন ছাত্র। সে মাসঊদের ছেলে।",
+   "en": "Faysal is a student. He is Mas'ud's son."
+  },
+  {
+   "w": "tahta",
+   "a": "الْمِفْتَاحُ",
+   "b": "السَّيَّارَةِ.",
+   "o": [
+    "تَحْتَ",
+    "هُنَا",
+    "يَا",
+    "ابْنُ"
+   ],
+   "bn": "চাবিটি গাড়ির নিচে।",
+   "en": "The key is under the car."
+  },
+  {
+   "w": "ya",
+   "a": "",
+   "b": "فَيْصَلُ، أَيْنَ الْمَسْجِدُ؟",
+   "o": [
+    "يَا",
+    "تَحْتَ",
+    "فِي",
+    "عَلَى"
+   ],
+   "bn": "ফয়সাল, মসজিদ কোথায়?",
+   "en": "Faysal, where is the mosque?"
+  },
+  {
+   "w": "hunaka",
+   "a": "أَيْنَ الْمَسْجِدُ؟ هُوَ",
+   "b": ".",
+   "o": [
+    "هُنَاكَ",
+    "يَا",
+    "تَحْتَ",
+    "ابْنُ"
+   ],
+   "bn": "মসজিদ কোথায়? ওটি ওখানে।",
+   "en": "Where is the mosque? It is there."
+  },
+  {
+   "w": "huna",
+   "a": "بَيْتُ الطَّبِيبِ",
+   "b": "فِي الْمَدِينَةِ الْمُنَوَّرَةِ.",
+   "o": [
+    "هُنَا",
+    "يَا",
+    "ابْنُ",
+    "تَحْتَ"
+   ],
+   "bn": "ডাক্তারের বাড়ি এখানে, মদীনা মুনাওয়ারায়।",
+   "en": "The doctor's house is here in al-Madinah al-Munawwarah."
+  },
+  {
+   "w": "mughlaq",
+   "a": "بَابُ السَّيَّارَةِ",
+   "b": ".",
+   "o": [
+    "مُغْلَقٌ",
+    "تَحْتَ",
+    "يَا",
+    "مِنْ"
+   ],
+   "bn": "গাড়ির দরজা বন্ধ।",
+   "en": "The car's door is shut."
+  },
+  {
+   "w": "ism",
+   "a": "",
+   "b": "الْعَمِّ بِلَالٌ.",
+   "o": [
+    "اسْمُ",
+    "يَا",
+    "هُنَا",
+    "مُغْلَقٌ"
+   ],
+   "bn": "চাচার নাম বিলাল।",
+   "en": "The uncle's name is Bilal."
+  },
+  {
+   "w": "sayyara",
+   "a": "بَابُ",
+   "b": "مُغْلَقٌ.",
+   "o": [
+    "السَّيَّارَةِ",
+    "السَّيَّارَةُ",
+    "سَيَّارَةٌ",
+    "السَّيَّارَةَ"
+   ],
+   "bn": "গাড়ির দরজা বন্ধ।",
+   "en": "The car's door is shut."
+  },
+  {
+   "w": "bint",
+   "a": "زَيْنَبُ",
+   "b": "بِلَالٍ.",
+   "o": [
+    "بِنْتُ",
+    "الْبِنْتُ",
+    "بِنْتٌ",
+    "هُنَا"
+   ],
+   "bn": "যায়নাব বিলালের মেয়ে।",
+   "en": "Zaynab is Bilal's daughter."
+  },
+  {
+   "w": "amm",
+   "a": "بِلَالٌ",
+   "b": "فَيْصَلٍ.",
+   "o": [
+    "عَمُّ",
+    "الْعَمُّ",
+    "عَمٌّ",
+    "يَا"
+   ],
+   "bn": "বিলাল ফয়সালের চাচা।",
+   "en": "Bilal is Faysal's paternal uncle."
+  },
+  {
+   "w": "khal",
+   "a": "عَبَّاسٌ",
+   "b": "فَيْصَلٍ، وَهُوَ وَزِيرٌ.",
+   "o": [
+    "خَالُ",
+    "الْخَالُ",
+    "خَالٌ",
+    "تَحْتَ"
+   ],
+   "bn": "আব্বাস ফয়সালের মামা, আর তিনি একজন মন্ত্রী।",
+   "en": "Abbas is Faysal's maternal uncle, and he is a minister."
+  },
+  {
+   "w": "wazir",
+   "a": "خَرَجَ",
+   "b": "مِنَ السَّيَّارَةِ.",
+   "o": [
+    "الْوَزِيرُ",
+    "الْوَزِيرِ",
+    "يَا",
+    "تَحْتَ"
+   ],
+   "bn": "মন্ত্রী গাড়ি থেকে বের হলেন।",
+   "en": "The minister went out of the car."
+  },
+  {
+   "w": "haqiba",
+   "a": "الْمِفْتَاحُ فِي",
+   "b": ".",
+   "o": [
+    "الْحَقِيبَةِ",
+    "الْحَقِيبَةُ",
+    "حَقِيبَةٌ",
+    "يَا"
+   ],
+   "bn": "চাবিটি ব্যাগের ভেতরে।",
+   "en": "The key is in the bag."
+  },
+  {
+   "w": "allah",
+   "a": "الْكَعْبَةُ بَيْتُ",
+   "b": ".",
+   "o": [
+    "اللَّهِ",
+    "اللَّهُ",
+    "يَا",
+    "هُنَا"
+   ],
+   "bn": "কাবা আল্লাহর ঘর।",
+   "en": "The Ka'bah is the House of Allah."
+  }
+ ]
+}

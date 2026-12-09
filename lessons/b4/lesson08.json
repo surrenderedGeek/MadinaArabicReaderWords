@@ -1,0 +1,1261 @@
+{
+ "book": 4,
+ "lesson": 8,
+ "title": {
+  "en": "Mansub verbs, ka and ya ayyuha",
+  "bn": "মানসূব মুযারি, كَ ও يَا أَيُّهَا"
+ },
+ "focus": {
+  "en": "After أَنْ the present tense is mansub: forms ending in -u take a fathah (أَنْ يَذْهَبَ), forms ending in a nun drop it (أَنْ يَذْهَبُوا), and the feminine plural forms in -na do not change. أَلَّا is أَنْ لَا. The lesson also teaches كَ 'like' with a majrur noun (كَالْمَاءِ), كُلّ for emphasis, يَا أَيُّهَا before a noun with ال, and هَذَا / هَذِهِ placed after an idafah.",
+  "bn": "أَنْ-এর পরে মুযারি মানসূব হয়: পেশে শেষ হওয়া রূপ যবর নেয় (أَنْ يَذْهَبَ), নূনে শেষ হওয়া রূপের নূন পড়ে যায় (أَنْ يَذْهَبُوا), আর ‑না দিয়ে শেষ হওয়া স্ত্রীলিঙ্গ বহুবচন বদলায় না। أَلَّا মানে أَنْ لَا। এ পাঠে আরও আছে: «মতো» অর্থে كَ, পরের শব্দ মাজরূর (كَالْمَاءِ); জোর দিতে كُلّ; ال-যুক্ত শব্দের আগে يَا أَيُّهَا; আর ইদাফার পরে هَذَا / هَذِهِ।"
+ },
+ "words": {
+  "ada": {
+   "ar": "عَادَةٌ",
+   "bn": "অভ্যাস",
+   "en": "habit",
+   "t": "n",
+   "g": "f",
+   "pl": "عَادَاتٌ",
+   "note_en": "كَعَادَتِهِ = as is his habit, as usual.",
+   "note_bn": "كَعَادَتِهِ = তার অভ্যাসমতো, যথারীতি।"
+  },
+  "muthaf": {
+   "ar": "مُتْحَفٌ",
+   "bn": "জাদুঘর",
+   "en": "museum",
+   "t": "n",
+   "g": "m",
+   "pl": "مَتَاحِفُ",
+   "note_en": "The book prints مُتْحَفٌ; many dictionaries give مَتْحَفٌ.",
+   "note_bn": "বইয়ে مُتْحَفٌ ছাপা আছে; অনেক অভিধানে مَتْحَفٌ।"
+  },
+  "ulba": {
+   "ar": "عُلْبَةٌ",
+   "bn": "কৌটা, প্যাকেট",
+   "en": "packet, tin, box",
+   "t": "n",
+   "g": "f",
+   "pl": "عُلَبٌ",
+   "note_en": "عُلْبَةُ الْحَلْوَى = a tin of sweets.",
+   "note_bn": "عُلْبَةُ الْحَلْوَى = মিষ্টির কৌটা।"
+  },
+  "malabis": {
+   "ar": "مَلَابِسُ",
+   "bn": "জামাকাপড়, পোশাক",
+   "en": "clothes",
+   "t": "n",
+   "g": "f",
+   "note_en": "A plural of things, so it takes feminine singular words: هَذِهِ الْمَلَابِسُ. A diptote (no tanwin).",
+   "note_bn": "বস্তুর বহুবচন, তাই স্ত্রীলিঙ্গ একবচনের মতো ব্যবহার হয়: هَذِهِ الْمَلَابِسُ। গাইরে মুনসারিফ (তানবীন হয় না)।"
+  },
+  "sayyid": {
+   "ar": "سَيِّدٌ",
+   "bn": "ভদ্রলোক",
+   "en": "gentleman, sir",
+   "t": "n",
+   "g": "m",
+   "pl": "سَادَةٌ"
+  },
+  "utlat_sayf": {
+   "ar": "عُطْلَةُ الصَّيْفِ",
+   "bn": "গ্রীষ্মের ছুটি",
+   "en": "summer holidays",
+   "t": "n",
+   "g": "f"
+  },
+  "hadiqat_hayawanat": {
+   "ar": "حَدِيقَةُ الْحَيَوَانَاتِ",
+   "bn": "চিড়িয়াখানা",
+   "en": "zoo",
+   "t": "n",
+   "g": "f"
+  },
+  "jara": {
+   "ar": "جَارَةٌ",
+   "bn": "প্রতিবেশিনী",
+   "en": "neighbour (woman)",
+   "t": "n",
+   "g": "f",
+   "note_en": "Feminine of جَارٌ.",
+   "note_bn": "جَارٌ-এর স্ত্রীলিঙ্গ।"
+  },
+  "iyada": {
+   "ar": "عِيَادَةٌ",
+   "bn": "রোগী দেখতে যাওয়া",
+   "en": "visiting a sick person",
+   "t": "n",
+   "g": "f",
+   "note_en": "Masdar of عَادَ يَعُودُ in the sense 'to visit a sick person': لِعِيَادَةِ سَلْمَى.",
+   "note_bn": "عَادَ يَعُودُ (রোগী দেখতে যাওয়া) অর্থে মাসদার: لِعِيَادَةِ سَلْمَى।"
+  },
+  "ka_like": {
+   "ar": "كَ",
+   "bn": "-এর মতো",
+   "en": "like, as",
+   "t": "p",
+   "note_en": "A preposition joined to its noun, which is majrur: كَالْمَاءِ. Not used with pronouns: say كَمِثْلِي, not كَأَنَا.",
+   "note_bn": "হরফে জার, শব্দের সাথে জুড়ে বসে এবং পরের শব্দ মাজরূর হয়: كَالْمَاءِ। সর্বনামের সাথে বসে না: كَمِثْلِي বলতে হয়।"
+  },
+  "mithl": {
+   "ar": "مِثْلٌ",
+   "bn": "মতো, অনুরূপ",
+   "en": "like, the like of",
+   "t": "n",
+   "g": "m",
+   "note_en": "Used between كَ and a pronoun: هُوَ كَمِثْلِي = he is like me.",
+   "note_bn": "كَ আর সর্বনামের মাঝে বসে: هُوَ كَمِثْلِي = সে আমার মতো।"
+  },
+  "ayyuha": {
+   "ar": "أَيُّهَا",
+   "bn": "হে (ال-যুক্ত শব্দের আগে)",
+   "en": "O (before a noun with ال)",
+   "t": "p",
+   "note_en": "يَا أَيُّهَا الرَّجُلُ, not يَا الرَّجُلُ.",
+   "note_bn": "يَا أَيُّهَا الرَّجُلُ বলতে হয়, يَا الرَّجُلُ নয়।"
+  },
+  "hayya_bina": {
+   "ar": "هَيَّا بِنَا",
+   "bn": "চলো যাই!",
+   "en": "come along! let's go!",
+   "t": "x",
+   "note_en": "An اسْمُ فِعْلٍ: a noun with the force of a verb.",
+   "note_bn": "ইসমে ফে'ল: ক্রিয়ার কাজ করে এমন বিশেষ্য।"
+  },
+  "ah": {
+   "ar": "آهِ",
+   "bn": "আহ! (ব্যথা পাচ্ছি)",
+   "en": "ah! (I feel pain)",
+   "t": "x"
+  },
+  "uff": {
+   "ar": "أُفٍّ",
+   "bn": "উফ! (বিরক্ত লাগছে)",
+   "en": "uff! (I am bored, annoyed)",
+   "t": "x"
+  },
+  "alla": {
+   "ar": "أَلَّا",
+   "bn": "যেন … না (= أَنْ لَا)",
+   "en": "that … not (= أَنْ لَا)",
+   "t": "p",
+   "note_en": "The verb after it is mansub: أَرْجُو أَلَّا تَدْخُلَ.",
+   "note_bn": "পরের ক্রিয়া মানসূব হয়: أَرْجُو أَلَّا تَدْخُلَ।"
+  },
+  "tarikh": {
+   "ar": "تَارِيخٌ",
+   "bn": "ইতিহাস",
+   "en": "history",
+   "t": "n",
+   "g": "m"
+  },
+  "ghurfat_nawm": {
+   "ar": "غُرْفَةُ النَّوْمِ",
+   "bn": "শোবার ঘর",
+   "en": "bedroom",
+   "t": "n",
+   "g": "f"
+  },
+  "qalam_rasas": {
+   "ar": "قَلَمُ الرَّصَاصِ",
+   "bn": "পেন্সিল",
+   "en": "pencil",
+   "t": "n",
+   "g": "m"
+  },
+  "ihda": {
+   "ar": "إِحْدَى",
+   "bn": "(মেয়েদের) একজন",
+   "en": "one (f.) of",
+   "t": "u",
+   "note_en": "Followed by a genitive plural: إِحْدَى الْبَنَاتِ = one of the girls.",
+   "note_bn": "পরে মাজরূর বহুবচন আসে: إِحْدَى الْبَنَاتِ = মেয়েদের একজন।"
+  },
+  "yadhhabu_pl": {
+   "ar": "يَذْهَبُوا",
+   "bn": "(যেন) তারা (পুরুষ) যায়",
+   "en": "(that) they (m.) go",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "Mansub form of يَذْهَبُونَ: the nun is dropped and an alif is written.",
+   "note_bn": "يَذْهَبُونَ-এর মানসূব রূপ: নূন পড়ে যায়, আলিফ লেখা হয়।"
+  },
+  "tawhid": {
+   "ar": "التَّوْحِيدُ",
+   "bn": "তাওহীদ",
+   "en": "tawhid, the oneness of Allah (as a subject of study)",
+   "t": "n",
+   "g": "m"
+  },
+  "hadith": {
+   "ar": "الْحَدِيثُ",
+   "bn": "হাদীস",
+   "en": "hadith (as a subject of study)",
+   "t": "n",
+   "g": "m"
+  },
+  "fatha": {
+   "ar": "الْفَتْحَةُ",
+   "bn": "যবর (ফাতহা)",
+   "en": "the fathah (the vowel -a)",
+   "t": "n",
+   "g": "f"
+  },
+  "damma": {
+   "ar": "الضَّمَّةُ",
+   "bn": "পেশ (যম্মা)",
+   "en": "the dammah (the vowel -u)",
+   "t": "n",
+   "g": "f"
+  },
+  "alamat_nasb": {
+   "ar": "عَلَامَةُ النَّصْبِ",
+   "bn": "নসবের চিহ্ন",
+   "en": "the sign of nasb",
+   "t": "n",
+   "g": "f"
+  },
+  "thubut_nun": {
+   "ar": "ثُبُوتُ النُّونِ",
+   "bn": "নূন বহাল থাকা (রফের চিহ্ন)",
+   "en": "keeping the nun (sign of raf')",
+   "t": "n",
+   "g": "m"
+  },
+  "hadhf_nun": {
+   "ar": "حَذْفُ النُّونِ",
+   "bn": "নূন পড়ে যাওয়া (নসবের চিহ্ন)",
+   "en": "dropping the nun (sign of nasb)",
+   "t": "n",
+   "g": "m"
+  },
+  "mabni": {
+   "ar": "مَبْنِيٌّ",
+   "bn": "মাবনী (অপরিবর্তনীয়)",
+   "en": "indeclinable, fixed (does not change)",
+   "t": "a",
+   "note_en": "يَذْهَبْنَ and تَذْهَبْنَ are mabni: they stay the same after أَنْ.",
+   "note_bn": "يَذْهَبْنَ ও تَذْهَبْنَ মাবনী: أَنْ-এর পরেও বদলায় না।"
+  },
+  "harf_jarr": {
+   "ar": "حَرْفُ جَرٍّ",
+   "bn": "হরফে জার (অব্যয়)",
+   "en": "preposition",
+   "t": "n",
+   "g": "m"
+  },
+  "ism_fil": {
+   "ar": "اسْمُ الْفِعْلِ",
+   "bn": "ইসমে ফে'ল",
+   "en": "a noun with the force of a verb",
+   "t": "n",
+   "g": "m",
+   "note_en": "For example هَيَّا، آهِ، أُفٍّ، آمِينَ.",
+   "note_bn": "যেমন: هَيَّا، آهِ، أُفٍّ، آمِينَ।"
+  },
+  "harf_nida": {
+   "ar": "حَرْفُ النِّدَاءِ",
+   "bn": "সম্বোধনের হরফ (يَا)",
+   "en": "the vocative particle (يَا)",
+   "t": "n",
+   "g": "m"
+  },
+  "umm_kulthum": {
+   "ar": "أُمُّ كُلْثُومٍ",
+   "bn": "উম্মে কুলসুম",
+   "en": "Umm Kulthum",
+   "t": "m"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -এ",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "বসা",
+   "en": "to sit",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "awlad": {
+   "ar": "أَوْلَادٌ",
+   "bn": "ছেলেমেয়েরা",
+   "en": "boys, children",
+   "b": 2,
+   "l": 3,
+   "sg": "وَلَدٌ"
+  },
+  "usama": {
+   "ar": "أُسَامَةُ",
+   "bn": "উসামা",
+   "en": "Usamah",
+   "b": 1,
+   "l": 10
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যাইনাব",
+   "en": "Zaynab",
+   "b": 1,
+   "l": 4
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "বলা",
+   "en": "to say",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no; not",
+   "b": 1,
+   "l": 1
+  },
+  "faala": {
+   "ar": "فَعَلَ",
+   "bn": "করা",
+   "en": "to do",
+   "b": 3,
+   "l": 10
+  },
+  "shay": {
+   "ar": "شَيْءٌ",
+   "bn": "জিনিস, কিছু",
+   "en": "thing, something",
+   "b": 3,
+   "l": 9
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "kusala": {
+   "ar": "كُسَالَى",
+   "bn": "অলস (বহুবচন)",
+   "en": "lazy (plural)",
+   "b": 3,
+   "l": 6,
+   "sg": "كَسْلَانُ"
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "প্রশ্নবোধক অব্যয়",
+   "en": "question particle",
+   "b": 1,
+   "l": 1
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "an_nasb": {
+   "ar": "أَنْ",
+   "bn": "যে, (করতে)",
+   "en": "that, to (+ mansub verb)",
+   "b": 4,
+   "l": 7
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "যাওয়া",
+   "en": "to go",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "raja": {
+   "ar": "رَجَا",
+   "bn": "আশা করা, অনুরোধ করা",
+   "en": "to hope, to request (أَرْجُو = I request)",
+   "b": 4,
+   "l": 7
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা",
+   "en": "this",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from, of",
+   "b": 1,
+   "l": 4
+  },
+  "ashya": {
+   "ar": "أَشْيَاءُ",
+   "bn": "জিনিসপত্র",
+   "en": "things",
+   "b": 4,
+   "l": 6,
+   "sg": "شَيْءٌ"
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "balad": {
+   "ar": "بَلَدٌ",
+   "bn": "দেশ",
+   "en": "country",
+   "b": 2,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our; us",
+   "b": 2,
+   "l": 4
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "-বে (ভবিষ্যৎ)",
+   "en": "will (future)",
+   "b": 4,
+   "l": 1
+  },
+  "sabah": {
+   "ar": "صَبَاحٌ",
+   "bn": "সকাল",
+   "en": "morning",
+   "b": 3,
+   "l": 7
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "zuhr": {
+   "ar": "الظُّهْرُ",
+   "bn": "দুপুর; যোহর",
+   "en": "midday; Dhuhr",
+   "b": 1,
+   "l": 3
+  },
+  "fariha": {
+   "ar": "فَرِحَ",
+   "bn": "খুশি হওয়া",
+   "en": "to be glad",
+   "b": 3,
+   "l": 6
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা; তাদের",
+   "en": "they; them, their",
+   "b": 2,
+   "l": 3
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য; -তে",
+   "en": "for, to; in order to",
+   "b": 1,
+   "l": 6
+  },
+  "anti": {
+   "ar": "أَنْتِ",
+   "bn": "তুমি (মেয়ে)",
+   "en": "you (f.)",
+   "b": 2,
+   "l": 2
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (মেয়ে), এটা",
+   "en": "her, it",
+   "b": 1,
+   "l": 10
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (pl.)",
+   "b": 2,
+   "l": 4
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটা (স্ত্রী)",
+   "en": "this (f.)",
+   "b": 1,
+   "l": 6
+  },
+  "wadaa": {
+   "ar": "وَضَعَ",
+   "bn": "রাখা",
+   "en": "to put",
+   "b": 3,
+   "l": 7
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপর",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "maktab": {
+   "ar": "مَكْتَبٌ",
+   "bn": "লেখার টেবিল",
+   "en": "desk",
+   "b": 1,
+   "l": 1
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো",
+   "en": "to look",
+   "b": 4,
+   "l": 4
+  },
+  "kathiran": {
+   "ar": "كَثِيرًا",
+   "bn": "অনেক",
+   "en": "a lot",
+   "b": 2,
+   "l": 11
+  },
+  "sayyara": {
+   "ar": "سَيَّارَةٌ",
+   "bn": "গাড়ি",
+   "en": "car",
+   "b": 1,
+   "l": 5
+  },
+  "sual": {
+   "ar": "سُؤَالٌ",
+   "bn": "প্রশ্ন",
+   "en": "question",
+   "b": 2,
+   "l": 9
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, তখন",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 1,
+   "l": 1
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ!",
+   "en": "well done!",
+   "b": 3,
+   "l": 9
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "দিয়ে, -এ",
+   "en": "with, by, in",
+   "b": 1,
+   "l": 10
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "utla": {
+   "ar": "عُطْلَةٌ",
+   "bn": "ছুটি",
+   "en": "holiday",
+   "b": 4,
+   "l": 7
+  },
+  "lasna": {
+   "ar": "لَسْنَا",
+   "bn": "আমরা নই",
+   "en": "we are not",
+   "b": 3,
+   "l": 2
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "qadima": {
+   "ar": "قَدِيمَةٌ",
+   "bn": "পুরোনো",
+   "en": "old (f.)",
+   "b": 1,
+   "l": 6
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘড়ি",
+   "en": "watch, clock",
+   "b": 1,
+   "l": 4
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়; বয়স্ক",
+   "en": "big; old (person)",
+   "b": 1,
+   "l": 3
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "b": 3,
+   "l": 9
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার",
+   "en": "your (m.)",
+   "b": 1,
+   "l": 10
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার",
+   "en": "his, it",
+   "b": 1,
+   "l": 10
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "সেখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "b": 1,
+   "l": 3
+  },
+  "an": {
+   "ar": "عَنْ",
+   "bn": "সম্পর্কে, থেকে",
+   "en": "about, from",
+   "b": 3,
+   "l": 3
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না",
+   "en": "not",
+   "b": 1,
+   "l": 10
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "jamal": {
+   "ar": "جَمَلٌ",
+   "bn": "উট",
+   "en": "camel",
+   "b": 1,
+   "l": 1
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "akhar": {
+   "ar": "آخَرُ",
+   "bn": "আরেকটি",
+   "en": "another (f. أُخْرَى)",
+   "b": 4,
+   "l": 6
+  },
+  "halwa": {
+   "ar": "حَلْوَى",
+   "bn": "মিষ্টি",
+   "en": "sweets",
+   "b": 4,
+   "l": 6
+  },
+  "bahatha": {
+   "ar": "بَحَثَ",
+   "bn": "খোঁজা",
+   "en": "to look for",
+   "b": 3,
+   "l": 7
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "rujua": {
+   "ar": "رُجُوعٌ",
+   "bn": "ফিরে আসা",
+   "en": "return, coming back",
+   "b": 4,
+   "l": 1
+  },
+  "tadhhabi": {
+   "ar": "تَذْهَبِي",
+   "bn": "(যেন) তুমি (মেয়ে) যাও",
+   "en": "(that) you (f.) go",
+   "b": 4,
+   "l": 5,
+   "verb": "ذَهَبَ"
+  },
+  "tadhhabu_pl": {
+   "ar": "تَذْهَبُوا",
+   "bn": "(যেন) তোমরা (পুরুষ) যাও",
+   "en": "(that) you (m. pl.) go",
+   "b": 4,
+   "l": 5,
+   "verb": "ذَهَبَ"
+  },
+  "marfu": {
+   "ar": "مَرْفُوعٌ",
+   "bn": "মারফূ",
+   "en": "marfu' (in the raf' case or mood)",
+   "b": 3,
+   "l": 6
+  },
+  "mansub": {
+   "ar": "مَنْصُوبٌ",
+   "bn": "মানসূব",
+   "en": "mansub (in the nasb case or mood)",
+   "b": 3,
+   "l": 6
+  },
+  "banat": {
+   "ar": "بَنَاتٌ",
+   "bn": "মেয়েরা",
+   "en": "girls, daughters",
+   "b": 2,
+   "l": 3,
+   "sg": "بِنْتٌ"
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3,
+   "sg": "كِتَابٌ"
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "عُلْبَةُ الْحَلْوَى",
+   "bn": "মিষ্টির কৌটা",
+   "en": "The tin of sweets"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi عُطْلَةِ|utlat_sayf الصَّيْفِ|utlat_sayf جَلَسَ|jalasa الْأَوْلَادُ|awlad فِي|fi غُرْفَةِ|ghurfat_nawm النَّوْمِ:|ghurfat_nawm أُسَامَةُ|usama وَزَيْنَبُ|wa+zaynab وَأُمُّ|wa+umm_kulthum كُلْثُومٍ.|umm_kulthum",
+    "bn": "গ্রীষ্মের ছুটিতে ছেলেমেয়েরা শোবার ঘরে বসে ছিল: উসামা, যাইনাব আর উম্মে কুলসুম।",
+    "en": "In the summer holidays the children were sitting in the bedroom: Usamah, Zaynab and Umm Kulthum."
+   },
+   {
+    "ar": "قَالَ|qala أُسَامَةُ:|usama «أُفٍّ!|uff نَجْلِسُ|jalasa فِي|fi الْبَيْتِ|bayt كُلَّ|kull يَوْمٍ،|yawm وَلَا|wa+la نَفْعَلُ|faala شَيْئًا.»|shay",
+    "bn": "উসামা বলল, «উফ! আমরা প্রতিদিন ঘরে বসে থাকি, কিছুই করি না।»",
+    "en": "Usamah said, “Uff! We sit at home every day and do nothing.”"
+   },
+   {
+    "ar": "دَخَلَتِ|dakhala الْأُمُّ|umm وَقَالَتْ:|wa+qala «يَا|ya أَيُّهَا|ayyuha الْكُسَالَى،|kusala أَتُرِيدُونَ|a+arada أَنْ|an_nasb تَذْهَبُوا|tadhhabu_pl إِلَى|ila الْمُتْحَفِ|muthaf الْيَوْمَ؟»|alyawma",
+    "bn": "মা ঘরে ঢুকে বললেন, «ওহে অলসের দল, তোমরা কি আজ জাদুঘরে যেতে চাও?»",
+    "en": "Mother came in and said, “O you lazy ones, do you want to go to the museum today?”"
+   },
+   {
+    "ar": "قَالَ|qala أُسَامَةُ:|usama «لَا|la يَا|ya أُمِّي،|umm+i الْمُتْحَفُ|muthaf كَالْمَدْرَسَةِ!|ka_like+madrasa نُرِيدُ|arada أَنْ|an_nasb نَذْهَبَ|dhahaba إِلَى|ila حَدِيقَةِ|hadiqat_hayawanat الْحَيَوَانَاتِ.»|hadiqat_hayawanat",
+    "bn": "উসামা বলল, «না আম্মু, জাদুঘর তো স্কুলের মতো! আমরা চিড়িয়াখানায় যেতে চাই।»",
+    "en": "Usamah said, “No, Mum, the museum is like school! We want to go to the zoo.”"
+   },
+   {
+    "ar": "ضَحِكَتِ|dahika الْأُمُّ|umm وَقَالَتْ:|wa+qala «أَرْجُو|raja أَلَّا|alla تَقُولُوا|qala هَذَا.|hadha فِي|fi الْمُتْحَفِ|muthaf أَشْيَاءُ|ashya جَمِيلَةٌ|jamil مِنْ|min تَارِيخِ|tarikh بَلَدِنَا.»|balad+na",
+    "bn": "মা হেসে বললেন, «দয়া করে এমন কথা বলো না। জাদুঘরে আমাদের দেশের ইতিহাসের সুন্দর সুন্দর জিনিস আছে।»",
+    "en": "Mother laughed and said, “Please don’t say that. In the museum there are beautiful things from the history of our country.”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala الْأَبُ:|ab «هَيَّا|hayya_bina بِنَا!|hayya_bina سَنَذْهَبُ|sa+dhahaba إِلَى|ila الْمُتْحَفِ|muthaf صَبَاحًا،|sabah وَبَعْدَ|wa+bada الظُّهْرِ|zuhr إِلَى|ila حَدِيقَةِ|hadiqat_hayawanat الْحَيَوَانَاتِ.»|hadiqat_hayawanat",
+    "bn": "বাবা বললেন, «চলো যাই! সকালে আমরা জাদুঘরে যাব, আর যোহরের পরে চিড়িয়াখানায়।»",
+    "en": "Father said, “Come along! We will go to the museum in the morning, and after Dhuhr to the zoo.”"
+   },
+   {
+    "ar": "فَرِحَ|fariha الْأَوْلَادُ|awlad كُلُّهُمْ.|kull+hum وَقَالَ|wa+qala الْأَبُ|ab لِلْأُمِّ:|li+umm «وَأَنْتِ،|wa+anti أَتُرِيدِينَ|a+arada أَنْ|an_nasb تَذْهَبِي|tadhhabi مَعَنَا؟»|maa+na",
+    "bn": "ছেলেমেয়েরা সবাই খুশি হলো। বাবা মাকে বললেন, «আর তুমি? তুমি কি আমাদের সঙ্গে যেতে চাও?»",
+    "en": "All the children were happy. Father said to Mother, “And you? Do you want to go with us?”"
+   },
+   {
+    "ar": "قَالَتِ|qala الْأُمُّ:|umm «لَا،|la جَارَتُنَا|jara+na مَرِيضَةٌ،|marid وَسَأَذْهَبُ|wa+sa+dhahaba لِعِيَادَتِهَا|li+iyada+ha بَعْدَ|bada رُجُوعِكُمْ.|rujua+kum سَآخُذُ|sa+akhadha لَهَا|li+ha عُلْبَةَ|ulba الْحَلْوَى|halwa هَذِهِ.»|hadhihi",
+    "bn": "মা বললেন, «না, আমাদের প্রতিবেশিনী অসুস্থ; তোমরা ফেরার পরে আমি তাকে দেখতে যাব। তার জন্য মিষ্টির এই কৌটাটা নিয়ে যাব।»",
+    "en": "Mother said, “No, our neighbour is sick, and I will go to visit her after you come back. I will take her this tin of sweets.”"
+   },
+   {
+    "ar": "وَضَعَتِ|wadaa الْأُمُّ|umm الْعُلْبَةَ|ulba عَلَى|ala الْمَكْتَبِ،|maktab وَنَظَرَ|wa+nazara إِلَيْهَا|ila+ha أُسَامَةُ|usama كَثِيرًا.|kathiran",
+    "bn": "মা কৌটাটা টেবিলের ওপর রাখলেন, আর উসামা অনেকক্ষণ সেটার দিকে তাকিয়ে রইল।",
+    "en": "Mother put the tin on the desk, and Usamah looked at it for a long time."
+   },
+   {
+    "ar": "فِي|fi السَّيَّارَةِ|sayyara قَالَ|qala الْأَبُ:|ab «يَا|ya أَوْلَادُ،|awlad هَذَا|hadha سُؤَالٌ:|sual يَذْهَبُونَ|dhahaba مَرْفُوعٌ|marfu بِثُبُوتِ|bi+thubut_nun النُّونِ،|thubut_nun فَمَا|fa+ma الْمَنْصُوبُ؟»|mansub",
+    "bn": "গাড়িতে বাবা বললেন, «ছেলেমেয়েরা, একটা প্রশ্ন: يَذْهَبُونَ নূন বহাল থাকায় মারফূ, তাহলে মানসূব কোনটা?»",
+    "en": "In the car Father said, “Children, here is a question: يَذْهَبُونَ is marfu’ by keeping the nun, so what is the mansub form?”"
+   },
+   {
+    "ar": "قَالَ|qala أُسَامَةُ:|usama «أَنْ|an_nasb يَذْهَبُوا،|yadhhabu_pl وَعَلَامَةُ|wa+alamat_nasb النَّصْبِ|alamat_nasb حَذْفُ|hadhf_nun النُّونِ.»|hadhf_nun",
+    "bn": "উসামা বলল, «أَنْ يَذْهَبُوا, আর নসবের চিহ্ন হলো নূন পড়ে যাওয়া।»",
+    "en": "Usamah said, “أَنْ يَذْهَبُوا, and the sign of nasb is dropping the nun.”"
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «أَحْسَنْتَ!|ahsanta وَأَنْ|wa+an_nasb نَذْهَبَ؟»|dhahaba قَالَتْ|qala إِحْدَى|ihda الْبَنَاتِ:|banat «مَنْصُوبٌ|mansub بِالْفَتْحَةِ.»|bi+fatha",
+    "bn": "বাবা বললেন, «শাবাশ! আর أَنْ نَذْهَبَ?» মেয়েদের একজন বলল, «যবর দিয়ে মানসূব।»",
+    "en": "Father said, “Well done! And أَنْ نَذْهَبَ?” One of the girls said, “Mansub with a fathah.”"
+   },
+   {
+    "ar": "فَقَالَ|fa+qala الْأَبُ:|ab «وَيَذْهَبْنَ؟»|wa+dhahaba فَقَالَتْ|fa+qala زَيْنَبُ:|zaynab «مَبْنِيٌّ!|mabni أُفٍّ|uff يَا|ya أَبِي!|ab+i نَحْنُ|nahnu فِي|fi الْعُطْلَةِ،|utla وَلَسْنَا|wa+lasna فِي|fi الْفَصْلِ!»|fasl",
+    "bn": "বাবা বললেন, «আর يَذْهَبْنَ?» তখন যাইনাব বলল, «মাবনী! উফ আব্বু! আমরা তো ছুটিতে আছি, ক্লাসে নই!»",
+    "en": "Father said, “And يَذْهَبْنَ?” Then Zaynab said, “Mabni! Uff, Dad! We are on holiday, we are not in class!”"
+   },
+   {
+    "ar": "فِي|fi الْمُتْحَفِ|muthaf رَأَى|raa الْأَوْلَادُ|awlad مَلَابِسَ|malabis قَدِيمَةً،|qadima وَكُتُبًا|wa+kutub فِي|fi التَّوْحِيدِ|tawhid وَالْحَدِيثِ،|wa+hadith وَسَاعَةً|wa+saa كَبِيرَةً|kabir جِدًّا.|jiddan",
+    "bn": "জাদুঘরে ছেলেমেয়েরা পুরোনো পোশাক, তাওহীদ ও হাদীসের বই আর খুব বড় একটা ঘড়ি দেখল।",
+    "en": "In the museum the children saw old clothes, books on tawhid and hadith, and a very big clock."
+   },
+   {
+    "ar": "قَالَ|qala أُسَامَةُ:|usama «هَذِهِ|hadhihi السَّاعَةُ|saa كَسَاعَةِ|ka_like+saa جَدِّي!»|jadd+i",
+    "bn": "উসামা বলল, «এই ঘড়িটা আমার দাদার ঘড়ির মতো!»",
+    "en": "Usamah said, “This clock is like my grandfather’s watch!”"
+   },
+   {
+    "ar": "وَكَانَ|wa+kana هُنَاكَ|hunaka سَيِّدٌ|sayyid كَبِيرٌ،|kabir فَضَحِكَ|fa+dahika وَقَالَ:|wa+qala «جَدُّكَ|jadd+ka كَمِثْلِي،|ka_like+mithl+i نَحْنُ|nahnu أَيْضًا|aydan مِنَ|min الْمُتْحَفِ!»|muthaf",
+    "bn": "সেখানে একজন বয়স্ক ভদ্রলোক ছিলেন। তিনি হেসে বললেন, «তোমার দাদা আমার মতোই; আমরাও জাদুঘরের জিনিস!»",
+    "en": "There was an old gentleman there. He laughed and said, “Your grandfather is like me: we are museum pieces too!”"
+   },
+   {
+    "ar": "وَبَعْدَ|wa+bada الظُّهْرِ|zuhr ذَهَبُوا|dhahaba إِلَى|ila حَدِيقَةِ|hadiqat_hayawanat الْحَيَوَانَاتِ،|hadiqat_hayawanat وَكَتَبَتْ|wa+kataba أُمُّ|umm_kulthum كُلْثُومٍ|umm_kulthum فِي|fi دَفْتَرِهَا|daftar+ha بِقَلَمِ|bi+qalam_rasas الرَّصَاصِ.|qalam_rasas",
+    "bn": "যোহরের পরে তারা চিড়িয়াখানায় গেল, আর উম্মে কুলসুম পেন্সিল দিয়ে তার খাতায় লিখল।",
+    "en": "After Dhuhr they went to the zoo, and Umm Kulthum wrote in her notebook with a pencil."
+   },
+   {
+    "ar": "بَعْدَ|bada رُجُوعِ|rujua الْأَوْلَادِ|awlad بَحَثَتِ|bahatha الْأُمُّ|umm عَنْ|an عُلْبَةِ|ulba الْحَلْوَى|halwa فَمَا|fa+ma_neg وَجَدَتْهَا.|wajada+ha سَأَلَتْ:|saala «مَنْ|man أَخَذَهَا؟»|akhadha+ha",
+    "bn": "ছেলেমেয়েরা ফেরার পরে মা মিষ্টির কৌটাটা খুঁজলেন, কিন্তু পেলেন না। তিনি জিজ্ঞেস করলেন, «কে এটা নিয়েছে?»",
+    "en": "After the children came back, Mother looked for the tin of sweets but did not find it. She asked, “Who took it?”"
+   },
+   {
+    "ar": "فَقَالَ|fa+qala أُسَامَةُ:|usama «آهِ!|ah أَنَا|ana أَخَذْتُهَا،|akhadha+ha وَأَكَلْتُ|wa+akala الْحَلْوَى|halwa كُلَّهَا|kull+ha فِي|fi حَدِيقَةِ|hadiqat_hayawanat الْحَيَوَانَاتِ.»|hadiqat_hayawanat",
+    "bn": "উসামা বলল, «আহ! আমি নিয়েছিলাম, আর চিড়িয়াখানায় সব মিষ্টি খেয়ে ফেলেছি।»",
+    "en": "Usamah said, “Ow! I took it, and I ate all the sweets at the zoo.”"
+   },
+   {
+    "ar": "ضَحِكَتْ|dahika أُمُّ|umm_kulthum كُلْثُومٍ|umm_kulthum وَقَالَتْ:|wa+qala «كَعَادَتِهِ!|ka_like+ada+hu انْظُرِي|nazara يَا|ya أُمِّي،|umm+i كَتَبْتُ|kataba فِي|fi دَفْتَرِي:|daftar+i الْجَمَلُ|jamal يَأْكُلُ|akala كَثِيرًا،|kathiran وَأُسَامَةُ|wa+usama كَالْجَمَلِ!»|ka_like+jamal",
+    "bn": "উম্মে কুলসুম হেসে বলল, «যথারীতি! আম্মু, দেখো, আমি খাতায় লিখেছি: উট অনেক খায়, আর উসামা উটের মতো!»",
+    "en": "Umm Kulthum laughed and said, “As usual! Look, Mum, I wrote in my notebook: The camel eats a lot, and Usamah is like the camel!”"
+   },
+   {
+    "ar": "فَضَحِكُوا|fa+dahika كُلُّهُمْ،|kull+hum وَقَالَ|wa+qala الْأَبُ:|ab «هَيَّا|hayya_bina بِنَا|hayya_bina يَا|ya أُسَامَةُ|usama إِلَى|ila السُّوقِ|suq لِنَشْتَرِيَ|li+ishtara عُلْبَةً|ulba أُخْرَى|akhar لِلْجَارَةِ!»|li+jara",
+    "bn": "সবাই হেসে উঠল। বাবা বললেন, «চলো উসামা, বাজারে যাই, প্রতিবেশিনীর জন্য আরেকটা কৌটা কিনি!»",
+    "en": "They all laughed, and Father said, “Come along, Usamah, to the market, to buy another tin for the neighbour!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "أَيْنَ ذَهَبَ الْأَوْلَادُ صَبَاحًا؟",
+   "bn": "ছেলেমেয়েরা সকালে কোথায় গেল?",
+   "en": "Where did the children go in the morning?",
+   "o": [
+    "إِلَى الْمُتْحَفِ",
+    "إِلَى السُّوقِ",
+    "إِلَى الْمَدْرَسَةِ",
+    "إِلَى الْمُسْتَشْفَى"
+   ]
+  },
+  {
+   "q": "لِمَاذَا مَا ذَهَبَتِ الْأُمُّ مَعَ الْأَوْلَادِ؟",
+   "bn": "মা কেন ছেলেমেয়েদের সঙ্গে গেলেন না?",
+   "en": "Why did Mother not go with the children?",
+   "o": [
+    "لِعِيَادَةِ جَارَتِهَا",
+    "لِتَذْهَبَ إِلَى الْمَدْرَسَةِ",
+    "لِتَأْكُلَ الْحَلْوَى",
+    "لِأَنَّهَا فِي الْفَصْلِ"
+   ]
+  },
+  {
+   "q": "مَنْ أَكَلَ الْحَلْوَى كُلَّهَا؟",
+   "bn": "সব মিষ্টি কে খেয়েছে?",
+   "en": "Who ate all the sweets?",
+   "o": [
+    "أُسَامَةُ",
+    "زَيْنَبُ",
+    "أُمُّ كُلْثُومٍ",
+    "الْجَارَةُ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "yadhhabu_pl",
+   "a": "الطُّلَّابُ يُرِيدُونَ أَنْ",
+   "b": "إِلَى الْمُتْحَفِ.",
+   "o": [
+    "يَذْهَبُوا",
+    "يَذْهَبُونَ",
+    "يَذْهَبْنَ",
+    "تَذْهَبِي"
+   ],
+   "bn": "ছাত্ররা জাদুঘরে যেতে চায়।",
+   "en": "The students want to go to the museum."
+  },
+  {
+   "w": "muthaf",
+   "a": "فِي",
+   "b": "أَشْيَاءُ قَدِيمَةٌ كَثِيرَةٌ.",
+   "o": [
+    "الْمُتْحَفِ",
+    "أَلَّا",
+    "هَيَّا",
+    "كَمِثْلِي"
+   ],
+   "bn": "জাদুঘরে অনেক পুরোনো জিনিস আছে।",
+   "en": "In the museum there are many old things."
+  },
+  {
+   "w": "ka_like",
+   "a": "أَخِي طَوِيلٌ",
+   "b": "",
+   "o": [
+    "كَأَبِي",
+    "هَيَّا",
+    "أَيُّهَا",
+    "أَلَّا"
+   ],
+   "bn": "আমার ভাই আমার বাবার মতো লম্বা।",
+   "en": "My brother is tall like my father."
+  },
+  {
+   "w": "mithl",
+   "a": "هُوَ",
+   "b": "فِي كُلِّ شَيْءٍ.",
+   "o": [
+    "كَمِثْلِي",
+    "كَأَنَا",
+    "أُفٍّ",
+    "عَادَةٌ"
+   ],
+   "bn": "সে সব কিছুতে আমার মতো।",
+   "en": "He is like me in everything."
+  },
+  {
+   "w": "ada",
+   "a": "ذَهَبَ أَبِي إِلَى الْمَسْجِدِ",
+   "b": "",
+   "o": [
+    "كَعَادَتِهِ",
+    "كَعُلْبَتِهِ",
+    "كَمَلَابِسِهِ",
+    "كَتَارِيخِهِ"
+   ],
+   "bn": "আমার বাবা যথারীতি মসজিদে গেলেন।",
+   "en": "My father went to the mosque as usual."
+  },
+  {
+   "w": "ulba",
+   "a": "اشْتَرَى أَبِي",
+   "b": "حَلْوَى لِجَارَتِنَا.",
+   "o": [
+    "عُلْبَةَ",
+    "عُلْبَةُ",
+    "هَيَّا",
+    "عَادَةَ"
+   ],
+   "bn": "আমার বাবা আমাদের প্রতিবেশিনীর জন্য এক কৌটা মিষ্টি কিনলেন।",
+   "en": "My father bought a tin of sweets for our neighbour."
+  },
+  {
+   "w": "alla",
+   "a": "أَرْجُو",
+   "b": "تَدْخُلَ غُرْفَتِي.",
+   "o": [
+    "أَلَّا",
+    "إِنَّ",
+    "أَيُّهَا",
+    "هَيَّا"
+   ],
+   "bn": "দয়া করে আমার ঘরে ঢুকো না।",
+   "en": "Please do not enter my room."
+  },
+  {
+   "w": "ayyuha",
+   "a": "يَا",
+   "b": "الطُّلَّابُ، اجْلِسُوا.",
+   "o": [
+    "أَيُّهَا",
+    "أَيُّ",
+    "مِثْلُ",
+    "عَادَةُ"
+   ],
+   "bn": "হে ছাত্ররা, বসো।",
+   "en": "O students, sit down."
+  },
+  {
+   "w": "hayya_bina",
+   "a": "",
+   "b": "إِلَى الْمَسْجِدِ يَا أَوْلَادُ!",
+   "o": [
+    "هَيَّا بِنَا",
+    "آهِ لَنَا",
+    "أَلَّا بِنَا",
+    "أُفٍّ لِي"
+   ],
+   "bn": "ছেলেরা, চলো মসজিদে যাই!",
+   "en": "Come along to the mosque, boys!"
+  },
+  {
+   "w": "malabis",
+   "a": "غَسَلَتْ أُمِّي",
+   "b": "أَبِي.",
+   "o": [
+    "مَلَابِسَ",
+    "مَتَاحِفَ",
+    "تَارِيخَ",
+    "أَيُّهَا"
+   ],
+   "bn": "আমার মা বাবার জামাকাপড় ধুয়ে দিলেন।",
+   "en": "My mother washed my father’s clothes."
+  },
+  {
+   "w": "qalam_rasas",
+   "a": "كَتَبْتُ اسْمِي",
+   "b": "",
+   "o": [
+    "بِقَلَمِ الرَّصَاصِ",
+    "بِعُلْبَةِ الْحَلْوَى",
+    "بِمَلَابِسِ الْمُتْحَفِ",
+    "بِأَلَّا"
+   ],
+   "bn": "আমি পেন্সিল দিয়ে আমার নাম লিখলাম।",
+   "en": "I wrote my name with a pencil."
+  },
+  {
+   "w": "iyada",
+   "a": "ذَهَبْنَا إِلَى الْمُسْتَشْفَى",
+   "b": "جَدِّي.",
+   "o": [
+    "لِعِيَادَةِ",
+    "لِتَارِيخِ",
+    "لِمَتَاحِفِ",
+    "لِأَلَّا"
+   ],
+   "bn": "আমরা দাদাকে দেখতে হাসপাতালে গেলাম।",
+   "en": "We went to the hospital to visit my grandfather."
+  }
+ ]
+}

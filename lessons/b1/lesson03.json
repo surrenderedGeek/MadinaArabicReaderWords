@@ -1,0 +1,829 @@
+{
+ "book": 1,
+ "lesson": 3,
+ "title": {
+  "en": "Al- (the): sun and moon letters",
+  "bn": "আল: শামসি ও কামারি হরফ"
+ },
+ "focus": {
+  "en": "The definite article ال means “the”: بَيْتٌ becomes الْبَيْتُ and the tanwin drops. Before a sun letter the ل is silent and the next letter takes shaddah (الشَّمْسُ); before a moon letter it is read (الْقَمَرُ). A definite noun with an indefinite adjective makes a sentence: الْبَيْتُ جَدِيدٌ (the house is new).",
+  "bn": "ال মানে নির্দিষ্টবাচক «the»: بَيْتٌ হয়ে যায় الْبَيْتُ, আর তানভীন বাদ পড়ে। শামসি হরফের আগে ل উচ্চারিত হয় না, পরের হরফে তাশদীদ হয় (الشَّمْسُ); কামারি হরফের আগে ل পড়া হয় (الْقَمَرُ)। নির্দিষ্ট বিশেষ্য আর অনির্দিষ্ট বিশেষণ মিলে বাক্য হয়: الْبَيْتُ جَدِيدٌ (বাড়িটি নতুন)।"
+ },
+ "words": {
+  "al": {
+   "ar": "الْ",
+   "bn": "নির্দিষ্টবাচক আল (-টি, -টা)",
+   "en": "the (definite article)",
+   "t": "p",
+   "note_en": "Sun letter: the ل is silent and the next letter takes shaddah (الشَّمْسُ). Moon letter: the ل is read (الْقَمَرُ).",
+   "note_bn": "শামসি হরফের আগে ল উচ্চারিত হয় না, পরের হরফে তাশদীদ হয় (الشَّمْسُ); কামারি হরফের আগে ল পড়া হয় (الْقَمَرُ)।"
+  },
+  "qamar": {
+   "ar": "قَمَرٌ",
+   "bn": "চাঁদ",
+   "en": "moon",
+   "t": "n",
+   "g": "m",
+   "note_en": "moon letter: الْقَمَرُ",
+   "note_bn": "কামারি হরফ: الْقَمَرُ"
+  },
+  "jadid": {
+   "ar": "جَدِيدٌ",
+   "bn": "নতুন",
+   "en": "new",
+   "t": "a"
+  },
+  "qadim": {
+   "ar": "قَدِيمٌ",
+   "bn": "পুরোনো",
+   "en": "old",
+   "t": "a"
+  },
+  "wasikh": {
+   "ar": "وَسِخٌ",
+   "bn": "ময়লা, নোংরা",
+   "en": "dirty",
+   "t": "a"
+  },
+  "nazif": {
+   "ar": "نَظِيفٌ",
+   "bn": "পরিষ্কার",
+   "en": "clean",
+   "t": "a"
+  },
+  "harr": {
+   "ar": "حَارٌّ",
+   "bn": "গরম",
+   "en": "hot",
+   "t": "a"
+  },
+  "barid": {
+   "ar": "بَارِدٌ",
+   "bn": "ঠান্ডা",
+   "en": "cold",
+   "t": "a"
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "t": "a"
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "t": "a"
+  },
+  "maftuh": {
+   "ar": "مَفْتُوحٌ",
+   "bn": "খোলা",
+   "en": "open",
+   "t": "a"
+  },
+  "maksur": {
+   "ar": "مَكْسُورٌ",
+   "bn": "ভাঙা",
+   "en": "broken",
+   "t": "a"
+  },
+  "thaqil": {
+   "ar": "ثَقِيلٌ",
+   "bn": "ভারী",
+   "en": "heavy",
+   "t": "a"
+  },
+  "khafif": {
+   "ar": "خَفِيفٌ",
+   "bn": "হালকা",
+   "en": "light (in weight)",
+   "t": "a"
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "t": "a"
+  },
+  "waqif": {
+   "ar": "وَاقِفٌ",
+   "bn": "দাঁড়ানো, দাঁড়িয়ে থাকা",
+   "en": "standing",
+   "t": "a"
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসা, বসে থাকা",
+   "en": "sitting",
+   "t": "a"
+  },
+  "hulw": {
+   "ar": "حُلْوٌ",
+   "bn": "মিষ্টি",
+   "en": "sweet",
+   "t": "a"
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "t": "a"
+  },
+  "ghaniyy": {
+   "ar": "غَنِيٌّ",
+   "bn": "ধনী",
+   "en": "rich",
+   "t": "a"
+  },
+  "tawil": {
+   "ar": "طَوِيلٌ",
+   "bn": "লম্বা",
+   "en": "tall, long",
+   "t": "a"
+  },
+  "faqir": {
+   "ar": "فَقِيرٌ",
+   "bn": "গরিব",
+   "en": "poor",
+   "t": "a"
+  },
+  "qasir": {
+   "ar": "قَصِيرٌ",
+   "bn": "খাটো, বেঁটে",
+   "en": "short",
+   "t": "a"
+  },
+  "qarib": {
+   "ar": "قَرِيبٌ",
+   "bn": "কাছে, নিকটে",
+   "en": "near",
+   "t": "a"
+  },
+  "baid": {
+   "ar": "بَعِيدٌ",
+   "bn": "দূরে",
+   "en": "far",
+   "t": "a"
+  },
+  "ladhidh": {
+   "ar": "لَذِيذٌ",
+   "bn": "সুস্বাদু",
+   "en": "delicious",
+   "t": "a"
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "t": "n",
+   "g": "m"
+  },
+  "tuffah": {
+   "ar": "تُفَّاحٌ",
+   "bn": "আপেল",
+   "en": "apples",
+   "t": "n",
+   "g": "m",
+   "note_en": "collective noun: apples in general",
+   "note_bn": "সমষ্টিবাচক বিশেষ্য: আপেল (সাধারণভাবে)"
+  },
+  "maa": {
+   "ar": "مَاءٌ",
+   "bn": "পানি",
+   "en": "water",
+   "t": "n",
+   "g": "m"
+  },
+  "waraq": {
+   "ar": "وَرَقٌ",
+   "bn": "কাগজ",
+   "en": "paper",
+   "t": "n",
+   "g": "m"
+  },
+  "daftar": {
+   "ar": "دَفْتَرٌ",
+   "bn": "খাতা",
+   "en": "notebook",
+   "t": "n",
+   "g": "m"
+  },
+  "muhandis": {
+   "ar": "مُهَنْدِسٌ",
+   "bn": "প্রকৌশলী",
+   "en": "engineer",
+   "t": "n",
+   "g": "m"
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "t": "n",
+   "g": "m"
+  },
+  "akh": {
+   "ar": "أَخٌ",
+   "bn": "ভাই",
+   "en": "brother",
+   "t": "n",
+   "g": "m"
+  },
+  "janna": {
+   "ar": "جَنَّةٌ",
+   "bn": "বাগান; জান্নাত",
+   "en": "garden; Paradise",
+   "t": "n",
+   "g": "f"
+  },
+  "khubz": {
+   "ar": "خُبْزٌ",
+   "bn": "রুটি",
+   "en": "bread",
+   "t": "n",
+   "g": "m"
+  },
+  "ayn": {
+   "ar": "عَيْنٌ",
+   "bn": "চোখ",
+   "en": "eye",
+   "t": "n",
+   "g": "f"
+  },
+  "ghada": {
+   "ar": "غَدَاءٌ",
+   "bn": "দুপুরের খাবার",
+   "en": "lunch",
+   "t": "n",
+   "g": "m"
+  },
+  "fam": {
+   "ar": "فَمٌ",
+   "bn": "মুখ (মুখগহ্বর)",
+   "en": "mouth",
+   "t": "n",
+   "g": "m"
+  },
+  "hawa": {
+   "ar": "هَوَاءٌ",
+   "bn": "বাতাস",
+   "en": "air",
+   "t": "n",
+   "g": "m"
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "t": "n",
+   "g": "f"
+  },
+  "thawb": {
+   "ar": "ثَوْبٌ",
+   "bn": "জামা, পোশাক",
+   "en": "garment",
+   "t": "n",
+   "g": "m"
+  },
+  "dhahab": {
+   "ar": "ذَهَبٌ",
+   "bn": "সোনা",
+   "en": "gold",
+   "t": "n",
+   "g": "m"
+  },
+  "zahra": {
+   "ar": "زَهْرَةٌ",
+   "bn": "ফুল",
+   "en": "flower",
+   "t": "n",
+   "g": "f"
+  },
+  "samak": {
+   "ar": "سَمَكٌ",
+   "bn": "মাছ",
+   "en": "fish",
+   "t": "n",
+   "g": "m"
+  },
+  "shams": {
+   "ar": "شَمْسٌ",
+   "bn": "সূর্য",
+   "en": "sun",
+   "t": "n",
+   "g": "f",
+   "note_en": "sun letter: الشَّمْسُ (ash-shamsu)",
+   "note_bn": "শামসি হরফ: الشَّمْسُ (আশ-শামসু)"
+  },
+  "sadr": {
+   "ar": "صَدْرٌ",
+   "bn": "বুক",
+   "en": "chest",
+   "t": "n",
+   "g": "m"
+  },
+  "dayf": {
+   "ar": "ضَيْفٌ",
+   "bn": "মেহমান, অতিথি",
+   "en": "guest",
+   "t": "n",
+   "g": "m"
+  },
+  "zuhr": {
+   "ar": "الظُّهْرُ",
+   "bn": "যোহর, দুপুর",
+   "en": "midday; Dhuhr",
+   "t": "n",
+   "g": "m"
+  },
+  "lahm": {
+   "ar": "لَحْمٌ",
+   "bn": "মাংস",
+   "en": "meat",
+   "t": "n",
+   "g": "m"
+  },
+  "wajh": {
+   "ar": "وَجْهٌ",
+   "bn": "চেহারা, মুখমণ্ডল",
+   "en": "face",
+   "t": "n",
+   "g": "m"
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "t": "n",
+   "g": "m"
+  },
+  "quran": {
+   "ar": "الْقُرْآنُ",
+   "bn": "কুরআন",
+   "en": "the Qur'an",
+   "t": "n",
+   "g": "m"
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "t": "n",
+   "g": "f"
+  },
+  "ras": {
+   "ar": "رَأْسٌ",
+   "bn": "মাথা",
+   "en": "head",
+   "t": "n",
+   "g": "m"
+  },
+  "isba": {
+   "ar": "إِصْبَعٌ",
+   "bn": "আঙুল",
+   "en": "finger",
+   "t": "n",
+   "g": "f"
+  },
+  "sabun": {
+   "ar": "صَابُونٌ",
+   "bn": "সাবান",
+   "en": "soap",
+   "t": "n",
+   "g": "m"
+  },
+  "zufr": {
+   "ar": "ظُفْرٌ",
+   "bn": "নখ",
+   "en": "nail (finger-nail)",
+   "t": "n",
+   "g": "m"
+  },
+  "fajr": {
+   "ar": "الْفَجْرُ",
+   "bn": "ফজর, ভোর",
+   "en": "dawn; Fajr",
+   "t": "n",
+   "g": "m"
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "t": "n",
+   "g": "m"
+  },
+  "maghrib": {
+   "ar": "الْمَغْرِبُ",
+   "bn": "মাগরিব, সূর্যাস্ত",
+   "en": "sunset; Maghrib",
+   "t": "n",
+   "g": "m"
+  },
+  "isha": {
+   "ar": "الْعِشَاءُ",
+   "bn": "ইশা, রাতের প্রথম ভাগ",
+   "en": "evening; Isha",
+   "t": "n",
+   "g": "m"
+  }
+ },
+ "known": {
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "l": 1
+  },
+  "walad": {
+   "ar": "وَلَدٌ",
+   "bn": "ছেলে, বালক",
+   "en": "boy",
+   "l": 1
+  },
+  "sarir": {
+   "ar": "سَرِيرٌ",
+   "bn": "খাট, বিছানা",
+   "en": "bed",
+   "l": 1
+  },
+  "tabib": {
+   "ar": "طَبِيبٌ",
+   "bn": "ডাক্তার",
+   "en": "doctor",
+   "l": 1
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "l": 1
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, ইনি",
+   "en": "this",
+   "l": 1
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটি, উনি",
+   "en": "that",
+   "l": 2
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "l": 1
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "l": 1
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الضَّيْفُ وَالْغَدَاءُ",
+   "bn": "মেহমান ও দুপুরের খাবার",
+   "en": "The guest and the lunch"
+  },
+  "lines": [
+   {
+    "ar": "الْقَمَرُ|al+qamar جَمِيلٌ،|jamil وَالْفَجْرُ|wa+fajr قَرِيبٌ.|qarib الْبَيْتُ|al+bayt صَغِيرٌ|saghir وَقَدِيمٌ،|wa+qadim وَالْأَبُ|wa+al+ab فَقِيرٌ.|faqir",
+    "bn": "চাঁদ সুন্দর, আর ফজর কাছে। বাড়িটি ছোট ও পুরোনো, আর বাবা গরিব।",
+    "en": "The moon is beautiful, and Fajr is near. The house is small and old, and the father is poor."
+   },
+   {
+    "ar": "الْأَبُ|al+ab جَالِسٌ،|jalis وَالْقُرْآنُ|wa+quran مَفْتُوحٌ.|maftuh الْهَوَاءُ|al+hawa بَارِدٌ.|barid",
+    "bn": "বাবা বসে আছেন, আর কুরআন খোলা। বাতাস ঠান্ডা।",
+    "en": "The father is sitting, and the Qur'an is open. The air is cold."
+   },
+   {
+    "ar": "الْوَلَدُ|al+walad مَرِيضٌ،|marid وَالرَّأْسُ|wa+al+ras حَارٌّ!|harr السَّرِيرُ|al+sarir قَدِيمٌ|qadim وَمَكْسُورٌ.|wa+maksur",
+    "bn": "ছেলেটি অসুস্থ, আর মাথা গরম! খাটটি পুরোনো ও ভাঙা।",
+    "en": "The boy is sick, and the head is hot! The bed is old and broken."
+   },
+   {
+    "ar": "الْأَخُ|al+akh وَاقِفٌ.|waqif الْأَخُ:|al+akh «الطَّبِيبُ|al+tabib بَعِيدٌ،|baid وَالدُّكَّانُ|wa+al+dukkan بَعِيدٌ!»|baid",
+    "bn": "ভাইটি দাঁড়িয়ে আছে। ভাই: «ডাক্তার দূরে, আর দোকানও দূরে!»",
+    "en": "The brother is standing. The brother: “The doctor is far, and the shop is far!”"
+   },
+   {
+    "ar": "الْبَابُ|al+bab مَفْتُوحٌ.|maftuh الْأَبُ:|al+ab «مَنْ|man ذَلِكَ؟»|dhalika الْأَخُ:|al+akh «ذَلِكَ|dhalika ضَيْفٌ!»|dayf",
+    "bn": "দরজা খোলা। বাবা: «উনি কে?» ভাই: «উনি একজন মেহমান!»",
+    "en": "The door is open. The father: “Who is that?” The brother: “That is a guest!”"
+   },
+   {
+    "ar": "الضَّيْفُ|al+dayf صَدِيقٌ،|sadiq وَالصَّدِيقُ|wa+al+sadiq طَبِيبٌ!|tabib الطَّبِيبُ|al+tabib طَوِيلٌ،|tawil وَالْأَخُ|wa+al+akh قَصِيرٌ.|qasir",
+    "bn": "মেহমান একজন বন্ধু, আর বন্ধুটি একজন ডাক্তার! ডাক্তার লম্বা, আর ভাইটি খাটো।",
+    "en": "The guest is a friend, and the friend is a doctor! The doctor is tall, and the brother is short."
+   },
+   {
+    "ar": "الطَّبِيبُ:|al+tabib «الْفَمُ|al+fam نَظِيفٌ،|nazif وَالصَّدْرُ|wa+al+sadr نَظِيفٌ،|nazif وَالْوَجْهُ|wa+al+wajh جَمِيلٌ.|jamil وَالرَّأْسُ؟|wa+al+ras الرَّأْسُ|al+ras بَارِدٌ!»|barid",
+    "bn": "ডাক্তার: «মুখ পরিষ্কার, বুক পরিষ্কার, আর চেহারা সুন্দর। আর মাথা? মাথা তো ঠান্ডা!»",
+    "en": "The doctor: “The mouth is clean, the chest is clean, and the face is beautiful. And the head? The head is cold!”"
+   },
+   {
+    "ar": "الظُّهْرُ|zuhr قَرِيبٌ.|qarib الْخُبْزُ|al+khubz حَارٌّ،|harr وَاللَّحْمُ|wa+al+lahm لَذِيذٌ،|ladhidh وَالسَّمَكُ|wa+al+samak كَبِيرٌ.|kabir",
+    "bn": "যোহর কাছে। রুটি গরম, মাংস সুস্বাদু, আর মাছটি বড়।",
+    "en": "Dhuhr is near. The bread is hot, the meat is delicious, and the fish is big."
+   },
+   {
+    "ar": "الْوَلَدُ|al+walad وَاقِفٌ!|waqif الطَّبِيبُ:|al+tabib «أَهَذَا|a+hadha مَرِيضٌ؟|marid لَا،|la لَا!»|la",
+    "bn": "ছেলেটি দাঁড়িয়ে আছে! ডাক্তার: «এ কি অসুস্থ? না, না!»",
+    "en": "The boy is standing! The doctor: “Is this one sick? No, no!”"
+   },
+   {
+    "ar": "الْأَبُ:|al+ab «الظُّفْرُ|al+zufr وَسِخٌ!|wasikh الصَّابُونُ|al+sabun قَرِيبٌ،|qarib وَالْمَاءُ|wa+al+maa بَارِدٌ.»|barid",
+    "bn": "বাবা: «নখ ময়লা! সাবান কাছেই, আর পানি ঠান্ডা।»",
+    "en": "The father: “The nail is dirty! The soap is near, and the water is cold.”"
+   },
+   {
+    "ar": "الْغَدَاءُ|al+ghada لَذِيذٌ،|ladhidh وَالتُّفَّاحُ|wa+al+tuffah حُلْوٌ.|hulw",
+    "bn": "দুপুরের খাবার সুস্বাদু, আর আপেল মিষ্টি।",
+    "en": "The lunch is delicious, and the apples are sweet."
+   },
+   {
+    "ar": "الضَّيْفُ:|al+dayf «هَذَا|hadha ثَوْبٌ،|thawb وَهَذَا|wa+hadha دَفْتَرٌ.»|daftar الثَّوْبُ|al+thawb جَدِيدٌ،|jadid وَالدَّفْتَرُ|wa+al+daftar خَفِيفٌ.|khafif",
+    "bn": "মেহমান: «এটি একটি জামা, আর এটি একটি খাতা।» জামাটি নতুন, আর খাতাটি হালকা।",
+    "en": "The guest: “This is a garment, and this is a notebook.” The garment is new, and the notebook is light."
+   },
+   {
+    "ar": "الْوَرَقُ|al+waraq نَظِيفٌ.|nazif الْأَخُ:|al+akh «وَمَا|wa+ma ذَلِكَ؟|dhalika ذَلِكَ|dhalika ثَقِيلٌ!|thaqil أَذَلِكَ|a+dhalika ذَهَبٌ؟»|dhahab",
+    "bn": "কাগজ পরিষ্কার। ভাই: «আর ওটা কী? ওটা তো ভারী! ওটা কি সোনা?»",
+    "en": "The paper is clean. The brother: “And what is that? That is heavy! Is that gold?”"
+   },
+   {
+    "ar": "الضَّيْفُ:|al+dayf «لَا،|la ذَلِكَ|dhalika صَابُونٌ،|sabun وَالصَّابُونُ|wa+al+sabun كَبِيرٌ!»|kabir",
+    "bn": "মেহমান: «না, ওটা সাবান, আর সাবানটা বড়!»",
+    "en": "The guest: “No, that is soap, and the soap is big!”"
+   },
+   {
+    "ar": "الْأَبُ:|al+ab «الْعَصْرُ|asr قَرِيبٌ،|qarib وَالْمَسْجِدُ|wa+al+masjid قَرِيبٌ.»|qarib",
+    "bn": "বাবা: «আসর কাছে, আর মসজিদও কাছে।»",
+    "en": "The father: “Asr is near, and the mosque is near.”"
+   },
+   {
+    "ar": "الْمَغْرِبُ|maghrib قَرِيبٌ،|qarib وَالضَّيْفُ|wa+al+dayf بَعِيدٌ.|baid الْعِشَاءُ|isha قَرِيبٌ،|qarib وَالْقَمَرُ|wa+al+qamar جَمِيلٌ.|jamil",
+    "bn": "মাগরিব কাছে, আর মেহমান দূরে। ইশা কাছে, আর চাঁদ সুন্দর।",
+    "en": "Maghrib is near, and the guest is far away. Isha is near, and the moon is beautiful."
+   },
+   {
+    "ar": "الْوَلَدُ|al+walad جَالِسٌ،|jalis وَالثَّوْبُ|wa+al+thawb جَدِيدٌ،|jadid وَالدَّفْتَرُ|wa+al+daftar مَفْتُوحٌ.|maftuh",
+    "bn": "ছেলেটি বসে আছে, জামাটি নতুন, আর খাতাটি খোলা।",
+    "en": "The boy is sitting, the garment is new, and the notebook is open."
+   },
+   {
+    "ar": "الْوَلَدُ:|al+walad «الْبَيْتُ|al+bayt صَغِيرٌ،|saghir وَالْأَبُ|wa+al+ab غَنِيٌّ!»|ghaniyy",
+    "bn": "ছেলেটি: «বাড়িটি ছোট, কিন্তু বাবা ধনী!»",
+    "en": "The boy: “The house is small, but the father is rich!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنِ الضَّيْفُ؟",
+   "bn": "মেহমান কে?",
+   "en": "Who is the guest?",
+   "o": [
+    "طَبِيبٌ",
+    "تَاجِرٌ",
+    "مُهَنْدِسٌ",
+    "إِمَامٌ"
+   ]
+  },
+  {
+   "q": "مَنْ قَصِيرٌ؟",
+   "bn": "কে খাটো?",
+   "en": "Who is short?",
+   "o": [
+    "الْأَخُ",
+    "الطَّبِيبُ",
+    "الضَّيْفُ",
+    "الصَّدِيقُ"
+   ]
+  },
+  {
+   "q": "أَذَلِكَ ذَهَبٌ؟",
+   "bn": "ওটা (ভারী জিনিসটা) কি সোনা?",
+   "en": "Is that (the heavy thing) gold?",
+   "o": [
+    "لَا، ذَلِكَ صَابُونٌ",
+    "نَعَمْ، ذَلِكَ ذَهَبٌ",
+    "لَا، ذَلِكَ خُبْزٌ",
+    "لَا، ذَلِكَ لَحْمٌ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "barid",
+   "a": "الْمَاءُ",
+   "b": ".",
+   "o": [
+    "بَارِدٌ",
+    "طَوِيلٌ",
+    "مَكْسُورٌ",
+    "جَالِسٌ"
+   ],
+   "bn": "পানি ঠান্ডা।",
+   "en": "The water is cold."
+  },
+  {
+   "w": "maftuh",
+   "a": "الْبَابُ",
+   "b": ".",
+   "o": [
+    "مَفْتُوحٌ",
+    "حُلْوٌ",
+    "مَرِيضٌ",
+    "لَذِيذٌ"
+   ],
+   "bn": "দরজা খোলা।",
+   "en": "The door is open."
+  },
+  {
+   "w": "hulw",
+   "a": "السُّكَّرُ",
+   "b": ".",
+   "o": [
+    "حُلْوٌ",
+    "طَوِيلٌ",
+    "مَرِيضٌ",
+    "جَالِسٌ"
+   ],
+   "bn": "চিনি মিষ্টি।",
+   "en": "The sugar is sweet."
+  },
+  {
+   "w": "marid",
+   "a": "الْوَلَدُ",
+   "b": "، وَالطَّبِيبُ قَرِيبٌ.",
+   "o": [
+    "مَرِيضٌ",
+    "مَفْتُوحٌ",
+    "لَذِيذٌ",
+    "مَكْسُورٌ"
+   ],
+   "bn": "ছেলেটি অসুস্থ, আর ডাক্তার কাছে।",
+   "en": "The boy is sick, and the doctor is near."
+  },
+  {
+   "w": "waqif",
+   "a": "الْأَبُ جَالِسٌ، وَالْأَخُ",
+   "b": ".",
+   "o": [
+    "وَاقِفٌ",
+    "مَفْتُوحٌ",
+    "لَذِيذٌ",
+    "مَكْسُورٌ"
+   ],
+   "bn": "বাবা বসে আছেন, আর ভাই দাঁড়িয়ে আছে।",
+   "en": "The father is sitting, and the brother is standing."
+  },
+  {
+   "w": "tawil",
+   "a": "الطَّبِيبُ",
+   "b": "، وَالْأَخُ قَصِيرٌ.",
+   "o": [
+    "طَوِيلٌ",
+    "لَذِيذٌ",
+    "مَفْتُوحٌ",
+    "مَكْسُورٌ"
+   ],
+   "bn": "ডাক্তার লম্বা, আর ভাই খাটো।",
+   "en": "The doctor is tall, and the brother is short."
+  },
+  {
+   "w": "ab",
+   "a": "",
+   "b": "جَالِسٌ، وَالْقُرْآنُ مَفْتُوحٌ.",
+   "o": [
+    "الْأَبُ",
+    "الْمَاءُ",
+    "الْخُبْزُ",
+    "الْبَابُ"
+   ],
+   "bn": "বাবা বসে আছেন, আর কুরআন খোলা।",
+   "en": "The father is sitting, and the Qur'an is open."
+  },
+  {
+   "w": "lahm",
+   "a": "",
+   "b": "لَذِيذٌ.",
+   "o": [
+    "اللَّحْمُ",
+    "الْبَابُ",
+    "الْحَجَرُ",
+    "الْقَمَرُ"
+   ],
+   "bn": "মাংস সুস্বাদু।",
+   "en": "The meat is delicious."
+  },
+  {
+   "w": "zufr",
+   "a": "",
+   "b": "وَسِخٌ، وَالصَّابُونُ قَرِيبٌ.",
+   "o": [
+    "الظُّفْرُ",
+    "الْعَصْرُ",
+    "الْفَجْرُ",
+    "الْمَغْرِبُ"
+   ],
+   "bn": "নখ ময়লা, আর সাবান কাছেই।",
+   "en": "The nail is dirty, and the soap is near."
+  },
+  {
+   "w": "dukkan",
+   "a": "",
+   "b": "مَفْتُوحٌ، وَالتَّاجِرُ جَالِسٌ.",
+   "o": [
+    "الدُّكَّانُ",
+    "اللَّبَنُ",
+    "الْهَوَاءُ",
+    "الْخُبْزُ"
+   ],
+   "bn": "দোকান খোলা, আর ব্যবসায়ী বসে আছেন।",
+   "en": "The shop is open, and the merchant is sitting."
+  },
+  {
+   "w": "thaqil",
+   "a": "الذَّهَبُ",
+   "b": "، وَالدَّفْتَرُ خَفِيفٌ.",
+   "o": [
+    "ثَقِيلٌ",
+    "مَرِيضٌ",
+    "جَالِسٌ",
+    "وَاقِفٌ"
+   ],
+   "bn": "সোনা ভারী, আর খাতা হালকা।",
+   "en": "The gold is heavy, and the notebook is light."
+  },
+  {
+   "w": "muhandis",
+   "a": "مَنْ ذَلِكَ؟ ذَلِكَ",
+   "b": ".",
+   "o": [
+    "مُهَنْدِسٌ",
+    "مَاءٌ",
+    "خُبْزٌ",
+    "تُفَّاحٌ"
+   ],
+   "bn": "উনি কে? উনি একজন প্রকৌশলী।",
+   "en": "Who is that? That is an engineer."
+  },
+  {
+   "w": "ladhidh",
+   "a": "الْخُبْزُ",
+   "b": ".",
+   "o": [
+    "لَذِيذٌ",
+    "جَالِسٌ",
+    "مَرِيضٌ",
+    "فَقِيرٌ"
+   ],
+   "bn": "রুটি সুস্বাদু।",
+   "en": "The bread is delicious."
+  },
+  {
+   "w": "dayf",
+   "a": "",
+   "b": "صَدِيقٌ، وَالصَّدِيقُ طَبِيبٌ.",
+   "o": [
+    "الضَّيْفُ",
+    "الْمَاءُ",
+    "اللَّحْمُ",
+    "الْبَابُ"
+   ],
+   "bn": "মেহমান একজন বন্ধু, আর বন্ধুটি একজন ডাক্তার।",
+   "en": "The guest is a friend, and the friend is a doctor."
+  }
+ ]
+}

@@ -1,0 +1,920 @@
+{
+ "book": 2,
+ "lesson": 5,
+ "title": {
+  "en": "Talking to a group of girls",
+  "bn": "মেয়েদের দলের সাথে কথা"
+ },
+ "focus": {
+  "en": "This lesson teaches how to speak to a group of women or girls: أَنْتُنَّ (you), ـكُنَّ (your: بَيْتُكُنَّ) and ذَهَبْتُنَّ (you went); for men these are أَنْتُمْ, ـكُمْ and ذَهَبْتُمْ. قَبْلَ (before) and بَعْدَ (after) are always mudaf, so the noun after them is genitive: قَبْلَ الصَّلَاةِ. You also meet مَتَى (when?), كَيْفَ (how?) and the verb رَجَعَ (he returned).",
+  "bn": "এ পাঠে একদল নারী বা মেয়েকে সম্বোধন করা শেখানো হয়েছে: أَنْتُنَّ (তোমরা), ـكُنَّ (তোমাদের: بَيْتُكُنَّ) এবং ذَهَبْتُنَّ (তোমরা গেলে); পুরুষদের জন্য এগুলো أَنْتُمْ, ـكُمْ ও ذَهَبْتُمْ। قَبْلَ (আগে) ও بَعْدَ (পরে) সবসময় মুদাফ, তাই পরের বিশেষ্য মাজরূর হয়: قَبْلَ الصَّلَاةِ। এ ছাড়া আছে مَتَى (কখন?), كَيْفَ (কেমন?) এবং ক্রিয়া رَجَعَ (সে ফিরে এল)।"
+ },
+ "words": {
+  "antunna": {
+   "ar": "أَنْتُنَّ",
+   "bn": "তোমরা (মেয়েরা/নারীরা)",
+   "en": "you (feminine plural)",
+   "t": "r",
+   "note_en": "Used for a group of women or girls; for men it is أَنْتُمْ.",
+   "note_bn": "একদল নারী বা মেয়ের জন্য; পুরুষদের জন্য أَنْتُمْ।"
+  },
+  "kunna": {
+   "ar": "كُنَّ",
+   "bn": "তোমাদের (মেয়েদের/নারীদের)",
+   "en": "your (feminine plural)",
+   "t": "r",
+   "note_en": "Attached to a noun: بَيْتُكُنَّ your house (ladies); for men ـكُمْ.",
+   "note_bn": "বিশেষ্যের সাথে যুক্ত হয়: بَيْتُكُنَّ তোমাদের বাড়ি (নারীরা); পুরুষদের জন্য ـكُمْ।"
+  },
+  "dhahabtunna": {
+   "ar": "ذَهَبْتُنَّ",
+   "bn": "তোমরা গেলে (মেয়েরা/নারীরা)",
+   "en": "you went (feminine plural)",
+   "t": "v",
+   "verb": "ذَهَبَ",
+   "note_en": "For men: ذَهَبْتُمْ.",
+   "note_bn": "পুরুষদের জন্য: ذَهَبْتُمْ।"
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "t": "p",
+   "note_en": "Always a mudaf: the noun after it is genitive: قَبْلَ الصَّلَاةِ.",
+   "note_bn": "সবসময় মুদাফ, পরের বিশেষ্য মাজরূর হয়: قَبْلَ الصَّلَاةِ।"
+  },
+  "mata": {
+   "ar": "مَتَى",
+   "bn": "কখন, কবে",
+   "en": "when",
+   "t": "p"
+  },
+  "usbu": {
+   "ar": "أُسْبُوعٌ",
+   "bn": "সপ্তাহ",
+   "en": "week",
+   "t": "n",
+   "g": "m"
+  },
+  "adhan": {
+   "ar": "أَذَانٌ",
+   "bn": "আযান",
+   "en": "adhan, call to prayer",
+   "t": "n",
+   "g": "m"
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ, পড়া",
+   "en": "lesson",
+   "t": "n",
+   "g": "m"
+  },
+  "ikhtibar": {
+   "ar": "اخْتِبَارٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination, test",
+   "t": "n",
+   "g": "m",
+   "note_en": "Begins with hamzat al-wasl; with ال: الِاخْتِبَارُ.",
+   "note_bn": "শুরুতে হামযাতুল ওয়াসল; ال-সহ: الِاخْتِبَارُ।"
+  },
+  "rajaa": {
+   "ar": "رَجَعَ",
+   "bn": "সে ফিরে এল",
+   "en": "he returned",
+   "t": "v",
+   "verb": "رَجَعَ",
+   "note_en": "Followed by مِنْ: رَجَعَ مِنَ الْمَسْجِدِ.",
+   "note_bn": "পরে مِنْ আসে: رَجَعَ مِنَ الْمَسْجِدِ।"
+  },
+  "rajatu": {
+   "ar": "رَجَعْتُ",
+   "bn": "আমি ফিরে এলাম",
+   "en": "I returned",
+   "t": "v",
+   "verb": "رَجَعَ"
+  },
+  "rajana": {
+   "ar": "رَجَعْنَا",
+   "bn": "আমরা ফিরে এলাম",
+   "en": "we returned",
+   "t": "v",
+   "verb": "رَجَعَ"
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ (আল্লাহ চাইলে)",
+   "en": "if Allah wills",
+   "t": "x"
+  }
+ },
+ "known": {
+  "maryam": {
+   "ar": "مَرْيَمُ",
+   "bn": "মারইয়াম",
+   "en": "Maryam",
+   "b": 1,
+   "l": 4
+  },
+  "ruqayya": {
+   "ar": "رُقَيَّةُ",
+   "bn": "রুকাইয়া",
+   "en": "Ruqayyah",
+   "b": 1,
+   "l": 4
+  },
+  "safiyya": {
+   "ar": "صَفِيَّةُ",
+   "bn": "সাফিয়া",
+   "en": "Safiyyah",
+   "b": 1,
+   "l": 4
+  },
+  "khadija": {
+   "ar": "خَدِيجَةُ",
+   "bn": "খাদিজা",
+   "en": "Khadijah",
+   "b": 1,
+   "l": 4
+  },
+  "aisha": {
+   "ar": "عَائِشَةُ",
+   "bn": "আয়েশা",
+   "en": "A'ishah",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "b": 1,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "-এর দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "নামাজ",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "maktaba": {
+   "ar": "مَكْتَبَةٌ",
+   "bn": "লাইব্রেরি",
+   "en": "library",
+   "b": 1,
+   "l": 9
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "lugha": {
+   "ar": "لُغَةٌ",
+   "bn": "ভাষা",
+   "en": "language",
+   "b": 1,
+   "l": 9
+  },
+  "arabiyya": {
+   "ar": "الْعَرَبِيَّةُ",
+   "bn": "আরবি ভাষা",
+   "en": "Arabic (the language)",
+   "b": 1,
+   "l": 9
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "matbakh": {
+   "ar": "مَطْبَخٌ",
+   "bn": "রান্নাঘর",
+   "en": "kitchen",
+   "b": 1,
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নসূচক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে; এটা (পুরুষবাচক)",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "sahl": {
+   "ar": "سَهْلٌ",
+   "bn": "সহজ",
+   "en": "easy",
+   "b": 1,
+   "l": 9
+  },
+  "sab": {
+   "ar": "صَعْبٌ",
+   "bn": "কঠিন",
+   "en": "difficult",
+   "b": 1,
+   "l": 9
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "maghrib": {
+   "ar": "الْمَغْرِبُ",
+   "bn": "মাগরিব, সূর্যাস্ত",
+   "en": "sunset; Maghrib",
+   "b": 1,
+   "l": 3
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "khubz": {
+   "ar": "خُبْزٌ",
+   "bn": "রুটি",
+   "en": "bread",
+   "b": 1,
+   "l": 3
+  },
+  "tuffah": {
+   "ar": "تُفَّاحٌ",
+   "bn": "আপেল",
+   "en": "apples",
+   "b": 1,
+   "l": 3
+  },
+  "ghurfa": {
+   "ar": "غُرْفَةٌ",
+   "bn": "কামরা, ঘর",
+   "en": "room",
+   "b": 1,
+   "l": 4
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "ক্লাসরুম, শ্রেণি",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক, একটি",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "akhawat": {
+   "ar": "أَخَوَاتٌ",
+   "bn": "বোনেরা",
+   "en": "sisters",
+   "b": 2,
+   "l": 3,
+   "sg": "أُخْتٌ"
+  },
+  "talibat": {
+   "ar": "طَالِبَاتٌ",
+   "bn": "ছাত্রীরা",
+   "en": "students (female)",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبَةٌ"
+  },
+  "banat": {
+   "ar": "بَنَاتٌ",
+   "bn": "মেয়েরা, কন্যারা",
+   "en": "daughters, girls",
+   "b": 2,
+   "l": 3,
+   "sg": "بِنْتٌ"
+  },
+  "hunna": {
+   "ar": "هُنَّ",
+   "bn": "তারা (স্ত্রী)",
+   "en": "they (feminine)",
+   "b": 2,
+   "l": 3
+  },
+  "hunna_att": {
+   "ar": "هُنَّ",
+   "bn": "তাদের (স্ত্রী)",
+   "en": "their (feminine, attached)",
+   "b": 2,
+   "l": 3
+  },
+  "ustadha": {
+   "ar": "أُسْتَاذَةٌ",
+   "bn": "শিক্ষিকা",
+   "en": "lady teacher, professor",
+   "b": 2,
+   "l": 3
+  },
+  "madrasa_mut": {
+   "ar": "الْمَدْرَسَةُ الْمُتَوَسِّطَةُ",
+   "bn": "মাধ্যমিক স্কুল",
+   "en": "middle school",
+   "b": 2,
+   "l": 2
+  },
+  "khala": {
+   "ar": "خَالَةٌ",
+   "bn": "খালা",
+   "en": "maternal aunt",
+   "b": 2,
+   "l": 2
+  },
+  "salam": {
+   "ar": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+   "bn": "আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ",
+   "en": "peace be upon you, and Allah’s mercy and His blessings",
+   "b": 2,
+   "l": 2
+  },
+  "ahlan": {
+   "ar": "أَهْلًا وَسَهْلًا وَمَرْحَبًا",
+   "bn": "স্বাগতম",
+   "en": "welcome",
+   "b": 2,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "hal": {
+   "ar": "حَالٌ",
+   "bn": "অবস্থা",
+   "en": "state, condition",
+   "b": 2,
+   "l": 2
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "khayr": {
+   "ar": "خَيْرٌ",
+   "bn": "ভালো, কল্যাণ",
+   "en": "good, well-being",
+   "b": 2,
+   "l": 2
+  },
+  "dhahabna": {
+   "ar": "ذَهَبْنَ",
+   "bn": "তারা গেল (স্ত্রী)",
+   "en": "they went (feminine)",
+   "b": 2,
+   "l": 3
+  },
+  "dhahabnaa": {
+   "ar": "ذَهَبْنَا",
+   "bn": "আমরা গেলাম",
+   "en": "we went",
+   "b": 2,
+   "l": 4
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "b": 2,
+   "l": 4
+  },
+  "rajab": {
+   "ar": "رَجَبٌ",
+   "bn": "রজব মাস",
+   "en": "Rajab (the month)",
+   "b": 2,
+   "l": 4
+  },
+  "kayfa": {
+   "ar": "كَيْفَ",
+   "bn": "কেমন, কীভাবে",
+   "en": "how",
+   "b": 2,
+   "l": 2
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "مَتَى الِاخْتِبَارُ؟",
+   "bn": "পরীক্ষা কবে?",
+   "en": "When is the exam?"
+  },
+  "lines": [
+   {
+    "ar": "مَرْيَمُ|maryam وَرُقَيَّةُ|wa+ruqayya وَصَفِيَّةُ|wa+safiyya أَخَوَاتٌ.|akhawat هُنَّ|hunna طَالِبَاتٌ|talibat فِي|fi الْمَدْرَسَةِ|madrasa_mut الْمُتَوَسِّطَةِ.|madrasa_mut",
+    "bn": "মারইয়াম, রুকাইয়া আর সাফিয়া তিন বোন। তারা মাধ্যমিক স্কুলের ছাত্রী।",
+    "en": "Maryam, Ruqayyah and Safiyyah are sisters. They are students at the middle school."
+   },
+   {
+    "ar": "بَعْدَ|bada الدَّرْسِ|dars ذَهَبْنَ|dhahabna إِلَى|ila الْمَسْجِدِ|masjid قَبْلَ|qabla الْأَذَانِ.|adhan",
+    "bn": "পড়ার পরে তারা আযানের আগে মসজিদে গেল।",
+    "en": "After the lesson they went to the mosque before the adhan."
+   },
+   {
+    "ar": "أُمُّهُنَّ|umm+hunna_att خَدِيجَةُ|khadija فِي|fi الْبَيْتِ،|bayt وَخَالَتُهُنَّ|wa+khala+hunna_att عَائِشَةُ|aisha مَعَهَا.|maa+ha",
+    "bn": "তাদের মা খাদিজা বাসায়, আর তাদের খালা আয়েশা তাঁর সাথে আছেন।",
+    "en": "Their mother Khadijah is at home, and their aunt Aishah is with her."
+   },
+   {
+    "ar": "عَائِشَةُ|aisha أُسْتَاذَةٌ|ustadha فِي|fi الْمَدْرَسَةِ|madrasa_mut الْمُتَوَسِّطَةِ.|madrasa_mut",
+    "bn": "আয়েশা মাধ্যমিক স্কুলের একজন শিক্ষিকা।",
+    "en": "Aishah is a teacher at the middle school."
+   },
+   {
+    "ar": "بَعْدَ|bada الصَّلَاةِ|salah ذَهَبْنَ|dhahabna إِلَى|ila الْمَكْتَبَةِ.|maktaba",
+    "bn": "নামাজের পরে তারা লাইব্রেরিতে গেল।",
+    "en": "After the prayer they went to the library."
+   },
+   {
+    "ar": "مَرْيَمُ:|maryam «السَّلَامُ|salam عَلَيْكُمْ|salam وَرَحْمَةُ|salam اللَّهِ|salam وَبَرَكَاتُهُ.|salam رَجَعْنَا|rajana يَا|ya أُمِّي!»|umm+i",
+    "bn": "মারইয়াম: «আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ। আম্মু, আমরা ফিরে এসেছি!»",
+    "en": "Maryam: “Peace be upon you, and Allah’s mercy and His blessings. We are back, Mother!”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «أَهْلًا|ahlan وَسَهْلًا|ahlan وَمَرْحَبًا|ahlan يَا|ya بَنَاتِي.|banat+i أَيْنَ|ayna ذَهَبْتُنَّ|dhahabtunna بَعْدَ|bada الصَّلَاةِ؟»|salah",
+    "bn": "খাদিজা: «এসো, এসো, আমার মেয়েরা। নামাজের পরে তোমরা কোথায় গিয়েছিলে?»",
+    "en": "Khadijah: “Welcome, my daughters. Where did you go after the prayer?”"
+   },
+   {
+    "ar": "رُقَيَّةُ:|ruqayya «ذَهَبْنَا|dhahabnaa إِلَى|ila الْمَكْتَبَةِ.|maktaba عِنْدَنَا|inda+na اخْتِبَارٌ|ikhtibar فِي|fi اللُّغَةِ|lugha الْعَرَبِيَّةِ.»|arabiyya",
+    "bn": "রুকাইয়া: «আমরা লাইব্রেরিতে গিয়েছিলাম। আমাদের আরবি ভাষার পরীক্ষা আছে।»",
+    "en": "Ruqayyah: “We went to the library. We have an exam in Arabic.”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «وَمَتَى|wa+mata الِاخْتِبَارُ؟»|ikhtibar صَفِيَّةُ:|safiyya «بَعْدَ|bada شَهْرٍ.»|shahr رُقَيَّةُ:|ruqayya «لَا،|la بَعْدَ|bada أُسْبُوعٍ!»|usbu",
+    "bn": "খাদিজা: «আর পরীক্ষা কবে?» সাফিয়া: «এক মাস পরে।» রুকাইয়া: «না, এক সপ্তাহ পরে!»",
+    "en": "Khadijah: “And when is the exam?” Safiyyah: “In a month.” Ruqayyah: “No, in a week!”"
+   },
+   {
+    "ar": "مَرْيَمُ:|maryam «لَا|la يَا|ya أُخْتِي،|ukht+i الِاخْتِبَارُ|ikhtibar قَبْلَ|qabla شَهْرِ|shahr رَجَبٍ.»|rajab",
+    "bn": "মারইয়াম: «না আপু, পরীক্ষা রজব মাসের আগে।»",
+    "en": "Maryam: “No, my sister, the exam is before the month of Rajab.”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «أَنْتُنَّ|antunna أَخَوَاتٌ|akhawat فِي|fi فَصْلٍ|fasl وَاحِدٍ!|wahid مَنْ|man أُسْتَاذَتُكُنَّ؟»|ustadha+kunna",
+    "bn": "খাদিজা: «তোমরা তো একই ক্লাসের বোন! তোমাদের শিক্ষিকা কে?»",
+    "en": "Khadijah: “You are sisters in one class! Who is your teacher?”"
+   },
+   {
+    "ar": "الْبَنَاتُ:|banat «أُسْتَاذَتُنَا|ustadha+na خَالَتُنَا|khala+na عَائِشَةُ.»|aisha",
+    "bn": "মেয়েরা: «আমাদের শিক্ষিকা আমাদের খালা আয়েশা।»",
+    "en": "The girls: “Our teacher is our aunt Aishah.”"
+   },
+   {
+    "ar": "خَدِيجَةُ:|khadija «وَخَالَتُكُنَّ|wa+khala+kunna هُنَا|huna الْآنَ،|alana فِي|fi الْمَطْبَخِ!»|matbakh",
+    "bn": "খাদিজা: «তোমাদের খালা তো এখন এখানেই, রান্নাঘরে!»",
+    "en": "Khadijah: “And your aunt is here now, in the kitchen!”"
+   },
+   {
+    "ar": "عَائِشَةُ:|aisha «أَنَا|ana هُنَا|huna يَا|ya بَنَاتِ|banat أُخْتِي!|ukht+i رَجَعْتُ|rajatu مِنَ|min الْمَدْرَسَةِ|madrasa قَبْلَ|qabla الْعَصْرِ.»|asr",
+    "bn": "আয়েশা: «এই যে আমি এখানে, বোনের মেয়েরা! আসরের আগে আমি স্কুল থেকে ফিরেছি।»",
+    "en": "Aishah: “Here I am, daughters of my sister! I came back from school before Asr.”"
+   },
+   {
+    "ar": "عَائِشَةُ:|aisha «كَيْفَ|kayfa حَالُكُنَّ؟»|hal+kunna الْبَنَاتُ:|banat «نَحْنُ|nahnu بِخَيْرٍ|bi+khayr وَالْحَمْدُ|wa+hamd لِلَّهِ.»|li+allah",
+    "bn": "আয়েশা: «তোমরা কেমন আছ?» মেয়েরা: «আমরা ভালো আছি, আলহামদুলিল্লাহ।»",
+    "en": "Aishah: “How are you?” The girls: “We are well, praise be to Allah.”"
+   },
+   {
+    "ar": "صَفِيَّةُ:|safiyya «يَا|ya خَالَتِي،|khala+i مَتَى|mata اخْتِبَارُنَا؟»|ikhtibar+na",
+    "bn": "সাফিয়া: «খালামণি, আমাদের পরীক্ষা কবে?»",
+    "en": "Safiyyah: “Auntie, when is our exam?”"
+   },
+   {
+    "ar": "عَائِشَةُ:|aisha «اخْتِبَارُكُنَّ|ikhtibar+kunna بَعْدَ|bada أُسْبُوعٍ،|usbu إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ.»|insha_allah",
+    "bn": "আয়েশা: «তোমাদের পরীক্ষা এক সপ্তাহ পরে, ইনশাআল্লাহ।»",
+    "en": "Aishah: “Your exam is in a week, if Allah wills.”"
+   },
+   {
+    "ar": "رُقَيَّةُ:|ruqayya «أَهُوَ|a+huwa صَعْبٌ؟»|sab عَائِشَةُ:|aisha «لَا،|la هُوَ|huwa سَهْلٌ|sahl جِدًّا.»|jiddan",
+    "bn": "রুকাইয়া: «এটা কি কঠিন?» আয়েশা: «না, এটা খুব সহজ।»",
+    "en": "Ruqayyah: “Is it difficult?” Aishah: “No, it is very easy.”"
+   },
+   {
+    "ar": "بَعْدَ|bada الْمَغْرِبِ|maghrib رَجَعَ|rajaa أَبُوهُنَّ|ab+hunna_att مِنَ|min السُّوقِ،|suq وَمَعَهُ|wa+maa+hu خُبْزٌ|khubz وَتُفَّاحٌ.|wa+tuffah",
+    "bn": "মাগরিবের পরে তাদের বাবা বাজার থেকে ফিরলেন, সাথে রুটি আর আপেল।",
+    "en": "After Maghrib their father came back from the market, with bread and apples."
+   },
+   {
+    "ar": "الْأَبُ:|ab «أَيْنَ|ayna الْبَنَاتُ؟»|banat الْأُمُّ:|umm «خَالَتُهُنَّ|khala+hunna_att مَعَهُنَّ|maa+hunna_att فِي|fi الْغُرْفَةِ.»|ghurfa",
+    "bn": "বাবা: «মেয়েরা কোথায়?» মা: «ওদের খালা ওদের সাথে ঘরে আছে।»",
+    "en": "The father: “Where are the girls?” The mother: “Their aunt is with them in the room.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «الِاخْتِبَارُ|ikhtibar بَعْدَ|bada أُسْبُوعٍ،|usbu وَالدَّرْسُ|wa+dars الْآنَ!»|alana",
+    "bn": "মা: «পরীক্ষা এক সপ্তাহ পরে, আর পড়া এখনই!»",
+    "en": "The mother: “The exam is in a week, and the lesson is now!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَنْ أُسْتَاذَةُ الْبَنَاتِ؟",
+   "bn": "মেয়েদের শিক্ষিকা কে?",
+   "en": "Who is the girls’ teacher?",
+   "o": [
+    "خَالَتُهُنَّ عَائِشَةُ",
+    "أُمُّهُنَّ خَدِيجَةُ",
+    "أُخْتُهُنَّ مَرْيَمُ",
+    "أُخْتُهُنَّ صَفِيَّةُ"
+   ]
+  },
+  {
+   "q": "مَتَى اخْتِبَارُ الْبَنَاتِ؟",
+   "bn": "মেয়েদের পরীক্ষা কবে?",
+   "en": "When is the girls’ exam?",
+   "o": [
+    "بَعْدَ أُسْبُوعٍ",
+    "الْيَوْمَ",
+    "قَبْلَ الْأَذَانِ",
+    "بَعْدَ الْمَغْرِبِ"
+   ]
+  },
+  {
+   "q": "مِنْ أَيْنَ رَجَعَ أَبُو الْبَنَاتِ؟",
+   "bn": "মেয়েদের বাবা কোথা থেকে ফিরলেন?",
+   "en": "Where did the girls’ father come back from?",
+   "o": [
+    "مِنَ السُّوقِ",
+    "مِنَ الْمَسْجِدِ",
+    "مِنَ الْمَكْتَبَةِ",
+    "مِنَ الْمَدْرَسَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "qabla",
+   "a": "ذَهَبْتُ إِلَى الْمَسْجِدِ",
+   "b": "الْأَذَانِ.",
+   "o": [
+    "قَبْلَ",
+    "مَتَى",
+    "كَيْفَ",
+    "أَنْتُنَّ"
+   ],
+   "bn": "আমি আযানের আগে মসজিদে গেলাম।",
+   "en": "I went to the mosque before the adhan."
+  },
+  {
+   "w": "mata",
+   "a": "",
+   "b": "الِاخْتِبَارُ؟ بَعْدَ أُسْبُوعٍ.",
+   "o": [
+    "مَتَى",
+    "قَبْلَ",
+    "ذَهَبْتُنَّ",
+    "أُسْبُوعٌ"
+   ],
+   "bn": "পরীক্ষা কবে? এক সপ্তাহ পরে।",
+   "en": "When is the exam? In a week."
+  },
+  {
+   "w": "usbu",
+   "a": "رَجَعَ أَبِي بَعْدَ",
+   "b": "",
+   "o": [
+    "أُسْبُوعٍ",
+    "أُسْبُوعٌ",
+    "الْأُسْبُوعُ",
+    "كَيْفَ"
+   ],
+   "bn": "আমার বাবা এক সপ্তাহ পরে ফিরলেন।",
+   "en": "My father came back after a week."
+  },
+  {
+   "w": "adhan",
+   "a": "ذَهَبَ الْمُؤَذِّنُ إِلَى الْمَسْجِدِ قَبْلَ",
+   "b": "",
+   "o": [
+    "الْأَذَانِ",
+    "الْأَذَانُ",
+    "أَذَانٌ",
+    "مَتَى"
+   ],
+   "bn": "মুয়াজ্জিন আযানের আগে মসজিদে গেলেন।",
+   "en": "The mu'adhdhin went to the mosque before the adhan."
+  },
+  {
+   "w": "rajaa",
+   "a": "",
+   "b": "أَبِي مِنَ السُّوقِ.",
+   "o": [
+    "رَجَعَ",
+    "رَجَعْنَا",
+    "رَجَعْتُ",
+    "ذَهَبْتُنَّ"
+   ],
+   "bn": "আমার বাবা বাজার থেকে ফিরলেন।",
+   "en": "My father came back from the market."
+  },
+  {
+   "w": "rajana",
+   "a": "نَحْنُ",
+   "b": "مِنَ الْمَسْجِدِ.",
+   "o": [
+    "رَجَعْنَا",
+    "رَجَعَ",
+    "رَجَعْتُ",
+    "ذَهَبْتُنَّ"
+   ],
+   "bn": "আমরা মসজিদ থেকে ফিরে এলাম।",
+   "en": "We came back from the mosque."
+  },
+  {
+   "w": "rajatu",
+   "a": "أَنَا",
+   "b": "مِنَ الْمَدْرَسَةِ.",
+   "o": [
+    "رَجَعْتُ",
+    "رَجَعْنَا",
+    "رَجَعَ",
+    "ذَهَبْتُنَّ"
+   ],
+   "bn": "আমি স্কুল থেকে ফিরে এলাম।",
+   "en": "I came back from school."
+  },
+  {
+   "w": "dars",
+   "a": "هَذَا",
+   "b": "سَهْلٌ جِدًّا.",
+   "o": [
+    "الدَّرْسُ",
+    "ذَهَبْتُنَّ",
+    "مَتَى",
+    "قَبْلَ"
+   ],
+   "bn": "এই পাঠটি খুব সহজ।",
+   "en": "This lesson is very easy."
+  },
+  {
+   "w": "ikhtibar",
+   "a": "عِنْدَنَا",
+   "b": "بَعْدَ شَهْرٍ.",
+   "o": [
+    "اخْتِبَارٌ",
+    "قَبْلَ",
+    "مَتَى",
+    "رَجَعْنَا"
+   ],
+   "bn": "এক মাস পরে আমাদের একটি পরীক্ষা আছে।",
+   "en": "We have an exam in a month."
+  },
+  {
+   "w": "antunna",
+   "a": "",
+   "b": "أَخَوَاتُ خَالِدٍ.",
+   "o": [
+    "أَنْتُنَّ",
+    "أَنْتِ",
+    "أَنْتَ",
+    "هُوَ"
+   ],
+   "bn": "তোমরা খালিদের বোন।",
+   "en": "You (ladies) are Khalid’s sisters."
+  },
+  {
+   "w": "kunna",
+   "a": "مَا اسْمُ",
+   "b": "يَا بَنَاتُ؟",
+   "o": [
+    "أُمِّكُنَّ",
+    "ذَهَبْتُنَّ",
+    "أَنْتُنَّ",
+    "أُمِّكُمْ"
+   ],
+   "bn": "মেয়েরা, তোমাদের মায়ের নাম কী?",
+   "en": "Girls, what is your mother’s name?"
+  },
+  {
+   "w": "dhahabtunna",
+   "a": "مَتَى",
+   "b": "إِلَى السُّوقِ يَا بَنَاتِي؟",
+   "o": [
+    "ذَهَبْتُنَّ",
+    "ذَهَبْتِ",
+    "ذَهَبْتَ",
+    "ذَهَبْتُمْ"
+   ],
+   "bn": "আমার মেয়েরা, তোমরা কখন বাজারে গিয়েছিলে?",
+   "en": "My daughters, when did you go to the market?"
+  },
+  {
+   "w": "insha_allah",
+   "a": "الِاخْتِبَارُ بَعْدَ شَهْرٍ،",
+   "b": "",
+   "o": [
+    "إِنْ شَاءَ اللَّهُ",
+    "قَبْلَ",
+    "مَتَى",
+    "كَيْفَ"
+   ],
+   "bn": "পরীক্ষা এক মাস পরে, ইনশাআল্লাহ।",
+   "en": "The exam is in a month, if Allah wills."
+  }
+ ]
+}

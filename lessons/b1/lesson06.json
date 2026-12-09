@@ -1,0 +1,797 @@
+{
+ "book": 1,
+ "lesson": 6,
+ "title": {
+  "en": "This (f.) and whose is it?",
+  "bn": "هَذِهِ (এটি, স্ত্রী) ও কার জিনিস"
+ },
+ "focus": {
+  "en": "هَذِهِ is the feminine of هَذَا: هَذِهِ بَقَرَةٌ. Nouns and adjectives usually become feminine with ة (طَبِيبٌ → طَبِيبَةٌ), but some are feminine without it, such as أُمٌّ, قِدْرٌ and paired body parts like يَدٌ, رِجْلٌ, أُذُنٌ. The preposition لِ shows belonging: لِمَنْ هَذَا؟ هَذَا لِخَالِدٍ.",
+  "bn": "هَذِهِ হলো هَذَا-এর স্ত্রীলিঙ্গ: هَذِهِ بَقَرَةٌ। বিশেষ্য ও বিশেষণের শেষে ة যোগ করলে সাধারণত স্ত্রীলিঙ্গ হয় (طَبِيبٌ → طَبِيبَةٌ), তবে কিছু শব্দ ة ছাড়াই স্ত্রীলিঙ্গ, যেমন أُمٌّ, قِدْرٌ এবং জোড়া অঙ্গ يَدٌ, رِجْلٌ, أُذُنٌ। মালিকানা বোঝাতে لِ ব্যবহৃত হয়: لِمَنْ هَذَا؟ هَذَا لِخَالِدٍ।"
+ },
+ "words": {
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "t": "r",
+   "note_en": "Pronounced hādhihi: the long ā after هـ is not written.",
+   "note_bn": "উচ্চারণ «হা-যিহি»; হা-এর পরের আলিফ লেখা হয় না।"
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "t": "p",
+   "note_en": "Joined to the next word: لِخَالِدٍ (Khalid's). لِمَنْ؟ = whose? لِ + اللَّه = لِلَّهِ.",
+   "note_bn": "পরের শব্দের সাথে যুক্ত হয়: لِخَالِدٍ (খালিদের)। لِمَنْ؟ = কার?"
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "t": "p"
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "t": "p",
+   "note_en": "Comes after the adjective: جَمِيلَةٌ جِدًّا.",
+   "note_bn": "বিশেষণের পরে বসে: جَمِيلَةٌ جِدًّا।"
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "t": "n",
+   "g": "m",
+   "note_en": "الْحَمْدُ لِلَّهِ = praise belongs to Allah.",
+   "note_bn": "الْحَمْدُ لِلَّهِ = সকল প্রশংসা আল্লাহর।"
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "t": "n",
+   "g": "f",
+   "note_en": "Feminine without ة; masculine is أَخٌ.",
+   "note_bn": "ة ছাড়াই স্ত্রীলিঙ্গ; পুরুষবাচক أَخٌ।"
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "t": "n",
+   "g": "f",
+   "note_en": "Feminine without ة.",
+   "note_bn": "ة ছাড়াই স্ত্রীলিঙ্গ।"
+  },
+  "muslim": {
+   "ar": "مُسْلِمٌ",
+   "bn": "মুসলিম",
+   "en": "Muslim",
+   "t": "a",
+   "note_en": "Feminine: مُسْلِمَةٌ.",
+   "note_bn": "স্ত্রীলিঙ্গ: مُسْلِمَةٌ।"
+  },
+  "tabiba": {
+   "ar": "طَبِيبَةٌ",
+   "bn": "ডাক্তার (নারী)",
+   "en": "doctor (woman)",
+   "t": "n",
+   "g": "f"
+  },
+  "taliba": {
+   "ar": "طَالِبَةٌ",
+   "bn": "ছাত্রী",
+   "en": "student (female)",
+   "t": "n",
+   "g": "f"
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রীলিঙ্গ)",
+   "en": "new (feminine)",
+   "t": "a"
+  },
+  "qadima": {
+   "ar": "قَدِيمَةٌ",
+   "bn": "পুরোনো (স্ত্রীলিঙ্গ)",
+   "en": "old (feminine)",
+   "t": "a"
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রীলিঙ্গ)",
+   "en": "beautiful (feminine)",
+   "t": "a"
+  },
+  "waqifa": {
+   "ar": "وَاقِفَةٌ",
+   "bn": "দাঁড়ানো (স্ত্রীলিঙ্গ)",
+   "en": "standing (feminine)",
+   "t": "a"
+  },
+  "sari": {
+   "ar": "سَرِيعٌ",
+   "bn": "দ্রুত, দ্রুতগামী",
+   "en": "fast",
+   "t": "a"
+  },
+  "saria": {
+   "ar": "سَرِيعَةٌ",
+   "bn": "দ্রুত (স্ত্রীলিঙ্গ)",
+   "en": "fast (feminine)",
+   "t": "a"
+  },
+  "mikwah": {
+   "ar": "مِكْوَاةٌ",
+   "bn": "ইস্ত্রি",
+   "en": "iron (for clothes)",
+   "t": "n",
+   "g": "f"
+  },
+  "baqara": {
+   "ar": "بَقَرَةٌ",
+   "bn": "গাভী, গরু",
+   "en": "cow",
+   "t": "n",
+   "g": "f"
+  },
+  "dajaja": {
+   "ar": "دَجَاجَةٌ",
+   "bn": "মুরগি",
+   "en": "hen, chicken",
+   "t": "n",
+   "g": "f"
+  },
+  "fallah": {
+   "ar": "فَلَّاحٌ",
+   "bn": "কৃষক",
+   "en": "farmer",
+   "t": "n",
+   "g": "m"
+  },
+  "darraja": {
+   "ar": "دَرَّاجَةٌ",
+   "bn": "সাইকেল",
+   "en": "bicycle",
+   "t": "n",
+   "g": "f"
+  },
+  "thallaja": {
+   "ar": "ثَلَّاجَةٌ",
+   "bn": "ফ্রিজ",
+   "en": "fridge",
+   "t": "n",
+   "g": "f"
+  },
+  "milaqa": {
+   "ar": "مِلْعَقَةٌ",
+   "bn": "চামচ",
+   "en": "spoon",
+   "t": "n",
+   "g": "f"
+  },
+  "qidr": {
+   "ar": "قِدْرٌ",
+   "bn": "হাঁড়ি, ডেকচি",
+   "en": "cooking pot",
+   "t": "n",
+   "g": "f",
+   "note_en": "Feminine without ة.",
+   "note_bn": "ة ছাড়াই স্ত্রীলিঙ্গ।"
+  },
+  "nafidha": {
+   "ar": "نَافِذَةٌ",
+   "bn": "জানালা",
+   "en": "window",
+   "t": "n",
+   "g": "f"
+  },
+  "qahwa": {
+   "ar": "قَهْوَةٌ",
+   "bn": "কফি",
+   "en": "coffee",
+   "t": "n",
+   "g": "f"
+  },
+  "shay": {
+   "ar": "شَايٌ",
+   "bn": "চা",
+   "en": "tea",
+   "t": "n",
+   "g": "m"
+  },
+  "udhun": {
+   "ar": "أُذُنٌ",
+   "bn": "কান",
+   "en": "ear",
+   "t": "n",
+   "g": "f",
+   "note_en": "Paired body part: feminine without ة.",
+   "note_bn": "জোড়া অঙ্গ, তাই ة ছাড়াই স্ত্রীলিঙ্গ।"
+  },
+  "anf": {
+   "ar": "أَنْفٌ",
+   "bn": "নাক",
+   "en": "nose",
+   "t": "n",
+   "g": "m",
+   "note_en": "Single body part: masculine.",
+   "note_bn": "একক অঙ্গ, তাই পুংলিঙ্গ।"
+  },
+  "rijl": {
+   "ar": "رِجْلٌ",
+   "bn": "পা",
+   "en": "leg, foot",
+   "t": "n",
+   "g": "f",
+   "note_en": "Paired body part: feminine without ة.",
+   "note_bn": "জোড়া অঙ্গ, তাই ة ছাড়াই স্ত্রীলিঙ্গ।"
+  },
+  "mashriq": {
+   "ar": "الْمَشْرِقُ",
+   "bn": "পূর্ব দিক",
+   "en": "the east",
+   "t": "n",
+   "g": "m"
+  },
+  "maghrib": {
+   "ar": "الْمَغْرِبُ",
+   "bn": "পশ্চিম দিক",
+   "en": "the west",
+   "t": "n",
+   "g": "m",
+   "note_en": "Also the sunset prayer time (Lesson 3).",
+   "note_bn": "মাগরিবের সময় অর্থেও আসে (পাঠ ৩)।"
+  },
+  "anas": {
+   "ar": "أَنَسٌ",
+   "bn": "আনাস",
+   "en": "Anas",
+   "t": "m"
+  }
+ },
+ "known": {
+  "shams": {
+   "ar": "شَمْسٌ",
+   "bn": "সূর্য",
+   "en": "sun",
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "l": 1
+  },
+  "zaynab": {
+   "ar": "زَيْنَبُ",
+   "bn": "যায়নাব",
+   "en": "Zaynab",
+   "l": 4
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী)",
+   "en": "she",
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "l": 4
+  },
+  "matbakh": {
+   "ar": "مَطْبَخٌ",
+   "bn": "রান্নাঘর",
+   "en": "kitchen",
+   "l": 4
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "l": 3
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ওহে (সম্বোধন)",
+   "en": "O (calling someone)",
+   "l": 5
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "l": 4
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্ন)",
+   "en": "question particle",
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "l": 1
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under",
+   "l": 5
+  },
+  "harr": {
+   "ar": "حَارٌّ",
+   "bn": "গরম",
+   "en": "hot",
+   "l": 3
+  },
+  "laban": {
+   "ar": "لَبَنٌ",
+   "bn": "দুধ",
+   "en": "milk",
+   "l": 2
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "l": 4
+  },
+  "bayt": {
+   "ar": "بَيْتٌ",
+   "bn": "বাড়ি, ঘর",
+   "en": "house",
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "l": 4
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "l": 4
+  },
+  "ism": {
+   "ar": "اسْمٌ",
+   "bn": "নাম",
+   "en": "name",
+   "l": 5
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "l": 4
+  },
+  "hind": {
+   "ar": "الْهِنْدُ",
+   "bn": "ভারত",
+   "en": "India",
+   "l": 4
+  },
+  "ibn": {
+   "ar": "ابْنٌ",
+   "bn": "ছেলে, পুত্র",
+   "en": "son",
+   "l": 5
+  },
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "l": 4
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "l": 1
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "l": 5
+  },
+  "ras": {
+   "ar": "رَأْسٌ",
+   "bn": "মাথা",
+   "en": "head",
+   "l": 3
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "l": 5
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "l": 4
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what",
+   "l": 1
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "l": 5
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "l": 5
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "بَقَرَةُ خَالِدٍ",
+   "bn": "খালিদের গাভী",
+   "en": "Khalid's cow"
+  },
+  "lines": [
+   {
+    "ar": "الشَّمْسُ|shams فِي|fi الْمَشْرِقِ.|mashriq هَذَا|hadha أَنَسٌ،|anas وَهَذِهِ|wa+hadhihi زَيْنَبُ.|zaynab",
+    "bn": "সূর্য পূর্ব দিকে। এ হলো আনাস, আর এ হলো যায়নাব।",
+    "en": "The sun is in the east. This is Anas, and this is Zaynab."
+   },
+   {
+    "ar": "زَيْنَبُ|zaynab أُخْتُ|ukht أَنَسٍ.|anas هِيَ|hiya طَالِبَةٌ|taliba فِي|fi الْجَامِعَةِ.|jamia",
+    "bn": "যায়নাব আনাসের বোন। সে বিশ্ববিদ্যালয়ের ছাত্রী।",
+    "en": "Zaynab is Anas's sister. She is a student at the university."
+   },
+   {
+    "ar": "أُمُّ|umm أَنَسٍ|anas طَبِيبَةٌ.|tabiba هِيَ|hiya فِي|fi الْمَطْبَخِ،|matbakh وَالْمِلْعَقَةُ|wa+milaqa فِي|fi يَدِ|yad الْأُمِّ.|umm",
+    "bn": "আনাসের মা একজন ডাক্তার। তিনি রান্নাঘরে, আর চামচটি মায়ের হাতে।",
+    "en": "Anas's mother is a doctor. She is in the kitchen, and the spoon is in the mother's hand."
+   },
+   {
+    "ar": "الْأُمُّ:|umm «يَا|ya زَيْنَبُ،|zaynab أَيْنَ|ayna الْقِدْرُ؟»|qidr زَيْنَبُ:|zaynab «أَهِيَ|a+hiya هَذِهِ؟»|hadhihi",
+    "bn": "মা: «যায়নাব, হাঁড়িটা কোথায়?» যায়নাব: «সেটা কি এটা?»",
+    "en": "Mother: “Zaynab, where is the pot?” Zaynab: “Is it this one?”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «لَا|la يَا|ya زَيْنَبُ!|zaynab هَذِهِ|hadhihi مِكْوَاةٌ!|mikwah الْقِدْرُ|qidr تَحْتَ|tahta النَّافِذَةِ.»|nafidha",
+    "bn": "মা: «না, যায়নাব! এটা তো ইস্ত্রি! হাঁড়িটা জানালার নিচে।»",
+    "en": "Mother: “No, Zaynab! This is an iron! The pot is under the window.”"
+   },
+   {
+    "ar": "هَذَا|hadha شَايٌ،|shay وَهَذِهِ|wa+hadhihi قَهْوَةٌ.|qahwa الشَّايُ|shay لِزَيْنَبَ،|li+zaynab وَالْقَهْوَةُ|wa+qahwa لِأُمِّ|li+umm أَنَسٍ.|anas",
+    "bn": "এটা চা, আর এটা কফি। চা যায়নাবের জন্য, আর কফি আনাসের মায়ের জন্য।",
+    "en": "This is tea, and this is coffee. The tea is for Zaynab, and the coffee is for Anas's mother."
+   },
+   {
+    "ar": "الْأُمُّ:|umm «الشَّايُ|shay حَارٌّ|harr جِدًّا.|jiddan أَيْنَ|ayna اللَّبَنُ|laban يَا|ya أَنَسُ؟|anas أَهُوَ|a+huwa فِي|fi الثَّلَّاجَةِ؟»|thallaja",
+    "bn": "মা: «চা খুব গরম। দুধ কোথায়, আনাস? সেটা কি ফ্রিজে?»",
+    "en": "Mother: “The tea is very hot. Where is the milk, Anas? Is it in the fridge?”"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «لَا.|la اللَّبَنُ|laban فِي|fi بَيْتِ|bayt الْفَلَّاحِ.»|fallah خَرَجَ|kharaja أَنَسٌ|anas مِنَ|min الْبَيْتِ.|bayt",
+    "bn": "আনাস: «না। দুধ কৃষকের বাড়িতে।» আনাস বাড়ি থেকে বের হলো।",
+    "en": "Anas: “No. The milk is at the farmer's house.” Anas went out of the house."
+   },
+   {
+    "ar": "هَذِهِ|hadhihi دَرَّاجَةُ|darraja أَنَسٍ.|anas هِيَ|hiya جَدِيدَةٌ،|jadida وَأَنَسٌ|wa+anas سَرِيعٌ.|sari ذَهَبَ|dhahaba أَنَسٌ|anas إِلَى|ila بَيْتِ|bayt الْفَلَّاحِ.|fallah",
+    "bn": "এটা আনাসের সাইকেল। সেটা নতুন, আর আনাস দ্রুতগামী। আনাস কৃষকের বাড়িতে গেল।",
+    "en": "This is Anas's bicycle. It is new, and Anas is fast. Anas went to the farmer's house."
+   },
+   {
+    "ar": "اسْمُ|ism الْفَلَّاحِ|fallah حَامِدٌ.|hamid هُوَ|huwa مُسْلِمٌ|muslim مِنَ|min الْهِنْدِ،|hind وَابْنُ|wa+ibn حَامِدٍ|hamid خَالِدٌ.|khalid",
+    "bn": "কৃষকের নাম হামিদ। তিনি ভারতের একজন মুসলিম, আর হামিদের ছেলে খালিদ।",
+    "en": "The farmer's name is Hamid. He is a Muslim from India, and Hamid's son is Khalid."
+   },
+   {
+    "ar": "أَنَسٌ:|anas «لِمَنْ|li+man هَذِهِ|hadhihi يَا|ya عَمُّ؟»|amm حَامِدٌ:|hamid «هِيَ|hiya لِخَالِدٍ.|li+khalid هَذِهِ|hadhihi بَقَرَةُ|baqara خَالِدٍ.»|khalid",
+    "bn": "আনাস: «চাচা, এটা কার?» হামিদ: «এটা খালিদের। এটা খালিদের গাভী।»",
+    "en": "Anas: “Whose is this, uncle?” Hamid: “It belongs to Khalid. This is Khalid's cow.”"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «الْبَقَرَةُ|baqara جَمِيلَةٌ|jamila جِدًّا!»|jiddan حَامِدٌ:|hamid «وَهِيَ|wa+hiya سَرِيعَةٌ|saria أَيْضًا.»|aydan",
+    "bn": "আনাস: «গাভীটা খুব সুন্দর!» হামিদ: «আর সেটা দ্রুতও।»",
+    "en": "Anas: “The cow is very beautiful!” Hamid: “And it is fast too.”"
+   },
+   {
+    "ar": "هَذِهِ|hadhihi أُذُنُ|udhun الْبَقَرَةِ،|baqara وَهَذَا|wa+hadha أَنْفُ|anf الْبَقَرَةِ،|baqara وَهَذِهِ|wa+hadhihi رِجْلُ|rijl الْبَقَرَةِ.|baqara",
+    "bn": "এটা গাভীর কান, এটা গাভীর নাক, আর এটা গাভীর পা।",
+    "en": "This is the cow's ear, this is the cow's nose, and this is the cow's leg."
+   },
+   {
+    "ar": "وَهَذِهِ|wa+hadhihi دَجَاجَةُ|dajaja خَالِدٍ.|khalid الدَّجَاجَةُ|dajaja وَاقِفَةٌ|waqifa عَلَى|ala رَأْسِ|ras الْبَقَرَةِ!|baqara",
+    "bn": "আর এটা খালিদের মুরগি। মুরগিটা গাভীর মাথার উপরে দাঁড়িয়ে আছে!",
+    "en": "And this is Khalid's hen. The hen is standing on the cow's head!"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «أَيْنَ|ayna اللَّبَنُ|laban يَا|ya عَمُّ؟»|amm حَامِدٌ:|hamid «هُوَ|huwa هُنَاكَ،|hunaka فِي|fi الثَّلَّاجَةِ.»|thallaja ثَلَّاجَةُ|thallaja حَامِدٍ|hamid قَدِيمَةٌ|qadima جِدًّا.|jiddan",
+    "bn": "আনাস: «চাচা, দুধ কোথায়?» হামিদ: «ওটা ওখানে, ফ্রিজে।» হামিদের ফ্রিজটা খুব পুরোনো।",
+    "en": "Anas: “Where is the milk, uncle?” Hamid: “It is there, in the fridge.” Hamid's fridge is very old."
+   },
+   {
+    "ar": "خَرَجَ|kharaja أَنَسٌ|anas مِنْ|min بَيْتِ|bayt حَامِدٍ،|hamid وَذَهَبَ|wa+dhahaba إِلَى|ila الْبَيْتِ.|bayt الشَّمْسُ|shams فِي|fi الْمَغْرِبِ.|maghrib",
+    "bn": "আনাস হামিদের বাড়ি থেকে বের হলো এবং বাড়িতে গেল। সূর্য তখন পশ্চিমে।",
+    "en": "Anas went out of Hamid's house and went home. The sun is in the west."
+   },
+   {
+    "ar": "الْأُمُّ:|umm «أَيْنَ|ayna اللَّبَنُ|laban يَا|ya أَنَسُ؟»|anas أَنَسٌ:|anas «اللَّبَنُ؟!|laban هُوَ|huwa فِي|fi ثَلَّاجَةِ|thallaja حَامِدٍ!»|hamid",
+    "bn": "মা: «আনাস, দুধ কোথায়?» আনাস: «দুধ?! ওটা তো হামিদের ফ্রিজে!»",
+    "en": "Mother: “Where is the milk, Anas?” Anas: “The milk?! It is in Hamid's fridge!”"
+   },
+   {
+    "ar": "زَيْنَبُ:|zaynab «مَا|ma هَذِهِ؟!»|hadhihi رَأْسُ|ras الْبَقَرَةِ|baqara فِي|fi النَّافِذَةِ!|nafidha",
+    "bn": "যায়নাব: «এটা কী?!» জানালায় গাভীর মাথা!",
+    "en": "Zaynab: “What is this?!” The cow's head is in the window!"
+   },
+   {
+    "ar": "أَنَسٌ:|anas «هَذِهِ|hadhihi بَقَرَةُ|baqara خَالِدٍ!|khalid هِيَ|hiya سَرِيعَةٌ|saria جِدًّا.»|jiddan",
+    "bn": "আনাস: «এটা খালিদের গাভী! সেটা খুব দ্রুত।»",
+    "en": "Anas: “This is Khalid's cow! It is very fast.”"
+   },
+   {
+    "ar": "الْأُمُّ:|umm «الْحَمْدُ|hamd لِلَّهِ!|li+allah اللَّبَنُ|laban هُنَا!»|huna",
+    "bn": "মা: «আলহামদুলিল্লাহ! দুধ তো এখানেই!»",
+    "en": "Mother: “Praise belongs to Allah! The milk is here!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "أَيْنَ الْقِدْرُ؟",
+   "bn": "হাঁড়িটা কোথায়?",
+   "en": "Where is the pot?",
+   "o": [
+    "تَحْتَ النَّافِذَةِ",
+    "فِي الثَّلَّاجَةِ",
+    "عَلَى رَأْسِ الْبَقَرَةِ",
+    "فِي بَيْتِ الْفَلَّاحِ"
+   ]
+  },
+  {
+   "q": "لِمَنِ الْبَقَرَةُ؟",
+   "bn": "গাভীটা কার?",
+   "en": "Whose is the cow?",
+   "o": [
+    "لِخَالِدٍ",
+    "لِأَنَسٍ",
+    "لِزَيْنَبَ",
+    "لِأُمِّ أَنَسٍ"
+   ]
+  },
+  {
+   "q": "أَيْنَ الدَّجَاجَةُ؟",
+   "bn": "মুরগিটা কোথায়?",
+   "en": "Where is the hen?",
+   "o": [
+    "عَلَى رَأْسِ الْبَقَرَةِ",
+    "فِي الْمَطْبَخِ",
+    "تَحْتَ النَّافِذَةِ",
+    "فِي الثَّلَّاجَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "hadhihi",
+   "a": "",
+   "b": "مِكْوَاةٌ.",
+   "o": [
+    "هَذِهِ",
+    "هَذَا",
+    "ذَلِكَ",
+    "هُوَ"
+   ],
+   "bn": "এটা একটা ইস্ত্রি।",
+   "en": "This is an iron."
+  },
+  {
+   "w": "li",
+   "a": "الْبَقَرَةُ",
+   "b": ".",
+   "o": [
+    "لِخَالِدٍ",
+    "خَالِدٌ",
+    "لِخَالِدٌ",
+    "خَالِدٍ"
+   ],
+   "bn": "গাভীটা খালিদের।",
+   "en": "The cow belongs to Khalid."
+  },
+  {
+   "w": "li",
+   "a": "",
+   "b": "هَذِهِ؟ هِيَ لِيَاسِرٍ.",
+   "o": [
+    "لِمَنْ",
+    "مَنْ",
+    "أَيْنَ",
+    "مَا"
+   ],
+   "bn": "এটা কার? এটা ইয়াসিরের।",
+   "en": "Whose is this? It belongs to Yasir."
+  },
+  {
+   "w": "aydan",
+   "a": "الْبَقَرَةُ جَمِيلَةٌ، وَهِيَ سَرِيعَةٌ",
+   "b": ".",
+   "o": [
+    "أَيْضًا",
+    "أَيْنَ",
+    "هَذِهِ",
+    "لِمَنْ"
+   ],
+   "bn": "গাভীটা সুন্দর, আর সেটা দ্রুতও।",
+   "en": "The cow is beautiful, and it is fast too."
+  },
+  {
+   "w": "jiddan",
+   "a": "الشَّايُ حَارٌّ",
+   "b": ".",
+   "o": [
+    "جِدًّا",
+    "لِمَنْ",
+    "هَذِهِ",
+    "أَيْنَ"
+   ],
+   "bn": "চা খুব গরম।",
+   "en": "The tea is very hot."
+  },
+  {
+   "w": "ukht",
+   "a": "زَيْنَبُ",
+   "b": "أَنَسٍ.",
+   "o": [
+    "أُخْتُ",
+    "ابْنُ",
+    "أُخْتٌ",
+    "عَمُّ"
+   ],
+   "bn": "যায়নাব আনাসের বোন।",
+   "en": "Zaynab is Anas's sister."
+  },
+  {
+   "w": "umm",
+   "a": "",
+   "b": "أَنَسٍ طَبِيبَةٌ.",
+   "o": [
+    "أُمُّ",
+    "ابْنُ",
+    "أُمٌّ",
+    "عَمُّ"
+   ],
+   "bn": "আনাসের মা একজন ডাক্তার।",
+   "en": "Anas's mother is a doctor."
+  },
+  {
+   "w": "tabiba",
+   "a": "أُمُّ أَنَسٍ",
+   "b": ".",
+   "o": [
+    "طَبِيبَةٌ",
+    "طَبِيبٌ",
+    "طَبِيبَةُ",
+    "طَبِيبَةٍ"
+   ],
+   "bn": "আনাসের মা একজন ডাক্তার।",
+   "en": "Anas's mother is a doctor."
+  },
+  {
+   "w": "baqara",
+   "a": "هَذِهِ",
+   "b": "الْفَلَّاحِ.",
+   "o": [
+    "بَقَرَةُ",
+    "بَقَرَةٌ",
+    "الْبَقَرَةُ",
+    "شَايُ"
+   ],
+   "bn": "এটা কৃষকের গাভী।",
+   "en": "This is the farmer's cow."
+  },
+  {
+   "w": "nafidha",
+   "a": "الْقِدْرُ تَحْتَ",
+   "b": ".",
+   "o": [
+    "النَّافِذَةِ",
+    "النَّافِذَةُ",
+    "نَافِذَةٌ",
+    "جِدًّا"
+   ],
+   "bn": "হাঁড়িটা জানালার নিচে।",
+   "en": "The pot is under the window."
+  },
+  {
+   "w": "udhun",
+   "a": "هَذِهِ",
+   "b": "الْبَقَرَةِ.",
+   "o": [
+    "أُذُنُ",
+    "أَنْفُ",
+    "أُذُنٌ",
+    "رَأْسُ"
+   ],
+   "bn": "এটা গাভীর কান।",
+   "en": "This is the cow's ear."
+  },
+  {
+   "w": "anf",
+   "a": "هَذَا",
+   "b": "الْبَقَرَةِ.",
+   "o": [
+    "أَنْفُ",
+    "أُذُنُ",
+    "رِجْلُ",
+    "أَنْفٌ"
+   ],
+   "bn": "এটা গাভীর নাক।",
+   "en": "This is the cow's nose."
+  },
+  {
+   "w": "waqifa",
+   "a": "الدَّجَاجَةُ",
+   "b": "عَلَى رَأْسِ الْبَقَرَةِ.",
+   "o": [
+    "وَاقِفَةٌ",
+    "وَاقِفٌ",
+    "وَاقِفَةُ",
+    "وَاقِفَةٍ"
+   ],
+   "bn": "মুরগিটা গাভীর মাথার উপরে দাঁড়িয়ে আছে।",
+   "en": "The hen is standing on the cow's head."
+  },
+  {
+   "w": "jamila",
+   "a": "الْبَقَرَةُ",
+   "b": "جِدًّا.",
+   "o": [
+    "جَمِيلَةٌ",
+    "جَمِيلٌ",
+    "جَمِيلَةٍ",
+    "جَمِيلَةُ"
+   ],
+   "bn": "গাভীটা খুব সুন্দর।",
+   "en": "The cow is very beautiful."
+  }
+ ]
+}

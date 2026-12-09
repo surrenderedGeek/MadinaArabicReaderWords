@@ -1,0 +1,1336 @@
+{
+ "book": 6,
+ "lesson": 4,
+ "title": {
+  "en": "Doer and done-to: participles",
+  "bn": "কর্তা ও কর্ম: ইসমে ফায়েল ও মাফঊল"
+ },
+ "focus": {
+  "en": "The active participle (اسْمُ الْفَاعِلِ) is a noun on the pattern فَاعِلٌ that names the doer: كَتَبَ ← كَاتِبٌ, سَرَقَ ← سَارِقٌ. The passive participle (اسْمُ الْمَفْعُولِ) is on the pattern مَفْعُولٌ and names what the action happens to: سَرَقَ ← مَسْرُوقٌ. The Hijazi مَا works like لَيْسَ: مَا الْبَيْتُ جَدِيداً or مَا الْبَيْتُ بِجَدِيدٍ.",
+  "bn": "ইসমে ফায়েল (اسْمُ الْفَاعِلِ) হলো فَاعِلٌ ওজনের বিশেষ্য, যে কাজটি করে তাকে বোঝায়: كَتَبَ ← كَاتِبٌ, سَرَقَ ← سَارِقٌ। ইসমে মাফঊল (اسْمُ الْمَفْعُولِ) হলো مَفْعُولٌ ওজনের বিশেষ্য, যার ওপর কাজটি ঘটে তাকে বোঝায়: سَرَقَ ← مَسْرُوقٌ। হিজাযি مَا لَيْسَ-এর মতো কাজ করে: مَا الْبَيْتُ جَدِيداً অথবা مَا الْبَيْتُ بِجَدِيدٍ।"
+ },
+ "words": {
+  "natija": {
+   "ar": "نَتِيجَةٌ",
+   "bn": "ফলাফল",
+   "en": "result",
+   "t": "n",
+   "g": "f",
+   "pl": "نَتَائِجُ"
+  },
+  "qufl": {
+   "ar": "قُفْلٌ",
+   "bn": "তালা",
+   "en": "lock",
+   "t": "n",
+   "g": "m",
+   "pl": "أَقْفَالٌ"
+  },
+  "masruq": {
+   "ar": "مَسْرُوقٌ",
+   "bn": "চুরি-যাওয়া",
+   "en": "stolen",
+   "t": "a",
+   "note_en": "Passive participle of سَرَقَ, on the pattern مَفْعُولٌ.",
+   "note_bn": "سَرَقَ-এর ইসমে মাফঊল, مَفْعُولٌ ওজনে।"
+  },
+  "qari": {
+   "ar": "قَارِئٌ",
+   "bn": "পাঠক, কারী",
+   "en": "reader",
+   "t": "n",
+   "g": "m"
+  },
+  "hafiz": {
+   "ar": "حَافِظٌ",
+   "bn": "হাফেজ, মুখস্থকারী",
+   "en": "one who has memorised",
+   "t": "n",
+   "g": "m"
+  },
+  "katib": {
+   "ar": "كَاتِبٌ",
+   "bn": "লেখক",
+   "en": "writer",
+   "t": "n",
+   "g": "m",
+   "note_en": "Active participle of كَتَبَ.",
+   "note_bn": "كَتَبَ-এর ইসমে ফায়েল।"
+  },
+  "dhahib": {
+   "ar": "ذَاهِبٌ",
+   "bn": "গমনকারী, যে যাচ্ছে",
+   "en": "going, one who goes",
+   "t": "a",
+   "note_en": "Active participle of ذَهَبَ.",
+   "note_bn": "ذَهَبَ-এর ইসমে ফায়েল।"
+  },
+  "jahil": {
+   "ar": "جَاهِلٌ",
+   "bn": "অজ্ঞ, মূর্খ",
+   "en": "ignorant",
+   "t": "a"
+  },
+  "khaliq": {
+   "ar": "خَالِقٌ",
+   "bn": "স্রষ্টা",
+   "en": "creator",
+   "t": "n",
+   "g": "m",
+   "note_en": "Active participle of خَلَقَ.",
+   "note_bn": "خَلَقَ-এর ইসমে ফায়েল।"
+  },
+  "makhluq": {
+   "ar": "مَخْلُوقٌ",
+   "bn": "সৃষ্ট জীব",
+   "en": "creature, created being",
+   "t": "n",
+   "g": "m",
+   "note_en": "Passive participle of خَلَقَ.",
+   "note_bn": "خَلَقَ-এর ইসমে মাফঊল।"
+  },
+  "madhbuh": {
+   "ar": "مَذْبُوحٌ",
+   "bn": "জবাই করা",
+   "en": "slaughtered",
+   "t": "a"
+  },
+  "masluq": {
+   "ar": "مَسْلُوقٌ",
+   "bn": "সেদ্ধ",
+   "en": "boiled",
+   "t": "a"
+  },
+  "dajaj": {
+   "ar": "دَجَاجٌ",
+   "bn": "মুরগি",
+   "en": "chicken",
+   "t": "n",
+   "g": "m"
+  },
+  "sabir": {
+   "ar": "صَابِرٌ",
+   "bn": "ধৈর্যশীল",
+   "en": "patient",
+   "t": "a"
+  },
+  "yatim": {
+   "ar": "يَتِيمٌ",
+   "bn": "এতিম",
+   "en": "orphan",
+   "t": "n",
+   "g": "m",
+   "pl": "أَيْتَامٌ"
+  },
+  "taa": {
+   "ar": "طَاعَةٌ",
+   "bn": "আনুগত্য",
+   "en": "obedience",
+   "t": "n",
+   "g": "f"
+  },
+  "masiya": {
+   "ar": "مَعْصِيَةٌ",
+   "bn": "অবাধ্যতা, গুনাহ",
+   "en": "disobedience, sin",
+   "t": "n",
+   "g": "f"
+  },
+  "sariqa": {
+   "ar": "سَرِقَةٌ",
+   "bn": "চুরি",
+   "en": "theft",
+   "t": "n",
+   "g": "f",
+   "pl": "سَرِقَاتٌ"
+  },
+  "ism_fail": {
+   "ar": "اسْمُ الْفَاعِلِ",
+   "bn": "ইসমে ফায়েল (কর্তৃবাচক বিশেষ্য)",
+   "en": "active participle",
+   "t": "x",
+   "note_en": "A noun on the pattern فَاعِلٌ for the one who does the action: كَتَبَ ← كَاتِبٌ.",
+   "note_bn": "যে কাজটি করে তাকে বোঝায়, فَاعِلٌ ওজনে: كَتَبَ ← كَاتِبٌ।"
+  },
+  "ism_mafool": {
+   "ar": "اسْمُ الْمَفْعُولِ",
+   "bn": "ইসমে মাফঊল (কর্মবাচক বিশেষ্য)",
+   "en": "passive participle",
+   "t": "x",
+   "note_en": "A noun on the pattern مَفْعُولٌ for what the action happens to: كَتَبَ ← مَكْتُوبٌ.",
+   "note_bn": "যার ওপর কাজটি ঘটে তাকে বোঝায়, مَفْعُولٌ ওজনে: كَتَبَ ← مَكْتُوبٌ।"
+  },
+  "ma_hijaziyya": {
+   "ar": "مَا الْحِجَازِيَّةُ",
+   "bn": "হিজাযি মা",
+   "en": "the Hijazi mā",
+   "t": "x",
+   "note_en": "مَا that works like لَيْسَ: مَا الْبَيْتُ جَدِيداً.",
+   "note_bn": "لَيْسَ-এর মতো কাজ করে: مَا الْبَيْتُ جَدِيداً।"
+  },
+  "kafala": {
+   "ar": "كَفَلَ",
+   "bn": "ভরণপোষণ করা, দায়িত্ব নেওয়া",
+   "en": "to support, provide for",
+   "t": "v",
+   "pres": "يَكْفُلُ",
+   "mas": "كَفَالَةٌ"
+  },
+  "nahara": {
+   "ar": "نَهَرَ",
+   "bn": "ধমক দেওয়া",
+   "en": "to chide, rebuff",
+   "t": "v",
+   "pres": "يَنْهَرُ",
+   "mas": "نَهْرٌ"
+  },
+  "kariha": {
+   "ar": "كَرِهَ",
+   "bn": "অপছন্দ করা, ঘৃণা করা",
+   "en": "to hate, dislike",
+   "t": "v",
+   "pres": "يَكْرَهُ",
+   "mas": "كُرْهٌ"
+  },
+  "farra": {
+   "ar": "فَرَّ",
+   "bn": "পালানো",
+   "en": "to flee, run away",
+   "t": "v",
+   "pres": "يَفِرُّ",
+   "mas": "فِرَارٌ"
+  },
+  "ashara": {
+   "ar": "أَشَارَ",
+   "bn": "(إِلَى) ইশারা করা",
+   "en": "to point (to)",
+   "t": "v",
+   "pres": "يُشِيرُ",
+   "mas": "إِشَارَةٌ"
+  },
+  "ghalib": {
+   "ar": "غَالِبٌ",
+   "bn": "গালিব",
+   "en": "Ghalib",
+   "t": "m"
+  },
+  "arif": {
+   "ar": "عَارِفٌ",
+   "bn": "আরিফ",
+   "en": "Arif",
+   "t": "m"
+  },
+  "mansur": {
+   "ar": "مَنْصُورٌ",
+   "bn": "মানসুর",
+   "en": "Mansur",
+   "t": "m"
+  },
+  "fatih": {
+   "ar": "فَاتِحٌ",
+   "bn": "বিজয়ী",
+   "en": "conqueror",
+   "t": "n",
+   "g": "m",
+   "pl": "فَاتِحُونَ"
+  },
+  "jiha": {
+   "ar": "جِهَةٌ",
+   "bn": "দিক, পাশ",
+   "en": "side, direction, quarter",
+   "t": "n",
+   "g": "f",
+   "pl": "جِهَاتٌ"
+  },
+  "jazaa": {
+   "ar": "جَزَاءٌ",
+   "bn": "প্রতিদান",
+   "en": "recompense, reward",
+   "t": "n",
+   "g": "m"
+  },
+  "mankib": {
+   "ar": "مَنْكِبٌ",
+   "bn": "কাঁধ",
+   "en": "shoulder",
+   "t": "n",
+   "g": "m",
+   "pl": "مَنَاكِبُ"
+  },
+  "jamr": {
+   "ar": "جَمْرٌ",
+   "bn": "জ্বলন্ত কয়লা, অঙ্গার",
+   "en": "live coal",
+   "t": "n",
+   "g": "m"
+  },
+  "nawa": {
+   "ar": "نَوَاةٌ",
+   "bn": "আঁটি, বীজ",
+   "en": "fruit stone, kernel",
+   "t": "n",
+   "g": "f",
+   "pl": "نَوًى"
+  },
+  "sabbaba": {
+   "ar": "سَبَّابَةٌ",
+   "bn": "তর্জনী",
+   "en": "index finger",
+   "t": "n",
+   "g": "f"
+  },
+  "wusta": {
+   "ar": "الْوُسْطَى",
+   "bn": "মধ্যমা",
+   "en": "middle finger",
+   "t": "n",
+   "g": "f"
+  },
+  "majusi": {
+   "ar": "مَجُوسِيٌّ",
+   "bn": "অগ্নিপূজক",
+   "en": "Zoroastrian, fire-worshipper",
+   "t": "n",
+   "g": "m",
+   "pl": "مَجُوسٌ"
+  },
+  "andalus": {
+   "ar": "الْأَنْدَلُسُ",
+   "bn": "আন্দালুস (স্পেন)",
+   "en": "Al-Andalus (Spain)",
+   "t": "c"
+  },
+  "sigha": {
+   "ar": "صِيغَةٌ",
+   "bn": "শব্দের রূপ, সীগাহ",
+   "en": "form of a word",
+   "t": "n",
+   "g": "f",
+   "pl": "صِيَغٌ"
+  },
+  "zann": {
+   "ar": "ظَنٌّ",
+   "bn": "ধারণা, অনুমান",
+   "en": "conjecture",
+   "t": "n",
+   "g": "m",
+   "pl": "ظُنُونٌ"
+  },
+  "zaman": {
+   "ar": "زَمَانٌ",
+   "bn": "সময়, কাল",
+   "en": "period of time",
+   "t": "n",
+   "g": "m",
+   "pl": "أَزْمِنَةٌ"
+  },
+  "shahri": {
+   "ar": "شَهْرِيٌّ",
+   "bn": "মাসিক",
+   "en": "monthly",
+   "t": "a"
+  },
+  "mafsul": {
+   "ar": "مَفْصُولٌ",
+   "bn": "বহিষ্কৃত",
+   "en": "expelled, dismissed",
+   "t": "a"
+  },
+  "muqim": {
+   "ar": "مُقِيمٌ",
+   "bn": "স্থায়ী",
+   "en": "lasting, permanent",
+   "t": "a"
+  },
+  "nasikh": {
+   "ar": "نَاسِخٌ",
+   "bn": "টাইপিস্ট, লিপিকার",
+   "en": "typist, copyist",
+   "t": "n",
+   "g": "m",
+   "pl": "نُسَّاخٌ"
+  },
+  "abir_sabil": {
+   "ar": "عَابِرُ سَبِيلٍ",
+   "bn": "পথিক, পথচারী",
+   "en": "wayfarer, traveller",
+   "t": "x",
+   "note_en": "Plural: عَابِرُو سَبِيلٍ.",
+   "note_bn": "বহুবচন: عَابِرُو سَبِيلٍ।"
+  },
+  "abara": {
+   "ar": "عَبَرَ",
+   "bn": "পার হওয়া",
+   "en": "to cross",
+   "t": "v",
+   "pres": "يَعْبُرُ",
+   "mas": "عُبُورٌ"
+  },
+  "salaqa": {
+   "ar": "سَلَقَ",
+   "bn": "সেদ্ধ করা",
+   "en": "to boil",
+   "t": "v",
+   "pres": "يَسْلُقُ",
+   "mas": "سَلْقٌ"
+  },
+  "dafana": {
+   "ar": "دَفَنَ",
+   "bn": "দাফন করা, কবর দেওয়া",
+   "en": "to bury",
+   "t": "v",
+   "pres": "يَدْفِنُ",
+   "mas": "دَفْنٌ"
+  },
+  "bara_a": {
+   "ar": "بَرَأَ",
+   "bn": "সৃষ্টি করা",
+   "en": "to create",
+   "t": "v",
+   "pres": "يَبْرَأُ",
+   "mas": "بَرْءٌ"
+  },
+  "jahila": {
+   "ar": "جَهِلَ",
+   "bn": "অজ্ঞ থাকা",
+   "en": "to be ignorant",
+   "t": "v",
+   "pres": "يَجْهَلُ",
+   "mas": "جَهْلٌ"
+  },
+  "falaqa": {
+   "ar": "فَلَقَ",
+   "bn": "বিদীর্ণ করা",
+   "en": "to split, cleave",
+   "t": "v",
+   "pres": "يَفْلِقُ",
+   "mas": "فَلْقٌ"
+  },
+  "aqala": {
+   "ar": "عَقَلَ",
+   "bn": "বোঝা",
+   "en": "to understand",
+   "t": "v",
+   "pres": "يَعْقِلُ",
+   "mas": "عَقْلٌ"
+  },
+  "naqala": {
+   "ar": "نَقَلَ",
+   "bn": "সরিয়ে নেওয়া, স্থানান্তর করা",
+   "en": "to move, remove",
+   "t": "v",
+   "pres": "يَنْقُلُ",
+   "mas": "نَقْلٌ"
+  },
+  "kasaba": {
+   "ar": "كَسَبَ",
+   "bn": "উপার্জন করা",
+   "en": "to earn",
+   "t": "v",
+   "pres": "يَكْسِبُ",
+   "mas": "كَسْبٌ"
+  },
+  "ishtaqqa": {
+   "ar": "اشْتَقَّ",
+   "bn": "(শব্দ) নিষ্পন্ন করা",
+   "en": "to derive (a word)",
+   "t": "v",
+   "pres": "يَشْتَقُّ",
+   "mas": "اشْتِقَاقٌ"
+  },
+  "saagha": {
+   "ar": "صَاغَ",
+   "bn": "(শব্দ) গঠন করা",
+   "en": "to form (a word)",
+   "t": "v",
+   "pres": "يَصُوغُ",
+   "mas": "صَوْغٌ"
+  },
+  "farraja": {
+   "ar": "فَرَّجَ",
+   "bn": "ফাঁক করা, আলাদা রাখা",
+   "en": "to keep apart",
+   "t": "v",
+   "pres": "يُفَرِّجُ",
+   "mas": "تَفْرِيجٌ"
+  },
+  "asifa": {
+   "ar": "أَسِفَ",
+   "bn": "দুঃখিত হওয়া",
+   "en": "to be sorry",
+   "t": "v",
+   "pres": "يَأْسَفُ",
+   "mas": "أَسَفٌ"
+  }
+ },
+ "known": {
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "ikhtibar": {
+   "ar": "اخْتِبَارٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination",
+   "b": 2,
+   "l": 5
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "najih": {
+   "ar": "نَاجِحٌ",
+   "bn": "উত্তীর্ণ, সফল",
+   "en": "successful, one who passed",
+   "b": 3,
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "antum": {
+   "ar": "أَنْتُمْ",
+   "bn": "তোমরা",
+   "en": "you (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "b": 1,
+   "l": 4
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -র",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "masrur": {
+   "ar": "مَسْرُورٌ",
+   "bn": "আনন্দিত",
+   "en": "happy",
+   "b": 3,
+   "l": 2
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে",
+   "en": "O",
+   "b": 1,
+   "l": 5
+  },
+  "ustadh": {
+   "ar": "أُسْتَاذٌ",
+   "bn": "শিক্ষক, ওস্তাদ",
+   "en": "teacher",
+   "b": 1,
+   "l": 5
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then",
+   "b": 3,
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "maksur": {
+   "ar": "مَكْسُورٌ",
+   "bn": "ভাঙা",
+   "en": "broken",
+   "b": 1,
+   "l": 3
+  },
+  "kasara": {
+   "ar": "كَسَرَ",
+   "bn": "ভাঙা",
+   "en": "to break",
+   "b": 3,
+   "l": 5
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his, him",
+   "b": 1,
+   "l": 10
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "(প্রশ্নবোধক অব্যয়)",
+   "en": "is...? (question particle)",
+   "b": 1,
+   "l": 1
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "layl": {
+   "ar": "لَيْلٌ",
+   "bn": "রাত",
+   "en": "night",
+   "b": 5,
+   "l": 8
+  },
+  "mal": {
+   "ar": "مَالٌ",
+   "bn": "সম্পদ, টাকাপয়সা",
+   "en": "money",
+   "b": 3,
+   "l": 1
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag",
+   "b": 1,
+   "l": 5
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "walad": {
+   "ar": "وَلَدٌ",
+   "bn": "ছেলে",
+   "en": "boy",
+   "b": 1,
+   "l": 1
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে, নিকটে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "nafidha": {
+   "ar": "نَافِذَةٌ",
+   "bn": "জানালা",
+   "en": "window",
+   "b": 1,
+   "l": 6
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন",
+   "en": "to, that",
+   "b": 4,
+   "l": 7
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, অতঃপর",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "la_nahiya": {
+   "ar": "لَا النَّاهِيَةُ",
+   "bn": "নিষেধের لَا (করো না)",
+   "en": "lā of prohibition",
+   "b": 4,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক)",
+   "en": "did not",
+   "b": 5,
+   "l": 1
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "amsi": {
+   "ar": "أَمْسِ",
+   "bn": "গতকাল",
+   "en": "yesterday",
+   "b": 3,
+   "l": 3
+  },
+  "asif": {
+   "ar": "آسِفٌ",
+   "bn": "দুঃখিত",
+   "en": "sorry",
+   "b": 4,
+   "l": 9
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এই (পুংলিঙ্গ)",
+   "en": "this",
+   "b": 1,
+   "l": 1
+  },
+  "gharib": {
+   "ar": "غَرِيبٌ",
+   "bn": "অপরিচিত লোক",
+   "en": "stranger",
+   "b": 4,
+   "l": 4
+  },
+  "khayr": {
+   "ar": "خَيْرٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 2,
+   "l": 2
+  },
+  "insha_allah": {
+   "ar": "إِنْ شَاءَ اللَّهُ",
+   "bn": "ইনশাআল্লাহ",
+   "en": "if Allah wills",
+   "b": 2,
+   "l": 5
+  },
+  "darasa": {
+   "ar": "دَرَسَ",
+   "bn": "পড়াশোনা করা",
+   "en": "to study",
+   "b": 4,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "jayyid": {
+   "ar": "جَيِّدٌ",
+   "bn": "ভালো",
+   "en": "good",
+   "b": 3,
+   "l": 2
+  },
+  "jami": {
+   "ar": "الْجَمِيعُ",
+   "bn": "সবাই",
+   "en": "everyone",
+   "b": 3,
+   "l": 7
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "kullukum": {
+   "ar": "كُلُّكُمْ",
+   "bn": "তোমরা সবাই",
+   "en": "all of you",
+   "b": 2,
+   "l": 9
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে, -এর উপর",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (m.)",
+   "b": 1,
+   "l": 4
+  },
+  "la_nafiya": {
+   "ar": "لَا النَّافِيَةُ",
+   "bn": "না-বোধক لَا",
+   "en": "lā of negation",
+   "b": 4,
+   "l": 5
+  },
+  "rasib": {
+   "ar": "رَاسِبٌ",
+   "bn": "(পরীক্ষায়) ফেল করা ছাত্র",
+   "en": "one who has failed",
+   "b": 6,
+   "l": 2
+  },
+  "sariq": {
+   "ar": "سَارِقٌ",
+   "bn": "চোর",
+   "en": "thief",
+   "b": 6,
+   "l": 3
+  },
+  "saraqa": {
+   "ar": "سَرَقَ",
+   "bn": "চুরি করা",
+   "en": "to steal",
+   "b": 6,
+   "l": 3
+  },
+  "harith": {
+   "ar": "الْحَارِثُ",
+   "bn": "আল-হারিস",
+   "en": "Al-Harith",
+   "b": 6,
+   "l": 3
+  },
+  "qabada": {
+   "ar": "قَبَضَ",
+   "bn": "ধরা, গ্রেপ্তার করা",
+   "en": "to seize, to grasp",
+   "b": 6,
+   "l": 3
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْقُفْلُ الْمَكْسُورُ",
+   "bn": "ভাঙা তালা",
+   "en": "The Broken Lock"
+  },
+  "lines": [
+   {
+    "ar": "الْيَوْمَ|alyawma نَتِيجَةُ|natija الِاخْتِبَارِ|ikhtibar فِي|fi فَصْلِنَا.|fasl+na",
+    "bn": "আজ আমাদের ক্লাসে পরীক্ষার ফলাফল।",
+    "en": "Today is the result of the exam in our class."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «كُلُّكُمْ|kullukum نَاجِحُونَ،|najih وَمَا|wa+ma_hijaziyya أَنْتُمْ|antum بِرَاسِبِينَ.»|bi+rasib",
+    "bn": "শিক্ষক বললেন: «তোমরা সবাই উত্তীর্ণ, তোমরা কেউ ফেল করোনি।»",
+    "en": "The teacher said: “All of you have passed, and none of you is a failure.”"
+   },
+   {
+    "ar": "قَالَ|qala خَالِدٌ:|khalid «الْحَمْدُ|hamd لِلَّهِ!|li+allah نَحْنُ|nahnu مَسْرُورُونَ|masrur يَا|ya أُسْتَاذُ.»|ustadh",
+    "bn": "খালিদ বলল: «আলহামদুলিল্লাহ! আমরা খুশি, ওস্তাদ।»",
+    "en": "Khalid said: “Praise be to Allah! We are happy, teacher.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma ذَهَبَ|dhahaba الْحَارِثُ|harith إِلَى|ila الْبَابِ|bab وَقَالَ:|wa+qala «الْقُفْلُ|qufl مَكْسُورٌ!»|maksur",
+    "bn": "তারপর হারিস দরজার কাছে গেল এবং বলল: «তালাটা ভাঙা!»",
+    "en": "Then Al-Harith went to the door and said: “The lock is broken!”"
+   },
+   {
+    "ar": "أَشَارَ|ashara الْمُدَرِّسُ|mudarris إِلَى|ila الْقُفْلِ|qufl وَقَالَ:|wa+qala «مَنْ|man كَسَرَهُ؟»|kasara+hu",
+    "bn": "শিক্ষক তালাটার দিকে ইশারা করে বললেন: «কে এটা ভেঙেছে?»",
+    "en": "The teacher pointed to the lock and said: “Who broke it?”"
+   },
+   {
+    "ar": "قَالَ|qala غَالِبٌ:|ghalib «أَدَخَلَ|a+dakhala سَارِقٌ|sariq الْفَصْلَ|fasl مِنْ|min جِهَةِ|jiha النَّافِذَةِ|nafidha فِي|fi اللَّيْلِ؟»|layl",
+    "bn": "গালিব বলল: «রাতে কোনো চোর কি জানালার দিক দিয়ে ক্লাসে ঢুকেছিল?»",
+    "en": "Ghalib said: “Did a thief enter the classroom at night from the side of the window?”"
+   },
+   {
+    "ar": "قَالَ|qala عَارِفٌ:|arif «مَا|ma_hijaziyya الْمَالُ|mal مَسْرُوقاً،|masruq وَالْكُتُبُ|wa+kutub هُنَا.»|huna",
+    "bn": "আরিফ বলল: «টাকা তো চুরি যায়নি, আর বইগুলো এখানেই আছে।»",
+    "en": "Arif said: “The money is not stolen, and the books are here.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «لَكِنْ|lakin أَيْنَ|ayna الدَّجَاجُ|dajaj الْمَسْلُوقُ؟|masluq كَانَ|kana فِي|fi الْحَقِيبَةِ.»|haqiba",
+    "bn": "শিক্ষক বললেন: «কিন্তু সেদ্ধ মুরগিটা কোথায়? ওটা ব্যাগে ছিল।»",
+    "en": "The teacher said: “But where is the boiled chicken? It was in the bag.”"
+   },
+   {
+    "ar": "قَالَ|qala مَنْصُورٌ:|mansur «رَأَيْتُ|raa وَلَداً|walad صَغِيراً|saghir عِنْدَ|inda النَّافِذَةِ!»|nafidha",
+    "bn": "মানসুর বলল: «আমি জানালার কাছে একটা ছোট ছেলে দেখেছি!»",
+    "en": "Mansur said: “I saw a small boy by the window!”"
+   },
+   {
+    "ar": "أَرَادَ|arada الْوَلَدُ|walad أَنْ|an_sub يَفِرَّ،|farra فَقَبَضَ|fa+qabada مَنْصُورٌ|mansur عَلَى|ala مَنْكِبِهِ.|mankib+hu",
+    "bn": "ছেলেটি পালাতে চাইল, তাই মানসুর তার কাঁধ চেপে ধরল।",
+    "en": "The boy wanted to run away, so Mansur caught hold of his shoulder."
+   },
+   {
+    "ar": "قَالَ|qala مَنْصُورٌ:|mansur «لَا|la_nahiya تَفِرَّ|farra يَا|ya وَلَدُ!|walad أَسَرَقْتَ|a+saraqa الدَّجَاجَ؟»|dajaj",
+    "bn": "মানসুর বলল: «পালিয়ো না, ছেলে! তুমি কি মুরগিটা চুরি করেছ?»",
+    "en": "Mansur said: “Don’t run away, boy! Did you steal the chicken?”"
+   },
+   {
+    "ar": "قَالَ|qala الْوَلَدُ:|walad «أَنَا|ana يَتِيمٌ،|yatim وَلَمْ|wa+lam آكُلْ|akala أَمْسِ|amsi وَالْيَوْمَ.|wa+alyawma أَنَا|ana آسِفٌ|asif يَا|ya أُسْتَاذُ.»|ustadh",
+    "bn": "ছেলেটি বলল: «আমি এতিম, গতকাল আর আজ আমি কিছু খাইনি। আমি দুঃখিত, ওস্তাদ।»",
+    "en": "The boy said: “I am an orphan, and I have not eaten yesterday or today. I am sorry, teacher.”"
+   },
+   {
+    "ar": "قَالَ|qala غَالِبٌ:|ghalib «هَذَا|hadha سَارِقٌ!|sariq السَّرِقَةُ|sariqa مَعْصِيَةٌ.»|masiya",
+    "bn": "গালিব বলল: «এ তো চোর! চুরি করা গুনাহ।»",
+    "en": "Ghalib said: “This is a thief! Theft is a sin.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «لَا|la_nahiya تَنْهَرْهُ|nahara+hu يَا|ya غَالِبُ،|ghalib فَأَنْتَ|fa+anta صَابِرٌ.»|sabir",
+    "bn": "শিক্ষক বললেন: «ওকে ধমক দিয়ো না, গালিব, তুমি তো ধৈর্যশীল।»",
+    "en": "The teacher said: “Do not scold him, Ghalib, for you are patient.”"
+   },
+   {
+    "ar": "أَنَا|ana أَكْرَهُ|kariha السَّرِقَةَ،|sariqa لَكِنْ|lakin لَا|la_nafiya أَكْرَهُ|kariha الْوَلَدَ.|walad هُوَ|huwa يَتِيمٌ|yatim وَغَرِيبٌ.|wa+gharib",
+    "bn": "আমি চুরি অপছন্দ করি, কিন্তু ছেলেটিকে অপছন্দ করি না। সে এতিম আর অপরিচিত।",
+    "en": "I hate theft, but I do not hate the boy. He is an orphan and a stranger."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «اللَّهُ|allah خَالِقُنَا|khaliq+na وَنَحْنُ|wa+nahnu مَخْلُوقُونَ،|makhluq وَجَزَاءُ|wa+jazaa الطَّاعَةِ|taa خَيْرٌ.»|khayr",
+    "bn": "শিক্ষক বললেন: «আল্লাহ আমাদের স্রষ্টা আর আমরা সৃষ্ট জীব, আর আনুগত্যের প্রতিদান কল্যাণ।»",
+    "en": "The teacher said: “Allah is our Creator and we are His creatures, and the reward of obedience is good.”"
+   },
+   {
+    "ar": "أَنَا|ana أَكْفُلُ|kafala الْوَلَدَ|walad إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ،|insha_allah وَهُوَ|wa+huwa يَدْرُسُ|darasa مَعَكُمْ.|maa+kum",
+    "bn": "আমি ছেলেটির দায়িত্ব নেব, ইনশাআল্লাহ, আর সে তোমাদের সাথে পড়বে।",
+    "en": "I will support the boy, God willing, and he will study with you."
+   },
+   {
+    "ar": "«سَارِقٌ»|sariq اسْمُ|ism_fail الْفَاعِلِ|ism_fail مِنْ|min سَرَقَ،|saraqa وَمَسْرُوقٌ|wa+masruq اسْمُ|ism_mafool الْمَفْعُولِ.|ism_mafool",
+    "bn": "«سَارِقٌ» হলো سَرَقَ থেকে ইসমে ফায়েল, আর «مَسْرُوقٌ» হলো ইসমে মাফঊল।",
+    "en": "“سَارِقٌ” is the active participle of سَرَقَ, and “مَسْرُوقٌ” is the passive participle."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «وَمَنْ|wa+man قَارِئٌ|qari جَيِّدٌ|jayyid فِي|fi الْفَصْلِ؟»|fasl",
+    "bn": "শিক্ষক বললেন: «আর ক্লাসে ভালো পাঠক কে?»",
+    "en": "The teacher said: “And who is a good reader in the class?”"
+   },
+   {
+    "ar": "قَالَ|qala خَالِدٌ:|khalid «عَارِفٌ|arif قَارِئٌ|qari جَيِّدٌ،|jayyid وَمَنْصُورٌ|wa+mansur حَافِظٌ.»|hafiz",
+    "bn": "খালিদ বলল: «আরিফ ভালো পাঠক, আর মানসুর হাফেজ।»",
+    "en": "Khalid said: “Arif is a good reader, and Mansur is a hafiz.”"
+   },
+   {
+    "ar": "قَالَ|qala غَالِبٌ:|ghalib «وَأَنَا|wa+ana كَاتِبٌ|katib جَيِّدٌ،|jayyid وَمَا|wa+ma_hijaziyya أَنَا|ana بِجَاهِلٍ!»|bi+jahil",
+    "bn": "গালিব বলল: «আর আমি ভালো লেখক, আমি মোটেই অজ্ঞ নই!»",
+    "en": "Ghalib said: “And I am a good writer, I am not ignorant at all!”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدَرِّسُ:|mudarris «غَداً|ghadan أَشْتَرِي|ishtara قُفْلاً|qufl جَيِّداً|jayyid وَدَجَاجاً|wa+dajaj مَذْبُوحاً|madhbuh لِلْوَلَدِ.|li+walad مَنْ|man ذَاهِبٌ|dhahib مَعِي|maa+i إِلَى|ila السُّوقِ؟»|suq",
+    "bn": "শিক্ষক বললেন: «কাল আমি একটা ভালো তালা কিনব আর ছেলেটির জন্য জবাই-করা মুরগি। আমার সাথে বাজারে কে যাচ্ছে?»",
+    "en": "The teacher said: “Tomorrow I will buy a good lock and a slaughtered chicken for the boy. Who is going to the market with me?”"
+   },
+   {
+    "ar": "قَالَ|qala الْجَمِيعُ:|jami «نَحْنُ|nahnu ذَاهِبُونَ|dhahib إِنْ|insha_allah شَاءَ|insha_allah اللَّهُ!»|insha_allah",
+    "bn": "সবাই বলল: «আমরা যাচ্ছি, ইনশাআল্লাহ!»",
+    "en": "Everyone said: “We are going, God willing!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "مَا الْمَكْسُورُ فِي الْفَصْلِ؟",
+   "bn": "ক্লাসে কী ভাঙা?",
+   "en": "What is broken in the classroom?",
+   "o": [
+    "الْقُفْلُ",
+    "الْقَلَمُ",
+    "النَّافِذَةُ",
+    "السَّبُّورَةُ"
+   ]
+  },
+  {
+   "q": "مَنْ سَرَقَ الدَّجَاجَ؟",
+   "bn": "মুরগিটা কে চুরি করেছে?",
+   "en": "Who stole the chicken?",
+   "o": [
+    "وَلَدٌ يَتِيمٌ",
+    "خَالِدٌ",
+    "عَارِفٌ",
+    "غَالِبٌ"
+   ]
+  },
+  {
+   "q": "مَاذَا يَشْتَرِي الْمُدَرِّسُ غَداً؟",
+   "bn": "শিক্ষক কাল কী কিনবেন?",
+   "en": "What will the teacher buy tomorrow?",
+   "o": [
+    "قُفْلاً جَيِّداً",
+    "سَاعَةً",
+    "حَقِيبَةً",
+    "نَافِذَةً"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "natija",
+   "a": "هَذِهِ",
+   "b": "الِاخْتِبَارِ.",
+   "o": [
+    "نَتِيجَةُ",
+    "قُفْلُ",
+    "دَجَاجُ",
+    "يَتِيمُ"
+   ],
+   "bn": "এটা পরীক্ষার ফলাফল।",
+   "en": "This is the result of the exam."
+  },
+  {
+   "w": "qufl",
+   "a": "",
+   "b": "مَكْسُورٌ.",
+   "o": [
+    "الْقُفْلُ",
+    "الدَّجَاجُ",
+    "الْمَاءُ",
+    "النَّتِيجَةُ"
+   ],
+   "bn": "তালাটা ভাঙা।",
+   "en": "The lock is broken."
+  },
+  {
+   "w": "masruq",
+   "a": "مَا الْمَالُ",
+   "b": ".",
+   "o": [
+    "بِمَسْرُوقٍ",
+    "بِمَسْرُوقاً",
+    "بِمَسْرُوقٌ",
+    "بِمَسْرُوقَ"
+   ],
+   "bn": "টাকা চুরি যায়নি।",
+   "en": "The money is not stolen."
+  },
+  {
+   "w": "qari",
+   "a": "عَارِفٌ",
+   "b": "جَيِّدٌ.",
+   "o": [
+    "قَارِئٌ",
+    "قُفْلٌ",
+    "دَجَاجٌ",
+    "نَتِيجَةٌ"
+   ],
+   "bn": "আরিফ একজন ভালো পাঠক।",
+   "en": "Arif is a good reader."
+  },
+  {
+   "w": "katib",
+   "a": "",
+   "b": "يَكْتُبُ بِالْقَلَمِ.",
+   "o": [
+    "الْكَاتِبُ",
+    "الْقُفْلُ",
+    "الدَّجَاجُ",
+    "الْبَابُ"
+   ],
+   "bn": "লেখক কলম দিয়ে লেখে।",
+   "en": "The writer writes with a pen."
+  },
+  {
+   "w": "yatim",
+   "a": "هَذَا الْوَلَدُ",
+   "b": "وَغَرِيبٌ.",
+   "o": [
+    "يَتِيمٌ",
+    "مَكْسُورٌ",
+    "مَذْبُوحٌ",
+    "مَسْلُوقٌ"
+   ],
+   "bn": "এই ছেলেটি এতিম আর অপরিচিত।",
+   "en": "This boy is an orphan and a stranger."
+  },
+  {
+   "w": "masluq",
+   "a": "أَكَلْتُ الدَّجَاجَ",
+   "b": ".",
+   "o": [
+    "الْمَسْلُوقَ",
+    "الْمَكْسُورَ",
+    "الْمَفْتُوحَ",
+    "الْغَافِلَ"
+   ],
+   "bn": "আমি সেদ্ধ মুরগি খেয়েছি।",
+   "en": "I ate the boiled chicken."
+  },
+  {
+   "w": "kafala",
+   "a": "الْعَمُّ",
+   "b": "الْيَتِيمَ.",
+   "o": [
+    "يَكْفُلُ",
+    "يَذْهَبُ",
+    "يَجْلِسُ",
+    "يَرْجِعُ"
+   ],
+   "bn": "চাচা এতিমটির দায়িত্ব নেন।",
+   "en": "The uncle supports the orphan."
+  },
+  {
+   "w": "nahara",
+   "a": "لَا",
+   "b": "الْوَلَدَ.",
+   "o": [
+    "تَنْهَرِ",
+    "تَذْهَبِ",
+    "تَجْلِسِ",
+    "تَرْجِعِ"
+   ],
+   "bn": "ছেলেটিকে ধমক দিয়ো না।",
+   "en": "Do not scold the boy."
+  },
+  {
+   "w": "farra",
+   "a": "أَرَادَ الْوَلَدُ أَنْ",
+   "b": ".",
+   "o": [
+    "يَفِرَّ",
+    "يَفِرُّ",
+    "فَرَّ",
+    "فِرَّ"
+   ],
+   "bn": "ছেলেটি পালাতে চাইল।",
+   "en": "The boy wanted to run away."
+  },
+  {
+   "w": "kariha",
+   "a": "أَنَا",
+   "b": "السَّرِقَةَ.",
+   "o": [
+    "أَكْرَهُ",
+    "أَذْهَبُ",
+    "أَجْلِسُ",
+    "أَرْجِعُ"
+   ],
+   "bn": "আমি চুরি অপছন্দ করি।",
+   "en": "I hate theft."
+  },
+  {
+   "w": "masiya",
+   "a": "السَّرِقَةُ",
+   "b": ".",
+   "o": [
+    "مَعْصِيَةٌ",
+    "قُفْلٌ",
+    "دَجَاجٌ",
+    "جَيِّدٌ"
+   ],
+   "bn": "চুরি গুনাহ।",
+   "en": "Theft is a sin."
+  },
+  {
+   "w": "sabbaba",
+   "a": "أَشَارَ الْمُدَرِّسُ",
+   "b": "إِلَى الْقُفْلِ.",
+   "o": [
+    "بِالسَّبَّابَةِ",
+    "بِالدَّجَاجِ",
+    "بِالنَّتِيجَةِ",
+    "بِالْيَتِيمِ"
+   ],
+   "bn": "শিক্ষক তর্জনী দিয়ে তালাটির দিকে ইশারা করলেন।",
+   "en": "The teacher pointed to the lock with the index finger."
+  },
+  {
+   "w": "kasaba",
+   "a": "التَّاجِرُ",
+   "b": "الْمَالَ.",
+   "o": [
+    "يَكْسِبُ",
+    "يَذْهَبُ",
+    "يَجْلِسُ",
+    "يَخْرُجُ"
+   ],
+   "bn": "ব্যবসায়ী টাকা উপার্জন করে।",
+   "en": "The merchant earns money."
+  }
+ ]
+}

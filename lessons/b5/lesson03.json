@@ -1,0 +1,1228 @@
+{
+ "book": 5,
+ "lesson": 3,
+ "title": {
+  "en": "Sound masculine plural, the tens",
+  "bn": "জমা মুযাক্কার সালিম ও দশকের সংখ্যা"
+ },
+ "focus": {
+  "en": "The sound masculine plural ends in -ūna when marfu' (خَرَجَ الْمُدَرِّسُونَ) and in -īna when mansub or majrur (رَأَيْتُ الْمُدَرِّسِينَ، ذَهَبْتُ إِلَى الْمُدَرِّسِينَ). The tens عِشْرُونَ to تِسْعُونَ decline the same way: قَرَأْتُ عِشْرِينَ كِتَابًا. With a feminine counted noun 21 to 29 are إِحْدَى وَعِشْرُونَ، اثْنَتَانِ وَعِشْرُونَ، ثَلَاثٌ وَعِشْرُونَ طَالِبَةً, and with the past tense لَا is repeated for “neither ... nor”: لَا أَكَلْتُ وَلَا شَرِبْتُ.",
+  "bn": "জমা মুযাক্কার সালিম মারফূ হলে শেষে -ūna (خَرَجَ الْمُدَرِّسُونَ), আর মানসূব বা মাজরূর হলে -īna হয় (رَأَيْتُ الْمُدَرِّسِينَ، ذَهَبْتُ إِلَى الْمُدَرِّسِينَ)। দশকের সংখ্যাগুলোও (عِشْرُونَ থেকে تِسْعُونَ) একইভাবে বদলায়: قَرَأْتُ عِشْرِينَ كِتَابًا। স্ত্রীলিঙ্গ গণ্য বস্তুর সাথে ২১ থেকে ২৯ হয় إِحْدَى وَعِشْرُونَ، اثْنَتَانِ وَعِشْرُونَ، ثَلَاثٌ وَعِشْرُونَ طَالِبَةً; আর অতীত কালের সাথে «না ... না-ও» বোঝাতে لَا দুবার আসে: لَا أَكَلْتُ وَلَا شَرِبْتُ।"
+ },
+ "words": {
+  "ijtima": {
+   "ar": "اجْتِمَاعٌ",
+   "bn": "সভা, মিটিং",
+   "en": "meeting",
+   "t": "n",
+   "g": "m"
+  },
+  "qissa": {
+   "ar": "قِصَّةٌ",
+   "bn": "গল্প, কাহিনি",
+   "en": "story",
+   "t": "n",
+   "g": "f",
+   "pl": "قِصَصٌ"
+  },
+  "nabiyyun": {
+   "ar": "نَبِيُّونَ",
+   "bn": "নবীগণ",
+   "en": "prophets",
+   "t": "n",
+   "g": "m",
+   "sg": "نَبِيٌّ",
+   "note_en": "Sound plural: النَّبِيُّونَ (marfu'), النَّبِيِّينَ (mansub and majrur).",
+   "note_bn": "সালিম বহুবচন: النَّبِيُّونَ (মারফূ), النَّبِيِّينَ (মানসূব ও মাজরূর)।"
+  },
+  "anbiya": {
+   "ar": "أَنْبِيَاءُ",
+   "bn": "নবীগণ",
+   "en": "prophets",
+   "t": "n",
+   "g": "m",
+   "sg": "نَبِيٌّ",
+   "note_en": "The other plural of نَبِيٌّ; a diptote (no tanwin).",
+   "note_bn": "نَبِيٌّ-এর আরেকটি বহুবচন; গাইরে মুনসারিফ (তানবীন হয় না)।"
+  },
+  "thaniya": {
+   "ar": "ثَانِيَةٌ",
+   "bn": "সেকেন্ড (সময়ের একক)",
+   "en": "second (unit of time)",
+   "t": "n",
+   "g": "f",
+   "pl": "ثَوَانٍ"
+  },
+  "usra": {
+   "ar": "أُسْرَةٌ",
+   "bn": "পরিবার",
+   "en": "family",
+   "t": "n",
+   "g": "f",
+   "pl": "أُسَرٌ"
+  },
+  "qaa": {
+   "ar": "قَاعَةٌ",
+   "bn": "হলঘর, হল",
+   "en": "hall",
+   "t": "n",
+   "g": "f",
+   "pl": "قَاعَاتٌ"
+  },
+  "najaha": {
+   "ar": "نَجَحَ",
+   "bn": "(পরীক্ষায়) পাস করা, সফল হওয়া",
+   "en": "to pass (an exam), to succeed",
+   "t": "v",
+   "pres": "يَنْجَحُ",
+   "mas": "نَجَاحٌ"
+  },
+  "rasaba": {
+   "ar": "رَسَبَ",
+   "bn": "(পরীক্ষায়) ফেল করা",
+   "en": "to fail (an exam)",
+   "t": "v",
+   "pres": "يَرْسُبُ",
+   "mas": "رُسُوبٌ"
+  },
+  "jaiza": {
+   "ar": "جَائِزَةٌ",
+   "bn": "পুরস্কার",
+   "en": "prize",
+   "t": "n",
+   "g": "f",
+   "pl": "جَوَائِزُ"
+  },
+  "ghaibun": {
+   "ar": "غَائِبُونَ",
+   "bn": "অনুপস্থিত (বহুবচন)",
+   "en": "absent (plural)",
+   "t": "a",
+   "sg": "غَائِبٌ"
+  },
+  "kafir": {
+   "ar": "كَافِرٌ",
+   "bn": "কাফির, অবিশ্বাসী",
+   "en": "unbeliever",
+   "t": "n",
+   "g": "m",
+   "pl": "كَافِرُونَ"
+  },
+  "mumin": {
+   "ar": "مُؤْمِنٌ",
+   "bn": "মুমিন, বিশ্বাসী",
+   "en": "believer",
+   "t": "n",
+   "g": "m",
+   "pl": "مُؤْمِنُونَ"
+  },
+  "baqqalun": {
+   "ar": "بَقَّالُونَ",
+   "bn": "মুদি দোকানদাররা",
+   "en": "grocers",
+   "t": "n",
+   "g": "m",
+   "sg": "بَقَّالٌ"
+  },
+  "arbaun": {
+   "ar": "أَرْبَعُونَ",
+   "bn": "চল্লিশ",
+   "en": "forty",
+   "t": "u"
+  },
+  "khamsun": {
+   "ar": "خَمْسُونَ",
+   "bn": "পঞ্চাশ",
+   "en": "fifty",
+   "t": "u"
+  },
+  "sittun": {
+   "ar": "سِتُّونَ",
+   "bn": "ষাট",
+   "en": "sixty",
+   "t": "u"
+  },
+  "sabun": {
+   "ar": "سَبْعُونَ",
+   "bn": "সত্তর",
+   "en": "seventy",
+   "t": "u"
+  },
+  "thamanun": {
+   "ar": "ثَمَانُونَ",
+   "bn": "আশি",
+   "en": "eighty",
+   "t": "u"
+  },
+  "tisun": {
+   "ar": "تِسْعُونَ",
+   "bn": "নব্বই",
+   "en": "ninety",
+   "t": "u",
+   "note_en": "Like all the tens it ends in -ūna when marfu' and -īna when mansub or majrur: تِسْعِينَ.",
+   "note_bn": "সব দশকের মতো মারফূ হলে -ūna, মানসূব বা মাজরূর হলে -īna: تِسْعِينَ।"
+  },
+  "uqud": {
+   "ar": "الْعُقُودُ",
+   "bn": "দশকের সংখ্যাগুলো (২০, ৩০ ... ৯০)",
+   "en": "the tens (20, 30 ... 90)",
+   "t": "n",
+   "g": "m"
+  },
+  "ihda_wa_ishrun": {
+   "ar": "إِحْدَى وَعِشْرُونَ",
+   "bn": "একুশ (স্ত্রীলিঙ্গ গণ্য বস্তুর সাথে)",
+   "en": "twenty-one (with a feminine noun)",
+   "t": "u",
+   "note_en": "With a masculine noun: وَاحِدٌ وَعِشْرُونَ طَالِبًا.",
+   "note_bn": "পুংলিঙ্গ বস্তুর সাথে: وَاحِدٌ وَعِشْرُونَ طَالِبًا।"
+  },
+  "ithnatan_wa_ishrun": {
+   "ar": "اثْنَتَانِ وَعِشْرُونَ",
+   "bn": "বাইশ (স্ত্রীলিঙ্গ গণ্য বস্তুর সাথে)",
+   "en": "twenty-two (with a feminine noun)",
+   "t": "u",
+   "note_en": "Mansub and majrur: اثْنَتَيْنِ وَعِشْرِينَ.",
+   "note_bn": "মানসূব ও মাজরূর: اثْنَتَيْنِ وَعِشْرِينَ।"
+  },
+  "fadila": {
+   "ar": "فَضِيلَةٌ",
+   "bn": "মাননীয় (আলেমের সম্মানসূচক উপাধি)",
+   "en": "His Eminence (title of a scholar)",
+   "t": "n",
+   "g": "f"
+  },
+  "amir": {
+   "ar": "أَمِيرٌ",
+   "bn": "আমীর, নেতা",
+   "en": "leader, prince",
+   "t": "n",
+   "g": "m"
+  },
+  "burtuqala": {
+   "ar": "بُرْتُقَالَةٌ",
+   "bn": "একটি কমলা",
+   "en": "an orange",
+   "t": "n",
+   "g": "f"
+  },
+  "wajib": {
+   "ar": "وَاجِبٌ",
+   "bn": "বাড়ির কাজ",
+   "en": "homework, duty",
+   "t": "n",
+   "g": "m"
+  },
+  "qabla_qalil": {
+   "ar": "قَبْلَ قَلِيلٍ",
+   "bn": "একটু আগে",
+   "en": "a little while ago",
+   "t": "x"
+  },
+  "bakistani": {
+   "ar": "بَاكِسْتَانِيٌّ",
+   "bn": "পাকিস্তানি",
+   "en": "Pakistani",
+   "t": "a",
+   "pl": "بَاكِسْتَانِيُّونَ"
+  },
+  "la_wala": {
+   "ar": "لَا ... وَلَا",
+   "bn": "না ... আর না-ও",
+   "en": "neither ... nor",
+   "t": "p",
+   "note_en": "With the past tense لَا must be repeated: لَا أَكَلْتُ وَلَا شَرِبْتُ.",
+   "note_bn": "অতীত কালের সাথে لَا দুবার আসে: لَا أَكَلْتُ وَلَا شَرِبْتُ।"
+  },
+  "jam_mudhakkar_salim": {
+   "ar": "جَمْعُ الْمُذَكَّرِ السَّالِمِ",
+   "bn": "জমা মুযাক্কার সালিম (পুংলিঙ্গ সাধারণ বহুবচন)",
+   "en": "the sound masculine plural",
+   "t": "x"
+  },
+  "takrar": {
+   "ar": "تَكْرَارٌ",
+   "bn": "পুনরাবৃত্তি",
+   "en": "repetition",
+   "t": "n",
+   "g": "m"
+  },
+  "idha": {
+   "ar": "إِذَا",
+   "bn": "যখন, যদি",
+   "en": "when, if",
+   "t": "p"
+  },
+  "wajaba": {
+   "ar": "وَجَبَ",
+   "bn": "আবশ্যক হওয়া",
+   "en": "to be necessary, to be obligatory",
+   "t": "v",
+   "pres": "يَجِبُ",
+   "mas": "وُجُوبٌ"
+  },
+  "muwatta": {
+   "ar": "الْمُوَطَّأُ",
+   "bn": "মুওয়াত্তা (ইমাম মালিকের হাদীসগ্রন্থ)",
+   "en": "al-Muwatta' (Imam Malik's hadith book)",
+   "t": "x"
+  },
+  "lisan_arab": {
+   "ar": "لِسَانُ الْعَرَبِ",
+   "bn": "লিসানুল আরব (ইবনু মানযূরের অভিধান)",
+   "en": "Lisan al-Arab (Ibn Manzur's dictionary)",
+   "t": "x"
+  },
+  "adnan": {
+   "ar": "عَدْنَانُ",
+   "bn": "আদনান",
+   "en": "Adnan",
+   "t": "m"
+  },
+  "malik": {
+   "ar": "مَالِكٌ",
+   "bn": "মালিক",
+   "en": "Malik",
+   "t": "m"
+  },
+  "ibn_manzur": {
+   "ar": "ابْنُ مَنْظُورٍ",
+   "bn": "ইবনু মানযূর",
+   "en": "Ibn Manzur",
+   "t": "m"
+  },
+  "nadwi": {
+   "ar": "أَبُو الْحَسَنِ النَّدْوِيُّ",
+   "bn": "আবুল হাসান নদভী",
+   "en": "Abul-Hasan an-Nadwi",
+   "t": "m"
+  }
+ },
+ "known": {
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "abdullah": {
+   "ar": "عَبْدُ اللَّهِ",
+   "bn": "আবদুল্লাহ",
+   "en": "Abdullah",
+   "b": 1,
+   "l": 8
+  },
+  "abna": {
+   "ar": "أَبْنَاءٌ",
+   "bn": "ছেলেরা, পুত্রগণ",
+   "en": "sons",
+   "b": 2,
+   "l": 3,
+   "sg": "ابْنٌ"
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "b": 3,
+   "l": 9
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "alladhi": {
+   "ar": "الَّذِي",
+   "bn": "যে, যা (পুং. একবচন)",
+   "en": "who, which (masculine singular)",
+   "b": 1,
+   "l": 9
+  },
+  "alladhina": {
+   "ar": "الَّذِينَ",
+   "bn": "যারা (পুরুষ, বহুবচন)",
+   "en": "who, which (masculine plural)",
+   "b": 3,
+   "l": 9
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "asdiqa": {
+   "ar": "أَصْدِقَاءُ",
+   "bn": "বন্ধুরা",
+   "en": "friends",
+   "b": 2,
+   "l": 3,
+   "sg": "صَدِيقٌ"
+  },
+  "ashara": {
+   "ar": "عَشَرَةٌ",
+   "bn": "দশ",
+   "en": "ten",
+   "b": 2,
+   "l": 9
+  },
+  "ashr": {
+   "ar": "عَشْرُ",
+   "bn": "দশ (স্ত্রীলিঙ্গ বিশেষ্যের সাথে)",
+   "en": "ten (with a feminine noun)",
+   "b": 2,
+   "l": 10
+  },
+  "awwal": {
+   "ar": "الْأَوَّلُ",
+   "bn": "প্রথম",
+   "en": "the first",
+   "b": 3,
+   "l": 1
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "burtuqal": {
+   "ar": "بُرْتُقَالٌ",
+   "bn": "কমলা",
+   "en": "oranges",
+   "b": 3,
+   "l": 7
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "fahima": {
+   "ar": "فَهِمَ",
+   "bn": "বোঝা",
+   "en": "to understand",
+   "b": 3,
+   "l": 5
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু, মাত্র",
+   "en": "only",
+   "b": 3,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "harun": {
+   "ar": "هَارُونُ",
+   "bn": "হারূন",
+   "en": "Harun",
+   "b": 5,
+   "l": 1
+  },
+  "hashim": {
+   "ar": "هَاشِمٌ",
+   "bn": "হাশিম",
+   "en": "Hashim",
+   "b": 3,
+   "l": 1
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তারা (পুরুষ); তাদের",
+   "en": "they (m.); their",
+   "b": 2,
+   "l": 3
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ibrahim": {
+   "ar": "إِبْرَاهِيمُ",
+   "bn": "ইবরাহীম",
+   "en": "Ibrahim",
+   "b": 2,
+   "l": 4
+  },
+  "imam": {
+   "ar": "إِمَامٌ",
+   "bn": "ইমাম",
+   "en": "imam (prayer leader)",
+   "b": 1,
+   "l": 2
+  },
+  "imraa": {
+   "ar": "امْرَأَةٌ",
+   "bn": "মহিলা, নারী",
+   "en": "woman",
+   "b": 2,
+   "l": 3
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed, surely",
+   "b": 3,
+   "l": 1
+  },
+  "ishaq": {
+   "ar": "إِسْحَاقُ",
+   "bn": "ইসহাক",
+   "en": "Ishaq",
+   "b": 2,
+   "l": 4
+  },
+  "ishrun": {
+   "ar": "عِشْرُونَ",
+   "bn": "বিশ",
+   "en": "twenty",
+   "b": 3,
+   "l": 3
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "ismail": {
+   "ar": "إِسْمَاعِيلُ",
+   "bn": "ইসমাঈল",
+   "en": "Isma'il",
+   "b": 2,
+   "l": 4
+  },
+  "jaa": {
+   "ar": "جَاءَ",
+   "bn": "আসা",
+   "en": "to come",
+   "b": 3,
+   "l": 3
+  },
+  "jafar": {
+   "ar": "جَعْفَرٌ",
+   "bn": "জাফর",
+   "en": "Ja'far",
+   "b": 4,
+   "l": 9
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8,
+   "verb": "جَلَسَ"
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "kitab": {
+   "ar": "كِتَابٌ",
+   "bn": "বই",
+   "en": "book",
+   "b": 1,
+   "l": 1
+  },
+  "kulluna": {
+   "ar": "كُلُّنَا",
+   "bn": "আমরা সবাই",
+   "en": "all of us",
+   "b": 2,
+   "l": 9
+  },
+  "la_adri": {
+   "ar": "لَا أَدْرِي",
+   "bn": "আমি জানি না",
+   "en": "I don't know",
+   "b": 3,
+   "l": 6
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but (a sister of إِنَّ)",
+   "b": 3,
+   "l": 3
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ, যেহেতু",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "man": {
+   "ar": "مَنْ",
+   "bn": "কে",
+   "en": "who (for people)",
+   "b": 1,
+   "l": 1
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "minhum": {
+   "ar": "مِنْهُمْ",
+   "bn": "তাদের মধ্যে",
+   "en": "of them, among them (literally: from them)",
+   "b": 2,
+   "l": 9
+  },
+  "mudarrisun": {
+   "ar": "مُدَرِّسُونَ",
+   "bn": "শিক্ষকেরা",
+   "en": "teachers",
+   "b": 2,
+   "l": 3,
+   "sg": "مُدَرِّسٌ"
+  },
+  "mudir": {
+   "ar": "مُدِيرٌ",
+   "bn": "প্রধান শিক্ষক, পরিচালক",
+   "en": "headmaster, director",
+   "b": 1,
+   "l": 4
+  },
+  "mustashfa": {
+   "ar": "مُسْتَشْفًى",
+   "bn": "হাসপাতাল",
+   "en": "hospital",
+   "b": 1,
+   "l": 8
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "qaadim": {
+   "ar": "قَادِمٌ",
+   "bn": "আগামী, পরের; আগত",
+   "en": "coming, next",
+   "b": 4,
+   "l": 1
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "qarya": {
+   "ar": "قَرْيَةٌ",
+   "bn": "গ্রাম",
+   "en": "village",
+   "b": 2,
+   "l": 3
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "sa": {
+   "ar": "سَ",
+   "bn": "ভবিষ্যৎ বোঝানোর অব্যয় (করবে)",
+   "en": "will (particle of the future)",
+   "b": 4,
+   "l": 1
+  },
+  "saala": {
+   "ar": "سَأَلَ",
+   "bn": "জিজ্ঞেস করা",
+   "en": "to ask",
+   "b": 3,
+   "l": 5
+  },
+  "saff": {
+   "ar": "صَفٌّ",
+   "bn": "সারি; শ্রেণি (ক্লাস)",
+   "en": "row; class (grade)",
+   "b": 4,
+   "l": 3
+  },
+  "safha": {
+   "ar": "صَفْحَةٌ",
+   "bn": "পৃষ্ঠা",
+   "en": "page",
+   "b": 3,
+   "l": 1
+  },
+  "sakata": {
+   "ar": "سَكَتَ",
+   "bn": "চুপ থাকা",
+   "en": "to keep quiet",
+   "b": 4,
+   "l": 4
+  },
+  "shahr": {
+   "ar": "شَهْرٌ",
+   "bn": "মাস",
+   "en": "month",
+   "b": 2,
+   "l": 4
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ, বয়স্ক মানুষ",
+   "en": "old man, shaykh",
+   "b": 1,
+   "l": 5
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبٌ"
+  },
+  "umar": {
+   "ar": "عُمَرُ",
+   "bn": "উমার",
+   "en": "Umar",
+   "b": 4,
+   "l": 6
+  },
+  "usbu": {
+   "ar": "أُسْبُوعٌ",
+   "bn": "সপ্তাহ",
+   "en": "week",
+   "b": 2,
+   "l": 5
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْجَائِزَةُ",
+   "bn": "পুরস্কার",
+   "en": "The prize"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi قَاعَةِ|qaa الْمَدْرَسَةِ|madrasa اجْتِمَاعٌ|ijtima كَبِيرٌ|kabir لِلْمُدَرِّسِينَ|li+mudarrisun وَالطُّلَّابِ|wa+tullab وَأُسَرِهِمْ.|wa+usra+hum",
+    "bn": "স্কুলের হলে শিক্ষক, ছাত্র ও তাদের পরিবারের জন্য একটি বড় সভা হচ্ছে।",
+    "en": "In the school hall there is a big meeting for the teachers, the students and their families."
+   },
+   {
+    "ar": "جَاءَ|jaa خَمْسُونَ|khamsun رَجُلًا|rajul وَسِتُّونَ|wa+sittun امْرَأَةً،|imraa وَجَاءَ|wa+jaa أَمِيرُ|amir الْقَرْيَةِ|qarya أَيْضًا.|aydan",
+    "bn": "পঞ্চাশজন পুরুষ আর ষাটজন নারী এলেন, গ্রামের আমীরও এলেন।",
+    "en": "Fifty men and sixty women came, and the leader of the village came too."
+   },
+   {
+    "ar": "وَجَلَسَ|wa+jalasa فِي|fi الصَّفِّ|saff الْأَوَّلِ|awwal فَضِيلَةُ|fadila الشَّيْخِ|shaykh عَبْدِ|abdullah اللَّهِ،|abdullah إِمَامُ|imam مَسْجِدِ|masjid الْقَرْيَةِ.|qarya",
+    "bn": "প্রথম সারিতে বসলেন মাননীয় শাইখ আবদুল্লাহ, গ্রামের মসজিদের ইমাম।",
+    "en": "In the first row sat His Eminence Shaykh Abdullah, the imam of the village mosque."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «فِي|fi مَدْرَسَتِنَا|madrasa+na سَبْعُونَ|sabun طَالِبًا.|talib نَجَحَ|najaha مِنْهُمْ|minhum سِتُّونَ،|sittun وَرَسَبَ|wa+rasaba عَشَرَةٌ.»|ashara",
+    "bn": "প্রধান শিক্ষক বললেন, «আমাদের স্কুলে সত্তরজন ছাত্র। তাদের মধ্যে ষাটজন পাস করেছে, আর দশজন ফেল করেছে।»",
+    "en": "The headmaster said, “There are seventy students in our school. Sixty of them passed, and ten failed.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «وَالطُّلَّابُ|wa+tullab الَّذِينَ|alladhina رَسَبُوا|rasaba غَائِبُونَ|ghaibun الْيَوْمَ|alyawma أَيْضًا!»|aydan فَضَحِكَ|fa+dahika النَّاسُ.|nas",
+    "bn": "তারপর বললেন, «আর যে ছাত্ররা ফেল করেছে, তারা আজও অনুপস্থিত!» এতে লোকেরা হেসে উঠল।",
+    "en": "Then he said, “And the students who failed are absent today too!” So the people laughed."
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «وَعِنْدَنَا|wa+inda+na الْيَوْمَ|alyawma جَائِزَةٌ|jaiza لِلطَّالِبِ|li+talib الَّذِي|alladhi قَرَأَ|qaraa كِتَابَ|kitab قِصَصِ|qissa النَّبِيِّينَ|nabiyyun وَفَهِمَهُ.»|wa+fahima+hu",
+    "bn": "প্রধান শিক্ষক বললেন, «আজ আমাদের কাছে একটি পুরস্কার আছে সেই ছাত্রের জন্য, যে নবীদের কাহিনির বইটি পড়েছে এবং বুঝেছে।»",
+    "en": "The headmaster said, “Today we have a prize for the student who read the book of the stories of the prophets and understood it.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «فِي|fi هَذَا|hadha الْكِتَابِ|kitab تِسْعُونَ|tisun صَفْحَةً.|safha كَمْ|kam صَفْحَةً|safha قَرَأْتُمْ|qaraa يَا|ya أَبْنَائِي؟»|abna+i",
+    "bn": "শাইখ বললেন, «এই বইয়ে নব্বই পৃষ্ঠা আছে। বাবারা, তোমরা কত পৃষ্ঠা পড়েছ?»",
+    "en": "The shaykh said, “There are ninety pages in this book. How many pages did you read, my sons?”"
+   },
+   {
+    "ar": "قَالَ|qala عَدْنَانُ:|adnan «أَنَا|ana قَرَأْتُ|qaraa ثَمَانِينَ|thamanun صَفْحَةً|safha فِي|fi أُسْبُوعَيْنِ!»|usbu",
+    "bn": "আদনান বলল, «আমি দুই সপ্তাহে আশি পৃষ্ঠা পড়েছি!»",
+    "en": "Adnan said, “I read eighty pages in two weeks!”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala جَعْفَرٌ،|jafar وَهُوَ|wa+huwa طَالِبٌ|talib بَاكِسْتَانِيٌّ:|bakistani «أَنَا|ana قَرَأْتُ|qaraa إِحْدَى|ihda_wa_ishrun وَعِشْرِينَ|wa+ishrun قِصَّةً.»|qissa",
+    "bn": "আর পাকিস্তানি ছাত্র জাফর বলল, «আমি একুশটি কাহিনি পড়েছি।»",
+    "en": "Ja'far, who is a Pakistani student, said, “I read twenty-one stories.”"
+   },
+   {
+    "ar": "قَالَ|qala عُمَرُ:|umar «وَأَنَا|wa+ana قَرَأْتُ|qaraa اثْنَتَيْنِ|ithnatan_wa_ishrun وَعِشْرِينَ|wa+ishrun قِصَّةً!»|qissa",
+    "bn": "উমর বলল, «আর আমি বাইশটি কাহিনি পড়েছি!»",
+    "en": "Umar said, “And I read twenty-two stories!”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala هَارُونُ:|harun «أَنَا|ana قَرَأْتُ|qaraa أَرْبَعِينَ|arbaun صَفْحَةً|safha فَقَطْ.»|faqat",
+    "bn": "হারূন বলল, «আমি মাত্র চল্লিশ পৃষ্ঠা পড়েছি।»",
+    "en": "Harun said, “I read only forty pages.”"
+   },
+   {
+    "ar": "وَقَالَ|wa+qala هَاشِمٌ:|hashim «أَنَا|ana لَا|la_wala قَرَأْتُ|qaraa وَلَا|wa+la_wala كَتَبْتُ|kataba الْوَاجِبَ،|wajib لِأَنَّ|li_anna أَبِي|ab+i كَانَ|kana فِي|fi الْمُسْتَشْفَى.»|mustashfa",
+    "bn": "হাশিম বলল, «আমি না পড়েছি, না বাড়ির কাজ লিখেছি, কারণ আমার বাবা হাসপাতালে ছিলেন।»",
+    "en": "Hashim said, “I neither read nor wrote my homework, because my father was in hospital.”"
+   },
+   {
+    "ar": "سَأَلَ|saala الشَّيْخُ|shaykh عَدْنَانَ:|adnan «يَا|ya عَدْنَانُ،|adnan مَنْ|man أَبُو|ab الْأَنْبِيَاءِ؟»|anbiya",
+    "bn": "শাইখ আদনানকে জিজ্ঞেস করলেন, «আদনান, নবীদের পিতা কে?»",
+    "en": "The shaykh asked Adnan, “Adnan, who is the father of the prophets?”"
+   },
+   {
+    "ar": "سَكَتَ|sakata عَدْنَانُ|adnan عَشْرَ|ashr ثَوَانٍ،|thaniya ثُمَّ|thumma قَالَ:|qala «لَا|la_adri أَدْرِي!»|la_adri",
+    "bn": "আদনান দশ সেকেন্ড চুপ করে রইল, তারপর বলল, «আমি জানি না!»",
+    "en": "Adnan was silent for ten seconds, then he said, “I don’t know!”"
+   },
+   {
+    "ar": "قَالَ|qala هَارُونُ:|harun «أَبُو|ab الْأَنْبِيَاءِ|anbiya إِبْرَاهِيمُ،|ibrahim وَمِنْ|wa+min أَبْنَائِهِ|abna+hu إِسْمَاعِيلُ|ismail وَإِسْحَاقُ.»|wa+ishaq",
+    "bn": "হারূন বলল, «নবীদের পিতা ইবরাহীম, আর তাঁর ছেলেদের মধ্যে আছেন ইসমাঈল ও ইসহাক।»",
+    "en": "Harun said, “The father of the prophets is Ibrahim, and among his sons are Isma'il and Ishaq.”"
+   },
+   {
+    "ar": "قَالَ|qala الشَّيْخُ:|shaykh «أَحْسَنْتَ|ahsanta يَا|ya هَارُونُ!|harun قَرَأْتَ|qaraa أَرْبَعِينَ|arbaun صَفْحَةً|safha فَقَطْ،|faqat وَلَكِنَّكَ|wa+lakinna+ka فَهِمْتَهَا.»|fahima+ha",
+    "bn": "শাইখ বললেন, «শাবাশ, হারূন! তুমি মাত্র চল্লিশ পৃষ্ঠা পড়েছ, কিন্তু সেগুলো বুঝেছ।»",
+    "en": "The shaykh said, “Well done, Harun! You read only forty pages, but you understood them.”"
+   },
+   {
+    "ar": "وَقَالَ:|wa+qala «إِنَّ|inna الْمُؤْمِنِينَ|mumin يَقْرَؤُونَ|qaraa قِصَصَ|qissa الْأَنْبِيَاءِ|anbiya وَيَفْهَمُونَهَا.»|wa+fahima+ha",
+    "bn": "তিনি আরও বললেন, «নিশ্চয়ই মুমিনরা নবীদের কাহিনি পড়ে এবং তা বোঝে।»",
+    "en": "And he said, “Believers read the stories of the prophets and understand them.”"
+   },
+   {
+    "ar": "قَالَ|qala الْمُدِيرُ:|mudir «الْجَائِزَةُ|jaiza لِهَارُونَ!»|li+harun وَهِيَ|wa+hiya إِحْدَى|ihda_wa_ishrun وَعِشْرُونَ|wa+ishrun بُرْتُقَالَةً.|burtuqala",
+    "bn": "প্রধান শিক্ষক বললেন, «পুরস্কার হারূনের!» আর পুরস্কারটি হলো একুশটি কমলা।",
+    "en": "The headmaster said, “The prize goes to Harun!” And it is twenty-one oranges."
+   },
+   {
+    "ar": "اشْتَرَاهَا|ishtara+ha الْمُدِيرُ|mudir مِنَ|min الْبَقَّالِينَ|baqqalun قَبْلَ|qabla_qalil قَلِيلٍ.|qabla_qalil",
+    "bn": "প্রধান শিক্ষক একটু আগে মুদি দোকানদারদের কাছ থেকে এগুলো কিনেছেন।",
+    "en": "The headmaster bought them from the grocers a little while ago."
+   },
+   {
+    "ar": "قَالَ|qala عَدْنَانُ:|adnan «بُرْتُقَالٌ؟|burtuqal أَهَذِهِ|a+hadhihi الْجَائِزَةُ؟»|jaiza",
+    "bn": "আদনান বলল, «কমলা? এটাই পুরস্কার?»",
+    "en": "Adnan said, “Oranges? Is this the prize?”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika هَارُونُ|harun وَقَالَ:|wa+qala «هَذِهِ|hadhihi الْبُرْتُقَالَةُ|burtuqala لِي،|li+i وَالْعِشْرُونَ|wa+ishrun لِأَصْدِقَائِي!»|li+asdiqa+i",
+    "bn": "হারূন হেসে বলল, «এই কমলাটা আমার, আর বাকি বিশটা আমার বন্ধুদের!»",
+    "en": "Harun laughed and said, “This orange is mine, and the twenty are for my friends!”"
+   },
+   {
+    "ar": "فَأَكَلَ|fa+akala الطُّلَّابُ|tullab الْبُرْتُقَالَ|burtuqal وَقَالُوا:|wa+qala «سَنَقْرَأُ|sa+qaraa الْكِتَابَ|kitab كُلُّنَا|kulluna فِي|fi الشَّهْرِ|shahr الْقَادِمِ!»|qaadim",
+    "bn": "ছাত্ররা কমলাগুলো খেল আর বলল, «আগামী মাসে আমরা সবাই বইটি পড়ব!»",
+    "en": "The students ate the oranges and said, “Next month we will all read the book!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "كَمْ صَفْحَةً قَرَأَ عَدْنَانُ؟",
+   "bn": "আদনান কত পৃষ্ঠা পড়েছিল?",
+   "en": "How many pages did Adnan read?",
+   "o": [
+    "ثَمَانِينَ صَفْحَةً",
+    "أَرْبَعِينَ صَفْحَةً",
+    "تِسْعِينَ صَفْحَةً",
+    "خَمْسِينَ صَفْحَةً"
+   ]
+  },
+  {
+   "q": "مَنْ أَخَذَ الْجَائِزَةَ؟",
+   "bn": "পুরস্কার কে পেল?",
+   "en": "Who got the prize?",
+   "o": [
+    "هَارُونُ",
+    "عَدْنَانُ",
+    "جَعْفَرٌ",
+    "هَاشِمٌ"
+   ]
+  },
+  {
+   "q": "مَا الْجَائِزَةُ؟",
+   "bn": "পুরস্কারটি কী?",
+   "en": "What is the prize?",
+   "o": [
+    "إِحْدَى وَعِشْرُونَ بُرْتُقَالَةً",
+    "خَمْسُونَ رِيَالًا",
+    "حَقِيبَةٌ جَدِيدَةٌ",
+    "كِتَابُ قِصَصِ النَّبِيِّينَ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "najaha",
+   "a": "",
+   "b": "الطُّلَّابُ فِي الِامْتِحَانِ.",
+   "o": [
+    "نَجَحَ",
+    "نَجَحُوا",
+    "نَجَحْتُ",
+    "نَجَحْنَا"
+   ],
+   "bn": "ছাত্ররা পরীক্ষায় পাস করল।",
+   "en": "The students passed the exam."
+  },
+  {
+   "w": "rasaba",
+   "a": "لَمْ",
+   "b": "حَامِدٌ فِي الِامْتِحَانِ.",
+   "o": [
+    "يَرْسُبْ",
+    "يَرْسُبُ",
+    "يَرْسُبَ",
+    "رَسَبَ"
+   ],
+   "bn": "হামিদ পরীক্ষায় ফেল করেনি।",
+   "en": "Hamid did not fail the exam."
+  },
+  {
+   "w": "najaha",
+   "a": "أُرِيدُ أَنْ",
+   "b": "فِي الِامْتِحَانِ.",
+   "o": [
+    "أَنْجَحَ",
+    "أَنْجَحُ",
+    "نَجَحْتُ",
+    "أَنْجَحْ"
+   ],
+   "bn": "আমি পরীক্ষায় পাস করতে চাই।",
+   "en": "I want to pass the exam."
+  },
+  {
+   "w": "qaa",
+   "a": "جَلَسَ الطُّلَّابُ فِي",
+   "b": "الْمَدْرَسَةِ.",
+   "o": [
+    "قَاعَةِ",
+    "قَاعَةٌ",
+    "قَاعَةَ",
+    "الْقَاعَةِ"
+   ],
+   "bn": "ছাত্ররা স্কুলের হলে বসল।",
+   "en": "The students sat in the school hall."
+  },
+  {
+   "w": "ijtima",
+   "a": "الْمُدَرِّسُونَ فِي",
+   "b": "الْآنَ.",
+   "o": [
+    "اجْتِمَاعٍ",
+    "اجْتِمَاعٌ",
+    "اجْتِمَاعًا",
+    "اجْتِمَاعَ"
+   ],
+   "bn": "শিক্ষকরা এখন একটি সভায় আছেন।",
+   "en": "The teachers are in a meeting now."
+  },
+  {
+   "w": "usra",
+   "a": "فِي هَذِهِ الْقَرْيَةِ سَبْعُونَ",
+   "b": ".",
+   "o": [
+    "أُسْرَةً",
+    "أُسْرَةٌ",
+    "أُسَرٍ",
+    "أُسْرَةٍ"
+   ],
+   "bn": "এই গ্রামে সত্তরটি পরিবার আছে।",
+   "en": "There are seventy families in this village."
+  },
+  {
+   "w": "arbaun",
+   "a": "رَأَيْتُ",
+   "b": "طَالِبًا فِي الْقَاعَةِ.",
+   "o": [
+    "أَرْبَعِينَ",
+    "أَرْبَعُونَ",
+    "أَرْبَعَةَ",
+    "أَرْبَعَ"
+   ],
+   "bn": "আমি হলে চল্লিশজন ছাত্র দেখলাম।",
+   "en": "I saw forty students in the hall."
+  },
+  {
+   "w": "khamsun",
+   "a": "عِنْدِي",
+   "b": "رِيَالًا.",
+   "o": [
+    "خَمْسُونَ",
+    "خَمْسِينَ",
+    "خَمْسَةُ",
+    "خَمْسُ"
+   ],
+   "bn": "আমার কাছে পঞ্চাশ রিয়াল আছে।",
+   "en": "I have fifty riyals."
+  },
+  {
+   "w": "tisun",
+   "a": "فِي الْكِتَابِ",
+   "b": "صَفْحَةً.",
+   "o": [
+    "تِسْعُونَ",
+    "تِسْعِينَ",
+    "تِسْعُ",
+    "تِسْعَةُ"
+   ],
+   "bn": "বইটিতে নব্বই পৃষ্ঠা আছে।",
+   "en": "There are ninety pages in the book."
+  },
+  {
+   "w": "qissa",
+   "a": "قَرَأْتُ",
+   "b": "يُوسُفَ.",
+   "o": [
+    "قِصَّةَ",
+    "قِصَّةً",
+    "قِصَّةُ",
+    "الْقِصَّةَ"
+   ],
+   "bn": "আমি ইউসুফের কাহিনি পড়লাম।",
+   "en": "I read the story of Yusuf."
+  },
+  {
+   "w": "nabiyyun",
+   "a": "قَرَأْتُ قِصَصَ",
+   "b": ".",
+   "o": [
+    "النَّبِيِّينَ",
+    "النَّبِيُّونَ",
+    "النَّبِيَّانِ",
+    "نَبِيُّونَ"
+   ],
+   "bn": "আমি নবীদের কাহিনি পড়লাম।",
+   "en": "I read the stories of the prophets."
+  },
+  {
+   "w": "jaiza",
+   "a": "هَذِهِ",
+   "b": "لِلطَّالِبِ الْمُجْتَهِدِ.",
+   "o": [
+    "الْجَائِزَةُ",
+    "الْجَائِزَةَ",
+    "الْجَائِزَةِ",
+    "الْجَوَائِزِ"
+   ],
+   "bn": "এই পুরস্কারটি পরিশ্রমী ছাত্রের জন্য।",
+   "en": "This prize is for the hardworking student."
+  },
+  {
+   "w": "ghaibun",
+   "a": "الطُّلَّابُ",
+   "b": "الْيَوْمَ.",
+   "o": [
+    "غَائِبُونَ",
+    "غَائِبِينَ",
+    "غَائِبٌ",
+    "غَائِبَانِ"
+   ],
+   "bn": "ছাত্ররা আজ অনুপস্থিত।",
+   "en": "The students are absent today."
+  },
+  {
+   "w": "mumin",
+   "a": "يَعْبُدُ",
+   "b": "اللَّهَ.",
+   "o": [
+    "الْمُؤْمِنُونَ",
+    "الْمُؤْمِنِينَ",
+    "الْمُؤْمِنِ",
+    "مُؤْمِنِينَ"
+   ],
+   "bn": "মুমিনরা আল্লাহর ইবাদত করে।",
+   "en": "The believers worship Allah."
+  }
+ ]
+}

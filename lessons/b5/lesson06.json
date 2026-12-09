@@ -1,0 +1,1599 @@
+{
+ "book": 5,
+ "lesson": 6,
+ "title": {
+  "en": "Mithal verbs (weak first radical)",
+  "bn": "মিসাল ক্রিয়া (প্রথম মূল বর্ণ দুর্বল)"
+ },
+ "focus": {
+  "en": "A verb whose first radical is و is called الْمِثَالُ (الْمُعْتَلُّ الْفَاءِ); in the present the و drops: وَزَنَ ← يَزِنُ، وَضَعَ ← يَضَعُ. Its command needs no hamzat al-wasl, because it starts with a voweled letter: قِفْ، زِنْ، ضَعْ. The lesson also teaches يَجِبُ عَلَيْنَا أَنْ ... (we must), the diminutive on فُعَيْلٌ (وَلَدٌ ← وُلَيْدٌ), the elative of doubled roots (قَلِيلٌ ← أَقَلُّ), هَا هُوَ ذَا / هَأَنَذَا, and the masdar on فَعَالٌ (ذَهَابٌ).",
+  "bn": "যে ক্রিয়ার প্রথম মূল বর্ণ و, তাকে الْمِثَالُ (الْمُعْتَلُّ الْفَاءِ) বলে; বর্তমান কালে و পড়ে যায়: وَزَنَ ← يَزِنُ، وَضَعَ ← يَضَعُ। এর আদেশে হামযাতুল ওয়াসল লাগে না, কারণ প্রথম বর্ণে হরকত থাকে: قِفْ، زِنْ، ضَعْ। এ পাঠে আরও আছে يَجِبُ عَلَيْنَا أَنْ ... (আমাদের অবশ্যই ... করতে হবে), فُعَيْلٌ ওজনে ক্ষুদ্রতাবাচক (وَلَدٌ ← وُلَيْدٌ), দ্বিত্ব মূলের ইসমুত তাফযীল (قَلِيلٌ ← أَقَلُّ), هَا هُوَ ذَا / هَأَنَذَا, এবং فَعَالٌ ওজনের মাসদার (ذَهَابٌ)।"
+ },
+ "words": {
+  "ajnabi": {
+   "ar": "أَجْنَبِيٌّ",
+   "bn": "বিদেশি; অপরিচিত লোক",
+   "en": "foreign; foreigner, stranger",
+   "t": "a",
+   "note_en": "Feminine أَجْنَبِيَّةٌ: مَعَاجِمُ عَرَبِيَّةٌ وَأَجْنَبِيَّةٌ (Arabic and foreign dictionaries).",
+   "note_bn": "স্ত্রীলিঙ্গ أَجْنَبِيَّةٌ: مَعَاجِمُ عَرَبِيَّةٌ وَأَجْنَبِيَّةٌ (আরবি ও বিদেশি অভিধান)।"
+  },
+  "mahfaza": {
+   "ar": "مَحْفَظَةٌ",
+   "bn": "মানিব্যাগ, পার্স",
+   "en": "purse, wallet",
+   "t": "n",
+   "g": "f"
+  },
+  "naqd": {
+   "ar": "نَقْدٌ",
+   "bn": "টাকা, নগদ অর্থ",
+   "en": "money, cash",
+   "t": "n",
+   "g": "m",
+   "pl": "نُقُودٌ"
+  },
+  "tadhkira": {
+   "ar": "تَذْكِرَةٌ",
+   "bn": "টিকিট",
+   "en": "ticket",
+   "t": "n",
+   "g": "f",
+   "pl": "تَذَاكِرُ"
+  },
+  "tadhkirat_taira": {
+   "ar": "تَذْكِرَةُ الطَّائِرَةِ ذَهَابًا وَإِيَابًا",
+   "bn": "যাওয়া-আসার বিমান টিকিট",
+   "en": "return air ticket",
+   "t": "x"
+  },
+  "kilughram": {
+   "ar": "كِيلُوغْرَامٌ",
+   "bn": "কিলোগ্রাম",
+   "en": "kilogram",
+   "t": "n",
+   "g": "m",
+   "pl": "كِيلُوغْرَامَاتٌ"
+  },
+  "untha": {
+   "ar": "أُنْثَى",
+   "bn": "স্ত্রী, মাদি (স্ত্রী জাতি)",
+   "en": "female",
+   "t": "n",
+   "g": "f",
+   "pl": "إِنَاثٌ"
+  },
+  "dhakar": {
+   "ar": "ذَكَرٌ",
+   "bn": "পুরুষ, মর্দা (পুরুষ জাতি)",
+   "en": "male",
+   "t": "n",
+   "g": "m",
+   "pl": "ذُكُورٌ"
+  },
+  "bintizam": {
+   "ar": "بِانْتِظَامٍ",
+   "bn": "নিয়মিতভাবে",
+   "en": "regularly",
+   "t": "x"
+  },
+  "shaa": {
+   "ar": "شَاءَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to will, to wish",
+   "t": "v",
+   "pres": "يَشَاءُ",
+   "mas": "مَشِيئَةٌ",
+   "note_en": "The book lists the present يَشَاءُ (he wills). Known from إِنْ شَاءَ اللَّهُ.",
+   "note_bn": "বইয়ে বর্তমান কাল يَشَاءُ (সে চায়) দেওয়া আছে। إِنْ شَاءَ اللَّهُ থেকে পরিচিত।"
+  },
+  "shadid": {
+   "ar": "شَدِيدٌ",
+   "bn": "তীব্র, প্রচণ্ড, কঠিন",
+   "en": "severe, intense, strong",
+   "t": "a"
+  },
+  "habib": {
+   "ar": "حَبِيبٌ",
+   "bn": "প্রিয়",
+   "en": "dear, beloved",
+   "t": "a"
+  },
+  "khata": {
+   "ar": "خَطَأٌ",
+   "bn": "ভুল",
+   "en": "mistake, error",
+   "t": "n",
+   "g": "m",
+   "pl": "أَخْطَاءٌ"
+  },
+  "wazana": {
+   "ar": "وَزَنَ",
+   "bn": "ওজন করা",
+   "en": "to weigh",
+   "t": "v",
+   "pres": "يَزِنُ",
+   "mas": "وَزْنٌ",
+   "note_en": "a-i group; the و drops in the present and the command: يَزِنُ، زِنْ.",
+   "note_bn": "a-i দল; বর্তমান কাল ও আদেশে و পড়ে যায়: يَزِنُ، زِنْ।"
+  },
+  "waada": {
+   "ar": "وَعَدَ",
+   "bn": "প্রতিশ্রুতি দেওয়া, ওয়াদা করা",
+   "en": "to promise",
+   "t": "v",
+   "pres": "يَعِدُ",
+   "mas": "وَعْدٌ",
+   "note_en": "a-i group: يَعِدُ، عِدْ. The thing promised takes بِ: وَعَدْتُهُ بِسَاعَةٍ.",
+   "note_bn": "a-i দল: يَعِدُ، عِدْ। যে জিনিসের প্রতিশ্রুতি, তার আগে بِ বসে: وَعَدْتُهُ بِسَاعَةٍ।"
+  },
+  "waqafa": {
+   "ar": "وَقَفَ",
+   "bn": "থামা, দাঁড়ানো",
+   "en": "to stop, to stand",
+   "t": "v",
+   "pres": "يَقِفُ",
+   "mas": "وُقُوفٌ",
+   "note_en": "a-i group: يَقِفُ، قِفْ.",
+   "note_bn": "a-i দল: يَقِفُ، قِفْ।"
+  },
+  "walaja": {
+   "ar": "وَلَجَ",
+   "bn": "প্রবেশ করা",
+   "en": "to enter",
+   "t": "v",
+   "pres": "يَلِجُ",
+   "mas": "وُلُوجٌ",
+   "note_en": "Means the same as دَخَلَ (a-i group: يَلِجُ).",
+   "note_bn": "অর্থ دَخَلَ-এর মতো (a-i দল: يَلِجُ)।"
+  },
+  "wahaba": {
+   "ar": "وَهَبَ",
+   "bn": "দান করা, উপহার দেওয়া",
+   "en": "to grant, to give as a gift",
+   "t": "v",
+   "pres": "يَهَبُ",
+   "mas": "هِبَةٌ",
+   "note_en": "a-a group like وَضَعَ: يَهَبُ، هَبْ. The receiver takes لِ: وَهَبَ لَهُ.",
+   "note_bn": "وَضَعَ-এর মতো a-a দল: يَهَبُ، هَبْ। যাকে দেওয়া হয় তার আগে لِ বসে: وَهَبَ لَهُ।"
+  },
+  "wasala": {
+   "ar": "وَصَلَ",
+   "bn": "পৌঁছানো",
+   "en": "to arrive",
+   "t": "v",
+   "pres": "يَصِلُ",
+   "mas": "وُصُولٌ",
+   "note_en": "a-i group: يَصِلُ. وَصَلَ إِلَى = to reach.",
+   "note_bn": "a-i দল: يَصِلُ। وَصَلَ إِلَى = কোথাও পৌঁছানো।"
+  },
+  "baliaa": {
+   "ar": "بَلِعَ",
+   "bn": "গিলে ফেলা",
+   "en": "to swallow",
+   "t": "v",
+   "pres": "يَبْلَعُ",
+   "mas": "بَلْعٌ",
+   "note_en": "Also بَلَعَ. Not a mithal verb, so its command needs hamzat al-wasl: ابْلَعْ.",
+   "note_bn": "بَلَعَ-ও বলা হয়। এটি মিসাল নয়, তাই আদেশে হামযাতুল ওয়াসল লাগে: ابْلَعْ।"
+  },
+  "araja": {
+   "ar": "عَرَجَ",
+   "bn": "ঊর্ধ্বে ওঠা, আরোহণ করা",
+   "en": "to ascend, to go up",
+   "t": "v",
+   "pres": "يَعْرُجُ",
+   "mas": "عُرُوجٌ"
+  },
+  "iyab": {
+   "ar": "إِيَابٌ",
+   "bn": "ফিরে আসা, প্রত্যাবর্তন",
+   "en": "return, coming back",
+   "t": "n",
+   "g": "m",
+   "note_en": "Masdar of آبَ يَؤُوبُ on the pattern فِعَالٌ.",
+   "note_bn": "آبَ يَؤُوبُ-এর মাসদার, فِعَالٌ ওজনে।"
+  },
+  "dhahab_going": {
+   "ar": "ذَهَابٌ",
+   "bn": "যাওয়া",
+   "en": "going",
+   "t": "n",
+   "g": "m",
+   "note_en": "Masdar of ذَهَبَ on the pattern فَعَالٌ: أُرِيدُ الذَّهَابَ إِلَى الْبَيْتِ.",
+   "note_bn": "ذَهَبَ-এর মাসদার, فَعَالٌ ওজনে: أُرِيدُ الذَّهَابَ إِلَى الْبَيْتِ।"
+  },
+  "qurs": {
+   "ar": "قُرْصٌ",
+   "bn": "ট্যাবলেট, বড়ি; চাকতি",
+   "en": "tablet, pill; disc",
+   "t": "n",
+   "g": "m",
+   "pl": "أَقْرَاصٌ"
+  },
+  "bisura": {
+   "ar": "بِسُرْعَةٍ",
+   "bn": "তাড়াতাড়ি, দ্রুত",
+   "en": "quickly",
+   "t": "x"
+  },
+  "lisan": {
+   "ar": "لِسَانٌ",
+   "bn": "জিহ্বা",
+   "en": "tongue",
+   "t": "n",
+   "g": "m"
+  },
+  "bard": {
+   "ar": "بَرْدٌ",
+   "bn": "শীত, ঠান্ডা",
+   "en": "cold (weather)",
+   "t": "n",
+   "g": "m"
+  },
+  "zahr": {
+   "ar": "زَهْرٌ",
+   "bn": "ফুল",
+   "en": "flowers",
+   "t": "n",
+   "g": "m",
+   "note_en": "One flower is زَهْرَةٌ.",
+   "note_bn": "একটি ফুল = زَهْرَةٌ।"
+  },
+  "abd": {
+   "ar": "عَبْدٌ",
+   "bn": "দাস, বান্দা",
+   "en": "slave, servant",
+   "t": "n",
+   "g": "m"
+  },
+  "haa_huwa_dha": {
+   "ar": "هَا هُوَ ذَا",
+   "bn": "এই যে সে / এই যে এটা! (পুং)",
+   "en": "here he is! here it is! (masculine)",
+   "t": "x",
+   "note_en": "Said when someone or something you were looking for appears.",
+   "note_bn": "খোঁজা ব্যক্তি বা জিনিস হঠাৎ সামনে এলে বলা হয়।"
+  },
+  "haa_hiya_dhi": {
+   "ar": "هَا هِيَ ذِي",
+   "bn": "এই যে সে / এই যে এটা! (স্ত্রী)",
+   "en": "here she is! here it is! (feminine)",
+   "t": "x"
+  },
+  "haanadha": {
+   "ar": "هَأَنَذَا",
+   "bn": "এই যে আমি!",
+   "en": "here I am!",
+   "t": "x"
+  },
+  "la_yajibu": {
+   "ar": "لَا يَجِبُ",
+   "bn": "দরকার নেই, আবশ্যক নয়",
+   "en": "need not, it is not necessary",
+   "t": "x",
+   "note_en": "لَا يَجِبُ عَلَيْنَا أَنْ نَحْضُرَ = we need not attend. \"Must not\" puts لَا on the second verb: يَجِبُ عَلَيْهِ أَنْ لَا يَخْرُجَ.",
+   "note_bn": "لَا يَجِبُ عَلَيْنَا أَنْ نَحْضُرَ = আমাদের উপস্থিত হওয়া জরুরি নয়। \"অবশ্যই করবে না\" বোঝাতে لَا দ্বিতীয় ক্রিয়ার আগে বসে: يَجِبُ عَلَيْهِ أَنْ لَا يَخْرُجَ।"
+  },
+  "musaghghar": {
+   "ar": "الْمُصَغَّرُ",
+   "bn": "ক্ষুদ্রতাবাচক বিশেষ্য (তাসগীর)",
+   "en": "the diminutive noun",
+   "t": "n",
+   "g": "m",
+   "note_en": "Pattern فُعَيْلٌ, for small size or endearment: وَلَدٌ ← وُلَيْدٌ.",
+   "note_bn": "ওজন فُعَيْلٌ; ছোট আকার বা আদর বোঝাতে: وَلَدٌ ← وُلَيْدٌ।"
+  },
+  "wulayd": {
+   "ar": "وُلَيْدٌ",
+   "bn": "ছোট্ট ছেলে, খোকা",
+   "en": "little boy",
+   "t": "n",
+   "g": "m",
+   "note_en": "Diminutive of وَلَدٌ.",
+   "note_bn": "وَلَدٌ-এর ক্ষুদ্রতাবাচক রূপ।"
+  },
+  "jubayl": {
+   "ar": "جُبَيْلٌ",
+   "bn": "ছোট পাহাড়, টিলা",
+   "en": "small mountain, hill",
+   "t": "n",
+   "g": "m",
+   "note_en": "Diminutive of جَبَلٌ.",
+   "note_bn": "جَبَلٌ-এর ক্ষুদ্রতাবাচক রূপ।"
+  },
+  "kulayb": {
+   "ar": "كُلَيْبٌ",
+   "bn": "ছোট কুকুর, কুকুরছানা",
+   "en": "little dog, puppy",
+   "t": "n",
+   "g": "m",
+   "note_en": "Diminutive of كَلْبٌ.",
+   "note_bn": "كَلْبٌ-এর ক্ষুদ্রতাবাচক রূপ।"
+  },
+  "nuhayr": {
+   "ar": "نُهَيْرٌ",
+   "bn": "ছোট নদী, নালা",
+   "en": "small river, stream",
+   "t": "n",
+   "g": "m",
+   "note_en": "Diminutive of نَهْرٌ.",
+   "note_bn": "نَهْرٌ-এর ক্ষুদ্রতাবাচক রূপ।"
+  },
+  "zuhayr": {
+   "ar": "زُهَيْرٌ",
+   "bn": "ছোট্ট ফুল",
+   "en": "little flower",
+   "t": "n",
+   "g": "m",
+   "note_en": "Diminutive of زَهْرٌ; also a man’s name (Zuhayr).",
+   "note_bn": "زَهْرٌ-এর ক্ষুদ্রতাবাচক রূপ; পুরুষের নামও (যুহাইর)।"
+  },
+  "ubayd": {
+   "ar": "عُبَيْدٌ",
+   "bn": "ছোট দাস",
+   "en": "little servant",
+   "t": "n",
+   "g": "m",
+   "note_en": "Diminutive of عَبْدٌ; also a man’s name (‘Ubayd).",
+   "note_bn": "عَبْدٌ-এর ক্ষুদ্রতাবাচক রূপ; পুরুষের নামও (উবাইদ)।"
+  },
+  "aqall": {
+   "ar": "أَقَلُّ",
+   "bn": "কম, আরও কম; সবচেয়ে কম",
+   "en": "less, fewer; least",
+   "t": "a",
+   "note_en": "Elative of قَلِيلٌ: originally أَقْلَلُ; the identical 2nd and 3rd radicals merge.",
+   "note_bn": "قَلِيلٌ-এর ইসমুত তাফযীল: মূলত أَقْلَلُ; দ্বিতীয় ও তৃতীয় মূল বর্ণ এক হওয়ায় মিশে গেছে।"
+  },
+  "ashadd": {
+   "ar": "أَشَدُّ",
+   "bn": "আরও তীব্র; সবচেয়ে তীব্র",
+   "en": "more severe; most severe",
+   "t": "a",
+   "note_en": "Elative of شَدِيدٌ.",
+   "note_bn": "شَدِيدٌ-এর ইসমুত তাফযীল।"
+  },
+  "aladh": {
+   "ar": "أَلَذُّ",
+   "bn": "আরও সুস্বাদু; সবচেয়ে সুস্বাদু",
+   "en": "more delicious; most delicious",
+   "t": "a",
+   "note_en": "Elative of لَذِيذٌ.",
+   "note_bn": "لَذِيذٌ-এর ইসমুত তাফযীল।"
+  },
+  "ahabb": {
+   "ar": "أَحَبُّ",
+   "bn": "আরও প্রিয়; সবচেয়ে প্রিয়",
+   "en": "dearer; dearest, most beloved",
+   "t": "a",
+   "note_en": "Elative of حَبِيبٌ: أَحَبُّ النَّاسِ إِلَيَّ = the dearest of people to me.",
+   "note_bn": "حَبِيبٌ-এর ইসমুত তাফযীল: أَحَبُّ النَّاسِ إِلَيَّ = আমার কাছে সবচেয়ে প্রিয় মানুষ।"
+  },
+  "mutall": {
+   "ar": "الْمُعْتَلُّ",
+   "bn": "মু‘তাল (দুর্বল) ক্রিয়া",
+   "en": "the weak verb (with و or ي as a radical)",
+   "t": "n",
+   "g": "m"
+  },
+  "mutall_fa": {
+   "ar": "الْمُعْتَلُّ الْفَاءِ",
+   "bn": "প্রথম মূল বর্ণ দুর্বল এমন ক্রিয়া",
+   "en": "verb with a weak first radical",
+   "t": "n",
+   "g": "m"
+  },
+  "mithal_verb": {
+   "ar": "الْمِثَالُ",
+   "bn": "মিসাল ক্রিয়া (প্রথম মূল বর্ণ و বা ي)",
+   "en": "the mithal verb (weak first radical)",
+   "t": "n",
+   "g": "m",
+   "note_en": "Another name for الْمُعْتَلُّ الْفَاءِ: وَجَدَ، وَصَلَ، وَزَنَ. (مِثَالٌ also means \"example\".)",
+   "note_bn": "الْمُعْتَلُّ الْفَاءِ-এর আরেক নাম: وَجَدَ، وَصَلَ، وَزَنَ। (مِثَالٌ মানে \"উদাহরণ\"-ও।)"
+  },
+  "ajwaf": {
+   "ar": "الْأَجْوَفُ",
+   "bn": "আজওয়াফ ক্রিয়া (দ্বিতীয় মূল বর্ণ দুর্বল)",
+   "en": "the hollow verb (weak second radical)",
+   "t": "n",
+   "g": "m"
+  },
+  "naqis": {
+   "ar": "النَّاقِصُ",
+   "bn": "নাকিস ক্রিয়া (তৃতীয় মূল বর্ণ দুর্বল)",
+   "en": "the defective verb (weak third radical)",
+   "t": "n",
+   "g": "m"
+  },
+  "lafif": {
+   "ar": "اللَّفِيفُ",
+   "bn": "লাফীফ ক্রিয়া (দুটি মূল বর্ণ দুর্বল)",
+   "en": "verb with two weak radicals",
+   "t": "n",
+   "g": "m"
+  },
+  "fa_fil": {
+   "ar": "فَاءُ الْفِعْلِ",
+   "bn": "ক্রিয়ার প্রথম মূল বর্ণ (ফা)",
+   "en": "first radical of the verb (fā’)",
+   "t": "n",
+   "g": "f",
+   "note_en": "The radicals are named after the model verb فَعَلَ: ف، ع، ل.",
+   "note_bn": "মূল বর্ণগুলোর নাম আদর্শ ক্রিয়া فَعَلَ থেকে: ف، ع، ل।"
+  },
+  "ayn_fil": {
+   "ar": "عَيْنُ الْفِعْلِ",
+   "bn": "ক্রিয়ার দ্বিতীয় মূল বর্ণ (আইন)",
+   "en": "second radical of the verb (‘ayn)",
+   "t": "n",
+   "g": "f"
+  },
+  "lam_fil": {
+   "ar": "لَامُ الْفِعْلِ",
+   "bn": "ক্রিয়ার তৃতীয় মূল বর্ণ (লাম)",
+   "en": "third radical of the verb (lām)",
+   "t": "n",
+   "g": "f"
+  },
+  "najah": {
+   "ar": "نَجَاحٌ",
+   "bn": "সাফল্য, কৃতকার্যতা",
+   "en": "success",
+   "t": "n",
+   "g": "m",
+   "note_en": "Masdar of نَجَحَ on the pattern فَعَالٌ.",
+   "note_bn": "نَجَحَ-এর মাসদার, فَعَالٌ ওজনে।"
+  },
+  "nikah": {
+   "ar": "نِكَاحٌ",
+   "bn": "বিবাহ",
+   "en": "marriage",
+   "t": "n",
+   "g": "m"
+  },
+  "aba": {
+   "ar": "آبَ",
+   "bn": "ফিরে আসা",
+   "en": "to return",
+   "t": "v",
+   "pres": "يَؤُوبُ",
+   "mas": "إِيَابٌ"
+  },
+  "nakaha": {
+   "ar": "نَكَحَ",
+   "bn": "বিবাহ করা",
+   "en": "to marry",
+   "t": "v",
+   "pres": "يَنْكِحُ",
+   "mas": "نِكَاحٌ"
+  },
+  "yazinu": {
+   "ar": "يَزِنُ",
+   "bn": "সে ওজন করে",
+   "en": "he weighs",
+   "t": "v",
+   "verb": "وَزَنَ",
+   "note_en": "Originally يَوْزِنُ; the و drops.",
+   "note_bn": "মূলত يَوْزِنُ; و পড়ে গেছে।"
+  },
+  "yadau": {
+   "ar": "يَضَعُ",
+   "bn": "সে রাখে",
+   "en": "he puts, he places",
+   "t": "v",
+   "verb": "وَضَعَ",
+   "note_en": "a-a group, but the و still drops: يَضَعُ for يَوْضَعُ.",
+   "note_bn": "a-a দল, তবু و পড়ে যায়: يَوْضَعُ-এর বদলে يَضَعُ।"
+  },
+  "qif": {
+   "ar": "قِفْ",
+   "bn": "থামো! দাঁড়াও!",
+   "en": "stop! stand! (to one man)",
+   "t": "v",
+   "verb": "وَقَفَ",
+   "note_en": "No hamzat al-wasl: the command starts with a voweled letter.",
+   "note_bn": "হামযাতুল ওয়াসল লাগে না, কারণ প্রথম বর্ণে হরকত আছে।"
+  },
+  "zin": {
+   "ar": "زِنْ",
+   "bn": "ওজন করো!",
+   "en": "weigh! (to one man)",
+   "t": "v",
+   "verb": "وَزَنَ"
+  },
+  "da": {
+   "ar": "ضَعْ",
+   "bn": "রাখো!",
+   "en": "put! place! (to one man)",
+   "t": "v",
+   "verb": "وَضَعَ"
+  }
+ },
+ "known": {
+  "bashir": {
+   "ar": "بَشِيرٌ",
+   "bn": "বাশীর",
+   "en": "Bashir",
+   "b": 4,
+   "l": 2
+  },
+  "dhakiyy": {
+   "ar": "ذَكِيٌّ",
+   "bn": "বুদ্ধিমান",
+   "en": "intelligent",
+   "b": 3,
+   "l": 1
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "b": 3,
+   "l": 9
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "sakana": {
+   "ar": "سَكَنَ",
+   "bn": "বাস করা, থাকা",
+   "en": "to live, to stay",
+   "b": 4,
+   "l": 1
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "dimashq": {
+   "ar": "دِمَشْقُ",
+   "bn": "দামেস্ক",
+   "en": "Damascus",
+   "b": 3,
+   "l": 9
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "taira": {
+   "ar": "طَائِرَةٌ",
+   "bn": "বিমান, উড়োজাহাজ",
+   "en": "airplane",
+   "b": 2,
+   "l": 6
+  },
+  "madina_munawwara": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "wajaba": {
+   "ar": "وَجَبَ",
+   "bn": "আবশ্যক হওয়া",
+   "en": "to be necessary, to be obligatory",
+   "b": 5,
+   "l": 3
+  },
+  "ala": {
+   "ar": "عَلَى",
+   "bn": "উপরে",
+   "en": "on",
+   "b": 1,
+   "l": 4
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের",
+   "en": "our",
+   "b": 2,
+   "l": 4
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "hafiza": {
+   "ar": "حَفِظَ",
+   "bn": "মুখস্থ করা",
+   "en": "to memorise",
+   "b": 3,
+   "l": 5
+  },
+  "sura": {
+   "ar": "سُورَةٌ",
+   "bn": "সূরা",
+   "en": "surah (chapter of the Qur'an)",
+   "b": 3,
+   "l": 5
+  },
+  "jadida": {
+   "ar": "جَدِيدَةٌ",
+   "bn": "নতুন (স্ত্রীলিঙ্গ)",
+   "en": "new (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her",
+   "b": 1,
+   "l": 10
+  },
+  "ayah": {
+   "ar": "آيَةٌ",
+   "bn": "আয়াত",
+   "en": "verse (of the Qur'an), ayah",
+   "b": 3,
+   "l": 6
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "b": 2,
+   "l": 9
+  },
+  "yawm": {
+   "ar": "يَوْمٌ",
+   "bn": "দিন",
+   "en": "day",
+   "b": 1,
+   "l": 9
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "umm": {
+   "ar": "أُمٌّ",
+   "bn": "মা",
+   "en": "mother",
+   "b": 1,
+   "l": 6
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "baqqal": {
+   "ar": "بَقَّالٌ",
+   "bn": "মুদি দোকানদার",
+   "en": "grocer",
+   "b": 3,
+   "l": 5
+  },
+  "lam_talil": {
+   "ar": "لَامُ التَّعْلِيلِ",
+   "bn": "কারণবাচক লাম: لِ (যাতে, জন্য)",
+   "en": "lām of purpose: لِ 'in order to'",
+   "b": 4,
+   "l": 7
+  },
+  "ishtara": {
+   "ar": "اشْتَرَى",
+   "bn": "কেনা",
+   "en": "to buy",
+   "b": 4,
+   "l": 6
+  },
+  "sukkar": {
+   "ar": "سُكَّرٌ",
+   "bn": "চিনি",
+   "en": "sugar",
+   "b": 1,
+   "l": 2
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "b": 2,
+   "l": 9
+  },
+  "lakinna": {
+   "ar": "لَكِنَّ",
+   "bn": "কিন্তু",
+   "en": "but (a sister of إِنَّ)",
+   "b": 3,
+   "l": 3
+  },
+  "lam": {
+   "ar": "لَمْ",
+   "bn": "না (অতীতের না-বোধক; মুদারিকে মাজযূম করে)",
+   "en": "did not (with the jussive present)",
+   "b": 5,
+   "l": 1
+  },
+  "fiha": {
+   "ar": "فِيهَا",
+   "bn": "এতে, এর ভেতরে (স্ত্রীলিঙ্গ)",
+   "en": "in it (feminine)",
+   "b": 2,
+   "l": 1
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "nazara": {
+   "ar": "نَظَرَ",
+   "bn": "তাকানো, দেখা",
+   "en": "to look (at)",
+   "b": 4,
+   "l": 4
+  },
+  "tahta": {
+   "ar": "تَحْتَ",
+   "bn": "নিচে",
+   "en": "under, beneath",
+   "b": 1,
+   "l": 5
+  },
+  "kursi": {
+   "ar": "كُرْسِيٌّ",
+   "bn": "চেয়ার",
+   "en": "chair",
+   "b": 1,
+   "l": 1
+  },
+  "bunayya": {
+   "ar": "يَا بُنَيَّ",
+   "bn": "ও আমার ছোট্ট ছেলে! (আদর করে)",
+   "en": "O my little son!",
+   "b": 3,
+   "l": 6
+  },
+  "akhadha": {
+   "ar": "أَخَذَ",
+   "bn": "নেওয়া",
+   "en": "to take",
+   "b": 3,
+   "l": 7
+  },
+  "wadaa": {
+   "ar": "وَضَعَ",
+   "bn": "রাখা",
+   "en": "to put, to place",
+   "b": 3,
+   "l": 7
+  },
+  "rakiba": {
+   "ar": "رَكِبَ",
+   "bn": "চড়া, আরোহণ করা",
+   "en": "to ride, to get on (a vehicle)",
+   "b": 3,
+   "l": 10
+  },
+  "ukht": {
+   "ar": "أُخْتٌ",
+   "bn": "বোন",
+   "en": "sister",
+   "b": 1,
+   "l": 6
+  },
+  "salma": {
+   "ar": "سَلْمَى",
+   "bn": "সালমা",
+   "en": "Salma",
+   "b": 2,
+   "l": 10
+  },
+  "sayyarat_ujra": {
+   "ar": "سَيَّارَةُ الْأُجْرَةِ",
+   "bn": "ট্যাক্সি",
+   "en": "taxi",
+   "b": 4,
+   "l": 3
+  },
+  "tariq": {
+   "ar": "الطَّرِيقُ",
+   "bn": "পথ, রাস্তা",
+   "en": "the way, the road",
+   "b": 4,
+   "l": 5
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "ahmar": {
+   "ar": "أَحْمَرُ",
+   "bn": "লাল",
+   "en": "red",
+   "b": 2,
+   "l": 12
+  },
+  "asfar": {
+   "ar": "أَصْفَرُ",
+   "bn": "হলুদ",
+   "en": "yellow",
+   "b": 2,
+   "l": 12
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "saiq": {
+   "ar": "سَائِقٌ",
+   "bn": "চালক, ড্রাইভার",
+   "en": "driver",
+   "b": 3,
+   "l": 9
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "am_or": {
+   "ar": "أَمْ",
+   "bn": "নাকি (প্রশ্নে)",
+   "en": "or (in a question)",
+   "b": 2,
+   "l": 11
+  },
+  "la_adri": {
+   "ar": "لَا أَدْرِي",
+   "bn": "আমি জানি না",
+   "en": "I don't know",
+   "b": 3,
+   "l": 6
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "maa_with": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "maa_water": {
+   "ar": "مَاءٌ",
+   "bn": "পানি",
+   "en": "water",
+   "b": 1,
+   "l": 3
+  },
+  "halwa": {
+   "ar": "حَلْوَى",
+   "bn": "মিষ্টি, মিঠাই",
+   "en": "sweets, sweetmeat",
+   "b": 4,
+   "l": 6
+  },
+  "lamma": {
+   "ar": "لَمَّا",
+   "bn": "এখনো না",
+   "en": "not yet",
+   "b": 5,
+   "l": 1
+  },
+  "baqiya": {
+   "ar": "بَقِيَ",
+   "bn": "থাকা, বাকি থাকা",
+   "en": "to remain, to stay",
+   "b": 4,
+   "l": 7
+  },
+  "nisf": {
+   "ar": "نِصْفٌ",
+   "bn": "অর্ধেক, আধা",
+   "en": "half",
+   "b": 2,
+   "l": 9
+  },
+  "saa": {
+   "ar": "سَاعَةٌ",
+   "bn": "ঘড়ি",
+   "en": "watch",
+   "b": 1,
+   "l": 4
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5
+  },
+  "sawt": {
+   "ar": "صَوْتٌ",
+   "bn": "আওয়াজ, কণ্ঠস্বর",
+   "en": "voice, sound",
+   "b": 4,
+   "l": 4
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "imtihan": {
+   "ar": "امْتِحَانٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination",
+   "b": 3,
+   "l": 9
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রীলিঙ্গ)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "ki": {
+   "ar": "كِ",
+   "bn": "তোমার (স্ত্রী)",
+   "en": "your (feminine singular)",
+   "b": 2,
+   "l": 2
+  },
+  "kafa": {
+   "ar": "كَفَى",
+   "bn": "যথেষ্ট হওয়া",
+   "en": "to be enough, to suffice",
+   "b": 4,
+   "l": 10
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক, একটি",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "urid": {
+   "ar": "أُرِيدُ",
+   "bn": "আমি চাই",
+   "en": "I want",
+   "b": 3,
+   "l": 3
+  },
+  "akhar": {
+   "ar": "آخَرُ",
+   "bn": "আরেকটি, অন্য (পুং)",
+   "en": "another, other (masculine)",
+   "b": 4,
+   "l": 6
+  },
+  "hiya": {
+   "ar": "هِيَ",
+   "bn": "সে (স্ত্রী); এটি",
+   "en": "she; it (feminine)",
+   "b": 1,
+   "l": 4
+  },
+  "ni": {
+   "ar": "نِي",
+   "bn": "আমি/আমাকে (সংযুক্ত সর্বনাম)",
+   "en": "me (attached pronoun, as in إِنَّنِي)",
+   "b": 3,
+   "l": 1
+  },
+  "haqiba": {
+   "ar": "حَقِيبَةٌ",
+   "bn": "ব্যাগ",
+   "en": "bag, case",
+   "b": 1,
+   "l": 5
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "b": 3,
+   "l": 1
+  },
+  "ma_rel": {
+   "ar": "مَا الْمَوْصُولَةُ",
+   "bn": "যা, যেটা (সংযোজক مَا)",
+   "en": "mā meaning “what, that which”",
+   "b": 4,
+   "l": 6
+  },
+  "kulluna": {
+   "ar": "كُلُّنَا",
+   "bn": "আমরা সবাই",
+   "en": "all of us",
+   "b": 2,
+   "l": 9
+  },
+  "faala": {
+   "ar": "فَعَلَ",
+   "bn": "করা",
+   "en": "to do",
+   "b": 3,
+   "l": 10
+  },
+  "wajada": {
+   "ar": "وَجَدَ",
+   "bn": "খুঁজে পাওয়া",
+   "en": "to find",
+   "b": 3,
+   "l": 7
+  },
+  "la_nafy": {
+   "ar": "لَا",
+   "bn": "না (মুযারি-কে না-বোধক করে)",
+   "en": "not (with the present tense)",
+   "b": 4,
+   "l": 1
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْمَحْفَظَةُ وَالتَّذْكِرَةُ",
+   "bn": "মানিব্যাগ আর টিকিট",
+   "en": "The purse and the ticket"
+  },
+  "lines": [
+   {
+    "ar": "بَشِيرٌ|bashir وُلَيْدٌ|wulayd ذَكِيٌّ،|dhakiyy وَجَدُّهُ|wa+jadd+hu أَحَبُّ|ahabb النَّاسِ|nas إِلَيْهِ.|ila+hu",
+    "bn": "বাশীর বুদ্ধিমান এক ছোট্ট ছেলে, আর তার দাদা তার কাছে সবচেয়ে প্রিয় মানুষ।",
+    "en": "Bashir is a clever little boy, and his grandfather is the dearest of people to him."
+   },
+   {
+    "ar": "يَسْكُنُ|sakana الْجَدُّ|jadd فِي|fi دِمَشْقَ،|dimashq وَالْيَوْمَ|wa+alyawma تَصِلُ|wasala طَائِرَتُهُ|taira+hu إِلَى|ila الْمَدِينَةِ|madina_munawwara الْمُنَوَّرَةِ.|madina_munawwara",
+    "bn": "দাদা দামেস্কে থাকেন, আর আজ তাঁর বিমান মদীনা মুনাওয়ারায় পৌঁছাবে।",
+    "en": "Grandfather lives in Damascus, and today his plane arrives in Madinah."
+   },
+   {
+    "ar": "وَعَدَ|waada بَشِيرٌ|bashir جَدَّهُ|jadd+hu أَنْ|an_sub يَحْفَظَ|hafiza سُورَةً|sura جَدِيدَةً،|jadida فَحَفِظَهَا|fa+hafiza+ha بِانْتِظَامٍ:|bintizam آيَةً|ayah كُلَّ|kull يَوْمٍ.|yawm",
+    "bn": "বাশীর দাদাকে কথা দিয়েছিল যে সে একটি নতুন সূরা মুখস্থ করবে, তাই সে নিয়মিতভাবে তা মুখস্থ করল: প্রতিদিন একটি আয়াত।",
+    "en": "Bashir had promised his grandfather to memorise a new surah, so he memorised it regularly: one verse every day."
+   },
+   {
+    "ar": "قَالَ|qala الْأَبُ:|ab «يَجِبُ|wajaba عَلَيْنَا|ala+na أَنْ|an_sub نَذْهَبَ|dhahaba إِلَى|ila الْمَطَارِ|matar بَعْدَ|bada صَلَاةِ|salah الْعَصْرِ.»|asr",
+    "bn": "বাবা বললেন, «আসরের নামাযের পর আমাদের বিমানবন্দরে যেতে হবে।»",
+    "en": "Father said, “We must go to the airport after the Asr prayer.”"
+   },
+   {
+    "ar": "قَبْلَ|qabla الذَّهَابِ|dhahab_going قَالَتِ|qala الْأُمُّ:|umm «يَا|ya وُلَيْدُ،|wulayd اذْهَبْ|dhahaba بِسُرْعَةٍ|bisura إِلَى|ila الْبَقَّالِ|baqqal لِتَشْتَرِيَ|lam_talil+ishtara سُكَّرًا.»|sukkar",
+    "bn": "রওনা হওয়ার আগে মা বললেন, «খোকা, তাড়াতাড়ি মুদি দোকানে গিয়ে চিনি কিনে আনো।»",
+    "en": "Before leaving, Mother said, “Little one, go quickly to the grocer to buy some sugar.”"
+   },
+   {
+    "ar": "فِي|fi الدُّكَّانِ|dukkan قَالَ|qala بَشِيرٌ:|bashir «زِنْ|zin لِي|li+i كِيلُوغْرَامًا|kilughram مِنَ|min السُّكَّرِ.»|sukkar فَوَزَنَهُ|fa+wazana+hu الْبَقَّالُ.|baqqal",
+    "bn": "দোকানে বাশীর বলল, «আমাকে এক কিলোগ্রাম চিনি মেপে দিন।» মুদি দোকানদার তা মেপে দিল।",
+    "en": "In the shop Bashir said, “Weigh me a kilogram of sugar.” So the grocer weighed it."
+   },
+   {
+    "ar": "وَضَعَ|wadaa بَشِيرٌ|bashir يَدَهُ|yad+hu فِي|fi جَيْبِهِ،|jayb+hu وَلَكِنَّهُ|wa+lakinna+hu لَمْ|lam يَجِدْ|wajada مَحْفَظَتَهُ،|mahfaza+hu وَفِيهَا|wa+fiha نُقُودٌ|naqd كَثِيرَةٌ!|kathir",
+    "bn": "বাশীর পকেটে হাত দিল, কিন্তু তার মানিব্যাগ খুঁজে পেল না, আর তাতে অনেক টাকা আছে!",
+    "en": "Bashir put his hand in his pocket, but he did not find his purse, and there is a lot of money in it!"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْبَقَّالُ|baqqal وَقَالَ:|wa+qala «انْظُرْ|nazara تَحْتَ|tahta الْكُرْسِيِّ|kursi يَا|bunayya بُنَيَّ.»|bunayya",
+    "bn": "দোকানদার হেসে বলল, «বাছা, চেয়ারের নিচে দেখো।»",
+    "en": "The grocer laughed and said, “Look under the chair, my son.”"
+   },
+   {
+    "ar": "نَظَرَ|nazara بَشِيرٌ|bashir تَحْتَ|tahta الْكُرْسِيِّ|kursi وَقَالَ:|wa+qala «هَا|haa_hiya_dhi هِيَ|haa_hiya_dhi ذِي!»|haa_hiya_dhi فَأَخَذَهَا|fa+akhadha+ha وَوَضَعَهَا|wa+wadaa+ha فِي|fi جَيْبِهِ.|jayb+hu",
+    "bn": "বাশীর চেয়ারের নিচে তাকিয়ে বলল, «এই যে এটা!» তারপর সে সেটা তুলে নিয়ে পকেটে রাখল।",
+    "en": "Bashir looked under the chair and said, “Here it is!” He took it and put it in his pocket."
+   },
+   {
+    "ar": "رَكِبَ|rakiba بَشِيرٌ|bashir وَأَبُوهُ|wa+ab+hu وَأُخْتُهُ|wa+ukht+hu سَلْمَى|salma سَيَّارَةَ|sayyarat_ujra الْأُجْرَةِ|sayyarat_ujra إِلَى|ila الْمَطَارِ.|matar",
+    "bn": "বাশীর, তার বাবা আর তার বোন সালমা ট্যাক্সিতে চড়ে বিমানবন্দরের দিকে রওনা দিল।",
+    "en": "Bashir, his father and his sister Salma took a taxi to the airport."
+   },
+   {
+    "ar": "فِي|fi الطَّرِيقِ|tariq رَأَى|raa بَشِيرٌ|bashir جُبَيْلًا|jubayl وَنُهَيْرًا،|wa+nuhayr وَعِنْدَ|wa+inda النُّهَيْرِ|nuhayr زَهْرٌ|zahr أَحْمَرُ|ahmar وَأَصْفَرُ.|wa+asfar",
+    "bn": "পথে বাশীর একটি টিলা আর একটি ছোট নদী দেখল, আর নদীটির পাশে লাল ও হলুদ ফুল।",
+    "en": "On the way Bashir saw a little hill and a stream, and by the stream there were red and yellow flowers."
+   },
+   {
+    "ar": "ثُمَّ|thumma رَأَى|raa كُلَيْبًا|kulayb فِي|fi الطَّرِيقِ،|tariq فَقَالَ|fa+qala لِلسَّائِقِ:|li+saiq «قِفْ!|qif قِفْ!»|qif فَوَقَفَ|fa+waqafa السَّائِقُ.|saiq",
+    "bn": "তারপর সে রাস্তায় একটি কুকুরছানা দেখল, আর চালককে বলল, «থামুন! থামুন!» চালক থেমে গেল।",
+    "en": "Then he saw a puppy in the road and said to the driver, “Stop! Stop!” So the driver stopped."
+   },
+   {
+    "ar": "قَالَتْ|qala سَلْمَى:|salma «أَهَذَا|a+hadha الْكُلَيْبُ|kulayb ذَكَرٌ|dhakar أَمْ|am_or أُنْثَى؟»|untha قَالَ|qala بَشِيرٌ:|bashir «لَا|la_adri أَدْرِي!»|la_adri",
+    "bn": "সালমা বলল, «কুকুরছানাটা কি মর্দা, না মাদি?» বাশীর বলল, «আমি জানি না!»",
+    "en": "Salma said, “Is this puppy a male or a female?” Bashir said, “I don’t know!”"
+   },
+   {
+    "ar": "كَانَ|kana الْبَرْدُ|bard شَدِيدًا،|shadid وَكَانَتْ|wa+kana سَلْمَى|salma مَرِيضَةً،|marid فَأَخَذَ|fa+akhadha الْأَبُ|ab قُرْصًا|qurs مِنْ|min جَيْبِهِ.|jayb+hu",
+    "bn": "প্রচণ্ড শীত ছিল, আর সালমা অসুস্থ ছিল, তাই বাবা পকেট থেকে একটি ট্যাবলেট বের করলেন।",
+    "en": "The cold was severe and Salma was ill, so Father took a tablet out of his pocket."
+   },
+   {
+    "ar": "وَقَالَ:|wa+qala «يَا|ya سَلْمَى،|salma ابْلَعِي|baliaa هَذَا|hadha الْقُرْصَ|qurs مَعَ|maa_with الْمَاءِ.»|maa_water",
+    "bn": "তিনি বললেন, «সালমা, পানি দিয়ে এই ট্যাবলেটটা গিলে ফেলো।»",
+    "en": "He said, “Salma, swallow this tablet with water.”"
+   },
+   {
+    "ar": "وَضَعَتْ|wadaa سَلْمَى|salma الْقُرْصَ|qurs عَلَى|ala لِسَانِهَا|lisan+ha وَقَالَتْ:|wa+qala «هُوَ|huwa أَلَذُّ|aladh مِنَ|min الْحَلْوَى!»|halwa ثُمَّ|thumma بَلِعَتْهُ.|baliaa+hu",
+    "bn": "সালমা ট্যাবলেটটা জিভের উপর রেখে বলল, «এটা মিঠাইয়ের চেয়েও মজার!» তারপর সে সেটা গিলে ফেলল।",
+    "en": "Salma put the tablet on her tongue and said, “It is tastier than sweets!” Then she swallowed it."
+   },
+   {
+    "ar": "وَلَجُوا|walaja الْمَطَارَ،|matar وَلَكِنَّ|wa+lakinna الطَّائِرَةَ|taira لَمَّا|lamma تَصِلْ.|wasala بَقِيَ|baqiya أَقَلُّ|aqall مِنْ|min نِصْفِ|nisf سَاعَةٍ.|saa",
+    "bn": "তারা বিমানবন্দরে প্রবেশ করল, কিন্তু বিমান তখনও পৌঁছায়নি। আধা ঘণ্টারও কম বাকি ছিল।",
+    "en": "They entered the airport, but the plane had not arrived yet. Less than half an hour remained."
+   },
+   {
+    "ar": "ثُمَّ|thumma سَمِعُوا|samia صَوْتًا:|sawt «أَيْنَ|ayna بَشِيرٌ؟»|bashir فَقَالَ|fa+qala بَشِيرٌ:|bashir «هَأَنَذَا|haanadha يَا|ya جَدِّي!»|jadd+i",
+    "bn": "তারপর তারা একটি কণ্ঠ শুনল, «বাশীর কোথায়?» বাশীর বলল, «এই যে আমি, দাদু!»",
+    "en": "Then they heard a voice: “Where is Bashir?” Bashir said, “Here I am, Grandfather!”"
+   },
+   {
+    "ar": "قَالَ|qala الْجَدُّ:|jadd «أَنْتَ|anta حَبِيبِي|habib+i يَا|ya بَشِيرُ.|bashir الْبَرْدُ|bard هُنَا|huna شَدِيدٌ،|shadid وَهُوَ|wa+huwa فِي|fi دِمَشْقَ|dimashq أَشَدُّ.»|ashadd",
+    "bn": "দাদা বললেন, «বাশীর, তুমি আমার প্রিয়। এখানে শীত প্রচণ্ড, আর দামেস্কে শীত আরও তীব্র।»",
+    "en": "Grandfather said, “You are my dear, Bashir. The cold here is severe, and in Damascus it is more severe.”"
+   },
+   {
+    "ar": "«وَعَدْتَنِي|waada+ni وَحَفِظْتَ|wa+hafiza السُّورَةَ،|sura وَسَمِعْتُ|wa+samia بِنَجَاحِكَ|bi+najah+ka فِي|fi الِامْتِحَانِ.»|imtihan ثُمَّ|thumma وَهَبَ|wahaba لَهُ|li+hu سَاعَةً|saa جَمِيلَةً.|jamila",
+    "bn": "«তুমি আমাকে কথা দিয়েছিলে আর সূরাটা মুখস্থ করেছ, আর আমি পরীক্ষায় তোমার সাফল্যের কথাও শুনেছি।» তারপর তিনি তাকে একটি সুন্দর ঘড়ি উপহার দিলেন।",
+    "en": "“You promised me and you memorised the surah, and I heard of your success in the exam.” Then he gave him a beautiful watch."
+   },
+   {
+    "ar": "وَقَالَ|wa+qala لِسَلْمَى:|li+salma «فِي|fi حَقِيبَتِي|haqiba+i حَلْوَى،|halwa خُذِي|khudh مِنْهَا|min+ha مَا|ma_rel تَشَائِينَ.»|shaa قَالَتْ:|qala «لَا،|la أُرِيدُ|urid قُرْصًا|qurs آخَرَ!»|akhar",
+    "bn": "আর তিনি সালমাকে বললেন, «আমার ব্যাগে মিঠাই আছে, যত খুশি নাও।» সে বলল, «না, আমি আরেকটা ট্যাবলেট চাই!»",
+    "en": "And he said to Salma, “There are sweets in my bag; take whatever you wish.” She said, “No, I want another tablet!”"
+   },
+   {
+    "ar": "ضَحِكَ|dahika الْأَبُ|ab وَقَالَ:|wa+qala «لَا|la_yajibu يَجِبُ|la_yajibu عَلَيْكِ|ala+ki أَنْ|an_sub تَبْلَعِي|baliaa قُرْصًا|qurs آخَرَ،|akhar قُرْصٌ|qurs وَاحِدٌ|wahid يَكْفِي.»|kafa",
+    "bn": "বাবা হেসে বললেন, «তোমার আরেকটা ট্যাবলেট গেলার দরকার নেই, একটাই যথেষ্ট।»",
+    "en": "Father laughed and said, “You need not swallow another tablet; one tablet is enough.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ|qala الْجَدُّ:|jadd «أَيْنَ|ayna تَذْكِرَتِي؟|tadhkira+i هِيَ|hiya تَذْكِرَةٌ|tadhkira ذَهَابًا|dhahab_going وَإِيَابًا،|wa+iyab وَلَا|wa+la_nafy أَجِدُهَا!»|wajada+ha",
+    "bn": "তারপর দাদা বললেন, «আমার টিকিট কোথায়? ওটা যাওয়া-আসার টিকিট, আর আমি সেটা খুঁজে পাচ্ছি না!»",
+    "en": "Then Grandfather said, “Where is my ticket? It is a return ticket, and I can’t find it!”"
+   },
+   {
+    "ar": "قَالَ|qala بَشِيرٌ:|bashir «هَا|haa_hiya_dhi هِيَ|haa_hiya_dhi ذِي|haa_hiya_dhi فِي|fi يَدِكَ|yad+ka يَا|ya جَدِّي!|jadd+i ضَعْهَا|da+ha فِي|fi مَحْفَظَتِكَ.»|mahfaza+ka فَضَحِكَ|fa+dahika الْجَدُّ|jadd وَقَالَ:|wa+qala «كُلُّنَا|kulluna نَفْعَلُ|faala هَذَا|hadha الْخَطَأَ!»|khata",
+    "bn": "বাশীর বলল, «দাদু, এই যে টিকিট, আপনার হাতেই! এটা মানিব্যাগে রাখুন।» দাদা হেসে বললেন, «আমরা সবাই এই ভুল করি!»",
+    "en": "Bashir said, “Here it is, in your hand, Grandfather! Put it in your purse.” Grandfather laughed and said, “We all make this mistake!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "أَيْنَ وَجَدَ بَشِيرٌ مَحْفَظَتَهُ؟",
+   "bn": "বাশীর তার মানিব্যাগ কোথায় পেল?",
+   "en": "Where did Bashir find his purse?",
+   "o": [
+    "تَحْتَ الْكُرْسِيِّ",
+    "عِنْدَ النُّهَيْرِ",
+    "فِي الْمَطَارِ",
+    "فِي سَيَّارَةِ الْأُجْرَةِ"
+   ]
+  },
+  {
+   "q": "مَاذَا وَهَبَ الْجَدُّ لِبَشِيرٍ؟",
+   "bn": "দাদা বাশীরকে কী উপহার দিলেন?",
+   "en": "What did Grandfather give Bashir?",
+   "o": [
+    "سَاعَةً جَمِيلَةً",
+    "كُلَيْبًا صَغِيرًا",
+    "تَذْكِرَةَ طَائِرَةٍ",
+    "كِيلُوغْرَامًا مِنَ السُّكَّرِ"
+   ]
+  },
+  {
+   "q": "أَيْنَ كَانَتْ تَذْكِرَةُ الْجَدِّ؟",
+   "bn": "দাদার টিকিট কোথায় ছিল?",
+   "en": "Where was Grandfather’s ticket?",
+   "o": [
+    "فِي يَدِهِ",
+    "فِي مَحْفَظَتِهِ",
+    "تَحْتَ الْكُرْسِيِّ",
+    "فِي دِمَشْقَ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "qif",
+   "a": "قَالَ الشُّرْطِيُّ لِلسَّائِقِ:",
+   "b": "هُنَا.",
+   "o": [
+    "قِفْ",
+    "يَقِفَ",
+    "قِفِي",
+    "قِفُوا"
+   ],
+   "bn": "পুলিশ চালককে বলল: এখানে থামুন।",
+   "en": "The policeman said to the driver: Stop here."
+  },
+  {
+   "w": "zin",
+   "a": "قُلْتُ لِلْبَقَّالِ:",
+   "b": "لِي كِيلُوغْرَامًا.",
+   "o": [
+    "زِنْ",
+    "اوْزِنْ",
+    "زِنِي",
+    "أُنْثَى"
+   ],
+   "bn": "আমি মুদি দোকানদারকে বললাম: আমাকে এক কিলোগ্রাম মেপে দিন।",
+   "en": "I said to the grocer: Weigh me a kilogram."
+  },
+  {
+   "w": "da",
+   "a": "قَالَ الْمُدَرِّسُ:",
+   "b": "كِتَابَكَ تَحْتَ الْكُرْسِيِّ.",
+   "o": [
+    "ضَعْ",
+    "اوْضَعْ",
+    "ضَعِي",
+    "يَضَعَ"
+   ],
+   "bn": "শিক্ষক বললেন: তোমার বই চেয়ারের নিচে রাখো।",
+   "en": "The teacher said: Put your book under the chair."
+  },
+  {
+   "w": "wasala",
+   "a": "مَتَى",
+   "b": "الطَّائِرَةُ مِنْ دِمَشْقَ؟",
+   "o": [
+    "تَصِلُ",
+    "تَوْصِلُ",
+    "تَصِلِينَ",
+    "صِلْ"
+   ],
+   "bn": "দামেস্ক থেকে বিমান কখন পৌঁছাবে?",
+   "en": "When does the plane from Damascus arrive?"
+  },
+  {
+   "w": "yazinu",
+   "a": "الْبَقَّالُ",
+   "b": "السُّكَّرَ لِلنَّاسِ.",
+   "o": [
+    "يَزِنُ",
+    "يَوْزِنُ",
+    "زِنْ",
+    "يَزِنُوا"
+   ],
+   "bn": "মুদি দোকানদার লোকদের জন্য চিনি ওজন করে।",
+   "en": "The grocer weighs sugar for the people."
+  },
+  {
+   "w": "waada",
+   "a": "لَمْ",
+   "b": "أَحَدًا بِشَيْءٍ.",
+   "o": [
+    "أَعِدْ",
+    "أَعِدُ",
+    "أَوْعِدْ",
+    "عِدْ"
+   ],
+   "bn": "আমি কাউকে কোনো কিছুর প্রতিশ্রুতি দিইনি।",
+   "en": "I did not promise anyone anything."
+  },
+  {
+   "w": "baliaa",
+   "a": "",
+   "b": "سَلْمَى الْقُرْصَ.",
+   "o": [
+    "تَبْلَعُ",
+    "يَبْلَعُونَ",
+    "ابْلَعْ",
+    "بَلِعْتُمْ"
+   ],
+   "bn": "সালমা ট্যাবলেটটা গিলছে।",
+   "en": "Salma swallows the tablet."
+  },
+  {
+   "w": "mahfaza",
+   "a": "وَضَعْتُ النُّقُودَ فِي",
+   "b": "",
+   "o": [
+    "مَحْفَظَتِي",
+    "لِسَانِي",
+    "أُنْثَى",
+    "أَقَلُّ"
+   ],
+   "bn": "আমি টাকাগুলো আমার মানিব্যাগে রাখলাম।",
+   "en": "I put the money in my purse."
+  },
+  {
+   "w": "qurs",
+   "a": "بَلِعَ الْمَرِيضُ",
+   "b": "مَعَ الْمَاءِ.",
+   "o": [
+    "الْقُرْصَ",
+    "الْكُرْسِيَّ",
+    "الْجُبَيْلَ",
+    "الْبَرْدَ"
+   ],
+   "bn": "রোগী পানি দিয়ে ট্যাবলেটটা গিলে ফেলল।",
+   "en": "The patient swallowed the tablet with water."
+  },
+  {
+   "w": "kilughram",
+   "a": "اشْتَرَيْتُ",
+   "b": "مِنَ التُّفَّاحِ.",
+   "o": [
+    "كِيلُوغْرَامًا",
+    "كِيلُوغْرَامٌ",
+    "كِيلُوغْرَامٍ",
+    "أُنْثَى"
+   ],
+   "bn": "আমি এক কিলোগ্রাম আপেল কিনলাম।",
+   "en": "I bought a kilogram of apples."
+  },
+  {
+   "w": "tadhkira",
+   "a": "اشْتَرَى أَبِي",
+   "b": "إِلَى دِمَشْقَ.",
+   "o": [
+    "تَذْكِرَةً",
+    "بَرْدًا",
+    "لِسَانًا",
+    "خَطَأً"
+   ],
+   "bn": "আমার বাবা দামেস্কের একটি টিকিট কিনলেন।",
+   "en": "My father bought a ticket to Damascus."
+  },
+  {
+   "w": "ahabb",
+   "a": "الْعَرَبِيَّةُ",
+   "b": "اللُّغَاتِ إِلَيَّ.",
+   "o": [
+    "أَحَبُّ",
+    "حَبِيبٌ",
+    "تَحْتَ",
+    "ذَكَرٌ"
+   ],
+   "bn": "আরবি আমার কাছে সবচেয়ে প্রিয় ভাষা।",
+   "en": "Arabic is the dearest of languages to me."
+  },
+  {
+   "w": "aladh",
+   "a": "التُّفَّاحُ",
+   "b": "مِنَ الْخُبْزِ.",
+   "o": [
+    "أَلَذُّ",
+    "لِسَانٌ",
+    "تَحْتَ",
+    "بِسُرْعَةٍ"
+   ],
+   "bn": "আপেল রুটির চেয়ে বেশি সুস্বাদু।",
+   "en": "Apples are tastier than bread."
+  },
+  {
+   "w": "haanadha",
+   "a": "أَيْنَ أَحْمَدُ؟ قَالَ أَحْمَدُ:",
+   "b": "",
+   "o": [
+    "هَأَنَذَا",
+    "هَا هِيَ ذِي",
+    "هَا هُوَ ذَا",
+    "أَقَلُّ"
+   ],
+   "bn": "আহমাদ কোথায়? আহমাদ বলল: এই যে আমি।",
+   "en": "Where is Ahmad? Ahmad said: Here I am."
+  }
+ ]
+}

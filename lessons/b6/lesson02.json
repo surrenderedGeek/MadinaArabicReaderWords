@@ -1,0 +1,1329 @@
+{
+ "book": 6,
+ "lesson": 2,
+ "title": {
+  "en": "Waw al-hal, la'alla and ilayka",
+  "bn": "ওয়াও আল-হাল, লাআল্লা ও ইলাইকা"
+ },
+ "focus": {
+  "en": "The waw of circumstance (وَاوُ الْحَالِ) joins a nominal sentence that describes the state in which the action happened: جَاءَ حَامِدٌ وَهُوَ يَضْحَكُ. If the predicate of that clause is a verb, it must be a present verb. Also: لَعَلَّ shows hope or fear, إِلَيْكَ means “take”, لَدَى means عِنْدَ, and مِنْ can be added for emphasis after a negation or question: مَا غَابَ مِنْ أَحَدٍ.",
+  "bn": "হালের ওয়াও (وَاوُ الْحَالِ) এমন একটি নামবাক্য যুক্ত করে যা কাজটি ঘটার সময়ের অবস্থা বোঝায়: جَاءَ حَامِدٌ وَهُوَ يَضْحَكُ। ওই বাক্যের খবর ক্রিয়া হলে তা অবশ্যই মুযারি হবে। আরও আছে: لَعَلَّ আশা বা আশঙ্কা বোঝায়, إِلَيْكَ মানে «নাও», لَدَى মানে عِنْدَ, আর নেতিবাচক বা প্রশ্নবোধক বাক্যে জোর দিতে مِنْ বসে: مَا غَابَ مِنْ أَحَدٍ।"
+ },
+ "words": {
+  "qasam": {
+   "ar": "قَسَمٌ",
+   "bn": "শপথ",
+   "en": "oath",
+   "t": "n",
+   "g": "m",
+   "pl": "أَقْسَامٌ",
+   "note_en": "The waw of oath (وَاوُ الْقَسَمِ) is a preposition: وَاللهِ = “by Allah”.",
+   "note_bn": "শপথের ওয়াও (وَاوُ الْقَسَمِ) একটি হরফে জার: وَاللهِ = «আল্লাহর কসম»।"
+  },
+  "muhrim": {
+   "ar": "مُحْرِمٌ",
+   "bn": "ইহরামধারী ব্যক্তি",
+   "en": "one in the state of ihram (pilgrim)",
+   "t": "n",
+   "g": "m",
+   "pl": "مُحْرِمُونَ"
+  },
+  "hizb": {
+   "ar": "حِزْبٌ",
+   "bn": "দল",
+   "en": "group, party",
+   "t": "n",
+   "g": "m",
+   "pl": "أَحْزَابٌ"
+  },
+  "farih": {
+   "ar": "فَرِحٌ",
+   "bn": "আনন্দিত",
+   "en": "happy, rejoicing",
+   "t": "a",
+   "pl": "فَرِحُونَ"
+  },
+  "nashra": {
+   "ar": "نَشْرَةٌ",
+   "bn": "প্রচারপত্র, বুলেটিন",
+   "en": "bulletin",
+   "t": "n",
+   "g": "f",
+   "note_en": "نَشْرَةُ الْأَخْبَارِ = the news bulletin.",
+   "note_bn": "نَشْرَةُ الْأَخْبَارِ = সংবাদ বুলেটিন।"
+  },
+  "wada": {
+   "ar": "وَدَاعٌ",
+   "bn": "বিদায়",
+   "en": "farewell",
+   "t": "n",
+   "g": "m"
+  },
+  "insha": {
+   "ar": "إِنْشَاءٌ",
+   "bn": "রচনা",
+   "en": "composition, writing",
+   "t": "n",
+   "g": "m"
+  },
+  "shart": {
+   "ar": "شَرْطٌ",
+   "bn": "শর্ত",
+   "en": "condition",
+   "t": "n",
+   "g": "m",
+   "pl": "شُرُوطٌ"
+  },
+  "said": {
+   "ar": "صَيْدٌ",
+   "bn": "শিকার (বন্য প্রাণী)",
+   "en": "game, hunted animal",
+   "t": "n",
+   "g": "m"
+  },
+  "kawn": {
+   "ar": "كَوْنٌ",
+   "bn": "হওয়া",
+   "en": "being, to be (masdar of كَانَ)",
+   "t": "n",
+   "g": "m"
+  },
+  "rasib": {
+   "ar": "رَاسِبٌ",
+   "bn": "অকৃতকার্য ব্যক্তি",
+   "en": "one who has failed (an exam)",
+   "t": "n",
+   "g": "m",
+   "pl": "رَاسِبُونَ"
+  },
+  "jariya": {
+   "ar": "جَارِيَةٌ",
+   "bn": "বালিকা, কিশোরী",
+   "en": "girl",
+   "t": "n",
+   "g": "f",
+   "pl": "جَوَارٍ",
+   "note_en": "The plural جَوَارٍ is declined like قَاضٍ: مِنَ الْجَوَارِي.",
+   "note_bn": "বহুবচন جَوَارٍ মানকূসের মতো পরিবর্তিত হয়: مِنَ الْجَوَارِي।"
+  },
+  "layla": {
+   "ar": "لَيْلَةٌ",
+   "bn": "রাত",
+   "en": "night",
+   "t": "n",
+   "g": "f",
+   "pl": "لَيَالٍ"
+  },
+  "mashiya": {
+   "ar": "مَاشِيَةٌ",
+   "bn": "গবাদিপশু",
+   "en": "cattle, livestock",
+   "t": "n",
+   "g": "f",
+   "pl": "مَوَاشٍ"
+  },
+  "daiya": {
+   "ar": "دَاعِيَةٌ",
+   "bn": "কারণ, প্রেরণা",
+   "en": "motive, reason, cause",
+   "t": "n",
+   "g": "f",
+   "pl": "دَوَاعٍ"
+  },
+  "nadi": {
+   "ar": "نَادٍ",
+   "bn": "ক্লাব",
+   "en": "club",
+   "t": "n",
+   "g": "m",
+   "pl": "نَوَادٍ",
+   "note_en": "With ال the ya returns: النَّادِي.",
+   "note_bn": "ال যুক্ত হলে ইয়া ফিরে আসে: النَّادِي।"
+  },
+  "maani": {
+   "ar": "مَعَانٍ",
+   "bn": "অর্থসমূহ",
+   "en": "meanings",
+   "t": "n",
+   "g": "m",
+   "sg": "مَعْنًى",
+   "note_en": "Declined like a manqus noun: لِلْوَاوِ مَعَانٍ، أَعْرِفُ مَعَانِيَ، الْمَعَانِي.",
+   "note_bn": "মানকূস শব্দের মতো পরিবর্তিত হয়: لِلْوَاوِ مَعَانٍ، أَعْرِفُ مَعَانِيَ، الْمَعَانِي।"
+  },
+  "asihha": {
+   "ar": "أَصِحَّاءُ",
+   "bn": "সুস্থ লোকেরা",
+   "en": "healthy people",
+   "t": "a",
+   "sg": "صَحِيحٌ"
+  },
+  "suhuf": {
+   "ar": "صُحُفٌ",
+   "bn": "সংবাদপত্রগুলো",
+   "en": "newspapers",
+   "t": "n",
+   "g": "f",
+   "sg": "صَحِيفَةٌ"
+  },
+  "khutut": {
+   "ar": "خُطُوطٌ",
+   "bn": "রেখাগুলো",
+   "en": "lines",
+   "t": "n",
+   "g": "m",
+   "sg": "خَطٌّ"
+  },
+  "malaika": {
+   "ar": "مَلَائِكَةٌ",
+   "bn": "ফেরেশতারা",
+   "en": "angels",
+   "t": "n",
+   "g": "f"
+  },
+  "haram": {
+   "ar": "حَرَامٌ",
+   "bn": "নিষিদ্ধ; ইহরামধারী",
+   "en": "forbidden; in the state of ihram",
+   "t": "a",
+   "pl": "حُرُمٌ",
+   "note_en": "In this lesson the plural حُرُمٌ is explained as مُحْرِمُونَ: the singular حَرَامٌ means مُحْرِمٌ.",
+   "note_bn": "এই পাঠে বহুবচন حُرُمٌ মানে مُحْرِمُونَ; একবচন حَرَامٌ মানে مُحْرِمٌ (ইহরামধারী)।"
+  },
+  "atf": {
+   "ar": "الْعَطْفُ",
+   "bn": "সংযোজন (ও দিয়ে যুক্ত করা)",
+   "en": "conjunction (joining with و)",
+   "t": "n",
+   "g": "m",
+   "note_en": "وَاوُ الْعَطْفِ = the waw that means “and”.",
+   "note_bn": "وَاوُ الْعَطْفِ = «এবং» অর্থের ওয়াও।"
+  },
+  "ilayka": {
+   "ar": "إِلَيْكَ",
+   "bn": "নাও (একজন পুরুষকে)",
+   "en": "take! (to one man)",
+   "t": "x",
+   "note_en": "A verb-noun (اسْمُ فِعْلٍ) = إِلَى + كَ. To others: إِلَيْكِ، إِلَيْكُمْ، إِلَيْكُنَّ. The thing given is accusative: إِلَيْكَ الْكِتَابَ.",
+   "note_bn": "ইসমুল ফিল (إِلَى + كَ)। অন্যদের জন্য: إِلَيْكِ، إِلَيْكُمْ، إِلَيْكُنَّ। যা দেওয়া হয় তা মানসূব: إِلَيْكَ الْكِتَابَ।"
+  },
+  "lada": {
+   "ar": "لَدَى",
+   "bn": "কাছে, নিকট",
+   "en": "with, at (like عِنْدَ)",
+   "t": "p",
+   "note_en": "Before a pronoun the alif becomes ya: لَدَيْكَ، لَدَيَّ. Before a noun: لَدَى الْبَابِ.",
+   "note_bn": "সর্বনামের আগে আলিফ ইয়া হয়: لَدَيْكَ، لَدَيَّ। ইসমের আগে: لَدَى الْبَابِ।"
+  },
+  "talaa": {
+   "ar": "طَلَعَ",
+   "bn": "উদিত হওয়া",
+   "en": "to rise (of the sun)",
+   "t": "v",
+   "pres": "يَطْلُعُ",
+   "mas": "طُلُوعٌ"
+  },
+  "gharaba": {
+   "ar": "غَرَبَ",
+   "bn": "অস্ত যাওয়া",
+   "en": "to set (of the sun)",
+   "t": "v",
+   "pres": "يَغْرُبُ",
+   "mas": "غُرُوبٌ"
+  },
+  "nataqa": {
+   "ar": "نَطَقَ",
+   "bn": "উচ্চারণ করা, কথা বলা",
+   "en": "to speak, pronounce",
+   "t": "v",
+   "pres": "يَنْطِقُ",
+   "mas": "نُطْقٌ"
+  },
+  "taqabbala": {
+   "ar": "تَقَبَّلَ",
+   "bn": "কবুল করা, গ্রহণ করা",
+   "en": "to accept",
+   "t": "v",
+   "pres": "يَتَقَبَّلُ",
+   "mas": "تَقَبُّلٌ"
+  },
+  "aqama": {
+   "ar": "أَقَامَ",
+   "bn": "ইকামত দেওয়া, প্রতিষ্ঠা করা",
+   "en": "to say the iqamah, to establish",
+   "t": "v",
+   "pres": "يُقِيمُ",
+   "mas": "إِقَامَةٌ"
+  },
+  "hamala": {
+   "ar": "حَمَلَ",
+   "bn": "বহন করা",
+   "en": "to carry",
+   "t": "v",
+   "pres": "يَحْمِلُ",
+   "mas": "حَمْلٌ"
+  },
+  "khataba": {
+   "ar": "خَطَبَ",
+   "bn": "খুতবা দেওয়া, ভাষণ দেওয়া",
+   "en": "to deliver a speech or sermon",
+   "t": "v",
+   "pres": "يَخْطُبُ",
+   "mas": "خَطَابَةٌ"
+  },
+  "qariba": {
+   "ar": "قَرِبَ",
+   "bn": "কাছে যাওয়া",
+   "en": "to approach, go near",
+   "t": "v",
+   "pres": "يَقْرَبُ",
+   "mas": "قُرْبٌ"
+  },
+  "afada": {
+   "ar": "أَفَادَ",
+   "bn": "জানানো; অর্থ বোঝানো",
+   "en": "to inform; to signify",
+   "t": "v",
+   "pres": "يُفِيدُ",
+   "mas": "إِفَادَةٌ"
+  },
+  "istajaba": {
+   "ar": "اسْتَجَابَ",
+   "bn": "সাড়া দেওয়া",
+   "en": "to respond, answer",
+   "t": "v",
+   "pres": "يَسْتَجِيبُ",
+   "mas": "اسْتِجَابَةٌ"
+  },
+  "qalaba": {
+   "ar": "قَلَبَ",
+   "bn": "উল্টানো, পাল্টানো",
+   "en": "to turn over, overturn",
+   "t": "v",
+   "pres": "يَقْلِبُ",
+   "mas": "قَلْبٌ"
+  },
+  "taakkada": {
+   "ar": "تَأَكَّدَ",
+   "bn": "নিশ্চিত হওয়া",
+   "en": "to make sure",
+   "t": "v",
+   "pres": "يَتَأَكَّدُ",
+   "mas": "تَأَكُّدٌ"
+  },
+  "tayba": {
+   "ar": "طَيْبَةُ",
+   "bn": "তাইবা (মদীনার আরেক নাম)",
+   "en": "Taybah (another name of Madinah)",
+   "t": "c"
+  },
+  "zubayr": {
+   "ar": "الزُّبَيْرُ",
+   "bn": "আয-যুবাইর",
+   "en": "az-Zubayr",
+   "t": "m"
+  },
+  "jabir": {
+   "ar": "جَابِرٌ",
+   "bn": "জাবির",
+   "en": "Jabir",
+   "t": "m"
+  },
+  "ubaydullah": {
+   "ar": "عُبَيْدُ اللهِ",
+   "bn": "উবাইদুল্লাহ",
+   "en": "Ubaydullah",
+   "t": "m"
+  }
+ },
+ "known": {
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "ahad": {
+   "ar": "أَحَدٌ",
+   "bn": "কেউ",
+   "en": "anyone, someone",
+   "b": 2,
+   "l": 1
+  },
+  "ahsanta": {
+   "ar": "أَحْسَنْتَ",
+   "bn": "শাবাশ! ভালো করেছ",
+   "en": "well done! (to a man)",
+   "b": 3,
+   "l": 9
+  },
+  "akala": {
+   "ar": "أَكَلَ",
+   "bn": "খাওয়া",
+   "en": "to eat",
+   "b": 3,
+   "l": 5
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "amin": {
+   "ar": "آمِينَ",
+   "bn": "আমীন",
+   "en": "amen",
+   "b": 3,
+   "l": 7
+  },
+  "an_sub": {
+   "ar": "أَنْ",
+   "bn": "যে, যেন (ক্রিয়ার আগে)",
+   "en": "to, that (before a present verb)",
+   "b": 4,
+   "l": 7
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "arada": {
+   "ar": "أَرَادَ",
+   "bn": "চাওয়া, ইচ্ছা করা",
+   "en": "to want",
+   "b": 4,
+   "l": 6
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "dahika": {
+   "ar": "ضَحِكَ",
+   "bn": "হাসা",
+   "en": "to laugh",
+   "b": 4,
+   "l": 2
+  },
+  "dakhala": {
+   "ar": "دَخَلَ",
+   "bn": "প্রবেশ করা, ঢোকা",
+   "en": "to enter",
+   "b": 3,
+   "l": 4
+  },
+  "dars": {
+   "ar": "دَرْسٌ",
+   "bn": "পাঠ, পড়া",
+   "en": "lesson",
+   "b": 2,
+   "l": 5
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4
+  },
+  "fa": {
+   "ar": "فَ",
+   "bn": "তাই, ফলে",
+   "en": "so, and so",
+   "b": 3,
+   "l": 6
+  },
+  "fasl": {
+   "ar": "فَصْلٌ",
+   "bn": "শ্রেণিকক্ষ",
+   "en": "classroom",
+   "b": 1,
+   "l": 4
+  },
+  "faysal": {
+   "ar": "فَيْصَلٌ",
+   "bn": "ফয়সাল",
+   "en": "Faysal",
+   "b": 1,
+   "l": 5
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "ghaba": {
+   "ar": "غَابَ",
+   "bn": "অনুপস্থিত থাকা",
+   "en": "to be absent",
+   "b": 4,
+   "l": 6
+  },
+  "ghadan": {
+   "ar": "غَدًا",
+   "bn": "আগামীকাল",
+   "en": "tomorrow",
+   "b": 4,
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hadhihi": {
+   "ar": "هَذِهِ",
+   "bn": "এটি, ইনি (স্ত্রীলিঙ্গ)",
+   "en": "this (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hal": {
+   "ar": "حَالٌ",
+   "bn": "অবস্থা",
+   "en": "state, condition",
+   "b": 2,
+   "l": 2
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "hamza": {
+   "ar": "حَمْزَةُ",
+   "bn": "হামযা",
+   "en": "Hamzah",
+   "b": 1,
+   "l": 10
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "hunaka": {
+   "ar": "هُنَاكَ",
+   "bn": "ওখানে",
+   "en": "there",
+   "b": 1,
+   "l": 5
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "imam": {
+   "ar": "إِمَامٌ",
+   "bn": "ইমাম",
+   "en": "imam (prayer leader)",
+   "b": 1,
+   "l": 2
+  },
+  "imtihan": {
+   "ar": "امْتِحَانٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination",
+   "b": 3,
+   "l": 9
+  },
+  "jadd": {
+   "ar": "جَدٌّ",
+   "bn": "দাদা, নানা",
+   "en": "grandfather",
+   "b": 3,
+   "l": 9
+  },
+  "jalasa": {
+   "ar": "جَلَسَ",
+   "bn": "সে বসল",
+   "en": "he sat",
+   "b": 1,
+   "l": 8
+  },
+  "jalis": {
+   "ar": "جَالِسٌ",
+   "bn": "বসা, বসে থাকা",
+   "en": "sitting",
+   "b": 1,
+   "l": 3
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kalam": {
+   "ar": "كَلَامٌ",
+   "bn": "কথা",
+   "en": "speech, words",
+   "b": 5,
+   "l": 7
+  },
+  "kalb": {
+   "ar": "كَلْبٌ",
+   "bn": "কুকুর",
+   "en": "dog",
+   "b": 1,
+   "l": 1
+  },
+  "kalima": {
+   "ar": "كَلِمَةٌ",
+   "bn": "শব্দ",
+   "en": "word",
+   "b": 2,
+   "l": 10
+  },
+  "kana": {
+   "ar": "كَانَ",
+   "bn": "ছিল, হওয়া",
+   "en": "to be (was)",
+   "b": 3,
+   "l": 7
+  },
+  "kataba": {
+   "ar": "كَتَبَ",
+   "bn": "লেখা",
+   "en": "to write",
+   "b": 3,
+   "l": 5
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "khabar": {
+   "ar": "خَبَرٌ",
+   "bn": "খবর, সংবাদ",
+   "en": "piece of news",
+   "b": 3,
+   "l": 7
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4
+  },
+  "khatt": {
+   "ar": "خَطٌّ",
+   "bn": "হাতের লেখা",
+   "en": "handwriting",
+   "b": 3,
+   "l": 3
+  },
+  "khayr": {
+   "ar": "خَيْرٌ",
+   "bn": "ভালো, কল্যাণ",
+   "en": "good, well-being",
+   "b": 2,
+   "l": 2
+  },
+  "kum": {
+   "ar": "كُمْ",
+   "bn": "তোমাদের",
+   "en": "your (plural)",
+   "b": 2,
+   "l": 4
+  },
+  "la": {
+   "ar": "لَا",
+   "bn": "না",
+   "en": "no",
+   "b": 1,
+   "l": 1
+  },
+  "lalla": {
+   "ar": "لَعَلَّ",
+   "bn": "আশা করি; হয়তো",
+   "en": "I hope; perhaps",
+   "b": 3,
+   "l": 1
+  },
+  "laysa": {
+   "ar": "لَيْسَ",
+   "bn": "নয় (সে/এটা নয়)",
+   "en": "is not (he/it is not)",
+   "b": 3,
+   "l": 2
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "li_anna": {
+   "ar": "لِأَنَّ",
+   "bn": "কারণ, যেহেতু",
+   "en": "because",
+   "b": 3,
+   "l": 4
+  },
+  "ma": {
+   "ar": "مَا",
+   "bn": "কী",
+   "en": "what (for things)",
+   "b": 1,
+   "l": 1
+  },
+  "maa": {
+   "ar": "مَعَ",
+   "bn": "সাথে",
+   "en": "with",
+   "b": 1,
+   "l": 10
+  },
+  "madha": {
+   "ar": "مَاذَا",
+   "bn": "কী",
+   "en": "what",
+   "b": 2,
+   "l": 1
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "marda": {
+   "ar": "مَرْضَى",
+   "bn": "রোগীরা, অসুস্থ লোকেরা",
+   "en": "sick people, patients",
+   "b": 5,
+   "l": 5
+  },
+  "marid": {
+   "ar": "مَرِيضٌ",
+   "bn": "অসুস্থ",
+   "en": "sick",
+   "b": 1,
+   "l": 3
+  },
+  "matar": {
+   "ar": "مَطَارٌ",
+   "bn": "বিমানবন্দর",
+   "en": "airport",
+   "b": 2,
+   "l": 4
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "muadhdhin": {
+   "ar": "مُؤَذِّنٌ",
+   "bn": "মুয়াজ্জিন",
+   "en": "mu'adhdhin, caller to prayer",
+   "b": 1,
+   "l": 7
+  },
+  "muawiya": {
+   "ar": "مُعَاوِيَةُ",
+   "bn": "মুআবিয়া",
+   "en": "Mu'awiyah",
+   "b": 1,
+   "l": 10
+  },
+  "mubakkiran": {
+   "ar": "مُبَكِّرًا",
+   "bn": "তাড়াতাড়ি, সকাল সকাল",
+   "en": "early",
+   "b": 3,
+   "l": 10
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "mustawsaf": {
+   "ar": "مُسْتَوْصَفٌ",
+   "bn": "ক্লিনিক, ছোট হাসপাতাল",
+   "en": "clinic, small hospital",
+   "b": 1,
+   "l": 9
+  },
+  "naama": {
+   "ar": "نَامَ",
+   "bn": "ঘুমানো",
+   "en": "to sleep",
+   "b": 5,
+   "l": 7
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "naim": {
+   "ar": "نَائِمٌ",
+   "bn": "ঘুমন্ত",
+   "en": "asleep, sleeping",
+   "b": 3,
+   "l": 2
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12
+  },
+  "qalil": {
+   "ar": "قَلِيلٌ",
+   "bn": "অল্প, কম",
+   "en": "few, little",
+   "b": 2,
+   "l": 12
+  },
+  "qaraa": {
+   "ar": "قَرَأَ",
+   "bn": "পড়া",
+   "en": "to read",
+   "b": 3,
+   "l": 5
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "b": 3,
+   "l": 1
+  },
+  "safha": {
+   "ar": "صَفْحَةٌ",
+   "bn": "পৃষ্ঠা",
+   "en": "page",
+   "b": 3,
+   "l": 1
+  },
+  "sahifa": {
+   "ar": "صَحِيفَةٌ",
+   "bn": "সংবাদপত্র, পত্রিকা",
+   "en": "newspaper",
+   "b": 3,
+   "l": 7
+  },
+  "salah": {
+   "ar": "صَلَاةٌ",
+   "bn": "সালাত, নামায",
+   "en": "prayer",
+   "b": 1,
+   "l": 3
+  },
+  "samia": {
+   "ar": "سَمِعَ",
+   "bn": "শোনা",
+   "en": "to hear",
+   "b": 3,
+   "l": 5
+  },
+  "shams": {
+   "ar": "شَمْسٌ",
+   "bn": "সূর্য",
+   "en": "sun",
+   "b": 1,
+   "l": 3
+  },
+  "sharaha": {
+   "ar": "شَرَحَ",
+   "bn": "ব্যাখ্যা করা, বুঝিয়ে বলা",
+   "en": "to explain",
+   "b": 4,
+   "l": 10
+  },
+  "taira": {
+   "ar": "طَائِرَةٌ",
+   "bn": "বিমান, উড়োজাহাজ",
+   "en": "airplane",
+   "b": 2,
+   "l": 6
+  },
+  "thumma": {
+   "ar": "ثُمَّ",
+   "bn": "তারপর",
+   "en": "then, after that",
+   "b": 3,
+   "l": 4
+  },
+  "tilka": {
+   "ar": "تِلْكَ",
+   "bn": "ওটা, ঐ (স্ত্রীলিঙ্গ, দূরের)",
+   "en": "that (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3
+  },
+  "umra": {
+   "ar": "عُمْرَةٌ",
+   "bn": "উমরা",
+   "en": "Umrah (the lesser pilgrimage)",
+   "b": 4,
+   "l": 9
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক, একটি",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "waw": {
+   "ar": "الْوَاوُ",
+   "bn": "ওয়াও (و) বর্ণ",
+   "en": "the letter wāw (و)",
+   "b": 3,
+   "l": 8
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْوَاوُ فِي الْفَصْلِ",
+   "bn": "শ্রেণিকক্ষে ওয়াও",
+   "en": "The Waw in the Classroom"
+  },
+  "lines": [
+   {
+    "ar": "دَخَلَ|dakhala الْمُدَرِّسُ|mudarris الْفَصْلَ|fasl وَهُوَ|wa+huwa يَحْمِلُ|hamala صُحُفًا|suhuf كَثِيرَةً.|kathir",
+    "bn": "শিক্ষক অনেক সংবাদপত্র বহন করে শ্রেণিকক্ষে ঢুকলেন।",
+    "en": "The teacher entered the classroom carrying many newspapers."
+   },
+   {
+    "ar": "فَقَالَ:|fa+qala «أَيْنَ|ayna حَامِدٌ؟|hamid وَأَيْنَ|wa+ayna حَمْزَةُ؟»|hamza",
+    "bn": "তিনি বললেন: «হামিদ কোথায়? আর হামযা কোথায়?»",
+    "en": "He said, “Where is Hamid? And where is Hamzah?”"
+   },
+   {
+    "ar": "فَيْصَلٌ:|faysal «رَأَيْتُ|raa حَمْزَةَ|hamza وَهُوَ|wa+huwa يَدْخُلُ|dakhala الْمُسْتَوْصَفَ.|mustawsaf لَعَلَّهُ|lalla+hu مَرِيضٌ.»|marid",
+    "bn": "ফয়সাল: «আমি হামযাকে ক্লিনিকে ঢুকতে দেখেছি। সম্ভবত সে অসুস্থ।»",
+    "en": "Faysal: “I saw Hamzah going into the clinic. I am afraid he is sick.”"
+   },
+   {
+    "ar": "مُعَاوِيَةُ:|muawiya «وَرَأَيْتُ|wa+raa حَامِدًا|hamid وَهُوَ|wa+huwa يَخْرُجُ|kharaja مِنَ|min الْمَدْرَسَةِ.»|madrasa",
+    "bn": "মুআবিয়া: «আর আমি হামিদকে স্কুল থেকে বের হতে দেখেছি।»",
+    "en": "Muawiyah: “And I saw Hamid leaving the school.”"
+   },
+   {
+    "ar": "الْمُدَرِّسُ:|mudarris «أُرِيدُ|arada أَنْ|an_sub أَتَأَكَّدَ|taakkada مِنْ|min هَذَا.|hadha أَلَدَيْكُمْ|a+lada+kum خَبَرٌ؟»|khabar",
+    "bn": "শিক্ষক: «আমি এ বিষয়ে নিশ্চিত হতে চাই। তোমাদের কাছে কোনো খবর আছে কি?»",
+    "en": "Teacher: “I want to make sure about this. Do you have any news?”"
+   },
+   {
+    "ar": "بَعْدَ|bada قَلِيلٍ|qalil دَخَلَ|dakhala حَمْزَةُ|hamza وَالْمُدَرِّسُ|wa+mudarris يَشْرَحُ|sharaha الدَّرْسَ.|dars",
+    "bn": "একটু পরে হামযা ঢুকল, তখন শিক্ষক পাঠ ব্যাখ্যা করছিলেন।",
+    "en": "A little later Hamzah came in while the teacher was explaining the lesson."
+   },
+   {
+    "ar": "حَمْزَةُ:|hamza «وَاللهِ|wa+allah لَسْتُ|laysa بِمَرِيضٍ!|bi+marid ذَهَبْتُ|dhahaba إِلَى|ila الْمُسْتَوْصَفِ|mustawsaf لِأَنَّ|li_anna جَدِّي|jadd+i مَرِيضٌ.»|marid",
+    "bn": "হামযা: «আল্লাহর কসম, আমি অসুস্থ নই! আমি ক্লিনিকে গিয়েছি কারণ আমার দাদা অসুস্থ।»",
+    "en": "Hamzah: “By Allah, I am not sick! I went to the clinic because my grandfather is sick.”"
+   },
+   {
+    "ar": "فَيْصَلٌ:|faysal «الْمُسْتَوْصَفُ|mustawsaf لِلْمَرْضَى|li+marda لَا|la لِلْأَصِحَّاءِ!»|li+asihha",
+    "bn": "ফয়সাল: «ক্লিনিক রোগীদের জন্য, সুস্থদের জন্য নয়!»",
+    "en": "Faysal: “The clinic is for the sick, not for the healthy!”"
+   },
+   {
+    "ar": "فَضَحِكَ|fa+dahika الطُّلَّابُ.|tullab وَقَالَ|wa+qala الْمُدَرِّسُ:|mudarris «يَا|ya حَمْزَةُ،|hamza لَعَلَّ|lalla جَدَّكَ|jadd+ka بِخَيْرٍ.»|bi+khayr",
+    "bn": "ছাত্ররা হেসে উঠল। শিক্ষক বললেন: «হে হামযা, আশা করি তোমার দাদা ভালো আছেন।»",
+    "en": "The students laughed. The teacher said, “Hamzah, I hope your grandfather is well.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma دَخَلَ|dakhala حَامِدٌ|hamid وَهُوَ|wa+huwa فَرِحٌ.|farih",
+    "bn": "তারপর হামিদ আনন্দিত অবস্থায় ঢুকল।",
+    "en": "Then Hamid came in, happy."
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «ذَهَبْتُ|dhahaba مَعَ|maa أَبِي|ab+i إِلَى|ila الْمَطَارِ|matar لِلْوَدَاعِ.|li+wada دَخَلَ|dakhala أَبِي|ab+i الطَّائِرَةَ|taira وَهُوَ|wa+huwa مُحْرِمٌ.|muhrim وَسَمِعْتُ|wa+samia نَشْرَةَ|nashra الْأَخْبَارِ|khabar هُنَاكَ.»|hunaka",
+    "bn": "হামিদ: «আমি বাবার সঙ্গে বিদায় জানাতে বিমানবন্দরে গিয়েছিলাম। বাবা ইহরাম অবস্থায় বিমানে উঠলেন। আর আমি সেখানে সংবাদ বুলেটিন শুনেছি।»",
+    "en": "Hamid: “I went with my father to the airport to say goodbye. My father boarded the plane in ihram. And I heard the news bulletin there.”"
+   },
+   {
+    "ar": "الْمُدَرِّسُ:|mudarris «تَقَبَّلَ|taqabbala اللَّهُ|allah عُمْرَتَهُ!»|umra+hu فَقَالَ|fa+qala الطُّلَّابُ:|tullab «آمِينَ.»|amin",
+    "bn": "শিক্ষক: «আল্লাহ তাঁর উমরা কবুল করুন!» ছাত্ররা বলল: «আমীন।»",
+    "en": "Teacher: “May Allah accept his umrah!” The students said, “Amen.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَالَ:|qala «اجْلِسْ|jalasa يَا|ya حَامِدُ.|hamid إِلَيْكَ|ilayka هَذِهِ|hadhihi الصَّحِيفَةَ،|sahifa وَاقْرَأْ|wa+qaraa وَأَنْتَ|wa+anta جَالِسٌ.|jalis مَاذَا|madha تُفِيدُ|afada الْوَاوُ|waw هُنَا؟»|hunaka",
+    "bn": "তারপর তিনি বললেন: «বসো, হামিদ। এই নাও পত্রিকাটি, আর বসে বসে পড়ো। এখানে ওয়াও কী বোঝায়?»",
+    "en": "Then he said, “Sit down, Hamid. Take this newspaper, and read while you are sitting. What does the waw signify here?”"
+   },
+   {
+    "ar": "فَيْصَلٌ:|faysal «لِلْوَاوِ|li+waw مَعَانٍ|maani كَثِيرَةٌ.|kathir هَذِهِ|hadhihi وَاوُ|waw الْحَالِ،|hal وَتِلْكَ|wa+tilka وَاوُ|waw الْعَطْفِ.»|atf",
+    "bn": "ফয়সাল: «ওয়াওয়ের অনেক অর্থ আছে। এটি হালের ওয়াও, আর ওটি আতফের ওয়াও।»",
+    "en": "Faysal: “The waw has many meanings. This is the waw of circumstance, and that is the waw of conjunction.”"
+   },
+   {
+    "ar": "مُعَاوِيَةُ:|muawiya «وَاوُ|waw الْقَسَمِ|qasam فِي|fi كَلَامِ|kalam حَمْزَةَ:|hamza وَاللهِ!»|wa+allah",
+    "bn": "মুআবিয়া: «হামযার কথায় আছে কসমের ওয়াও: وَاللهِ!»",
+    "en": "Muawiyah: “There is the waw of oath in Hamzah’s words: wallahi!”"
+   },
+   {
+    "ar": "جَابِرٌ:|jabir «تَطْلُعُ|talaa الشَّمْسُ|shams وَالنَّاسُ|wa+nas نَائِمُونَ.»|naim",
+    "bn": "জাবির: «সূর্য ওঠে আর মানুষ ঘুমিয়ে থাকে।»",
+    "en": "Jabir: “The sun rises while the people are asleep.”"
+   },
+   {
+    "ar": "حَمْزَةُ:|hamza «تَغْرُبُ|gharaba الشَّمْسُ|shams وَالْمُؤَذِّنُ|wa+muadhdhin يُقِيمُ|aqama الصَّلَاةَ.|salah خَطَبَ|khataba الْإِمَامُ|imam وَالنَّاسُ|wa+nas جَالِسُونَ.»|jalis",
+    "bn": "হামযা: «সূর্য অস্ত যায় আর মুআযযিন ইকামত দেন। ইমাম খুতবা দিলেন আর মানুষ বসে ছিল।»",
+    "en": "Hamzah: “The sun sets while the muadhdhin says the iqamah. The imam gave the sermon while the people were sitting.”"
+   },
+   {
+    "ar": "حَامِدٌ:|hamid «نَطَقَ|nataqa فَيْصَلٌ|faysal بِالْكَلِمَةِ|bi+kalima وَهُوَ|wa+huwa يَضْحَكُ.|dahika لَا|la تَقْرَبِ|qariba الْكَلْبَ|kalb وَهُوَ|wa+huwa يَأْكُلُ.»|akala",
+    "bn": "হামিদ: «ফয়সাল হাসতে হাসতে শব্দটি উচ্চারণ করল। কুকুরটি খাওয়ার সময় তার কাছে যেয়ো না।»",
+    "en": "Hamid: “Faysal pronounced the word while laughing. Do not go near the dog while it is eating.”"
+   },
+   {
+    "ar": "الْمُدَرِّسُ:|mudarris «أَحْسَنْتَ|ahsanta يَا|ya جَابِرُ،|jabir وَأَحْسَنْتَ|wa+ahsanta يَا|ya حَمْزَةُ،|hamza وَأَحْسَنْتَ|wa+ahsanta يَا|ya حَامِدُ.»|hamid",
+    "bn": "শিক্ষক: «শাবাশ জাবির, শাবাশ হামযা, শাবাশ হামিদ।»",
+    "en": "Teacher: “Well done, Jabir, well done, Hamzah, and well done, Hamid.”"
+   },
+   {
+    "ar": "ثُمَّ|thumma قَلَبَ|qalaba الْمُدَرِّسُ|mudarris الصَّفْحَةَ|safha وَقَالَ:|wa+qala «غَدًا|ghadan امْتِحَانُ|imtihan الْإِنْشَاءِ.»|insha",
+    "bn": "তারপর শিক্ষক পাতা উল্টালেন এবং বললেন: «আগামীকাল রচনার পরীক্ষা।»",
+    "en": "Then the teacher turned the page and said, “Tomorrow is the composition exam.”"
+   },
+   {
+    "ar": "الْمُدَرِّسُ:|mudarris «لِلِامْتِحَانِ|li+imtihan شَرْطٌ|shart وَاحِدٌ:|wahid اكْتُبُوا|kataba بِخَطٍّ|bi+khatt جَمِيلٍ.|jamil وَنَامُوا|wa+naama اللَّيْلَةَ|layla مُبَكِّرًا،|mubakkiran فَلَا|fa+la أُرِيدُ|arada أَنْ|an_sub يَكُونَ|kana أَحَدٌ|ahad رَاسِبًا.»|rasib",
+    "bn": "শিক্ষক: «পরীক্ষার একটাই শর্ত: সুন্দর হাতের লেখায় লেখো। আর আজ রাতে তাড়াতাড়ি ঘুমাও, কারণ আমি চাই না তোমাদের কেউ অকৃতকার্য হোক।»",
+    "en": "Teacher: “The exam has one condition: write in beautiful handwriting. And sleep early tonight, because I do not want anyone to fail.”"
+   },
+   {
+    "ar": "فَاسْتَجَابَ|istajaba الطُّلَّابُ|tullab وَقَالُوا:|wa+qala «نَحْنُ|nahnu حِزْبٌ|hizb وَاحِدٌ.»|wahid وَقَالَ|wa+qala الْمُدَرِّسُ:|mudarris «الْيَوْمَ|alyawma مَا|ma غَابَ|ghaba مِنْ|min أَحَدٍ.»|ahad",
+    "bn": "ছাত্ররা সাড়া দিয়ে বলল: «আমরা একটি দল।» আর শিক্ষক বললেন: «আজ কেউ অনুপস্থিত ছিল না।»",
+    "en": "The students responded, “We are one team.” And the teacher said, “Today no one was absent.”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "أَيْنَ ذَهَبَ حَمْزَةُ؟",
+   "bn": "হামযা কোথায় গিয়েছিল?",
+   "en": "Where did Hamzah go?",
+   "o": [
+    "إِلَى الْمُسْتَوْصَفِ",
+    "إِلَى الْمَطَارِ",
+    "إِلَى الْمَسْجِدِ",
+    "إِلَى السُّوقِ"
+   ]
+  },
+  {
+   "q": "لِمَاذَا ذَهَبَ حَامِدٌ إِلَى الْمَطَارِ؟",
+   "bn": "হামিদ কেন বিমানবন্দরে গিয়েছিল?",
+   "en": "Why did Hamid go to the airport?",
+   "o": [
+    "لِلْوَدَاعِ",
+    "لِلدَّرْسِ",
+    "لِلِامْتِحَانِ",
+    "لِلْمُدَرِّسِ"
+   ]
+  },
+  {
+   "q": "مَتَى امْتِحَانُ الْإِنْشَاءِ؟",
+   "bn": "রচনার পরীক্ষা কখন?",
+   "en": "When is the composition exam?",
+   "o": [
+    "غَدًا",
+    "أَمْسِ",
+    "الْيَوْمَ",
+    "يَوْمَ الْجُمُعَةِ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "hamala",
+   "a": "الرَّجُلُ",
+   "b": "حَقِيبَةً كَبِيرَةً.",
+   "o": [
+    "يَحْمِلُ",
+    "يَأْكُلُ",
+    "يَشْرَبُ",
+    "يَضْحَكُ"
+   ],
+   "bn": "লোকটি একটি বড় ব্যাগ বহন করে।",
+   "en": "The man carries a big bag."
+  },
+  {
+   "w": "farih",
+   "a": "الطِّفْلُ",
+   "b": "لِأَنَّ أُمَّهُ جَاءَتْ.",
+   "o": [
+    "فَرِحٌ",
+    "جَدِيدٌ",
+    "قَدِيمٌ",
+    "بَارِدٌ"
+   ],
+   "bn": "শিশুটি আনন্দিত কারণ তার মা এসেছেন।",
+   "en": "The child is happy because his mother came."
+  },
+  {
+   "w": "wada",
+   "a": "ذَهَبْنَا إِلَى الْمَطَارِ",
+   "b": "",
+   "o": [
+    "لِلْوَدَاعِ",
+    "لِلْكِتَابِ",
+    "لِلْقَلَمِ",
+    "لِلنَّافِذَةِ"
+   ],
+   "bn": "আমরা বিদায় জানাতে বিমানবন্দরে গেলাম।",
+   "en": "We went to the airport for the farewell."
+  },
+  {
+   "w": "muhrim",
+   "a": "ذَهَبَ الرَّجُلُ إِلَى مَكَّةَ وَهُوَ",
+   "b": "",
+   "o": [
+    "مُحْرِمٌ",
+    "بَابٌ",
+    "نَافِذَةٌ",
+    "سَيَّارَةٌ"
+   ],
+   "bn": "লোকটি ইহরামধারী অবস্থায় মক্কায় গেল।",
+   "en": "The man went to Makkah in the state of ihram."
+  },
+  {
+   "w": "nashra",
+   "a": "سَمِعْتُ",
+   "b": "الْأَخْبَارِ فِي الْمَطَارِ.",
+   "o": [
+    "نَشْرَةَ",
+    "مَدْرَسَةَ",
+    "حَقِيبَةَ",
+    "سَيَّارَةَ"
+   ],
+   "bn": "আমি বিমানবন্দরে সংবাদ বুলেটিন শুনেছি।",
+   "en": "I heard the news bulletin at the airport."
+  },
+  {
+   "w": "maani",
+   "a": "لِلْكَلِمَةِ",
+   "b": "كَثِيرَةٌ.",
+   "o": [
+    "مَعَانٍ",
+    "كُتُبٌ",
+    "أَبْوَابٌ",
+    "سَيَّارَاتٌ"
+   ],
+   "bn": "শব্দটির অনেক অর্থ আছে।",
+   "en": "The word has many meanings."
+  },
+  {
+   "w": "taqabbala",
+   "a": "",
+   "b": "اللَّهُ عُمْرَتَكَ.",
+   "o": [
+    "تَقَبَّلَ",
+    "أَكَلَ",
+    "قَرَأَ",
+    "ذَهَبَ"
+   ],
+   "bn": "আল্লাহ তোমার উমরা কবুল করুন।",
+   "en": "May Allah accept your umrah."
+  },
+  {
+   "w": "talaa",
+   "a": "",
+   "b": "الشَّمْسُ كُلَّ يَوْمٍ.",
+   "o": [
+    "تَطْلُعُ",
+    "تَشْرَبُ",
+    "تَكْتُبُ",
+    "تَأْكُلُ"
+   ],
+   "bn": "সূর্য প্রতিদিন ওঠে।",
+   "en": "The sun rises every day."
+  },
+  {
+   "w": "gharaba",
+   "a": "مَتَى",
+   "b": "الشَّمْسُ؟",
+   "o": [
+    "تَغْرُبُ",
+    "تَكْتُبُ",
+    "تَفْتَحُ",
+    "تَجْلِسُ"
+   ],
+   "bn": "সূর্য কখন অস্ত যায়?",
+   "en": "When does the sun set?"
+  },
+  {
+   "w": "aqama",
+   "a": "الْمُؤَذِّنُ",
+   "b": "الصَّلَاةَ.",
+   "o": [
+    "يُقِيمُ",
+    "يَشْرَبُ",
+    "يَأْكُلُ",
+    "يَضْحَكُ"
+   ],
+   "bn": "মুআযযিন নামাযের ইকামত দেন।",
+   "en": "The muadhdhin says the iqamah for the prayer."
+  },
+  {
+   "w": "qariba",
+   "a": "لَا",
+   "b": "الْكَلْبَ وَهُوَ يَأْكُلُ.",
+   "o": [
+    "تَقْرَبِ",
+    "قُرْبٌ",
+    "قَرِيبٌ",
+    "قُرْبًا"
+   ],
+   "bn": "কুকুরটি খাওয়ার সময় তার কাছে যেয়ো না।",
+   "en": "Do not go near the dog while it is eating."
+  },
+  {
+   "w": "qalaba",
+   "a": "",
+   "b": "الْوَلَدُ الصَّفْحَةَ.",
+   "o": [
+    "قَلَبَ",
+    "نَامَ",
+    "جَلَسَ",
+    "ذَهَبَ"
+   ],
+   "bn": "ছেলেটি পাতা উল্টাল।",
+   "en": "The boy turned the page."
+  },
+  {
+   "w": "shart",
+   "a": "لِلِامْتِحَانِ",
+   "b": "وَاحِدٌ.",
+   "o": [
+    "شَرْطٌ",
+    "كَلْبٌ",
+    "بَابٌ",
+    "جَرَسٌ"
+   ],
+   "bn": "পরীক্ষার একটাই শর্ত।",
+   "en": "The exam has one condition."
+  },
+  {
+   "w": "ilayka",
+   "a": "",
+   "b": "هَذَا الْكِتَابَ يَا أَخِي.",
+   "o": [
+    "إِلَيْكَ",
+    "مِنْكَ",
+    "فِيكَ",
+    "مَعَكَ"
+   ],
+   "bn": "এই নাও বইটি, ভাই।",
+   "en": "Take this book, brother."
+  }
+ ]
+}

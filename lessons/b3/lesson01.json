@@ -1,0 +1,1213 @@
+{
+ "book": 3,
+ "lesson": 1,
+ "title": {
+  "en": "Inna, la'alla and dhu",
+  "bn": "ইন্না, লাআল্লা ও যূ"
+ },
+ "focus": {
+  "en": "إِنَّ (indeed) comes at the start of a nominal sentence: the subject becomes mansub and the predicate stays marfu': إِنَّ الْكِتَابَ سَهْلٌ. With pronouns it takes attached forms such as إِنَّهُ، إِنَّكِ، إِنِّي. لَعَلَّ (I hope) works the same way, ذُو / ذَاتُ (having) is followed by a genitive (ذُو عِلْمٍ), and مِائَةٌ / أَلْفٌ take a singular genitive noun (مِائَةُ كِتَابٍ). أَمْ means 'or' in questions, أَوْ in statements.",
+  "bn": "إِنَّ (নিশ্চয়ই) নামবাচক বাক্যের শুরুতে বসে: মুবতাদা মানসূব হয়, খবর মারফূ থাকে: إِنَّ الْكِتَابَ سَهْلٌ। সর্বনামের সাথে এর রূপ হয় إِنَّهُ، إِنَّكِ، إِنِّي ইত্যাদি। لَعَلَّ (আশা করি) একইভাবে কাজ করে; ذُو / ذَاتُ (অধিকারী)-এর পরে মাজরূর আসে (ذُو عِلْمٍ); আর مِائَةٌ / أَلْفٌ-এর পরে একবচন মাজরূর বিশেষ্য আসে (مِائَةُ كِتَابٍ)। প্রশ্নে «অথবা» হলো أَمْ, সাধারণ বাক্যে أَوْ।"
+ },
+ "words": {
+  "dhakiyy": {
+   "ar": "ذَكِيٌّ",
+   "bn": "বুদ্ধিমান",
+   "en": "intelligent",
+   "t": "a",
+   "pl": "أَذْكِيَاءُ",
+   "note_en": "Feminine: ذَكِيَّةٌ.",
+   "note_bn": "স্ত্রীলিঙ্গ: ذَكِيَّةٌ।"
+  },
+  "ghabiyy": {
+   "ar": "غَبِيٌّ",
+   "bn": "বোকা, নির্বোধ",
+   "en": "stupid",
+   "t": "a",
+   "pl": "أَغْبِيَاءُ"
+  },
+  "khuluq": {
+   "ar": "خُلُقٌ",
+   "bn": "চরিত্র, আচরণ",
+   "en": "manners, character",
+   "t": "n",
+   "g": "m",
+   "pl": "أَخْلَاقٌ"
+  },
+  "mia": {
+   "ar": "مِائَةٌ",
+   "bn": "একশো",
+   "en": "hundred",
+   "t": "u",
+   "note_en": "The alif is not pronounced: say mi'ah. The counted noun is singular and genitive: مِائَةُ كِتَابٍ.",
+   "note_bn": "আলিফ উচ্চারিত হয় না: «মিআহ» পড়ো। পরের বিশেষ্য একবচন ও মাজরূর হয়: مِائَةُ كِتَابٍ।"
+  },
+  "alf": {
+   "ar": "أَلْفٌ",
+   "bn": "এক হাজার",
+   "en": "thousand",
+   "t": "u",
+   "note_en": "Like مِائَةٌ, it takes a singular genitive noun: أَلْفُ رِيَالٍ.",
+   "note_bn": "مِائَةٌ-এর মতো, পরের বিশেষ্য একবচন ও মাজরূর: أَلْفُ رِيَالٍ।"
+  },
+  "rubiyya": {
+   "ar": "رُوبِيَّةٌ",
+   "bn": "রুপি",
+   "en": "rupee",
+   "t": "n",
+   "g": "f",
+   "pl": "رُوبِيَّاتٌ"
+  },
+  "mutazawwij": {
+   "ar": "مُتَزَوِّجٌ",
+   "bn": "বিবাহিত",
+   "en": "married",
+   "t": "a"
+  },
+  "azab": {
+   "ar": "عَزَبٌ",
+   "bn": "অবিবাহিত",
+   "en": "unmarried, single",
+   "t": "a",
+   "pl": "أَعْزَابٌ"
+  },
+  "yahudiyy": {
+   "ar": "يَهُودِيٌّ",
+   "bn": "ইহুদি",
+   "en": "a Jew",
+   "t": "n",
+   "g": "m",
+   "pl": "يَهُودٌ"
+  },
+  "mujam": {
+   "ar": "مُعْجَمٌ",
+   "bn": "অভিধান",
+   "en": "dictionary",
+   "t": "n",
+   "g": "m",
+   "pl": "مَعَاجِمُ",
+   "note_en": "The plural مَعَاجِمُ is a diptote (no tanwin).",
+   "note_bn": "বহুবচন مَعَاجِمُ গাইরে মুনসারিফ (তানবীন হয় না)।"
+  },
+  "dular": {
+   "ar": "دُولَارٌ",
+   "bn": "ডলার",
+   "en": "dollar",
+   "t": "n",
+   "g": "m",
+   "pl": "دُولَارَاتٌ"
+  },
+  "safha": {
+   "ar": "صَفْحَةٌ",
+   "bn": "পৃষ্ঠা",
+   "en": "page",
+   "t": "n",
+   "g": "f",
+   "pl": "صَفَحَاتٌ"
+  },
+  "najih": {
+   "ar": "نَاجِحٌ",
+   "bn": "উত্তীর্ণ, সফল",
+   "en": "one who has passed (an exam), successful",
+   "t": "a",
+   "pl": "نَاجِحُونَ"
+  },
+  "ghalin": {
+   "ar": "غَالٍ",
+   "bn": "দামি",
+   "en": "expensive",
+   "t": "a",
+   "note_en": "Originally غَالِيٌ: the ya with its dammah drops and the tanwin moves back: هَذَا الْكِتَابُ غَالٍ. It is marfu', not majrur.",
+   "note_bn": "মূলে غَالِيٌ: ইয়া ও তার পেশ পড়ে যায়, তানবীন আগের হরফে চলে আসে: هَذَا الْكِتَابُ غَالٍ। এটি মারফূ, মাজরূর নয়।"
+  },
+  "ghaliya": {
+   "ar": "غَالِيَةٌ",
+   "bn": "দামি (স্ত্রীলিঙ্গ)",
+   "en": "expensive (feminine)",
+   "t": "a"
+  },
+  "kumm": {
+   "ar": "كُمٌّ",
+   "bn": "জামার হাতা",
+   "en": "sleeve",
+   "t": "n",
+   "g": "m",
+   "pl": "أَكْمَامٌ"
+  },
+  "inna": {
+   "ar": "إِنَّ",
+   "bn": "নিশ্চয়ই",
+   "en": "indeed, surely",
+   "t": "p",
+   "note_en": "Comes before a nominal sentence; the subject after it becomes mansub: إِنَّ الْكِتَابَ سَهْلٌ.",
+   "note_bn": "নামবাচক বাক্যের শুরুতে বসে; এর পরের মুবতাদা মানসূব হয়: إِنَّ الْكِتَابَ سَهْلٌ।"
+  },
+  "lalla": {
+   "ar": "لَعَلَّ",
+   "bn": "আশা করি; হয়তো",
+   "en": "I hope; perhaps",
+   "t": "p",
+   "note_en": "A sister of إِنَّ: the noun after it is mansub: لَعَلَّ الْجَوَّ جَمِيلٌ.",
+   "note_bn": "إِنَّ-এর বোন: এর পরের বিশেষ্য মানসূব হয়: لَعَلَّ الْجَوَّ جَمِيلٌ।"
+  },
+  "ni": {
+   "ar": "نِي",
+   "bn": "আমি/আমাকে (সংযুক্ত সর্বনাম)",
+   "en": "me (attached pronoun, as in إِنَّنِي)",
+   "t": "r",
+   "note_en": "إِنَّ + أَنَا gives إِنَّنِي or إِنِّي.",
+   "note_bn": "إِنَّ + أَنَا মিলে হয় إِنَّنِي বা إِنِّي।"
+  },
+  "dhu": {
+   "ar": "ذُو",
+   "bn": "অধিকারী, -ওয়ালা",
+   "en": "having, possessing (masculine)",
+   "t": "n",
+   "g": "m",
+   "note_en": "Always followed by a genitive noun: ذُو مَالٍ (wealthy), ذُو عِلْمٍ (learned).",
+   "note_bn": "সবসময় পরে মাজরূর বিশেষ্য আসে: ذُو مَالٍ (ধনী), ذُو عِلْمٍ (জ্ঞানী)।"
+  },
+  "dhat": {
+   "ar": "ذَاتُ",
+   "bn": "অধিকারিণী, -ওয়ালী",
+   "en": "having, possessing (feminine)",
+   "t": "n",
+   "g": "f",
+   "note_en": "Feminine of ذُو: هَذِهِ الطَّالِبَةُ ذَاتُ خُلُقٍ.",
+   "note_bn": "ذُو-এর স্ত্রীলিঙ্গ: هَذِهِ الطَّالِبَةُ ذَاتُ خُلُقٍ।"
+  },
+  "dhawu": {
+   "ar": "ذَوُو",
+   "bn": "অধিকারীরা (পুরুষ)",
+   "en": "having, possessing (masculine plural)",
+   "t": "n",
+   "g": "m"
+  },
+  "dhawat": {
+   "ar": "ذَوَاتُ",
+   "bn": "অধিকারিণীরা (নারী)",
+   "en": "having, possessing (feminine plural)",
+   "t": "n",
+   "g": "f"
+  },
+  "aw": {
+   "ar": "أَوْ",
+   "bn": "অথবা",
+   "en": "or (in statements)",
+   "t": "p",
+   "note_en": "In questions use أَ ... أَمْ instead: أَطَبِيبٌ أَنْتَ أَمْ مُهَنْدِسٌ؟",
+   "note_bn": "প্রশ্নে এর বদলে أَ ... أَمْ ব্যবহার হয়: أَطَبِيبٌ أَنْتَ أَمْ مُهَنْدِسٌ؟"
+  },
+  "faqat": {
+   "ar": "فَقَطْ",
+   "bn": "শুধু, মাত্র",
+   "en": "only",
+   "t": "p"
+  },
+  "mal": {
+   "ar": "مَالٌ",
+   "bn": "সম্পদ, টাকাপয়সা",
+   "en": "wealth, money",
+   "t": "n",
+   "g": "m"
+  },
+  "ilm": {
+   "ar": "عِلْمٌ",
+   "bn": "জ্ঞান",
+   "en": "knowledge",
+   "t": "n",
+   "g": "m"
+  },
+  "lihya": {
+   "ar": "لِحْيَةٌ",
+   "bn": "দাড়ি",
+   "en": "beard",
+   "t": "n",
+   "g": "f"
+  },
+  "musattar": {
+   "ar": "مُسَطَّرٌ",
+   "bn": "রুল টানা, দাগ কাটা",
+   "en": "ruled, lined",
+   "t": "a"
+  },
+  "manara": {
+   "ar": "مَنَارَةٌ",
+   "bn": "মিনার",
+   "en": "minaret",
+   "t": "n",
+   "g": "f"
+  },
+  "tilfaz": {
+   "ar": "تِلْفَازٌ",
+   "bn": "টেলিভিশন",
+   "en": "television",
+   "t": "n",
+   "g": "m"
+  },
+  "muhamin": {
+   "ar": "مُحَامٍ",
+   "bn": "আইনজীবী, উকিল",
+   "en": "lawyer",
+   "t": "n",
+   "g": "m",
+   "note_en": "Like غَالٍ: originally مُحَامِيٌ.",
+   "note_bn": "غَالٍ-এর মতো: মূলে مُحَامِيٌ।"
+  },
+  "qadin": {
+   "ar": "قَاضٍ",
+   "bn": "বিচারক, কাজি",
+   "en": "judge",
+   "t": "n",
+   "g": "m",
+   "note_en": "Like غَالٍ: originally قَاضِيٌ.",
+   "note_bn": "غَالٍ-এর মতো: মূলে قَاضِيٌ।"
+  },
+  "wadin": {
+   "ar": "وَادٍ",
+   "bn": "উপত্যকা",
+   "en": "valley",
+   "t": "n",
+   "g": "m",
+   "note_en": "Like غَالٍ: originally وَادِيٌ.",
+   "note_bn": "غَالٍ-এর মতো: মূলে وَادِيٌ।"
+  },
+  "jaww": {
+   "ar": "الْجَوُّ",
+   "bn": "আবহাওয়া",
+   "en": "the weather",
+   "t": "n",
+   "g": "m"
+  },
+  "assalam": {
+   "ar": "السَّلَامُ عَلَيْكُمْ",
+   "bn": "আসসালামু আলাইকুম (আপনার ওপর শান্তি বর্ষিত হোক)",
+   "en": "peace be upon you (the greeting)",
+   "t": "x",
+   "note_en": "The reply is وَعَلَيْكُمُ السَّلَامُ. The full form adds وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
+   "note_bn": "এর জবাব: وَعَلَيْكُمُ السَّلَامُ। পূর্ণ রূপে যোগ হয় وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ।"
+  },
+  "wa_alaykum": {
+   "ar": "وَعَلَيْكُمُ السَّلَامُ",
+   "bn": "ওয়া আলাইকুমুস সালাম (আপনার ওপরও শান্তি বর্ষিত হোক)",
+   "en": "and upon you be peace (the reply to the greeting)",
+   "t": "x"
+  },
+  "rahmatullah": {
+   "ar": "وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ",
+   "bn": "এবং আল্লাহর রহমত ও তাঁর বরকত",
+   "en": "and Allah's mercy and His blessings",
+   "t": "x",
+   "note_en": "Added after السَّلَامُ عَلَيْكُمْ or وَعَلَيْكُمُ السَّلَامُ for the full greeting.",
+   "note_bn": "পূর্ণ সালামে السَّلَامُ عَلَيْكُمْ বা وَعَلَيْكُمُ السَّلَامُ-এর পরে বলা হয়।"
+  },
+  "raa": {
+   "ar": "رَأَى",
+   "bn": "দেখা",
+   "en": "to see",
+   "t": "v",
+   "pres": "يَرَى",
+   "mas": "رُؤْيَةٌ",
+   "note_en": "The book uses رَأَيْتَ (you saw) and رَأَيْتُ (I saw).",
+   "note_bn": "বইয়ে আছে رَأَيْتَ (তুমি দেখলে) ও رَأَيْتُ (আমি দেখলাম)।"
+  },
+  "khudh": {
+   "ar": "خُذْ",
+   "bn": "নাও",
+   "en": "take! (said to a man)",
+   "t": "x",
+   "note_en": "Before ال it becomes خُذِ: خُذِ الْكِتَابَ.",
+   "note_bn": "ال-এর আগে হয় خُذِ: خُذِ الْكِتَابَ।"
+  },
+  "jumla_ismiyya": {
+   "ar": "الْجُمْلَةُ الِاسْمِيَّةُ",
+   "bn": "নামবাচক বাক্য (জুমলা ইসমিয়্যা)",
+   "en": "the nominal sentence",
+   "t": "x"
+  },
+  "jumla_filiyya": {
+   "ar": "الْجُمْلَةُ الْفِعْلِيَّةُ",
+   "bn": "ক্রিয়াবাচক বাক্য (জুমলা ফি'লিয়্যা)",
+   "en": "the verbal sentence",
+   "t": "x"
+  },
+  "mubtada": {
+   "ar": "الْمُبْتَدَأُ",
+   "bn": "মুবতাদা (উদ্দেশ্য)",
+   "en": "the subject of a nominal sentence",
+   "t": "n",
+   "g": "m"
+  },
+  "khabar": {
+   "ar": "الْخَبَرُ",
+   "bn": "খবর (বিধেয়)",
+   "en": "the predicate of a nominal sentence",
+   "t": "n",
+   "g": "m"
+  },
+  "ism_inna": {
+   "ar": "اسْمُ إِنَّ",
+   "bn": "ইসমে ইন্না (إِنَّ-এর পরের মানসূব বিশেষ্য)",
+   "en": "the noun of inna (mansub)",
+   "t": "x"
+  },
+  "khabar_inna": {
+   "ar": "خَبَرُ إِنَّ",
+   "bn": "খবরে ইন্না (মারফূ থাকে)",
+   "en": "the predicate of inna (marfu')",
+   "t": "x"
+  },
+  "mithal": {
+   "ar": "مِثَالٌ",
+   "bn": "উদাহরণ",
+   "en": "example",
+   "t": "n",
+   "g": "m",
+   "pl": "أَمْثِلَةٌ"
+  },
+  "awwal": {
+   "ar": "الْأَوَّلُ",
+   "bn": "প্রথম",
+   "en": "the first",
+   "t": "a"
+  },
+  "thani": {
+   "ar": "الثَّانِي",
+   "bn": "দ্বিতীয়",
+   "en": "the second",
+   "t": "a"
+  },
+  "iran": {
+   "ar": "إِيرَانُ",
+   "bn": "ইরান",
+   "en": "Iran",
+   "t": "c"
+  },
+  "hashim": {
+   "ar": "هَاشِمٌ",
+   "bn": "হাশিম",
+   "en": "Hashim",
+   "t": "m"
+  }
+ },
+ "known": {
+  "a": {
+   "ar": "أَ",
+   "bn": "কি? (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "ab": {
+   "ar": "أَبٌ",
+   "bn": "বাবা, পিতা",
+   "en": "father",
+   "b": 1,
+   "l": 3
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  },
+  "alyawma": {
+   "ar": "الْيَوْمَ",
+   "bn": "আজ",
+   "en": "today",
+   "b": 1,
+   "l": 9
+  },
+  "am": {
+   "ar": "أَمْ",
+   "bn": "নাকি (প্রশ্নে)",
+   "en": "or (in a question)",
+   "b": 2,
+   "l": 11
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "asdiqa": {
+   "ar": "أَصْدِقَاءُ",
+   "bn": "বন্ধুরা",
+   "en": "friends",
+   "b": 2,
+   "l": 3,
+   "sg": "صَدِيقٌ"
+  },
+  "ashara": {
+   "ar": "عَشَرَةٌ",
+   "bn": "দশ",
+   "en": "ten",
+   "b": 2,
+   "l": 9
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "aydan": {
+   "ar": "أَيْضًا",
+   "bn": "-ও, আরও",
+   "en": "also",
+   "b": 1,
+   "l": 6
+  },
+  "bad": {
+   "ar": "بَعْضٌ",
+   "bn": "কিছু, কেউ কেউ",
+   "en": "some, part of",
+   "b": 2,
+   "l": 3
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "bi": {
+   "ar": "بِ",
+   "bn": "-এ, -তে",
+   "en": "at, in",
+   "b": 1,
+   "l": 10
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "dhalika": {
+   "ar": "ذَلِكَ",
+   "bn": "ওটা, ওই (দূরের জিনিস, পুংলিঙ্গ)",
+   "en": "that (masculine)",
+   "b": 1,
+   "l": 2
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "fihi": {
+   "ar": "فِيهِ",
+   "bn": "এতে, এর ভেতরে (পুংলিঙ্গ)",
+   "en": "in it (masculine)",
+   "b": 2,
+   "l": 1
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটি, এ (পুংলিঙ্গ)",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার (পুরুষ)",
+   "en": "his",
+   "b": 1,
+   "l": 10
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে (পুরুষ); এটি",
+   "en": "he; it (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my",
+   "b": 1,
+   "l": 10
+  },
+  "ikhtibar": {
+   "ar": "اخْتِبَارٌ",
+   "bn": "পরীক্ষা",
+   "en": "examination, test",
+   "b": 2,
+   "l": 5
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "jamil": {
+   "ar": "جَمِيلٌ",
+   "bn": "সুন্দর",
+   "en": "beautiful",
+   "b": 1,
+   "l": 3
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রীলিঙ্গ)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "jiddan": {
+   "ar": "جِدًّا",
+   "bn": "খুব",
+   "en": "very",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "kabir": {
+   "ar": "كَبِيرٌ",
+   "bn": "বড়",
+   "en": "big",
+   "b": 1,
+   "l": 3
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "kathir": {
+   "ar": "كَثِيرٌ",
+   "bn": "অনেক",
+   "en": "many, much",
+   "b": 2,
+   "l": 7
+  },
+  "khalfa": {
+   "ar": "خَلْفَ",
+   "bn": "পেছনে",
+   "en": "behind",
+   "b": 1,
+   "l": 8
+  },
+  "kharaja": {
+   "ar": "خَرَجَ",
+   "bn": "সে বের হলো",
+   "en": "he went out",
+   "b": 1,
+   "l": 4,
+   "verb": "خَرَجَ"
+  },
+  "kutub": {
+   "ar": "كُتُبٌ",
+   "bn": "বইগুলো",
+   "en": "books",
+   "b": 2,
+   "l": 3,
+   "sg": "كِتَابٌ"
+  },
+  "lakin": {
+   "ar": "لَكِنْ",
+   "bn": "কিন্তু",
+   "en": "but",
+   "b": 2,
+   "l": 11
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "-এর, জন্য (মালিকানা)",
+   "en": "belongs to, for",
+   "b": 1,
+   "l": 6
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "madrasa": {
+   "ar": "مَدْرَسَةٌ",
+   "bn": "স্কুল, বিদ্যালয়",
+   "en": "school",
+   "b": 1,
+   "l": 4
+  },
+  "maftuh": {
+   "ar": "مَفْتُوحٌ",
+   "bn": "খোলা",
+   "en": "open",
+   "b": 1,
+   "l": 3
+  },
+  "masjid": {
+   "ar": "مَسْجِدٌ",
+   "bn": "মসজিদ",
+   "en": "mosque",
+   "b": 1,
+   "l": 1
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "nas": {
+   "ar": "النَّاسُ",
+   "bn": "মানুষ, লোকজন",
+   "en": "people",
+   "b": 2,
+   "l": 3
+  },
+  "qadim": {
+   "ar": "قَدِيمٌ",
+   "bn": "পুরোনো",
+   "en": "old",
+   "b": 1,
+   "l": 3
+  },
+  "qala": {
+   "ar": "قَالَ",
+   "bn": "সে বলল",
+   "en": "he said",
+   "b": 2,
+   "l": 12,
+   "verb": "قَالَ"
+  },
+  "rajul": {
+   "ar": "رَجُلٌ",
+   "bn": "পুরুষ, লোক",
+   "en": "man",
+   "b": 1,
+   "l": 1
+  },
+  "rakhis": {
+   "ar": "رَخِيصٌ",
+   "bn": "সস্তা",
+   "en": "cheap",
+   "b": 2,
+   "l": 7
+  },
+  "sadiq": {
+   "ar": "صَدِيقٌ",
+   "bn": "বন্ধু",
+   "en": "friend",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks, thank you",
+   "b": 2,
+   "l": 9
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "tawila": {
+   "ar": "طَوِيلَةٌ",
+   "bn": "লম্বা (স্ত্রীলিঙ্গ)",
+   "en": "tall, long (feminine)",
+   "b": 1,
+   "l": 7
+  },
+  "thanawi": {
+   "ar": "ثَانَوِيٌّ",
+   "bn": "মাধ্যমিক",
+   "en": "secondary",
+   "b": 1,
+   "l": 9
+  },
+  "uhibbu": {
+   "ar": "أُحِبُّ",
+   "bn": "আমি ভালোবাসি, আমার ভালো লাগে",
+   "en": "I love, I like",
+   "b": 2,
+   "l": 1,
+   "verb": "أَحَبَّ"
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "wasikh": {
+   "ar": "وَسِخٌ",
+   "bn": "ময়লা, নোংরা",
+   "en": "dirty",
+   "b": 1,
+   "l": 3
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে, ও (ডাকার জন্য)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "yad": {
+   "ar": "يَدٌ",
+   "bn": "হাত",
+   "en": "hand",
+   "b": 1,
+   "l": 3
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "الْمُعْجَمُ الْغَالِي",
+   "bn": "দামি অভিধান",
+   "en": "The expensive dictionary"
+  },
+  "lines": [
+   {
+    "ar": "الْجَوُّ|jaww جَمِيلٌ|jamil الْيَوْمَ.|alyawma ذَهَبَ|dhahaba هَاشِمٌ|hashim وَحَامِدٌ|wa+hamid إِلَى|ila السُّوقِ|suq بَعْدَ|bada الْعَصْرِ.|asr",
+    "bn": "আজ আবহাওয়া সুন্দর। আসরের পরে হাশিম আর হামিদ বাজারে গেল।",
+    "en": "The weather is lovely today. Hashim and Hamid went to the market after Asr."
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «إِنَّ|inna مُعْجَمِي|mujam+i قَدِيمٌ،|qadim وَبَعْضُ|wa+bad صَفَحَاتِهِ|safha+hu وَسِخَةٌ.»|wasikh",
+    "bn": "হাশিম বলল, «আমার অভিধানটা সত্যিই পুরোনো, আর এর কিছু পৃষ্ঠা ময়লা।»",
+    "en": "Hashim said, “My dictionary is really old, and some of its pages are dirty.”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «لَعَلَّ|lalla الدُّكَّانَ|dukkan مَفْتُوحٌ|maftuh الْآنَ.»|alana",
+    "bn": "হামিদ বলল, «আশা করি দোকানটা এখন খোলা।»",
+    "en": "Hamid said, “I hope the shop is open now.”"
+   },
+   {
+    "ar": "الدُّكَّانُ|dukkan خَلْفَ|khalfa الْمَسْجِدِ،|masjid وَالْمَسْجِدُ|wa+masjid ذُو|dhu مَنَارَةٍ|manara جَمِيلَةٍ.|jamila",
+    "bn": "দোকানটা মসজিদের পেছনে, আর মসজিদটার একটা সুন্দর মিনার আছে।",
+    "en": "The shop is behind the mosque, and the mosque has a beautiful minaret."
+   },
+   {
+    "ar": "فِي|fi الدُّكَّانِ|dukkan تَاجِرٌ|tajir ذُو|dhu لِحْيَةٍ|lihya طَوِيلَةٍ،|tawila وَعِنْدَهُ|wa+inda+hu كُتُبٌ|kutub وَمَعَاجِمُ|wa+mujam كَثِيرَةٌ.|kathir",
+    "bn": "দোকানে লম্বা দাড়িওয়ালা এক ব্যবসায়ী আছেন, আর তাঁর কাছে অনেক বই ও অভিধান আছে।",
+    "en": "In the shop there is a merchant with a long beard, and he has many books and dictionaries."
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «السَّلَامُ|assalam عَلَيْكُمْ|assalam وَرَحْمَةُ|rahmatullah اللَّهِ|rahmatullah وَبَرَكَاتُهُ.»|rahmatullah قَالَ|qala التَّاجِرُ:|tajir «وَعَلَيْكُمُ|wa_alaykum السَّلَامُ|wa_alaykum وَرَحْمَةُ|rahmatullah اللَّهِ|rahmatullah وَبَرَكَاتُهُ.»|rahmatullah",
+    "bn": "হাশিম বলল, «আসসালামু আলাইকুম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ।» ব্যবসায়ী বললেন, «ওয়া আলাইকুমুস সালাম ওয়া রাহমাতুল্লাহি ওয়া বারাকাতুহ।»",
+    "en": "Hashim said, “Peace be upon you, and Allah’s mercy and blessings.” The merchant said, “And upon you be peace, and Allah’s mercy and blessings.”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «رَأَيْتُ|raa عِنْدَ|inda مُدَرِّسِي|mudarris+i مُعْجَمًا|mujam كَبِيرًا.|kabir أَعِنْدَكَ|a+inda+ka مُعْجَمٌ|mujam كَبِيرٌ؟»|kabir",
+    "bn": "হাশিম বলল, «আমি আমার শিক্ষকের কাছে একটা বড় অভিধান দেখেছি। আপনার কাছে কি বড় অভিধান আছে?»",
+    "en": "Hashim said, “I saw a big dictionary at my teacher’s. Do you have a big dictionary?”"
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «نَعَمْ،|naam هَذَا|hadha مُعْجَمٌ|mujam كَبِيرٌ،|kabir فِيهِ|fihi أَلْفُ|alf صَفْحَةٍ.»|safha",
+    "bn": "ব্যবসায়ী বললেন, «হ্যাঁ, এটা একটা বড় অভিধান, এতে এক হাজার পৃষ্ঠা আছে।»",
+    "en": "The merchant said, “Yes, this is a big dictionary; it has a thousand pages.”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «بِكَمْ|bi+kam هُوَ؟»|huwa قَالَ|qala التَّاجِرُ:|tajir «إِنَّهُ|inna+hu بِأَلْفِ|bi+alf رُوبِيَّةٍ|rubiyya أَوْ|aw بِعَشَرَةِ|bi+ashara دُولَارَاتٍ.»|dular",
+    "bn": "হাশিম বলল, «এটার দাম কত?» ব্যবসায়ী বললেন, «এটা এক হাজার রুপি, অথবা দশ ডলার।»",
+    "en": "Hashim said, “How much is it?” The merchant said, “It is a thousand rupees, or ten dollars.”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «أَلْفُ|alf رُوبِيَّةٍ؟|rubiyya إِنَّهُ|inna+hu غَالٍ|ghalin جِدًّا!|jiddan أَنَا|ana طَالِبٌ،|talib وَمَا|wa+ma_neg عِنْدِي|inda+i مَالٌ|mal كَثِيرٌ.»|kathir",
+    "bn": "হাশিম বলল, «এক হাজার রুপি? এটা তো খুব দামি! আমি একজন ছাত্র, আমার কাছে বেশি টাকা নেই।»",
+    "en": "Hashim said, “A thousand rupees? It is very expensive! I am a student, and I don’t have much money.”"
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «أَمُتَزَوِّجٌ|a+mutazawwij أَنْتَ|anta أَمْ|am عَزَبٌ؟»|azab",
+    "bn": "ব্যবসায়ী বললেন, «তুমি বিবাহিত, নাকি অবিবাহিত?»",
+    "en": "The merchant said, “Are you married or single?”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «إِنِّي|inna+ni عَزَبٌ|azab يَا|ya عَمِّي!|amm+i أَنَا|ana طَالِبٌ|talib فِي|fi الْمَدْرَسَةِ|madrasa الثَّانَوِيَّةِ.»|thanawi",
+    "bn": "হাশিম বলল, «চাচা, আমি তো অবিবাহিত! আমি মাধ্যমিক স্কুলের ছাত্র।»",
+    "en": "Hashim said, “I am single, uncle! I am a student at the secondary school.”"
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «أَنَاجِحٌ|a+najih أَنْتَ|anta فِي|fi الِاخْتِبَارِ؟»|ikhtibar قَالَ|qala هَاشِمٌ:|hashim «نَعَمْ،|naam إِنَّنِي|inna+ni نَاجِحٌ،|najih وَالْحَمْدُ|wa+hamd لِلَّهِ.»|li+allah",
+    "bn": "ব্যবসায়ী বললেন, «তুমি কি পরীক্ষায় পাস করেছ?» হাশিম বলল, «হ্যাঁ, আমি পাস করেছি, আলহামদুলিল্লাহ।»",
+    "en": "The merchant said, “Have you passed the exam?” Hashim said, “Yes, I have passed, praise be to Allah.”"
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «إِنَّكَ|inna+ka طَالِبٌ|talib ذَكِيٌّ،|dhakiyy وَلَعَلَّكَ|wa+lalla+ka ذُو|dhu خُلُقٍ|khuluq أَيْضًا.»|aydan",
+    "bn": "ব্যবসায়ী বললেন, «তুমি সত্যিই বুদ্ধিমান ছাত্র, আর আশা করি তোমার আচরণও ভালো।»",
+    "en": "The merchant said, “You are surely an intelligent student, and I hope you are well-mannered too.”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «نَعَمْ،|naam إِنَّهُ|inna+hu ذُو|dhu عِلْمٍ|ilm وَخُلُقٍ،|wa+khuluq وَأَبُوهُ|wa+ab+hu قَاضٍ،|qadin وَعَمُّهُ|wa+amm+hu مُحَامٍ.»|muhamin",
+    "bn": "হামিদ বলল, «হ্যাঁ, সে জ্ঞানী ও চরিত্রবান; তার বাবা একজন বিচারক, আর তার চাচা একজন উকিল।»",
+    "en": "Hamid said, “Yes, he is learned and well-mannered; his father is a judge, and his uncle is a lawyer.”"
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «ذَلِكَ|dhalika الْمُعْجَمُ|mujam الصَّغِيرُ|saghir رَخِيصٌ،|rakhis إِنَّهُ|inna+hu بِمِائَةِ|bi+mia رُوبِيَّةٍ|rubiyya فَقَطْ.»|faqat",
+    "bn": "ব্যবসায়ী বললেন, «ঐ ছোট অভিধানটা সস্তা, ওটা মাত্র একশো রুপি।»",
+    "en": "The merchant said, “That small dictionary is cheap; it is only a hundred rupees.”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «أُحِبُّ|uhibbu الْمُعْجَمَ|mujam الْكَبِيرَ،|kabir وَلَكِنْ|wa+lakin مَا|ma_neg عِنْدِي|inda+i أَلْفُ|alf رُوبِيَّةٍ!»|rubiyya",
+    "bn": "হাশিম বলল, «আমার বড় অভিধানটাই পছন্দ, কিন্তু আমার কাছে এক হাজার রুপি নেই!»",
+    "en": "Hashim said, “I like the big dictionary, but I don’t have a thousand rupees!”"
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ|hamid لِلتَّاجِرِ:|li+tajir «يَا|ya أَبِي،|ab+i إِنَّ|inna هَاشِمًا|hashim صَدِيقِي!»|sadiq+i",
+    "bn": "হামিদ ব্যবসায়ীকে বলল, «বাবা, হাশিম তো আমার বন্ধু!»",
+    "en": "Hamid said to the merchant, “Father, Hashim is my friend!”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «أَهَذَا|a+hadha أَبُوكَ|ab+ka يَا|ya حَامِدُ؟|hamid أَنَا|ana غَبِيٌّ!»|ghabiyy",
+    "bn": "হাশিম বলল, «হামিদ, ইনি তোমার বাবা? আমি কী বোকা!»",
+    "en": "Hashim said, “Is this your father, Hamid? How stupid I am!”"
+   },
+   {
+    "ar": "قَالَ|qala التَّاجِرُ:|tajir «خُذِ|khudh الْمُعْجَمَ|mujam الْكَبِيرَ|kabir بِمِائَةِ|bi+mia رُوبِيَّةٍ|rubiyya فَقَطْ|faqat يَا|ya هَاشِمُ!»|hashim",
+    "bn": "ব্যবসায়ী বললেন, «হাশিম, বড় অভিধানটা মাত্র একশো রুপিতে নিয়ে নাও!»",
+    "en": "The merchant said, “Take the big dictionary for only a hundred rupees, Hashim!”"
+   },
+   {
+    "ar": "قَالَ|qala هَاشِمٌ:|hashim «شُكْرًا|shukran يَا|ya عَمِّي!|amm+i إِنَّكَ|inna+ka رَجُلٌ|rajul ذُو|dhu خُلُقٍ.»|khuluq",
+    "bn": "হাশিম বলল, «ধন্যবাদ, চাচা! আপনি সত্যিই একজন ভালো মানুষ।»",
+    "en": "Hashim said, “Thank you, uncle! You are truly a man of good character.”"
+   },
+   {
+    "ar": "خَرَجَ|kharaja هَاشِمٌ|hashim وَحَامِدٌ|wa+hamid مِنَ|min الدُّكَّانِ،|dukkan وَالْمُعْجَمُ|wa+mujam الْكَبِيرُ|kabir فِي|fi يَدِ|yad هَاشِمٍ.|hashim",
+    "bn": "হাশিম আর হামিদ দোকান থেকে বের হলো, বড় অভিধানটা হাশিমের হাতে।",
+    "en": "Hashim and Hamid went out of the shop, with the big dictionary in Hashim’s hand."
+   },
+   {
+    "ar": "قَالَ|qala حَامِدٌ:|hamid «إِنَّ|inna مَعَاجِمَ|mujam أَبِي|ab+i غَالِيَةٌ|ghaliya لِلنَّاسِ،|li+nas وَرَخِيصَةٌ|wa+rakhis لِأَصْدِقَائِي!»|li+asdiqa+i",
+    "bn": "হামিদ বলল, «আমার বাবার অভিধানগুলো লোকজনের জন্য দামি, আর আমার বন্ধুদের জন্য সস্তা!»",
+    "en": "Hamid said, “My father’s dictionaries are expensive for people, and cheap for my friends!”"
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "كَمْ صَفْحَةً فِي الْمُعْجَمِ الْكَبِيرِ؟",
+   "bn": "বড় অভিধানটায় কয়টি পৃষ্ঠা?",
+   "en": "How many pages are there in the big dictionary?",
+   "o": [
+    "أَلْفُ صَفْحَةٍ",
+    "مِائَةُ صَفْحَةٍ",
+    "عَشْرُ صَفَحَاتٍ",
+    "ثَلَاثُ صَفَحَاتٍ"
+   ]
+  },
+  {
+   "q": "مَنِ التَّاجِرُ؟",
+   "bn": "ব্যবসায়ী লোকটি কে?",
+   "en": "Who is the merchant?",
+   "o": [
+    "أَبُو حَامِدٍ",
+    "أَبُو هَاشِمٍ",
+    "مُدَرِّسُ هَاشِمٍ",
+    "مُدِيرُ الْمَدْرَسَةِ"
+   ]
+  },
+  {
+   "q": "أَقَاضٍ أَبُو هَاشِمٍ أَمْ مُحَامٍ؟",
+   "bn": "হাশিমের বাবা কি বিচারক, নাকি উকিল?",
+   "en": "Is Hashim’s father a judge or a lawyer?",
+   "o": [
+    "إِنَّهُ قَاضٍ",
+    "إِنَّهُ مُحَامٍ",
+    "إِنَّهُ تَاجِرٌ",
+    "إِنَّهُ طَبِيبٌ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "inna",
+   "a": "",
+   "b": "الْمُعْجَمَ غَالٍ.",
+   "o": [
+    "إِنَّ",
+    "أَمْ",
+    "أَوْ",
+    "فَقَطْ"
+   ],
+   "bn": "নিশ্চয়ই অভিধানটা দামি।",
+   "en": "The dictionary is indeed expensive."
+  },
+  {
+   "w": "inna",
+   "a": "",
+   "b": "طَالِبَةٌ ذَكِيَّةٌ يَا فَاطِمَةُ.",
+   "o": [
+    "إِنَّكِ",
+    "إِنَّكَ",
+    "إِنَّهُ",
+    "إِنَّكُمْ"
+   ],
+   "bn": "ফাতিমা, তুমি সত্যিই বুদ্ধিমতী ছাত্রী।",
+   "en": "You are indeed an intelligent student, Fatimah."
+  },
+  {
+   "w": "lalla",
+   "a": "",
+   "b": "الْجَوَّ جَمِيلٌ الْيَوْمَ.",
+   "o": [
+    "لَعَلَّ",
+    "أَمْ",
+    "أَوْ",
+    "فَقَطْ"
+   ],
+   "bn": "আশা করি আজ আবহাওয়া সুন্দর।",
+   "en": "I hope the weather is lovely today."
+  },
+  {
+   "w": "dhu",
+   "a": "هَذَا الرَّجُلُ",
+   "b": "لِحْيَةٍ طَوِيلَةٍ.",
+   "o": [
+    "ذُو",
+    "ذَاتُ",
+    "ذَوُو",
+    "ذَوَاتُ"
+   ],
+   "bn": "এই লোকটির লম্বা দাড়ি আছে।",
+   "en": "This man has a long beard."
+  },
+  {
+   "w": "dhat",
+   "a": "أُخْتِي",
+   "b": "عِلْمٍ وَخُلُقٍ.",
+   "o": [
+    "ذَاتُ",
+    "ذُو",
+    "ذَوُو",
+    "ذَوَاتُ"
+   ],
+   "bn": "আমার বোন জ্ঞানী ও চরিত্রবতী।",
+   "en": "My sister is learned and well-mannered."
+  },
+  {
+   "w": "dhawu",
+   "a": "هَؤُلَاءِ الرِّجَالُ",
+   "b": "مَالٍ.",
+   "o": [
+    "ذَوُو",
+    "ذُو",
+    "ذَاتُ",
+    "ذَوَاتُ"
+   ],
+   "bn": "এই লোকগুলো ধনী।",
+   "en": "These men are wealthy."
+  },
+  {
+   "w": "aw",
+   "a": "خُذْ قَلَمًا",
+   "b": "دَفْتَرًا.",
+   "o": [
+    "أَوْ",
+    "أَمْ",
+    "إِنَّ",
+    "فَقَطْ"
+   ],
+   "bn": "একটা কলম অথবা একটা খাতা নাও।",
+   "en": "Take a pen or a notebook."
+  },
+  {
+   "w": "mia",
+   "a": "فِي هَذَا الْكِتَابِ",
+   "b": "صَفْحَةٍ.",
+   "o": [
+    "مِائَةُ",
+    "مِائَةٌ",
+    "ثَلَاثُ",
+    "خَمْسُ"
+   ],
+   "bn": "এই বইয়ে একশো পৃষ্ঠা আছে।",
+   "en": "This book has a hundred pages."
+  },
+  {
+   "w": "alf",
+   "a": "عِنْدِي",
+   "b": "رِيَالٍ.",
+   "o": [
+    "أَلْفُ",
+    "أَلْفٌ",
+    "أَرْبَعَةُ",
+    "سِتَّةُ"
+   ],
+   "bn": "আমার কাছে এক হাজার রিয়াল আছে।",
+   "en": "I have a thousand riyals."
+  },
+  {
+   "w": "ghalin",
+   "a": "هَذَا الْقَلَمُ",
+   "b": "جِدًّا.",
+   "o": [
+    "غَالٍ",
+    "غَالِيَةٌ",
+    "ذَكِيَّةٌ",
+    "عَزَبٌ"
+   ],
+   "bn": "এই কলমটা খুব দামি।",
+   "en": "This pen is very expensive."
+  },
+  {
+   "w": "ghaliya",
+   "a": "سَيَّارَةُ الْمُدِيرِ",
+   "b": "جِدًّا.",
+   "o": [
+    "غَالِيَةٌ",
+    "غَالٍ",
+    "ذَكِيٌّ",
+    "عَزَبٌ"
+   ],
+   "bn": "পরিচালকের গাড়িটা খুব দামি।",
+   "en": "The director’s car is very expensive."
+  },
+  {
+   "w": "dhakiyy",
+   "a": "أَنْتَ طَالِبٌ",
+   "b": "يَا هَاشِمُ.",
+   "o": [
+    "ذَكِيٌّ",
+    "ذَكِيَّةٌ",
+    "غَالِيَةٌ",
+    "مُسَطَّرٌ"
+   ],
+   "bn": "হাশিম, তুমি একজন বুদ্ধিমান ছাত্র।",
+   "en": "You are an intelligent student, Hashim."
+  },
+  {
+   "w": "azab",
+   "a": "أَمُتَزَوِّجٌ أَنْتَ أَمْ",
+   "b": "؟",
+   "o": [
+    "عَزَبٌ",
+    "ذُو",
+    "إِنَّ",
+    "مِائَةٌ"
+   ],
+   "bn": "তুমি কি বিবাহিত, নাকি অবিবাহিত?",
+   "en": "Are you married or single?"
+  },
+  {
+   "w": "rubiyya",
+   "a": "إِنَّهَا بِمِائَةِ",
+   "b": "فَقَطْ.",
+   "o": [
+    "رُوبِيَّةٍ",
+    "رُوبِيَّاتٍ",
+    "رُوبِيَّةٌ",
+    "رُوبِيَّةً"
+   ],
+   "bn": "এটা মাত্র একশো রুপি।",
+   "en": "It is only a hundred rupees."
+  }
+ ]
+}

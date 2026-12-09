@@ -1,0 +1,973 @@
+{
+ "book": 2,
+ "lesson": 9,
+ "title": {
+  "en": "Counting from three to ten",
+  "bn": "তিন থেকে দশ পর্যন্ত গোনা"
+ },
+ "focus": {
+  "en": "The numbers 3 to 10 come before the counted noun as a mudaf, and the noun after them is a genitive plural: ثَلَاثَةُ كُتُبٍ three books, عَشَرَةُ رِجَالٍ ten men. With a masculine noun the number ends in ة. One (وَاحِدٌ) and two (اثْنَانِ) come after the noun like adjectives: كِتَابٌ وَاحِدٌ, كِتَابَانِ اثْنَانِ.",
+  "bn": "৩ থেকে ১০ পর্যন্ত সংখ্যা, যে বিশেষ্য গোনা হয় তার আগে মুদাফ হিসেবে বসে, আর পরের বিশেষ্য বহুবচন ও মাজরূর হয়: ثَلَاثَةُ كُتُبٍ তিনটি বই, عَشَرَةُ رِجَالٍ দশজন পুরুষ। পুংলিঙ্গ বিশেষ্যের সাথে সংখ্যার শেষে ة থাকে। এক (وَاحِدٌ) ও দুই (اثْنَانِ) বিশেষণের মতো বিশেষ্যের পরে আসে: كِتَابٌ وَاحِدٌ, كِتَابَانِ اثْنَانِ।"
+ },
+ "words": {
+  "rakib": {
+   "ar": "رَاكِبٌ",
+   "bn": "যাত্রী",
+   "en": "passenger (on a bus or plane)",
+   "t": "n",
+   "g": "m",
+   "pl": "رُكَّابٌ"
+  },
+  "ithnan": {
+   "ar": "اثْنَانِ",
+   "bn": "দুই",
+   "en": "two (masculine)",
+   "t": "u",
+   "note_en": "Comes after the noun like an adjective, for emphasis: كِتَابَانِ اثْنَانِ two books.",
+   "note_bn": "বিশেষণের মতো বিশেষ্যের পরে আসে, জোর দিতে: كِتَابَانِ اثْنَانِ দুটি বই।"
+  },
+  "thalatha": {
+   "ar": "ثَلَاثَةٌ",
+   "bn": "তিন",
+   "en": "three",
+   "t": "u",
+   "note_en": "With a masculine noun it ends in ة and is a mudaf; the noun after it is a genitive plural: ثَلَاثَةُ كُتُبٍ three books.",
+   "note_bn": "পুংলিঙ্গ বিশেষ্যের সাথে এর শেষে ة থাকে এবং এটি মুদাফ হয়; পরের বিশেষ্য বহুবচন ও মাজরূর: ثَلَاثَةُ كُتُبٍ তিনটি বই।"
+  },
+  "arbaa": {
+   "ar": "أَرْبَعَةٌ",
+   "bn": "চার",
+   "en": "four",
+   "t": "u"
+  },
+  "khamsa": {
+   "ar": "خَمْسَةٌ",
+   "bn": "পাঁচ",
+   "en": "five",
+   "t": "u"
+  },
+  "sitta": {
+   "ar": "سِتَّةٌ",
+   "bn": "ছয়",
+   "en": "six",
+   "t": "u"
+  },
+  "saba": {
+   "ar": "سَبْعَةٌ",
+   "bn": "সাত",
+   "en": "seven",
+   "t": "u"
+  },
+  "thamaniya": {
+   "ar": "ثَمَانِيَةٌ",
+   "bn": "আট",
+   "en": "eight",
+   "t": "u"
+  },
+  "tisa": {
+   "ar": "تِسْعَةٌ",
+   "bn": "নয়",
+   "en": "nine",
+   "t": "u"
+  },
+  "ashara": {
+   "ar": "عَشَرَةٌ",
+   "bn": "দশ",
+   "en": "ten",
+   "t": "u",
+   "note_en": "Note the fathah on the ش: عَشَرَةُ رِجَالٍ ten men.",
+   "note_bn": "ش-এ যবর লক্ষ করো: عَشَرَةُ رِجَالٍ দশজন পুরুষ।"
+  },
+  "kull": {
+   "ar": "كُلٌّ",
+   "bn": "সব, প্রত্যেক",
+   "en": "all, every",
+   "t": "n",
+   "g": "m",
+   "note_en": "Used as a mudaf: كُلُّ الطُّلَّابِ all the students.",
+   "note_bn": "মুদাফ হিসেবে আসে: كُلُّ الطُّلَّابِ সব ছাত্র।"
+  },
+  "kulluhum": {
+   "ar": "كُلُّهُمْ",
+   "bn": "তারা সবাই",
+   "en": "all of them",
+   "t": "x"
+  },
+  "kullukum": {
+   "ar": "كُلُّكُمْ",
+   "bn": "তোমরা সবাই",
+   "en": "all of you (plural)",
+   "t": "x"
+  },
+  "kulluna": {
+   "ar": "كُلُّنَا",
+   "bn": "আমরা সবাই",
+   "en": "all of us",
+   "t": "x"
+  },
+  "minhum": {
+   "ar": "مِنْهُمْ",
+   "bn": "তাদের মধ্যে",
+   "en": "of them, among them (literally: from them)",
+   "t": "x"
+  },
+  "mukhtalifa": {
+   "ar": "مُخْتَلِفَةٌ",
+   "bn": "বিভিন্ন, ভিন্ন ভিন্ন",
+   "en": "different",
+   "t": "a",
+   "note_en": "Feminine form, used here with a non-human plural: بِلَادٌ مُخْتَلِفَةٌ different countries.",
+   "note_bn": "স্ত্রীলিঙ্গ রূপ, এখানে মানুষ নয় এমন বহুবচনের সাথে: بِلَادٌ مُخْتَلِفَةٌ বিভিন্ন দেশ।"
+  },
+  "qudama": {
+   "ar": "قُدَامَى",
+   "bn": "পুরোনো (বহুবচন)",
+   "en": "old, former (plural)",
+   "t": "a",
+   "sg": "قَدِيمٌ",
+   "note_en": "It never changes its ending and never takes tanwin: طُلَّابٌ قُدَامَى old students.",
+   "note_bn": "এর শেষ কখনো বদলায় না, তানবীনও হয় না: طُلَّابٌ قُدَامَى পুরোনো ছাত্ররা।"
+  },
+  "hafila": {
+   "ar": "حَافِلَةٌ",
+   "bn": "বাস",
+   "en": "bus",
+   "t": "n",
+   "g": "f",
+   "pl": "حَافِلَاتٌ"
+  },
+  "jayb": {
+   "ar": "جَيْبٌ",
+   "bn": "পকেট",
+   "en": "pocket",
+   "t": "n",
+   "g": "m",
+   "pl": "جُيُوبٌ"
+  },
+  "sual": {
+   "ar": "سُؤَالٌ",
+   "bn": "প্রশ্ন",
+   "en": "question",
+   "t": "n",
+   "g": "m",
+   "pl": "أَسْئِلَةٌ"
+  },
+  "ayyam": {
+   "ar": "أَيَّامٌ",
+   "bn": "দিন (বহুবচন), দিনগুলো",
+   "en": "days",
+   "t": "n",
+   "g": "m",
+   "sg": "يَوْمٌ"
+  },
+  "thaman": {
+   "ar": "ثَمَنٌ",
+   "bn": "দাম",
+   "en": "price",
+   "t": "n",
+   "g": "m",
+   "note_en": "كَمْ ثَمَنُ هَذَا؟ How much is this? (the word رِيَالًا is left out after كَمْ).",
+   "note_bn": "كَمْ ثَمَنُ هَذَا؟ এটার দাম কত? (كَمْ-এর পরে رِيَالًا শব্দটি উহ্য থাকে)।"
+  },
+  "nisf": {
+   "ar": "نِصْفٌ",
+   "bn": "অর্ধেক, আধা",
+   "en": "half",
+   "t": "n",
+   "g": "m",
+   "note_en": "سَبْعَةُ رِيَالَاتٍ وَنِصْفٌ seven and a half riyals.",
+   "note_bn": "سَبْعَةُ رِيَالَاتٍ وَنِصْفٌ সাড়ে সাত রিয়াল।"
+  },
+  "qirsh": {
+   "ar": "قِرْشٌ",
+   "bn": "কিরশ (রিয়ালের ছোট মুদ্রা)",
+   "en": "qirsh (a small coin, part of a riyal)",
+   "t": "n",
+   "g": "m",
+   "pl": "قُرُوشٌ"
+  },
+  "shukran": {
+   "ar": "شُكْرًا",
+   "bn": "ধন্যবাদ",
+   "en": "thanks, thank you",
+   "t": "x"
+  },
+  "urubba": {
+   "ar": "أُورُبَّا",
+   "bn": "ইউরোপ",
+   "en": "Europe",
+   "t": "c"
+  },
+  "hulanda": {
+   "ar": "هُولَنْدَا",
+   "bn": "হল্যান্ড (নেদারল্যান্ডস)",
+   "en": "Holland",
+   "t": "c"
+  }
+ },
+ "known": {
+  "fi": {
+   "ar": "فِي",
+   "bn": "মধ্যে, -তে",
+   "en": "in",
+   "b": 1,
+   "l": 4
+  },
+  "jamia": {
+   "ar": "جَامِعَةٌ",
+   "bn": "বিশ্ববিদ্যালয়",
+   "en": "university",
+   "b": 1,
+   "l": 4
+  },
+  "wa": {
+   "ar": "وَ",
+   "bn": "এবং, আর",
+   "en": "and",
+   "b": 1,
+   "l": 1
+  },
+  "tullab": {
+   "ar": "طُلَّابٌ",
+   "bn": "ছাত্ররা",
+   "en": "students",
+   "b": 2,
+   "l": 3,
+   "sg": "طَالِبٌ"
+  },
+  "bilad": {
+   "ar": "بِلَادٌ",
+   "bn": "দেশগুলো",
+   "en": "countries",
+   "b": 2,
+   "l": 4,
+   "sg": "بَلَدٌ"
+  },
+  "min": {
+   "ar": "مِنْ",
+   "bn": "থেকে",
+   "en": "from",
+   "b": 1,
+   "l": 4
+  },
+  "yaban": {
+   "ar": "الْيَابَانُ",
+   "bn": "জাপান",
+   "en": "Japan",
+   "b": 1,
+   "l": 4
+  },
+  "maliziya": {
+   "ar": "مَالِيزِيَا",
+   "bn": "মালয়েশিয়া",
+   "en": "Malaysia",
+   "b": 2,
+   "l": 2
+  },
+  "talib": {
+   "ar": "طَالِبٌ",
+   "bn": "ছাত্র",
+   "en": "student",
+   "b": 1,
+   "l": 1
+  },
+  "wahid": {
+   "ar": "وَاحِدٌ",
+   "bn": "এক",
+   "en": "one",
+   "b": 1,
+   "l": 10
+  },
+  "faransa": {
+   "ar": "فَرَنْسَا",
+   "bn": "ফ্রান্স",
+   "en": "France",
+   "b": 1,
+   "l": 8
+  },
+  "judud": {
+   "ar": "جُدُدٌ",
+   "bn": "নতুন (বহুবচন)",
+   "en": "new (plural)",
+   "b": 2,
+   "l": 3,
+   "sg": "جَدِيدٌ"
+  },
+  "dhahabu": {
+   "ar": "ذَهَبُوا",
+   "bn": "তারা গেল",
+   "en": "they went (masculine)",
+   "b": 2,
+   "l": 3,
+   "verb": "ذَهَبَ"
+  },
+  "ila": {
+   "ar": "إِلَى",
+   "bn": "দিকে, -তে",
+   "en": "to",
+   "b": 1,
+   "l": 4
+  },
+  "madina": {
+   "ar": "الْمَدِينَةُ الْمُنَوَّرَةُ",
+   "bn": "মদীনা মুনাওয়ারা",
+   "en": "al-Madinah al-Munawwarah",
+   "b": 1,
+   "l": 5
+  },
+  "qabla": {
+   "ar": "قَبْلَ",
+   "bn": "আগে",
+   "en": "before",
+   "b": 2,
+   "l": 5
+  },
+  "shaykh": {
+   "ar": "شَيْخٌ",
+   "bn": "শায়খ, বয়স্ক মানুষ",
+   "en": "old man, shaykh",
+   "b": 1,
+   "l": 5
+  },
+  "hamid": {
+   "ar": "حَامِدٌ",
+   "bn": "হামিদ",
+   "en": "Hamid",
+   "b": 1,
+   "l": 4
+  },
+  "mudarris": {
+   "ar": "مُدَرِّسٌ",
+   "bn": "শিক্ষক",
+   "en": "teacher",
+   "b": 1,
+   "l": 1
+  },
+  "hum": {
+   "ar": "هُمْ",
+   "bn": "তাদের (যুক্ত সর্বনাম)",
+   "en": "their, them (attached)",
+   "b": 2,
+   "l": 3
+  },
+  "huwa": {
+   "ar": "هُوَ",
+   "bn": "সে, তিনি (পুরুষ)",
+   "en": "he",
+   "b": 1,
+   "l": 4
+  },
+  "amama": {
+   "ar": "أَمَامَ",
+   "bn": "সামনে",
+   "en": "in front of",
+   "b": 1,
+   "l": 8
+  },
+  "bab": {
+   "ar": "بَابٌ",
+   "bn": "দরজা",
+   "en": "door",
+   "b": 1,
+   "l": 1
+  },
+  "a": {
+   "ar": "أَ",
+   "bn": "কি (প্রশ্নবোধক)",
+   "en": "question particle (is...?)",
+   "b": 1,
+   "l": 1
+  },
+  "huna": {
+   "ar": "هُنَا",
+   "bn": "এখানে",
+   "en": "here",
+   "b": 1,
+   "l": 5
+  },
+  "yasir": {
+   "ar": "يَاسِرٌ",
+   "bn": "ইয়াসির",
+   "en": "Yasir",
+   "b": 1,
+   "l": 4
+  },
+  "naam": {
+   "ar": "نَعَمْ",
+   "bn": "হ্যাঁ",
+   "en": "yes",
+   "b": 1,
+   "l": 1
+  },
+  "ya": {
+   "ar": "يَا",
+   "bn": "হে (সম্বোধন)",
+   "en": "O (calling someone)",
+   "b": 1,
+   "l": 5
+  },
+  "inda": {
+   "ar": "عِنْدَ",
+   "bn": "কাছে",
+   "en": "with, at",
+   "b": 1,
+   "l": 9
+  },
+  "i": {
+   "ar": "ي",
+   "bn": "আমার",
+   "en": "my, me",
+   "b": 1,
+   "l": 10
+  },
+  "kam": {
+   "ar": "كَمْ",
+   "bn": "কত, কয়টি",
+   "en": "how many, how much",
+   "b": 2,
+   "l": 8
+  },
+  "ha": {
+   "ar": "هَا",
+   "bn": "তার (স্ত্রী)",
+   "en": "her, it (feminine)",
+   "b": 1,
+   "l": 10
+  },
+  "dhahabat": {
+   "ar": "ذَهَبَتْ",
+   "bn": "সে (স্ত্রী) গেল",
+   "en": "she went",
+   "b": 2,
+   "l": 2,
+   "verb": "ذَهَبَ"
+  },
+  "suq": {
+   "ar": "سُوقٌ",
+   "bn": "বাজার",
+   "en": "market",
+   "b": 1,
+   "l": 4
+  },
+  "dhahaba": {
+   "ar": "ذَهَبَ",
+   "bn": "সে গেল",
+   "en": "he went",
+   "b": 1,
+   "l": 4,
+   "verb": "ذَهَبَ"
+  },
+  "dukkan": {
+   "ar": "دُكَّانٌ",
+   "bn": "দোকান",
+   "en": "shop",
+   "b": 1,
+   "l": 3
+  },
+  "saghir": {
+   "ar": "صَغِيرٌ",
+   "bn": "ছোট",
+   "en": "small",
+   "b": 1,
+   "l": 3
+  },
+  "qumsan": {
+   "ar": "قُمْصَانٌ",
+   "bn": "জামাগুলো",
+   "en": "shirts",
+   "b": 2,
+   "l": 7,
+   "sg": "قَمِيصٌ"
+  },
+  "jamila": {
+   "ar": "جَمِيلَةٌ",
+   "bn": "সুন্দর (স্ত্রী)",
+   "en": "beautiful (feminine)",
+   "b": 1,
+   "l": 6
+  },
+  "hadha": {
+   "ar": "هَذَا",
+   "bn": "এটা, এই",
+   "en": "this (masculine)",
+   "b": 1,
+   "l": 1
+  },
+  "qamis": {
+   "ar": "قَمِيصٌ",
+   "bn": "জামা",
+   "en": "shirt",
+   "b": 1,
+   "l": 1
+  },
+  "tajir": {
+   "ar": "تَاجِرٌ",
+   "bn": "ব্যবসায়ী, দোকানদার",
+   "en": "merchant",
+   "b": 1,
+   "l": 1
+  },
+  "hu": {
+   "ar": "هُ",
+   "bn": "তার, এর (পুরুষ)",
+   "en": "his, its",
+   "b": 1,
+   "l": 10
+  },
+  "riyalat": {
+   "ar": "رِيَالَاتٌ",
+   "bn": "রিয়াল (বহুবচন)",
+   "en": "riyals",
+   "b": 2,
+   "l": 8,
+   "sg": "رِيَالٌ"
+  },
+  "ma_neg": {
+   "ar": "مَا",
+   "bn": "না (নেতিবাচক)",
+   "en": "not (negation)",
+   "b": 1,
+   "l": 10
+  },
+  "anta": {
+   "ar": "أَنْتَ",
+   "bn": "তুমি (পুরুষ)",
+   "en": "you (masculine)",
+   "b": 1,
+   "l": 4
+  },
+  "li": {
+   "ar": "لِ",
+   "bn": "জন্য, -এর",
+   "en": "for, belongs to",
+   "b": 1,
+   "l": 6
+  },
+  "ka": {
+   "ar": "كَ",
+   "bn": "তোমার (পুরুষ)",
+   "en": "your, you (masculine singular)",
+   "b": 1,
+   "l": 10
+  },
+  "amm": {
+   "ar": "عَمٌّ",
+   "bn": "চাচা",
+   "en": "paternal uncle",
+   "b": 1,
+   "l": 5
+  },
+  "alana": {
+   "ar": "الْآنَ",
+   "bn": "এখন",
+   "en": "now",
+   "b": 1,
+   "l": 8
+  },
+  "bada": {
+   "ar": "بَعْدَ",
+   "bn": "পরে",
+   "en": "after",
+   "b": 2,
+   "l": 2
+  },
+  "asr": {
+   "ar": "الْعَصْرُ",
+   "bn": "আসর, বিকেল",
+   "en": "afternoon; Asr",
+   "b": 1,
+   "l": 3
+  },
+  "waqif": {
+   "ar": "وَاقِفٌ",
+   "bn": "দাঁড়ানো",
+   "en": "standing",
+   "b": 1,
+   "l": 3
+  },
+  "zamil": {
+   "ar": "زَمِيلٌ",
+   "bn": "সহপাঠী",
+   "en": "classmate, colleague",
+   "b": 1,
+   "l": 10
+  },
+  "na": {
+   "ar": "نَا",
+   "bn": "আমাদের (যুক্ত সর্বনাম)",
+   "en": "our, us (attached)",
+   "b": 2,
+   "l": 4
+  },
+  "khalid": {
+   "ar": "خَالِدٌ",
+   "bn": "খালিদ",
+   "en": "Khalid",
+   "b": 1,
+   "l": 4
+  },
+  "ayna": {
+   "ar": "أَيْنَ",
+   "bn": "কোথায়",
+   "en": "where",
+   "b": 1,
+   "l": 4
+  },
+  "ana": {
+   "ar": "أَنَا",
+   "bn": "আমি",
+   "en": "I",
+   "b": 1,
+   "l": 4
+  },
+  "nahnu": {
+   "ar": "نَحْنُ",
+   "bn": "আমরা",
+   "en": "we",
+   "b": 2,
+   "l": 4
+  },
+  "hamd": {
+   "ar": "الْحَمْدُ",
+   "bn": "প্রশংসা",
+   "en": "praise",
+   "b": 1,
+   "l": 6
+  },
+  "allah": {
+   "ar": "اللَّهُ",
+   "bn": "আল্লাহ",
+   "en": "Allah",
+   "b": 1,
+   "l": 5
+  }
+ },
+ "story": {
+  "title": {
+   "ar": "كَمْ رَاكِبًا فِي الْحَافِلَةِ؟",
+   "bn": "বাসে কতজন যাত্রী?",
+   "en": "How many passengers are on the bus?"
+  },
+  "lines": [
+   {
+    "ar": "فِي|fi حَافِلَةِ|hafila الْجَامِعَةِ|jamia عَشَرَةُ|ashara رُكَّابٍ،|rakib وَكُلُّهُمْ|wa+kulluhum طُلَّابٌ.|tullab",
+    "bn": "বিশ্ববিদ্যালয়ের বাসে দশজন যাত্রী, আর তারা সবাই ছাত্র।",
+    "en": "On the university bus there are ten passengers, and all of them are students."
+   },
+   {
+    "ar": "بِلَادُ|bilad الطُّلَّابِ|tullab مُخْتَلِفَةٌ:|mukhtalifa مِنْهُمْ|minhum ثَلَاثَةُ|thalatha طُلَّابٍ|tullab مِنَ|min الْيَابَانِ،|yaban وَأَرْبَعَةُ|wa+arbaa طُلَّابٍ|tullab مِنْ|min مَالِيزِيَا.|maliziya",
+    "bn": "ছাত্রদের দেশ ভিন্ন ভিন্ন: তাদের মধ্যে তিনজন জাপানের, আর চারজন মালয়েশিয়ার।",
+    "en": "The students’ countries are different: among them are three students from Japan and four students from Malaysia."
+   },
+   {
+    "ar": "وَمِنْهُمْ|wa+minhum طَالِبٌ|talib وَاحِدٌ|wahid مِنْ|min هُولَنْدَا،|hulanda وَطَالِبَانِ|wa+talib اثْنَانِ|ithnan مِنْ|min فَرَنْسَا.|faransa هُولَنْدَا|hulanda وَفَرَنْسَا|wa+faransa فِي|fi أُورُبَّا.|urubba",
+    "bn": "আর তাদের মধ্যে একজন ছাত্র হল্যান্ডের, আর দুইজন ছাত্র ফ্রান্সের। হল্যান্ড আর ফ্রান্স ইউরোপে।",
+    "en": "Among them are also one student from Holland and two students from France. Holland and France are in Europe."
+   },
+   {
+    "ar": "مِنْهُمْ|minhum سِتَّةُ|sitta طُلَّابٍ|tullab قُدَامَى،|qudama وَأَرْبَعَةُ|wa+arbaa طُلَّابٍ|tullab جُدُدٍ.|judud",
+    "bn": "তাদের মধ্যে ছয়জন পুরোনো ছাত্র, আর চারজন নতুন ছাত্র।",
+    "en": "Six of them are old students, and four are new students."
+   },
+   {
+    "ar": "الطُّلَّابُ|tullab الْجُدُدُ|judud ذَهَبُوا|dhahabu إِلَى|ila الْمَدِينَةِ|madina الْمُنَوَّرَةِ|madina قَبْلَ|qabla سَبْعَةِ|saba أَيَّامٍ.|ayyam",
+    "bn": "নতুন ছাত্ররা সাত দিন আগে মদীনা মুনাওয়ারায় গেছে।",
+    "en": "The new students went to al-Madinah al-Munawwarah seven days ago."
+   },
+   {
+    "ar": "الشَّيْخُ|shaykh حَامِدٌ|hamid مُدَرِّسُهُمْ.|mudarris+hum هُوَ|huwa أَمَامَ|amama بَابِ|bab الْحَافِلَةِ.|hafila",
+    "bn": "শায়খ হামিদ তাদের শিক্ষক। তিনি বাসের দরজার সামনে আছেন।",
+    "en": "Shaykh Hamid is their teacher. He is in front of the bus door."
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «أَكُلُّكُمْ|a+kullukum هُنَا؟»|huna يَاسِرٌ:|yasir «نَعَمْ|naam يَا|ya شَيْخُ،|shaykh كُلُّنَا|kulluna هُنَا.»|huna",
+    "bn": "শায়খ: «তোমরা সবাই কি এখানে?» ইয়াসির: «জি হ্যাঁ, শায়খ, আমরা সবাই এখানে।»",
+    "en": "The Shaykh: “Are all of you here?” Yasir: “Yes, Shaykh, all of us are here.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «عِنْدِي|inda+i سُؤَالٌ:|sual كَمْ|kam رَاكِبًا|rakib فِي|fi الْحَافِلَةِ؟»|hafila يَاسِرٌ:|yasir «فِيهَا|fi+ha عَشَرَةُ|ashara رُكَّابٍ.»|rakib",
+    "bn": "শায়খ: «আমার একটা প্রশ্ন আছে: বাসে কতজন যাত্রী?» ইয়াসির: «বাসে দশজন যাত্রী।»",
+    "en": "The Shaykh: “I have a question: how many passengers are on the bus?” Yasir: “There are ten passengers on it.”"
+   },
+   {
+    "ar": "الشَّيْخُ:|shaykh «شُكْرًا|shukran يَا|ya يَاسِرُ.»|yasir وَذَهَبَتِ|wa+dhahabat الْحَافِلَةُ|hafila إِلَى|ila السُّوقِ.|suq",
+    "bn": "শায়খ: «ধন্যবাদ, ইয়াসির।» তারপর বাসটা বাজারে গেল।",
+    "en": "The Shaykh: “Thank you, Yasir.” And the bus went to the market."
+   },
+   {
+    "ar": "فِي|fi السُّوقِ|suq ذَهَبَ|dhahaba يَاسِرٌ|yasir إِلَى|ila دُكَّانٍ|dukkan صَغِيرٍ.|saghir فِي|fi الدُّكَّانِ|dukkan قُمْصَانٌ|qumsan جَمِيلَةٌ.|jamila",
+    "bn": "বাজারে ইয়াসির একটা ছোট দোকানে গেল। দোকানে সুন্দর সুন্দর জামা।",
+    "en": "In the market Yasir went to a small shop. In the shop there are beautiful shirts."
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «كَمْ|kam ثَمَنُ|thaman هَذَا|hadha الْقَمِيصِ؟»|qamis التَّاجِرُ:|tajir «ثَمَنُهُ|thaman+hu تِسْعَةُ|tisa رِيَالَاتٍ|riyalat وَنِصْفٌ.»|wa+nisf",
+    "bn": "ইয়াসির: «এই জামাটার দাম কত?» দোকানদার: «এর দাম সাড়ে নয় রিয়াল।»",
+    "en": "Yasir: “How much is this shirt?” The merchant: “Its price is nine and a half riyals.”"
+   },
+   {
+    "ar": "فِي|fi جَيْبِ|jayb يَاسِرٍ|yasir ثَمَانِيَةُ|thamaniya رِيَالَاتٍ|riyalat وَخَمْسَةُ|wa+khamsa قُرُوشٍ.|qirsh",
+    "bn": "ইয়াসিরের পকেটে আট রিয়াল আর পাঁচ কিরশ।",
+    "en": "In Yasir’s pocket there are eight riyals and five qirsh."
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «مَا|ma_neg عِنْدِي|inda+i تِسْعَةُ|tisa رِيَالَاتٍ|riyalat وَنِصْفٌ!»|wa+nisf التَّاجِرُ:|tajir «أَنْتَ|anta طَالِبٌ.|talib ثَمَنُهُ|thaman+hu لَكَ|li+ka ثَمَانِيَةُ|thamaniya رِيَالَاتٍ.»|riyalat",
+    "bn": "ইয়াসির: «আমার কাছে তো সাড়ে নয় রিয়াল নেই!» দোকানদার: «তুমি ছাত্র। তোমার জন্য এর দাম আট রিয়াল।»",
+    "en": "Yasir: “I don’t have nine and a half riyals!” The merchant: “You are a student. For you its price is eight riyals.”"
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «شُكْرًا|shukran يَا|ya عَمِّي!»|amm+i الْآنَ|alana الْقَمِيصُ|qamis لِيَاسِرٍ،|li+yasir وَلَهُ|wa+li+hu ثَلَاثَةُ|thalatha جُيُوبٍ.|jayb",
+    "bn": "ইয়াসির: «ধন্যবাদ, চাচা!» এখন জামাটা ইয়াসিরের, আর তাতে তিনটা পকেট আছে।",
+    "en": "Yasir: “Thank you, uncle!” Now the shirt is Yasir’s, and it has three pockets."
+   },
+   {
+    "ar": "بَعْدَ|bada الْعَصْرِ|asr كُلُّ|kull الطُّلَّابِ|tullab فِي|fi الْحَافِلَةِ،|hafila وَيَاسِرٌ|wa+yasir وَاقِفٌ|waqif أَمَامَهُمْ.|amama+hum",
+    "bn": "আসরের পর সব ছাত্র বাসে, আর ইয়াসির তাদের সামনে দাঁড়িয়ে আছে।",
+    "en": "After Asr all the students are on the bus, and Yasir is standing in front of them."
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «وَاحِدٌ،|wahid اثْنَانِ،|ithnan ثَلَاثَةٌ،|thalatha أَرْبَعَةٌ،|arbaa خَمْسَةٌ،|khamsa سِتَّةٌ،|sitta سَبْعَةٌ،|saba ثَمَانِيَةٌ،|thamaniya تِسْعَةٌ!|tisa فِي|fi الْحَافِلَةِ|hafila تِسْعَةُ|tisa رُكَّابٍ!»|rakib",
+    "bn": "ইয়াসির: «এক, দুই, তিন, চার, পাঁচ, ছয়, সাত, আট, নয়! বাসে নয়জন যাত্রী!»",
+    "en": "Yasir: “One, two, three, four, five, six, seven, eight, nine! There are nine passengers on the bus!”"
+   },
+   {
+    "ar": "الطُّلَّابُ:|tullab «تِسْعَةٌ؟|tisa أَيْنَ|ayna زَمِيلُنَا؟»|zamil+na",
+    "bn": "ছাত্ররা: «নয়জন? আমাদের সহপাঠী কোথায়?»",
+    "en": "The students: “Nine? Where is our classmate?”"
+   },
+   {
+    "ar": "خَالِدٌ:|khalid «وَأَنْتَ|wa+anta يَا|ya يَاسِرُ؟|yasir أَيْنَ|ayna أَنْتَ؟»|anta",
+    "bn": "খালিদ: «আর তুমি, ইয়াসির? তুমি কোথায়?»",
+    "en": "Khalid: “And you, Yasir? Where are you?”"
+   },
+   {
+    "ar": "يَاسِرٌ:|yasir «أَنَا|ana هُنَا|huna فِي|fi الْحَافِلَةِ!|hafila نَحْنُ|nahnu عَشَرَةُ|ashara رُكَّابٍ،|rakib وَالْحَمْدُ|wa+hamd لِلَّهِ.»|li+allah",
+    "bn": "ইয়াসির: «আরে, আমি তো এখানেই, বাসে! আমরা দশজন যাত্রী, আলহামদুলিল্লাহ।»",
+    "en": "Yasir: “I am here on the bus! We are ten passengers, praise be to Allah.”"
+   },
+   {
+    "ar": "وَذَهَبَتِ|wa+dhahabat الْحَافِلَةُ|hafila إِلَى|ila الْجَامِعَةِ،|jamia وَكُلُّ|wa+kull الرُّكَّابِ|rakib فِيهَا.|fi+ha",
+    "bn": "তারপর বাসটা বিশ্ববিদ্যালয়ে গেল, আর সব যাত্রী তাতেই ছিল।",
+    "en": "And the bus went to the university, with all the passengers on it."
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "q": "كَمْ رَاكِبًا فِي الْحَافِلَةِ؟",
+   "bn": "বাসে কতজন যাত্রী?",
+   "en": "How many passengers are on the bus?",
+   "o": [
+    "عَشَرَةُ رُكَّابٍ",
+    "خَمْسَةُ رُكَّابٍ",
+    "ثَلَاثَةُ رُكَّابٍ",
+    "سَبْعَةُ رُكَّابٍ"
+   ]
+  },
+  {
+   "q": "مَا فِي جَيْبِ يَاسِرٍ؟",
+   "bn": "ইয়াসিরের পকেটে কী আছে?",
+   "en": "What is in Yasir’s pocket?",
+   "o": [
+    "ثَمَانِيَةُ رِيَالَاتٍ وَخَمْسَةُ قُرُوشٍ",
+    "عَشَرَةُ رِيَالَاتٍ",
+    "تِسْعَةُ رِيَالَاتٍ وَنِصْفٌ",
+    "ثَلَاثَةُ قُرُوشٍ"
+   ]
+  },
+  {
+   "q": "كَمْ طَالِبًا مِنْ فَرَنْسَا؟",
+   "bn": "ফ্রান্স থেকে কতজন ছাত্র?",
+   "en": "How many students are from France?",
+   "o": [
+    "طَالِبَانِ اثْنَانِ",
+    "طَالِبٌ وَاحِدٌ",
+    "أَرْبَعَةُ طُلَّابٍ",
+    "سِتَّةُ طُلَّابٍ"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "w": "ashara",
+   "a": "فِي الْحَافِلَةِ",
+   "b": "رُكَّابٍ.",
+   "o": [
+    "عَشَرَةُ",
+    "شُكْرًا",
+    "مِنْهُمْ",
+    "كُلُّنَا"
+   ],
+   "bn": "বাসে দশজন যাত্রী।",
+   "en": "There are ten passengers on the bus."
+  },
+  {
+   "w": "thalatha",
+   "a": "وَاحِدٌ، اثْنَانِ،",
+   "b": "، أَرْبَعَةٌ.",
+   "o": [
+    "ثَلَاثَةٌ",
+    "سِتَّةٌ",
+    "تِسْعَةٌ",
+    "عَشَرَةٌ"
+   ],
+   "bn": "এক, দুই, তিন, চার।",
+   "en": "One, two, three, four."
+  },
+  {
+   "w": "thamaniya",
+   "a": "سِتَّةٌ، سَبْعَةٌ،",
+   "b": "، تِسْعَةٌ.",
+   "o": [
+    "ثَمَانِيَةٌ",
+    "ثَلَاثَةٌ",
+    "خَمْسَةٌ",
+    "اثْنَانِ"
+   ],
+   "bn": "ছয়, সাত, আট, নয়।",
+   "en": "Six, seven, eight, nine."
+  },
+  {
+   "w": "ayyam",
+   "a": "فِي الْأُسْبُوعِ سَبْعَةُ",
+   "b": ".",
+   "o": [
+    "أَيَّامٍ",
+    "أَيَّامٌ",
+    "يَوْمٌ",
+    "يَوْمٍ"
+   ],
+   "bn": "সপ্তাহে সাত দিন।",
+   "en": "There are seven days in a week."
+  },
+  {
+   "w": "thaman",
+   "a": "كَمْ",
+   "b": "هَذَا الْقَمِيصِ؟",
+   "o": [
+    "ثَمَنُ",
+    "شُكْرًا",
+    "كُلُّكُمْ",
+    "اثْنَانِ"
+   ],
+   "bn": "এই জামাটার দাম কত?",
+   "en": "How much is this shirt?"
+  },
+  {
+   "w": "nisf",
+   "a": "ثَمَنُهُ خَمْسَةُ رِيَالَاتٍ",
+   "b": ".",
+   "o": [
+    "وَنِصْفٌ",
+    "وَأُورُبَّا",
+    "وَكُلُّكُمْ",
+    "وَمُخْتَلِفَةٌ"
+   ],
+   "bn": "এর দাম সাড়ে পাঁচ রিয়াল।",
+   "en": "Its price is five and a half riyals."
+  },
+  {
+   "w": "jayb",
+   "a": "فِي",
+   "b": "خَمْسَةُ رِيَالَاتٍ.",
+   "o": [
+    "جَيْبِي",
+    "شُكْرًا",
+    "كُلُّنَا",
+    "اثْنَانِ"
+   ],
+   "bn": "আমার পকেটে পাঁচ রিয়াল আছে।",
+   "en": "There are five riyals in my pocket."
+  },
+  {
+   "w": "sual",
+   "a": "عِنْدِي",
+   "b": "يَا أُسْتَاذُ.",
+   "o": [
+    "سُؤَالٌ",
+    "شُكْرًا",
+    "كُلُّكُمْ",
+    "هُولَنْدَا"
+   ],
+   "bn": "উস্তাদ, আমার একটা প্রশ্ন আছে।",
+   "en": "I have a question, teacher."
+  },
+  {
+   "w": "kulluna",
+   "a": "أَكُلُّكُمْ هُنَا؟ نَعَمْ،",
+   "b": "هُنَا.",
+   "o": [
+    "كُلُّنَا",
+    "شُكْرًا",
+    "ثَمَنُ",
+    "جَيْبُ"
+   ],
+   "bn": "তোমরা সবাই কি এখানে? হ্যাঁ, আমরা সবাই এখানে।",
+   "en": "Are all of you here? Yes, all of us are here."
+  },
+  {
+   "w": "mukhtalifa",
+   "a": "بِلَادُ الطُّلَّابِ",
+   "b": ".",
+   "o": [
+    "مُخْتَلِفَةٌ",
+    "شُكْرًا",
+    "قُرُوشٌ",
+    "مِنْهُمْ"
+   ],
+   "bn": "ছাত্রদের দেশ ভিন্ন ভিন্ন।",
+   "en": "The students’ countries are different."
+  },
+  {
+   "w": "rakib",
+   "a": "كَمْ",
+   "b": "فِي الْحَافِلَةِ؟",
+   "o": [
+    "رَاكِبًا",
+    "رَاكِبٌ",
+    "رُكَّابٌ",
+    "رُكَّابٍ"
+   ],
+   "bn": "বাসে কতজন যাত্রী?",
+   "en": "How many passengers are on the bus?"
+  },
+  {
+   "w": "qirsh",
+   "a": "عِنْدِي رِيَالٌ وَخَمْسَةُ",
+   "b": ".",
+   "o": [
+    "قُرُوشٍ",
+    "قِرْشٍ",
+    "قُرُوشٌ",
+    "قِرْشٌ"
+   ],
+   "bn": "আমার কাছে এক রিয়াল আর পাঁচ কিরশ আছে।",
+   "en": "I have a riyal and five qirsh."
+  },
+  {
+   "w": "ithnan",
+   "a": "لِي أَخَوَانِ",
+   "b": ".",
+   "o": [
+    "اثْنَانِ",
+    "ثَلَاثَةٌ",
+    "وَاحِدٌ",
+    "عَشَرَةٌ"
+   ],
+   "bn": "আমার দুই ভাই আছে।",
+   "en": "I have two brothers."
+  },
+  {
+   "w": "qudama",
+   "a": "هَؤُلَاءِ طُلَّابٌ",
+   "b": ".",
+   "o": [
+    "قُدَامَى",
+    "قَدِيمٌ",
+    "قَدِيمَةٌ",
+    "شُكْرًا"
+   ],
+   "bn": "এরা পুরোনো ছাত্র।",
+   "en": "These are old students."
+  }
+ ]
+}
